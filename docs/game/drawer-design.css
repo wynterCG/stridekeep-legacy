@@ -1,0 +1,282 @@
+﻿/* Stridekeep's window and the two sides of its inventory and mineral catalogue. */
+#panorama-stage {
+  --drawer-plum:#291d37; --drawer-deep:#1c1427; --drawer-edge:#715483; --drawer-line:#4c365c;
+  --drawer-cream:#fff0df; --drawer-gold:#f4bc66; --drawer-mint:#76d8b1;
+  --drawer-pad:clamp(12px,1.7vw,30px); --drawer-title-h:clamp(50px,7svh,72px);
+}
+#panorama-drawer {
+  background:radial-gradient(ellipse at 74% -32%,#51345c,transparent 65%),linear-gradient(125deg,#352440,#291d37 57%,#21192f);
+  border:1px solid #835c91; border-top:2px solid #ad88bc;
+  box-shadow:inset 0 0 0 2px #31213e,inset 0 0 0 3px #654976,0 -2px 8px #150c2060;
+}
+#panorama-drawer::after { border-image-width:6px; }
+#panorama-grip { width:clamp(74px,7vw,116px); height:18px; top:-1px; }
+#panorama-grip span { width:23px; height:6px; border:0; border-block:1px solid #e7cfe5; transform:none; }
+#panorama-drawer[data-height=full] #panorama-grip span { transform:none; }
+#panorama-chapter {
+  inset:9px var(--drawer-pad) auto; height:var(--drawer-title-h); gap:clamp(8px,.9vw,15px);
+  border:0; border-bottom:1px solid #7d5c8b; box-shadow:0 1px #1f142b;
+  font:700 clamp(23px,2.35vw,38px)/1.05 var(--hud-face); color:var(--drawer-cream);
+}
+#panorama-chapter strong { min-width:0; }
+#panorama-chapter .panorama-emblem { width:clamp(24px,2.5vw,40px); height:clamp(24px,2.5vw,40px); flex:none; }
+#panorama-stage:not([data-view=journal]) #panorama-chapter-tools,#panorama-chapter-links:empty { display:none; }
+#panorama-chapter-tools { width:min(32%,225px); margin-left:auto; font:600 clamp(12px,1.2vw,18px)/1.25 var(--body); color:#e4d1df; text-align:right; }
+#panorama-chapter-tools progress { width:100%; height:7px; accent-color:var(--drawer-mint); }
+#panorama-full { inset:calc(var(--drawer-title-h) + 10px) 7px var(--p-rail); padding:clamp(10px,1.1vw,18px) calc(var(--drawer-pad) - 7px); gap:0; }
+/* The wardrobe's Save bar sticks to the bottom edge; padding there would leave a gap the pieces scroll through. */
+#panorama-stage[data-view=edit-character] #panorama-full { padding-bottom:0; }
+html[data-mak-report=document] #panorama-drawer #panorama-full > .panel {
+  background:transparent; border:0; border-radius:0; box-shadow:none; padding:0; margin:0;
+}
+#panorama-rail { height:var(--p-rail); background:linear-gradient(#382740,#291d34); box-shadow:inset 0 1px #564160; border-top:1px solid #805d8c; }
+#panorama-rail .panorama-heights { background:transparent; border:0; }
+#panorama-rail .panorama-heights button { width:32px; height:30px; }
+#panorama-rail #mine-button { min-width:clamp(92px,13vw,192px); }
+
+/* The left side lists possessions, the right side inspects a single possession. */
+#panorama-stage[data-view=home] #panorama-full {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr);
+  align-items:stretch; align-content:stretch; gap:0;
+}
+#panorama-stage[data-view=home] #panorama-full #collection,
+#panorama-stage[data-view=home] #panorama-full #find {
+  grid-row:1; height:100%; min-height:0; align-self:stretch; min-width:0;
+}
+#panorama-stage[data-view=home] #panorama-full #collection {
+  grid-column:1; display:flex; flex-direction:column; padding-right:var(--drawer-pad);
+}
+#panorama-stage[data-view=home] #panorama-full #find {
+  grid-column:2; padding-left:var(--drawer-pad); border-left:1px solid var(--drawer-edge); overflow:auto;
+}
+#panorama-full #collection .inventory-heading { flex:none; margin:0 0 12px; padding:0; border:0; }
+#panorama-full #collection .inventory-tabs { display:flex; width:100%; gap:6px; padding:0; border:0; background:none; }
+#panorama-full #collection .inventory-tabs button {
+  display:flex; flex:1; justify-content:center; align-items:center; gap:5px; min-width:0; min-height:44px;
+  background:linear-gradient(#422e50,#34233e); border:1px solid #775581; border-radius:7px 3px;
+  color:var(--drawer-cream); font:600 clamp(14px,1.23vw,20px)/1.14 var(--hud-face);
+}
+#panorama-full #collection .inventory-tabs button::before { width:23px; height:23px; margin:0; }
+#panorama-full #collection .inventory-tabs [aria-selected=true] {
+  background:linear-gradient(#674332,#4e313c); color:#ffe1a4; border-color:var(--drawer-gold); box-shadow:inset 0 0 0 1px #a67a4d;
+}
+#panorama-full #collection [role=tabpanel] { flex:1; display:flex; flex-direction:column; min-height:0; padding:0; margin:0; }
+#panorama-full #collection-count { margin:0 0 7px 2px; color:#d4bfd5; font:600 14px var(--body); }
+#panorama-full :is(#specimens,#pigment-stock) {
+  flex:1; margin:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(5px,.65vw,12px);
+  min-height:0; max-height:none; max-width:none; padding:3px 4px 5px; align-content:start; grid-auto-rows:max-content;
+  overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin;
+}
+#panorama-full :is(#specimens,#pigment-stock) > :is(button,.empty-slot),#panorama-full #journal-list .journal-slot {
+  border:1px solid #785881; border-radius:9px 4px; background:radial-gradient(ellipse at 52% 73%,#45324d,#281c32 73%);
+  box-shadow:inset 0 1px #5d4566,inset 0 -3px #211529; padding:4px;
+}
+#panorama-full :is(#specimens,#pigment-stock) > .empty-slot { opacity:.62; background:#2a1e33; }
+#panorama-full :is(#specimens,#pigment-stock,#journal-list) button[aria-pressed=true] {
+  border-color:#ffd381; box-shadow:inset 0 0 0 2px #b07b48,0 0 8px #d79b3f39;
+}
+#panorama-full #specimens .specimen-icon { width:85%; height:85%; background-size:contain; image-rendering:pixelated; }
+#panorama-drawer #pigment-stock .swatch { width:70%; height:70%; }
+#panorama-full .pigment-quantity { right:7px; bottom:4px; font:700 clamp(13px,1.25vw,20px)/1.1 var(--body); color:#ffdfaa; }
+#panorama-full #find .find-heading { padding:0; border:0; margin:0 0 8px; min-height:24px; }
+html[data-mak-report=document] #panorama-full #find #find-context { font:600 clamp(13px,1vw,16px)/1.25 var(--body); color:#dfc4de; }
+html[data-mak-report=document] #panorama-full #find .find-summary {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto auto;
+  gap:0 clamp(10px,1.4vw,24px); align-content:center; align-items:center; min-height:clamp(150px,28svh,340px);
+  background:radial-gradient(ellipse at 20% 65%,#513651,transparent 64%),linear-gradient(125deg,#2c2037,#221929);
+  border:1px solid #664a73; border-radius:8px 3px; padding:clamp(8px,1.2vw,20px);
+}
+#panorama-full #find .specimen-stage {
+  grid-column:1; grid-row:1 / 3; background:none; border:0; padding:0; min-height:0; width:100%; aspect-ratio:1; align-self:center;
+}
+#panorama-full #find .specimen-stage::before { display:none; }
+html[data-mak-report=document] #panorama-full #find #find-sprite {
+  width:min(100%,28svh,300px); max-height:none; height:auto; image-rendering:pixelated; filter:drop-shadow(0 6px 4px #110a1a96);
+}
+#panorama-full #find .find-identity { grid-column:2; grid-row:1; align-self:end; display:flex; gap:5px 8px; }
+html[data-mak-report=document] #panorama-full #find #find-name {
+  margin:0 0 6px; min-width:0; overflow-wrap:anywhere; color:#fff0d9; font:700 clamp(23px,2.55vw,43px)/1.05 var(--hud-face);
+}
+#panorama-full #find #find-state,#panorama-full #find #find-rarity {
+  padding:3px 7px; color:#e9d6e6; background:#493046; border:1px solid #70526d; border-radius:3px; font:600 clamp(12px,1vw,16px)/1.2 var(--body);
+}
+#panorama-full #find #find-weight { display:block; width:100%; color:#e2d0df; font:600 clamp(14px,1.2vw,19px)/1.25 var(--body); }
+#panorama-full #find .find-purity-group { grid-column:2; grid-row:2; align-self:start; width:100%; margin:10px 0 0; }
+#panorama-full #find .purity-label { display:flex; gap:5px; justify-content:space-between; font:600 clamp(13px,1.14vw,18px)/1.3 var(--body); }
+#panorama-full #find #find-purity { width:100%; height:13px; }
+#panorama-full #find-output { display:flex; align-items:center; gap:clamp(10px,1.2vw,22px); padding:clamp(10px,1.6vh,20px) 2px; border-bottom:1px solid var(--drawer-line); }
+#panorama-full #find-output-art { width:clamp(48px,5vw,80px); height:clamp(48px,5vw,80px); flex:none; }
+#panorama-full #find-output > div { display:grid; gap:3px; }
+#panorama-full #find-output small,#panorama-full #crush-quote { color:#d5bfd5; font:500 clamp(13px,1.02vw,17px)/1.2 var(--body); }
+#panorama-full #find-output strong { color:#fff1d9; font:700 clamp(18px,1.75vw,28px)/1.1 var(--hud-face); }
+#panorama-full #find-hints,#panorama-full #journal-hints { margin:6px 0; color:#b4e5ca; font:600 clamp(13px,1vw,16px)/1.3 var(--body); }
+#panorama-full #find .find-actions { display:flex; flex-wrap:wrap; gap:6px; margin:clamp(10px,1.3vw,20px) 0 6px; }
+#panorama-full #find .find-actions button,#panorama-full #finish-button {
+  flex:1; min-height:44px; border:1px solid #967298; background:linear-gradient(#503952,#392940);
+  border-radius:6px 3px; color:var(--drawer-cream); font:600 clamp(14px,1.16vw,19px)/1.15 var(--hud-face); padding:7px 8px;
+}
+#panorama-full #find .find-actions button:disabled { color:#c6b4c6; opacity:.75; border-style:dashed; }
+#panorama-full #find :is(.specimen-settings,.specimen-finish) { display:flex; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-top:12px; }
+#panorama-full #find .specimen-settings { padding-top:10px; border-top:1px solid var(--drawer-line); }
+#panorama-full #find .specimen-settings > * { flex:1; margin:0; min-width:0; }
+#panorama-full #find #protect-button,#panorama-full #find-more summary {
+  background:transparent; border:0; text-align:left; padding:5px 1px; color:#e8c69a; font:600 clamp(13px,1.1vw,17px)/1.2 var(--body);
+}
+#panorama-full #find #protect-button[aria-pressed=true]::before { content:"✓ "; }
+#panorama-full #empty-find,#panorama-full #journal-empty { min-height:clamp(135px,33svh,380px); background:#2c2036; }
+#panorama-full #empty-find:has(.drawer-first-find) {
+  display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1fr); align-items:center; text-align:left;
+  min-height:clamp(150px,34svh,380px); gap:clamp(8px,1.8vw,26px); border:1px solid var(--drawer-edge);
+  background:radial-gradient(ellipse at 24% 70%,#4b3448,transparent 69%),#291f33;
+}
+#panorama-full #empty-find:has(.drawer-first-find)::before { display:none; }
+#panorama-full #empty-find img { width:100%; max-height:28svh; object-fit:contain; image-rendering:pixelated; }
+.drawer-first-find { display:grid; gap:8px; font:500 clamp(14px,1.15vw,19px)/1.4 var(--body); color:#e4cfdd; }
+.drawer-first-find strong { color:var(--drawer-cream); font:700 clamp(20px,2.18vw,36px)/1.08 var(--hud-face); }
+#panorama-full #find :is(#pigment-details,#material-details) .pigment-summary { min-height:clamp(128px,24svh,270px); background:radial-gradient(ellipse at 15% 55%,#49334b,transparent 75%); }
+#panorama-drawer #find :is(#stock-pigment-swatch,.pigment-summary .stock-material-icon) { width:clamp(72px,12vw,180px); height:clamp(72px,12vw,180px); }
+#panorama-full #collection #material-stock { max-height:none; }
+
+/* The catalogue has one slot per species. Both forms share its facing page. */
+#panorama-stage[data-view=journal] #panorama-full { display:block; }
+#panorama-full #journal { height:100%; }
+#panorama-full #journal .journal-heading { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+#panorama-full #journal .journal-layout {
+  display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); height:100%; margin:0; gap:var(--drawer-pad);
+}
+#panorama-full #journal .journal-drawer { display:flex; flex-direction:column; min-width:0; min-height:0; }
+#panorama-full #journal .list-filters { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:0 0 10px; }
+#panorama-full #journal .list-filters label:first-child { flex:1; min-width:135px; }
+#panorama-full #journal-query { width:100%; min-height:40px; border-radius:6px; background:#211829; border:1px solid #906e98; font:500 15px var(--body); }
+#panorama-full #journal-query::placeholder { color:#ccb9cc; }
+#panorama-full #journal .check-filter { color:#decada; font:600 14px var(--body); }
+#panorama-full #journal-list { flex:1; max-height:none; min-height:0; display:grid; align-content:start; grid-template-columns:repeat(6,minmax(0,1fr)); gap:6px; padding:3px 6px 4px 3px; }
+#panorama-full #journal-list .journal-entry { list-style:none; min-width:0; }
+#panorama-full #journal-list .journal-slot { position:relative; display:grid; place-items:center; grid-template:1fr / 1fr; margin:0; aspect-ratio:1; min-height:0; padding:5px; }
+#panorama-full #journal-list .journal-number { position:absolute; left:5px; bottom:3px; color:#c6adc8; font:500 clamp(10px,.78vw,13px)/1.1 var(--body); }
+#panorama-full #journal-list .journal-slot img { width:76%; height:76%; }
+#panorama-full #journal-list .journal-mystery { color:#b798bb; font:600 clamp(23px,2.3vw,38px) var(--hud-face); }
+#panorama-full #journal-list [data-discovered=false] .journal-slot { background:#281d31; border-color:#5e476b; }
+#panorama-full #journal .journal-detail { border-radius:7px 3px; padding:clamp(14px,1.8vw,30px); border:1px solid #795b84; min-height:0; overflow:auto; background:linear-gradient(145deg,#37253f,#261b31); }
+#panorama-full #journal-species { height:100%; display:flex; flex-direction:column; }
+html[data-mak-report=document] #panorama-full #journal #journal-name { font:700 clamp(26px,2.8vw,46px)/1.05 var(--hud-face); color:var(--drawer-cream); margin:0 0 6px; }
+#panorama-full #journal-rarity { align-self:start; color:#dabed6; font:600 clamp(14px,1.15vw,18px)/1.2 var(--body); }
+#panorama-full #journal .journal-art { flex:1; min-height:145px; margin:clamp(10px,1.4vw,20px) 0; padding:0; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:stretch; gap:8px; max-width:none; }
+#panorama-full #journal .journal-art::before { display:none; }
+#panorama-full #journal .journal-form {
+  display:flex; align-items:center; justify-content:flex-start; flex-direction:column; min-width:0; padding:8px; gap:8px; border:1px solid #7e5b83;
+  color:#f6e5e6; background:radial-gradient(ellipse at center,#4a324f,#2b2037 76%); border-radius:7px 3px;
+}
+#panorama-full #journal .journal-form > span:first-child { font:600 clamp(14px,1.3vw,21px)/1.2 var(--hud-face); }
+#panorama-full #journal .journal-form img { flex:1; min-height:0; width:100%; height:0; object-fit:contain; }
+#panorama-full #journal .journal-form[aria-pressed=true] { border-color:var(--drawer-gold); }
+#panorama-full #journal .journal-form:disabled { opacity:1; color:#d1b4d5; background:radial-gradient(ellipse at center,#422d49,#281c31 73%); }
+#panorama-full #journal-locked {
+  display:grid; place-items:center; margin:auto; width:78%; aspect-ratio:1; background:#22172d; color:#b795bf;
+  clip-path:polygon(8% 60%,24% 36%,34% 40%,49% 14%,65% 25%,71% 39%,77% 34%,94% 54%,88% 78%,53% 91%,24% 84%);
+  font:700 clamp(40px,5vw,86px) var(--hud-face);
+}
+#panorama-full #journal .journal-records { padding-top:12px; color:#ead9e5; font:500 clamp(14px,1.18vw,19px)/1.25 var(--body); }
+#panorama-full #journal .journal-records progress { accent-color:var(--drawer-mint); }
+#panorama-full #journal-empty:has(.drawer-locked-forms) { display:flex; flex-direction:column; border:0; height:100%; min-height:0; background:transparent; padding:0; gap:15px; font:500 16px/1.4 var(--body); }
+#panorama-full #journal-empty:has(.drawer-locked-forms)::before { display:none; }
+.drawer-locked-forms { width:100%; flex:1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.drawer-locked-forms > span { display:flex; flex-direction:column; align-items:center; gap:15px; padding:14px 8px; background:radial-gradient(ellipse at center,#462e4b,#291e32 75%); border:1px solid var(--drawer-edge); border-radius:7px 3px; }
+.drawer-locked-forms strong { color:#dfc8db; font:600 clamp(15px,1.3vw,22px) var(--hud-face); }
+.drawer-locked-forms i { display:grid; place-items:center; margin:auto; color:#aa84b4; background:#24172c; font:700 clamp(42px,5.5vw,95px) var(--hud-face); width:80%; aspect-ratio:1; clip-path:polygon(8% 60%,24% 36%,34% 40%,49% 14%,65% 25%,71% 39%,77% 34%,94% 54%,88% 78%,53% 91%,24% 84%); }
+#panorama-drawer :is(button,a,summary,input):focus-visible { outline:2px solid #ffdf99; outline-offset:2px; }
+
+@media(max-width:760px) {
+  #panorama-stage { --drawer-pad:11px; --drawer-title-h:44px; }
+  #panorama-chapter { top:9px; }
+  #panorama-chapter-links a { font-size:13px; }
+  #panorama-full { padding-top:10px; }
+  #panorama-rail .panorama-heights button { width:25px; height:27px; }
+  #panorama-stage[data-view=home] #panorama-full { display:flex; flex-direction:column; align-items:stretch; gap:12px; }
+  #panorama-stage[data-view=home] #panorama-full #collection,
+  #panorama-stage[data-view=home] #panorama-full #find { flex:none; height:auto; padding:0; width:100%; border:0; overflow:visible; }
+  #panorama-full #collection .inventory-tabs button { min-height:35px; font-size:14px; gap:3px; }
+  #panorama-full #collection .inventory-tabs button::before { width:18px; height:18px; }
+  #panorama-full #collection .inventory-heading { margin-bottom:6px; }
+  #panorama-full #collection-count { font-size:12px; margin-bottom:3px; }
+  #panorama-full :is(#specimens,#pigment-stock) { flex:none; max-height:clamp(94px,24svh,175px); grid-template-columns:repeat(5,minmax(0,1fr)); gap:5px; }
+  #panorama-full #find .find-heading { margin-bottom:4px; min-height:20px; }
+  html[data-mak-report=document] #panorama-full #find .find-summary { min-height:110px; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); padding:7px; }
+  html[data-mak-report=document] #panorama-full #find #find-sprite { width:min(100%,17svh,145px); }
+  #panorama-full #find .specimen-stage { aspect-ratio:auto; }
+  #panorama-full #find-output { padding:7px 0; }
+  #panorama-full #find-output-art { width:45px; height:45px; }
+  #panorama-full #find .find-actions { margin:7px 0; }
+  #panorama-full #find .find-actions button { min-height:38px; }
+  #panorama-full #journal { height:auto; }
+  #panorama-full #journal .journal-layout { height:auto; display:flex; flex-direction:column; gap:10px; }
+  #panorama-full #journal .list-filters { gap:6px; margin-bottom:5px; }
+  #panorama-full #journal-query { min-height:35px; font-size:13px; }
+  #panorama-full #journal .check-filter { font-size:12px; }
+  #panorama-full #journal-list { flex:none; max-height:clamp(110px,24svh,185px); grid-template-columns:repeat(6,minmax(0,1fr)); gap:4px; }
+  #panorama-full #journal-list .journal-number { font-size:9px; }
+  #panorama-full #journal .journal-detail { padding:10px; overflow:visible; }
+  #panorama-full #journal .journal-art { min-height:135px; height:clamp(130px,23svh,230px); flex:none; margin:8px 0; }
+  #panorama-full #journal .journal-records { padding-top:7px; }
+}
+@media (max-width:360px) {
+  #panorama-full #collection .inventory-tabs button { padding-inline:4px; }
+  #panorama-chapter-tools { width:36%; font-size:11px; }
+}
+
+.crush-receipt {
+  display:grid; grid-template-columns:auto minmax(0,1fr) minmax(145px,.65fr);
+  align-items:center; gap:clamp(12px,2.4vw,42px); min-width:0;
+  background:radial-gradient(ellipse at 17% 60%,#70476066,transparent 52%);
+}
+#panorama-drawer .crush-receipt > i {
+  display:block; width:clamp(78px,min(14cqw,74cqh),172px); height:clamp(78px,min(14cqw,74cqh),172px);
+  justify-self:center; align-self:center;
+}
+.crush-receipt-info,.crush-receipt-options { min-width:0; display:grid; gap:6px; }
+.crush-receipt-info small { color:#dec7d9; }
+.crush-receipt-info span { color:#9be4bd; font-weight:650; }
+.crush-receipt-name { color:#fff1d4; font:700 clamp(23px,2.65vw,44px)/1.03 var(--hud-face,Georgia,serif); overflow-wrap:anywhere; }
+.crush-receipt-options { justify-items:stretch; align-content:center; }
+#panorama-drawer .crush-receipt-options button {
+  height:auto; min-height:34px; margin:0; padding:6px 12px; border:1px solid #8f7082;
+  background:#332638; color:#f2e4e9; font:650 clamp(13px,1.15vw,19px)/1.13 var(--body,"Segoe UI",sans-serif);
+}
+#panorama-drawer .crush-receipt-options .crush-destination {
+  background:linear-gradient(#f9d798,#dfa85e); border-color:#f6d798; color:#34232b; box-shadow:inset 0 -2px #b78150;
+}
+#crush-result .crush-receipt { padding:clamp(8px,1.5vw,22px); grid-template-columns:minmax(72px,.65fr) minmax(0,1fr); }
+#panorama-drawer #crush-result .crush-receipt > i { width:clamp(75px,14vw,185px); height:clamp(75px,14vw,185px); }
+#crush-result .crush-receipt-options { grid-column:1/-1; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.panq-source-link { display:block; color:#f4cc8a; text-decoration:underline; text-underline-offset:2px; }
+#panorama-full #panorama-recipe-focus .activity-result strong,.panq-formula .panq-output .panq-stack strong { color:#ffdc9d; font-weight:700; }
+#panorama-full #panorama-recipe-focus .activity-result { flex-grow:1.14; }
+#panorama-full #panorama-recipe-focus .activity-result strong { font-size:clamp(15px,1.75vw,27px); }
+@media (max-width:800px) {
+  body.playtest:has(#panorama-stage[data-home-mode=play] #overlook-objective:not([hidden])):has(#panorama-drawer:not([data-height=full])) #feedback {
+    top:82px; max-width:calc(100vw - 24px);
+  }
+}
+#panorama-full .activity-component > button { min-height:24px; padding:3px 7px; font-size:12px; }
+@container quick (max-width:625px) {
+  .panq-home > .crush-receipt { grid-template-columns:auto minmax(0,1fr); align-content:center; gap:5px 10px; }
+  #panorama-drawer .panq-home > .crush-receipt > i { width:clamp(53px,16cqw,77px); height:clamp(53px,16cqw,77px); }
+  .panq-home .crush-receipt-info { gap:2px; }
+  .panq-home .crush-receipt-name { font-size:clamp(20px,5.6cqw,30px); }
+  .panq-home .crush-receipt-options { grid-column:1/-1; grid-template-columns:1.3fr 1fr; gap:5px; }
+  #panorama-drawer .panq-home .crush-receipt-options button { padding:4px 5px; min-height:30px; font-size:12px; }
+}
+@container quick (max-height:105px) {
+  .panq-home:has(>.crush-receipt) { grid-template-rows:minmax(58px,100cqh) auto; row-gap:5px; }
+  .panq-home:has(>.crush-receipt) > .panq-title { grid-row:2; }
+  .panq-home > .crush-receipt { grid-template-columns:auto minmax(0,1.35fr) minmax(0,1fr); align-content:center; gap:5px; }
+  #panorama-drawer .panq-home > .crush-receipt > i { width:clamp(34px,8cqw,65px); height:clamp(34px,8cqw,65px); }
+  .panq-home .crush-receipt-name { font-size:clamp(15px,4.4cqw,24px); }
+  .panq-home .crush-receipt-info { gap:1px; }
+  .panq-home .crush-receipt-info :is(small,span) { font-size:10px; line-height:1.1; }
+  .panq-home .crush-receipt-options { grid-column:auto; grid-template-columns:1fr; gap:2px; }
+  #panorama-drawer .panq-home .crush-receipt-options button { font-size:11px; line-height:1; min-height:23px; padding:2px 4px; }
+}
+@media (max-height:450px) {
+  #panorama-stage[data-home-mode=play] #panorama-drawer[data-height=third]:has(.panq-home > .crush-receipt) { min-height:min(100%,153px); }
+}

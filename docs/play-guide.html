@@ -6,14 +6,14 @@
   <meta name="description" content="Stridekeep Wiki">
   <link rel="stylesheet" href="_shared/report.css">
   <link rel="stylesheet" href="ui-concept/screen.css">
-  <link rel="stylesheet" href="prototype/play.css">
-  <link rel="stylesheet" href="prototype/guide-reader.css">
+  <link rel="stylesheet" href="game/play.css">
+  <link rel="stylesheet" href="game/guide-reader.css">
   <script defer src="ui-concept/mural-art.js"></script>
-  <script defer src="prototype/data.js"></script>
-  <script defer src="prototype/locale.js"></script>
-  <script defer src="prototype/rules.js"></script>
-  <script defer src="prototype/mural-guide.js"></script>
-  <script defer src="prototype/guide-reader.js"></script>
+  <script defer src="game/data.js"></script>
+  <script defer src="game/locale.js"></script>
+  <script defer src="game/rules.js"></script>
+  <script defer src="game/mural-guide.js"></script>
+  <script defer src="game/guide-reader.js"></script>
 </head>
 <body data-variant="expedition" class="playtest play-guide">
   <div class="frame">
@@ -61,22 +61,23 @@
 </ol></div>
           <div class="guide-groups"><section class="guide-group"><h2>Getting started</h2><ul><li><a href="#game-loop">From the mine to a mural</a></li><li><a href="#start">Mining, weight and purity</a></li><li><a href="#missions">Missions, levels and contracts</a></li><li><a href="#character">Character, clothing and dyes</a></li></ul></section><section class="guide-group"><h2>Mining and collecting</h2><ul><li><a href="#collection">The mineral collection</a></li><li><a href="#drops">Drop chances by pickaxe</a></li><li><a href="#progression">Buying and equipping pickaxes</a></li><li><a href="#economy">Selling and polishing</a></li></ul></section><section class="guide-group"><h2>The workshop</h2><ul><li><a href="#pigments">Crushing minerals for pigment</a></li><li><a href="#recipes">Colour recipes</a></li><li><a href="#finishes">Diamond powder and finishes</a></li></ul></section><section class="guide-group"><h2>Murals and community</h2><ul><li><a href="#personal-mural">Personal mural</a></li><li><a href="#mural">Community murals and Sleeping Fox</a></li><li><a href="#expedition">The guild expedition</a></li><li><a href="#watch">Twitch and discovery alerts</a></li></ul></section><section class="guide-group"><h2>Your progress</h2><ul><li><a href="#save">Your save and local play</a></li></ul></section></div>
         </section>
-        <article id="game-loop" class="guide-topic panel" aria-labelledby="title-game-loop"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-game-loop">From the mine to a mural</h2><p>Start on <a href="index.html?lang=en#home">Home</a>. The first time you mine, you have a choice to make with the specimen that lands in your inventory.</p>
+        <article id="game-loop" class="guide-topic panel" aria-labelledby="title-game-loop"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-game-loop">From the mine to a mural</h2><p>Start in <a href="index.html?lang=en#home">Inventory</a>. The first time you mine, you have a choice to make with the specimen that lands in your inventory.</p>
+<p>Drag the handle on the bottom panel to change its height. The collapsed bar shows the latest find and its purity. At one third, select a recent find to see its crushing yield, polishing fee and sale price. Choose an available action to confirm or cancel. Open it fully to manage your inventory. The same handle exposes the tools for <strong>Collection</strong>, <strong>Workshop</strong>, <strong>Missions</strong> and <strong>Murals</strong>. <strong>Mine</strong> stays at the right end of the bar.</p>
 <ol>
 <li><strong>Inspect the find.</strong> Select its icon to see the raw artwork, weight and purity. Keep a favourite, <a href="#economy">polish or sell it</a>, or crush a spare for <a href="#pigments">pigment</a>.</li>
 <li><strong>Choose a painting.</strong> Open your <a href="#personal-mural">personal mural</a> or the <a href="#mural">guild’s Sleeping Fox</a>. The palette shows exactly which colours are missing.</li>
 <li><strong>Make and place a colour.</strong> Crush a raw Hematite to make Iron Red for the fox. If your personal mural calls for Mintwash, <a href="#recipes">mix</a> two Chalk White with one Malachite Green. One unit paints one matching square.</li>
 <li><strong>Work towards your next find.</strong> Claim completed <a href="#missions">missions</a> and spend coins on a <a href="#progression">pickaxe</a>. You stay in the same mine, with different chances on your next strike.</li>
 </ol>
-<p>Completing your personal mural unlocks it as a character background. The community works together to finish a larger illustration, one contribution at a time. You can try that loop with a local guild in this prototype.</p></article><article id="start" class="guide-topic panel" aria-labelledby="title-start"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-start">Mining, weight and purity</h2><p>Choose <strong>Mine</strong> on <a href="index.html?lang=en#home">Home</a>. The raw specimen enters your inventory immediately. Five seconds later you can strike again.</p>
+<p>Completing your personal mural unlocks it as a character background. The community works together to finish a larger illustration, one contribution at a time. You can try that loop with a local guild in this prototype.</p></article><article id="start" class="guide-topic panel" aria-labelledby="title-start"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-start">Mining, weight and purity</h2><p>Choose <strong>Mine</strong> in <a href="index.html?lang=en#home">Inventory</a>. The raw specimen enters your inventory immediately. Five seconds later you can strike again.</p>
 <ul>
 <li><strong>Rarity</strong> belongs to the mineral species. Your equipped pickaxe sets its <a href="#drops">chance per strike</a>. All 271 mine finds are possible with the starter pickaxe.</li>
 <li><strong>Purity</strong> belongs to the specimen. Every hundredth from 0.00% to 100.00% is equally likely on a solo strike. Exactly 100.00% is one outcome in 10,001. Purity affects the artwork’s contrast and the <a href="#economy">shop offer</a>.</li>
 <li><strong>Weight</strong> is rolled separately within the species’ range. A raw specimen that yields pigment gives one unit below 22 g and two units at 22 g or more. Two specimens of the same species can therefore serve different purposes.</li>
 </ul>
-<p>Silver is the 272nd catalogue entry. Claim it from the <a href="#expedition">guild expedition</a>.</p></article><article id="missions" class="guide-topic panel" aria-labelledby="title-missions"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-missions">Missions, levels and contracts</h2><p>On <a href="index.html?lang=en#home">Home</a>, the first mission asks you to mine once. Claim its 10 coins. Keep the piece if you like it and use a spare to try crushing or selling. Once you have pigment, you can try painting a square. When you can afford to polish or have ingredients for a recipe, the corresponding lessons become available.</p>
+<p>Silver is the 272nd catalogue entry. Claim it from the <a href="#expedition">guild expedition</a>.</p></article><article id="missions" class="guide-topic panel" aria-labelledby="title-missions"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-missions">Missions, levels and contracts</h2><p>In <a href="index.html?lang=en#home">Inventory</a>, the first mission asks you to mine once. Claim its 10 coins. Keep the piece if you like it and use a spare to try crushing or selling. Once you have pigment, you can try painting a square. When you can afford to polish or have ingredients for a recipe, the corresponding lessons become available.</p>
 <p><span id="your-first-missions"></span></p>
-<p>Mining a specimen, polishing one, mixing a recipe and painting a cell each earn <strong>1 XP</strong>. Levels 2, 3 and 4 start at <strong>4, 9 and 16 XP</strong>. The portrait on Home shows your progress. From level 2, <a href="index.html?lang=en#missions">Missions</a> lists the objectives you can take and shows the next unlock. Earlier actions count towards cumulative goals.</p>
+<p>Mining a specimen, polishing one, mixing a recipe and painting a cell each earn <strong>1 XP</strong>. Levels 2, 3 and 4 start at <strong>4, 9 and 16 XP</strong>. The portrait in Inventory shows your progress. From level 2, <a href="index.html?lang=en#missions">Missions</a> lists the objectives you can take and shows the next unlock. Earlier actions count towards cumulative goals.</p>
 <details><summary>Show all personal missions</summary><div id="guide-missions"></div></details>
 
 <h3 id="what-can-i-hand-in">What can I hand in?</h3>
@@ -116,7 +117,7 @@
 </tr>
 </tbody>
 </table>
-<p>Each contract pays once. Collection milestones reward 25, 100 and 272 different finds. Recipe milestones count 5, 25 and 50 different blends. Polishing milestones count distinct species.</p></article><article id="character" class="guide-topic panel" aria-labelledby="title-character"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-character">Character, clothing and dyes</h2><p>Open <a href="index.html?lang=en#edit-character">Home → Edit character</a>. Choose a face, hair and facial details, then try on a hat, top, trousers and boots. The portrait on Home wears the saved outfit and carries your equipped pickaxe across the back.</p>
+<p>Each contract pays once. Collection milestones reward 25, 100 and 272 different finds. Recipe milestones count 5, 25 and 50 different blends. Polishing milestones count distinct species.</p></article><article id="character" class="guide-topic panel" aria-labelledby="title-character"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-character">Character, clothing and dyes</h2><p>Open <a href="index.html?lang=en#edit-character">Inventory → Edit character</a>. Choose a face, hair and facial details, then try on a hat, top, trousers and boots. The portrait in Inventory wears the saved outfit and carries your equipped pickaxe across the back.</p>
 <p>There are seven faces, eleven tops, seven pairs of trousers and seven pairs of boots. Nine hats join the original miner’s cap, and you can go bareheaded. Try pigment on a top, a fabric hat, dyeable trousers or the optional scarf.</p>
 <p>Previewing is free. Saving spends <strong>one pigment per newly unlocked colour</strong>, even when several pieces use it. An unlocked dye can be reused. Tops, hats and trousers remember the colours saved for each piece. Cancel restores the previous outfit.</p>
 <p>Complete a <a href="#personal-mural">personal</a> or <a href="#mural">guild mural</a> to equip that painting as a background. You can switch back to the plain background in the editor.</p></article><article id="collection" class="guide-topic panel" aria-labelledby="title-collection"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-collection">The mineral collection</h2><p>The <a href="index.html?lang=en#journal">Collection</a> records 272 mineral entries. Each has a raw form and a polished form, giving you 544 forms to discover.</p>
@@ -131,6 +132,7 @@
 <p><strong>Sell.</strong> The raw offer depends on species, rarity and purity. Above 99.00% purity, the shop also pays a collector premium. A raw Azurite at 99.00% is worth 31 coins, at 99.99% it is worth 225, and at 100.00% it is worth 318. Weight affects the polishing fee and <a href="#pigments">pigment yield</a>.</p>
 <p><strong>Polish.</strong> The fee depends on the raw value, rarity, purity and weight. For Common and Uncommon minerals it costs at most half the raw offer. From Rare upwards it costs more than the raw offer. The specimen keeps its weight and purity, earns you 1 XP and unlocks its polished artwork in your <a href="#collection">collection</a>.</p>
 <p>The prototype shop buys a polished specimen for its raw value plus half the polishing fee, rounded down. If your aim is to save for a pickaxe, selling raw leaves you with more coins. If you want the artwork or need a polished piece for a contract, check the fee first. A piece must still be raw to <a href="#pigments">crush it</a>.</p></article><article id="pigments" class="guide-topic panel" aria-labelledby="title-pigments"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-pigments">Crushing minerals for pigment</h2><p>Select a raw specimen and choose <strong>Crush</strong> to turn it into painting material. The prototype has 269 direct pigment colours and another 50 from <a href="#recipes">recipes</a>, for 319 paint and dye colours.</p>
+<p>After you confirm, Inventory shows the colour you obtained, how much you made and your total stock. If a mural needs that colour, you can open it with the pigment selected. Choosing <strong>Apply pigment</strong> on the mural spends the unit.</p>
 <table>
 <thead>
 <tr>
@@ -169,6 +171,7 @@
 <p><span id="community-murals"></span></p>
 <h3 id="the-guilds-sleeping-fox">The guild’s Sleeping Fox</h3>
 <p>Sleeping Fox starts with <strong>0 of 415 target squares painted</strong> on a 32 × 32 grid. The 609 charcoal backing squares are part of the canvas. They take no pigment. The palette shows the stock and remaining cost for each of the four <a href="#pigments">colours</a>.</p>
+<p>The colour guide helps you find a square that accepts the pigment. You can switch it off. Applying a colour fills the square and deducts its cost from your stock.</p>
 <table>
 <thead>
 <tr>
@@ -211,9 +214,9 @@
 <li>Brace the shaft while the crew secures the line.</li>
 <li>Raise the basket to recover the sample.</li>
 </ol>
-<p>Contribute once at each stage and wait for the crew before advancing. At the end, claim <strong>one raw Silver and 18 coins</strong>. You can mine on Home while the crew works and start another expedition after collecting the reward.</p></article><article id="watch" class="guide-topic panel" aria-labelledby="title-watch"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-watch">Twitch and discovery alerts</h2><p>Open <a href="index.html?lang=en#watch">Home → Watch and play</a>, enter a Twitch channel name or link, then choose <strong>Open channel</strong> and start the video. When live search is available you can also look up a channel or category.</p>
-<p>Mine, inspect inventory and work with pigments alongside the stream. A <strong>Rare</strong> or higher find shows a local alert with your name, its raw artwork, rarity, purity, weight and shop value. Game actions use the buttons on the site and do not send Twitch chat messages.</p>
-<p><strong>Change channel</strong> switches the video and chat together. If Twitch shows a cookie notice, expand the chat and scroll down to its controls. Use <strong>Reduce chat</strong> afterwards. If an embedded player is unavailable in a Workspace preview, follow the standalone site link. On a narrow screen, rotate your phone to give the player more room.</p></article><article id="save" class="guide-topic panel" aria-labelledby="title-save"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-save">Your save and local play</h2><p>You can play the prototype on <a href="index.html?lang=en#home">Home</a> with or without a Twitch channel. Use the same browser and site to resume your character, equipment, missions, collection, guilds and paintings.</p>
+<p>Contribute once at each stage and wait for the crew before advancing. At the end, claim <strong>one raw Silver and 18 coins</strong>. You can mine in Inventory while the crew works and start another expedition after collecting the reward.</p></article><article id="watch" class="guide-topic panel" aria-labelledby="title-watch"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-watch">Twitch and discovery alerts</h2><p>Open <a href="index.html?lang=en#watch">Inventory → Watch and play</a>, enter a Twitch channel name or link, then choose <strong>Open channel</strong> and start the video. When live search is available you can also look up a channel or category.</p>
+<p>Open or lower the game panel over the stream and chat to inspect finds, mix pigments or work on a mural. Mine from the bottom bar. A <strong>Rare</strong> or higher find shows a local alert with your name, its raw artwork, rarity, purity, weight and shop value.</p>
+<p><strong>Change channel</strong> switches the video and chat together. If Twitch shows a cookie notice, expand the chat and scroll down to its controls. Use <strong>Reduce chat</strong> afterwards. On a phone too narrow for the video, the game gives the space to chat. Rotate the phone to watch in the game or use the link to open the video on Twitch. If the Workspace preview blocks the embedded player, the standalone game link opens it in your browser.</p></article><article id="save" class="guide-topic panel" aria-labelledby="title-save"><a class="guide-back" href="#topics">← Wiki index</a><h2 id="title-save">Your save and local play</h2><p>You can play the prototype in <a href="index.html?lang=en#home">Inventory</a> with or without a Twitch channel. Use the same browser and site to resume your character, equipment, missions, collection, guilds and paintings.</p>
 <p><strong>Reset playtest</strong> asks for confirmation before clearing the save. Community paintings, pigment exchanges and expeditions use local data and a simulated crew. Opening a Twitch channel changes the broadcast you watch.</p></article>
       </main>
     </div>

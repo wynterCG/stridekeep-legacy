@@ -1,0 +1,104 @@
+/* The scenery keeps its framing as the drawer moves. */
+#panorama-stage #mine { container-type: size; }
+.overlook-scene {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100cqw, 177.684cqh);
+  aspect-ratio: 1672 / 941;
+  transform: translate(-50%, -50%);
+  background: #211b33 url("ui-art/mine-overlook-scene.webp") center / 100% 100% no-repeat;
+}
+#overlook-objective {
+  position: absolute;
+  right: clamp(8px,1.5vw,26px);
+  top: clamp(8px,1.5vw,26px);
+  display: flex;
+  align-items: center;
+  gap: .65em;
+  max-width: min(50%, 345px);
+  padding: 9px 14px;
+  border: 2px solid #916346;
+  border-radius: 5px 11px 5px 11px;
+  background: linear-gradient(110deg,#e9c794,#f9e2bb 52%,#e6bf8c);
+  color: #372239;
+  box-shadow: inset 0 0 0 2px #f5dfb5, 0 3px 0 #513847, 0 5px 14px #150e2c66;
+  font-family: var(--display), Georgia, serif;
+  text-decoration: none;
+}
+#overlook-objective:is(:hover,:focus-visible) { background: #fff0ce; outline: 2px solid #f8d690; }
+#overlook-objective small, #overlook-objective strong { display: block; line-height: 1.12; }
+#overlook-objective small { font-size: 12px; color: #704634; }
+#overlook-objective strong { font-size: clamp(15px,1.5vw,23px); margin-top: 2px; color: #352239; }
+#overlook-objective b { font: 600 12px/1.4 system-ui; color: #664733; white-space: nowrap; }
+.overlook-objective-icon {
+  flex: none; width: 26px; aspect-ratio: 1;
+  background: url("ui-art/field-icons.png") 33.3333% center / 1000% 100% no-repeat;
+  image-rendering: pixelated;
+}
+@media(max-width:660px) {
+  .overlook-scene { left: calc(50% + 14cqh); }
+  #overlook-objective { padding: 6px 8px; gap: 5px; max-width: 64%; }
+  .overlook-objective-icon { width: 18px; }
+}
+.overlook-mural-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+#overlook-mural-reference .panq-form { display: grid; justify-items: center; gap: 3px; }
+#overlook-mural-reference canvas { display:block; width:clamp(64px,7vw,98px); height:auto; border:1px solid #806287; image-rendering:pixelated; }
+#panorama-full #mural .mural-controls { margin: 0 0 8px; }
+#panorama-full #mural .mural-scroll { max-width: min(100%, max(210px, 52svh)); margin-inline: auto; }
+
+/* A transparent nine-slice follows the live panel through all three heights. */
+#panorama-drawer::after,
+#panorama-player::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 9px solid transparent;
+  border-image: url("ui-art/panorama-frame.png") 27 / 9px / 0 stretch;
+  image-rendering: pixelated;
+  pointer-events: none;
+  z-index: 2;
+}
+#panorama-drawer[data-height=bar]::after { border-image-width: 6px; }
+
+/* One transparent PixelLab engraving carries the catalogue colour of each pigment. */
+#panorama-drawer :where([data-inspect-recipe] .swatch, #panorama-recipe-focus .art.swatch,
+                     .recipe-powder, .panq-formula .panq-chip, .stock-pigment .swatch,
+                     .pigment-summary > .swatch) {
+  display: inline-block;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 0;
+  background: var(--pigment);
+  mask: url("ui-art/pigment-powder.png") center / contain no-repeat;
+  image-rendering: pixelated;
+  position: relative;
+  isolation: isolate;
+}
+#panorama-drawer :where([data-inspect-recipe] .swatch, #panorama-recipe-focus .art.swatch,
+                     .recipe-powder, .panq-formula .panq-chip, .stock-pigment .swatch,
+                     .pigment-summary > .swatch)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("ui-art/pigment-powder.png") center / contain no-repeat;
+  mix-blend-mode: luminosity;
+  opacity: .64;
+}
+#panorama-drawer :is([data-inspect-recipe] .swatch,.panq-formula .panq-chip) {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+}
+#panorama-drawer .recipe-ingredient { display: flex; align-items: center; gap: 7px; }
+#panorama-recipe-focus .work-row { display: grid; align-items: center; gap: 14px; }
+#panorama-drawer #panorama-recipe-focus .work-row > .art.swatch {
+  width: clamp(72px, 8vw, 116px);
+  height: clamp(72px, 8vw, 116px);
+  justify-self: center;
+}
+#panorama-recipe-focus .work-row strong { display: block; margin-bottom: 8px; font-size: clamp(17px, 1.6vw, 24px); }
+#panorama-recipe-focus .work-row button { justify-self: stretch; }
+.playtest #panorama-player .panorama-player-info { min-width: 0; }

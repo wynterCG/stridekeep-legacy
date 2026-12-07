@@ -71,14 +71,23 @@ function drawPlayableMural(context, mural, pigments, filledPixels, selectedPixel
       const x0 = xEdge(x), y0 = yEdge(y);
       const w = xEdge(x + 1) - x0, h = yEdge(y + 1) - y0;
       if (!placed) {
-        // Original playing board: target ink at 35 percent on dark slate.
-        context.fillStyle = empty;
+        // A faint hatch identifies a legal target even when two pigments are close in tone.
+        context.globalAlpha = .25;
+        context.fillStyle = pigments[target].color;
         context.fillRect(x0, y0, w, h);
-        context.globalAlpha = 0.35;
+        if (Math.min(w, h) >= 5) {
+          context.strokeStyle = "#b9a8c3";
+          context.lineWidth = 1;
+          context.beginPath();
+          context.moveTo(x0 + w * .25, y0 + h * .75);
+          context.lineTo(x0 + w * .75, y0 + h * .25);
+          context.stroke();
+        }
+        context.globalAlpha = 1;
+      } else {
+        context.fillStyle = pigments[placed].color;
+        context.fillRect(x0, y0, w, h);
       }
-      context.fillStyle = pigments[placed ?? target].color;
-      context.fillRect(x0, y0, w, h);
-      context.globalAlpha = 1;
     }
   }
   if (Number.isInteger(selectedPixel) && selectedPixel >= 0 && selectedPixel < size * size) {

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Stridekeep — Stream overlay</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="game/overlay.css">
+  <script defer src="game/overlay.js"></script>
+</head>
+<body>
+  <!-- A page for an OBS browser source: transparent, it only listens to the game and never writes to chat. -->
+  <p id="overlay-hint" hidden></p>
+  <div id="overlay-events" aria-live="off"></div>
+  <section id="overlay-mural" hidden>
+    <canvas id="overlay-canvas" width="192" height="192"></canvas>
+    <div class="overlay-mural-copy">
+      <strong id="overlay-mural-name"></strong>
+      <span class="overlay-meter"><i id="overlay-mural-bar"></i><b id="overlay-mural-percent"></b></span>
+      <small id="overlay-mural-status"></small>
+      <ul id="overlay-missing"></ul>
+    </div>
+  </section>
+</body>
+</html>

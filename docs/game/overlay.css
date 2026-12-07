@@ -1,0 +1,48 @@
+/* The streamer's overlay: an OBS browser source over the video. Transparent page, two blocks, large type. */
+@font-face { font-family: "Jersey 20"; font-weight: 100 900; font-display: swap; src: url("fonts/jersey-20-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Jersey 10"; font-weight: 100 900; font-display: swap; src: url("fonts/jersey-10-latin-400-normal.woff2") format("woff2"); }
+
+html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+body { font: 400 22px/1.15 "Jersey 10", "Trebuchet MS", sans-serif; color: #f3e6d8; }
+
+#overlay-mural, .overlay-card, #overlay-hint {
+  border: 2px solid transparent; border-image: url("ui-art/frames/panel.svg") 5 fill / 10px / 0 stretch; image-rendering: pixelated;
+  box-shadow: 4px 4px 0 #0d0714;
+}
+
+#overlay-mural { position: fixed; left: 24px; bottom: 24px; display: flex; gap: 14px; align-items: center; padding: 12px 16px 12px 12px; max-width: 520px; }
+#overlay-mural[hidden] { display: none; }
+#overlay-canvas { flex: none; width: 192px; height: 192px; image-rendering: pixelated; background: #120b1c; }
+.overlay-mural-copy { display: grid; gap: 6px; min-width: 0; }
+#overlay-mural-name { font: 400 34px/1 "Jersey 20", "Jersey 10", sans-serif; color: #ffe9b0; text-shadow: 2px 2px 0 #0d0714; }
+.overlay-meter { position: relative; display: block; width: 240px; height: 22px; background: #120b1c; box-shadow: inset 0 0 0 2px #4a3a5c; }
+.overlay-meter i { position: absolute; inset: 2px auto 2px 2px; max-width: calc(100% - 4px); background: #7fd6a4; }
+.overlay-meter b { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 400; color: #fff; text-shadow: 1px 1px 0 #0d0714, -1px -1px 0 #0d0714; }
+#overlay-mural-status { font-size: 22px; color: #d9c8dc; }
+#overlay-missing { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; font-size: 20px; }
+#overlay-missing li { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+#overlay-missing i { flex: none; width: 16px; height: 16px; box-shadow: 0 0 0 2px #0d0714; }
+#overlay-missing b { margin-left: auto; padding-left: 12px; font-weight: 400; color: #ffc64f; font-variant-numeric: tabular-nums; }
+
+#overlay-events { position: fixed; right: 24px; top: 24px; display: grid; gap: 8px; justify-items: end; max-width: 460px; }
+.overlay-card { --rarity: #cdb9d6; display: flex; align-items: center; gap: 12px; padding: 8px 16px 8px 10px; animation: overlay-in .35s steps(5); }
+.overlay-card[data-leaving] { opacity: 0; transition: opacity .6s; }
+.overlay-card img { flex: none; width: 56px; height: 56px; image-rendering: pixelated; filter: drop-shadow(2px 2px 0 #0d0714); }
+.overlay-card div { display: grid; gap: 2px; min-width: 0; }
+.overlay-card small { font-size: 20px; color: #d9c8dc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.overlay-card strong { font: 400 32px/1 "Jersey 20", "Jersey 10", sans-serif; color: #ffe9b0; text-shadow: 2px 2px 0 #0d0714; }
+.overlay-card em { font-style: normal; text-transform: uppercase; letter-spacing: .04em; font-size: 20px; color: var(--rarity); }
+.overlay-card[data-rarity=Uncommon] { --rarity: #9fe3a8; }
+.overlay-card[data-rarity=Rare] { --rarity: #8fc7ff; }
+.overlay-card[data-rarity="Very Rare"] { --rarity: #d2b7ff; }
+.overlay-card[data-rarity=Exceptional] { --rarity: #ffbd81; }
+.overlay-card[data-rarity=Legendary] { --rarity: #f7a6d6; }
+.overlay-card[data-rarity=Mythic] { --rarity: #b7f1ff; }
+.overlay-card[data-rarity=Artifact] { --rarity: #ffe2a1; }
+@keyframes overlay-in { from { transform: translateX(40px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .overlay-card { animation: none; } }
+
+/* Shown in a normal browser tab only, so a streamer who opens the link sees what it is for. */
+#overlay-hint { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); margin: 0; padding: 14px 20px; max-width: 520px; text-align: center; color: #d9c8dc; }
+#overlay-hint[hidden] { display: none; }
+html:has(#overlay-hint:not([hidden])) { background: #241934; }

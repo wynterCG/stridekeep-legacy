@@ -1,0 +1,286 @@
+﻿/* Full-height activity spaces. The running game supplies every amount, colour and specimen. */
+#panorama-stage:is([data-view=workshop],[data-view=missions],[data-view=mural]) #panorama-full {
+  display:block; --activity-gap:clamp(10px,1.35vw,22px); --activity-inset:clamp(10px,1.25vw,21px);
+}
+#panorama-full :is(#workshop,#missions,#mural,#gear,#contracts) { min-width:0; }
+#panorama-full .activity-workspace,
+#panorama-stage[data-view=missions] #missions .panorama-master-detail {
+  display:grid; grid-template-columns:minmax(215px,.63fr) minmax(0,1.4fr); gap:var(--activity-gap); align-items:stretch;
+}
+#panorama-full .activity-recipes,#panorama-stage[data-view=missions] #mission-list,
+#panorama-full #panorama-recipe-focus,#panorama-full #panorama-mission-focus,
+#panorama-full .activity-stock,#panorama-full #mural .mural-detail {
+  min-width:0; color:var(--drawer-cream,#fff0df); border:1px solid var(--drawer-edge,#715483); border-radius:8px 3px;
+  background:linear-gradient(150deg,#352641,#251c33 80%); box-shadow:inset 0 1px #785b80,0 2px #18111f;
+}
+#panorama-full .activity-recipes { display:flex; flex-direction:column; padding:var(--activity-inset); }
+html[data-mak-report=document] #panorama-full :is(#workshop-title,.activity-list-title,#activity-stock-title) {
+  margin:0 0 10px; padding:0; border:0; color:#f5e4d3; font:600 clamp(18px,1.5vw,25px)/1.15 var(--hud-face);
+}
+#panorama-full .activity-recipe-tools { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; gap:8px; margin-bottom:9px; }
+#panorama-full .activity-recipe-tools label { min-width:0; display:grid; gap:2px; color:#dbcadd; font-size:12px; }
+#panorama-full .activity-recipe-tools .check-filter { display:flex; align-items:center; align-self:end; line-height:1.15; min-height:32px; }
+#panorama-full .activity-recipe-tools input[type=search] { margin:0; min-width:0; width:100%; height:33px; padding:4px 8px; background:#211927; color:#f6e6d9; border:1px solid #785f80; border-radius:4px; }
+#panorama-full #recipe-list { display:grid; align-content:start; gap:5px; flex:auto; margin:0; padding:2px 5px 2px 0; max-height:clamp(220px,37svh,450px); overflow:auto; }
+#panorama-full #recipe-list [data-inspect-recipe],#panorama-stage[data-view=missions] #mission-list [data-track-mission] {
+  width:100%; display:flex; align-items:center; gap:clamp(8px,1vw,15px); min-height:51px; text-align:left; padding:5px 12px;
+  color:#f5e6de; background:linear-gradient(100deg,#372840,#2a2035); border:1px solid #705378; border-radius:6px 3px;
+  font:600 clamp(15px,1.25vw,20px)/1.15 var(--hud-face);
+}
+#panorama-full #recipe-list [aria-pressed=true],#panorama-stage[data-view=missions] #mission-list [aria-pressed=true],
+#panorama-full #mural [data-pigment][aria-pressed=true] {
+  border-color:#f5b964; color:#ffedcb; background:linear-gradient(95deg,#5b3f47,#362b40);
+  box-shadow:inset 0 0 0 1px #a87949,0 0 6px #ffb04426;
+}
+#panorama-full .activity-powder,#panorama-full #recipe-list .swatch {
+  display:inline-block; position:relative; flex:none; --powder-size:51px; width:var(--powder-size); height:var(--powder-size);
+  max-width:100%; border:0; border-radius:0; background:var(--pigment);
+  mask:url("ui-art/pigment-powder.png") center / contain no-repeat; image-rendering:pixelated; isolation:isolate;
+}
+#panorama-full .activity-powder::after {
+  content:""; position:absolute; inset:0; background:url("ui-art/pigment-powder.png") center/contain no-repeat; mix-blend-mode:luminosity; opacity:.78;
+}
+#panorama-full #recipe-list .swatch { --powder-size:40px; }
+#panorama-full .activity-bench { min-width:0; display:flex; flex-direction:column; align-items:stretch; }
+#panorama-full #panorama-recipe-focus,#panorama-full #panorama-mission-focus { padding:0; overflow:hidden; }
+#panorama-full .activity-bench-scene,#panorama-full .activity-mission-scene {
+  position:relative; display:flex; align-items:flex-end; margin:0; min-height:clamp(135px,22svh,280px);
+  background:#3e2b36 url("ui-art/drawer-workbench.webp") center / cover no-repeat; border-bottom:1px solid #a27a72;
+}
+#panorama-full .activity-bench-scene h3 {
+  position:relative; display:block; width:100%; margin:0; padding:22px var(--activity-inset) 9px; border:0;
+  color:#fff0d6; text-shadow:0 2px 4px #180f19; background:linear-gradient(transparent,#1e1426e6);
+  font:600 clamp(22px,2.1vw,36px)/1.05 var(--hud-face); letter-spacing:0;
+}
+#panorama-full .activity-equation {
+  display:flex; align-items:stretch; justify-content:center; gap:clamp(3px,.8vw,15px); padding:clamp(10px,1.7vw,24px) var(--activity-inset) 8px;
+}
+#panorama-full .activity-component { flex:1 1 0; min-width:0; display:flex; align-items:center; flex-direction:column; text-align:center; gap:3px; }
+#panorama-full .activity-component .activity-powder { --powder-size:clamp(50px,6.7vw,100px); }
+#panorama-full .activity-component strong { max-width:100%; font:600 clamp(15px,1.4vw,23px)/1.16 var(--hud-face); overflow-wrap:anywhere; }
+#panorama-full .activity-component small { font-size:clamp(12px,1vw,14px); color:var(--drawer-mint,#76d8b1); }
+#panorama-full .activity-component small.missing { color:#dfb8c3; }
+#panorama-full .activity-result .activity-powder { filter:brightness(1.1); }
+#panorama-full .activity-operation { flex:0 0 auto; align-self:flex-start; margin-top:clamp(14px,2.2vw,34px); color:#f2c779; font:700 clamp(19px,2.6vw,35px)/1 var(--hud-face); }
+#panorama-full .activity-mix-actions { display:flex; justify-content:flex-end; padding:8px var(--activity-inset) var(--activity-inset); }
+#panorama-full .activity-mix-actions button,#panorama-full .activity-reward button,#panorama-full #mural #paint-button {
+  min-height:39px; min-width:110px; padding:6px 16px; color:#392012; background:linear-gradient(#ffda8e,#eaaa50);
+  border:1px solid #ffdd9a; box-shadow:inset 0 1px #fff0bd,0 2px #744c34; border-radius:6px 3px; font:700 17px/1.1 var(--hud-face);
+}
+#panorama-full :is(.activity-mix-actions,.activity-reward) button:disabled,#panorama-full #mural #paint-button:disabled {
+  color:#cbbda9; background:linear-gradient(#514452,#413543); border-color:#796474; box-shadow:inset 0 1px #615060; opacity:1;
+}
+#panorama-full .activity-guide { align-self:flex-end; color:#eed0a8; margin:8px 4px 0; font-size:13px; }
+#panorama-full .activity-stock { display:flex; align-items:center; gap:16px; margin-top:var(--activity-gap); min-height:72px; padding:8px var(--activity-inset); }
+#panorama-full #activity-stock-title { flex:none; max-width:12ch; margin:0; }
+#activity-stock-rack { display:flex; align-items:center; gap:6px; min-width:0; overflow:auto; scrollbar-width:thin; }
+.activity-stock-pot { display:grid; grid-template-columns:40px auto; align-items:center; gap:0 6px; flex:none; max-width:180px;
+  border:1px solid #624969; padding:4px 8px; border-radius:4px; background:#2a2034; }
+#panorama-full .activity-stock-pot .activity-powder { grid-row:1 / span 2; --powder-size:38px; }
+.activity-stock-pot > span { font:13px/1.1 var(--hud-face); }
+.activity-no-stock { margin:0; color:#d6c4d5; }
+#panorama-full #palette-book,#panorama-full #activity-guild-tools { padding:6px 2px; margin-top:8px; }
+#panorama-full :is(#palette-book,#activity-guild-tools) > summary { cursor:pointer; color:#e3c496; font:600 15px/1.3 var(--hud-face); }
+#panorama-stage[data-view=missions] #missions > .panel-head { display:none; }
+#panorama-stage[data-view=missions] #missions .panorama-master-detail { grid-template-columns:minmax(260px,1fr) minmax(0,1.2fr); align-items:start; }
+#panorama-stage[data-view=missions] #mission-list { display:block; margin:0; padding:var(--activity-inset); max-height:none; }
+#panorama-stage[data-view=missions] #mission-list .activity-mission-list { display:grid; gap:7px; max-height:clamp(190px,42svh,550px); overflow:auto; padding:2px; }
+#panorama-stage[data-view=missions] #mission-list [data-track-mission] { min-height:64px; }
+#panorama-stage[data-view=missions] .activity-mission-caption { flex:1 1 0; min-width:0; display:grid; gap:5px; }
+#panorama-stage[data-view=missions] .activity-progress-count { color:#f3d7bf; font:600 clamp(13px,1.1vw,18px)/1.1 var(--hud-face); white-space:nowrap; }
+#panorama-full .activity-mission-icon { width:46px; height:46px; object-fit:contain; flex:none; image-rendering:pixelated; }
+.activity-tool-icon { mix-blend-mode:lighten; }
+#panorama-full .activity-gauge { appearance:none; overflow:hidden; border:1px solid #a28e9c; background:#201a2b; height:11px; width:100%; border-radius:5px; }
+#panorama-full .activity-gauge::-webkit-progress-bar { background:#201a2b; }
+#panorama-full .activity-gauge::-webkit-progress-value { background:linear-gradient(#89efc9,#50d5a8); }
+#panorama-full .activity-gauge::-moz-progress-bar { background:#64dead; }
+#panorama-full .activity-completed { margin:12px 0 0; border-top:1px solid #735778; padding-top:10px; }
+#panorama-full .activity-completed summary { cursor:pointer; font:600 16px/1.3 var(--hud-face); }
+#panorama-full .activity-completed[open] button { margin-top:6px; }
+#panorama-full .activity-mission-scene { align-items:flex-end; justify-content:center; min-height:clamp(135px,24svh,290px); background-image:url("ui-art/drawer-mission.webp"); }
+#panorama-full .activity-mission-scene img { width:clamp(76px,10vw,155px); height:clamp(76px,10vw,155px); margin:0 0 7px; filter:drop-shadow(0 4px 2px #20112299); }
+#panorama-full .activity-objective-body { padding:var(--activity-inset); }
+html[data-mak-report=document] #panorama-full .activity-objective h3 { margin:0 0 5px; color:#fff0db; font:600 clamp(23px,2.25vw,38px)/1.1 var(--hud-face); }
+#panorama-full .activity-objective-body p { margin:0; color:#e5d3e3; font-size:clamp(14px,1.18vw,18px); }
+#panorama-full .activity-objective-meter { display:grid; grid-template-columns:1fr auto; align-items:center; gap:15px; margin:16px 0; }
+#panorama-full .activity-objective-meter progress { height:15px; }
+.activity-objective-meter strong { font:600 clamp(18px,1.7vw,28px)/1 var(--hud-face); }
+.activity-reward { display:flex; align-items:center; gap:10px; padding:9px; border:1px solid #81656b; border-radius:5px; background:#382a38; }
+.activity-reward > span { display:grid; line-height:1.15; }
+.activity-reward > span b { color:#f6d393; font:600 clamp(16px,1.3vw,21px)/1.1 var(--hud-face); }
+.activity-reward button { margin-left:auto; }
+.activity-coins { width:25px; height:19px; flex:none; border:2px solid #dfa13d; border-radius:50%; background:radial-gradient(ellipse,#d5962f 34%,#ffdc76 38% 50%,#f3b635 54% 67%,#ffdb6a 69%); box-shadow:inset 0 -2px #b37023,0 3px #b57926,-5px 5px #f6bc50,-5px 7px #b4772e; }
+#panorama-full #mission-preview { margin:10px 0 0; color:#dac7d8; }
+#panorama-full #mural > .panel-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:0; padding:0 0 9px; border:0; }
+#panorama-full #mural .mural-tabs { display:flex; gap:3px; margin:0; padding:2px; }
+#panorama-full #mural .mural-tabs a { display:flex; align-items:center; justify-content:center; padding:5px 13px; min-height:34px; font:600 clamp(14px,1.3vw,19px)/1.1 var(--hud-face); }
+#panorama-full #mural-progress { color:var(--drawer-mint,#76d8b1); font:700 clamp(20px,2vw,29px)/1.2 var(--hud-face); }
+#panorama-full #mural .mural-body { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(245px,.83fr); align-items:stretch; gap:var(--activity-gap); margin:0; }
+#panorama-full #mural .mural-board { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; padding:7px; min-width:0;
+ background:radial-gradient(ellipse at center,#3d3047,#271e34 80%); border:1px solid #785d83; border-radius:8px 3px; }
+#panorama-full #mural .mural-controls { width:100%; justify-content:center; margin:0; order:1; color:#ead9e8; font-size:13px; }
+#panorama-full #mural .mural-scroll { width:min(100%,max(260px,56svh)); max-width:100%; max-height:none; aspect-ratio:1; margin:0; border:2px solid #91778f; border-radius:3px; background:#201a2b; box-shadow:0 0 0 2px #35273e,0 4px 12px #190f24; overscroll-behavior:contain; }
+#panorama-full #mural.zoomed .mural-scroll { max-height:56svh; }
+#panorama-full #mural .mural-surface::after { content:""; position:absolute; inset:0; pointer-events:none; background-image:linear-gradient(#d7b9df23 1px,transparent 1px),linear-gradient(90deg,#d7b9df23 1px,transparent 1px); background-size:calc(100% / var(--mural-grid)) calc(100% / var(--mural-grid)); }
+#panorama-full #mural #mural-canvas { display:block; max-width:none; width:100%; height:auto; }
+#panorama-full #mural .mural-detail { padding:var(--activity-inset); min-width:0; display:flex; flex-direction:column; justify-content:flex-start; align-items:stretch; }
+#panorama-full #mural .overlook-mural-heading { display:flex; align-items:center; gap:clamp(8px,1.4vw,20px); margin:0 0 8px; padding:0 0 9px; border-bottom:1px solid #6b5276; }
+#panorama-full #mural #overlook-mural-reference { flex:none; }
+#panorama-full #mural #overlook-mural-reference canvas { width:clamp(86px,9vw,145px); height:auto; background:#211a2d; border:1px solid #947798; }
+#panorama-full #mural #overlook-mural-reference small { color:#d1bcd6; font-size:11px; }
+html[data-mak-report=document] #panorama-full #mural #mural-title { padding:0; margin:0; color:#fff0df; font:600 clamp(20px,2.3vw,38px)/1.03 var(--hud-face); }
+#panorama-full #mural #mural-status { color:#d9c5da; margin:4px 0 0; font-size:14px; }
+#panorama-full #mural #pixel-help { color:#cdb8cf; font-size:13px; margin:0 0 7px; }
+#panorama-full #mural #pigments { display:grid; gap:5px; padding:0; margin:0; max-height:clamp(150px,31svh,340px); overflow:auto; }
+#panorama-full #mural #pigments button { width:100%; display:flex; align-items:center; gap:9px; min-height:43px; padding:4px 9px; text-align:left; color:#f5e4db; border:1px solid #6d5277; border-radius:5px 2px; background:#2b2036; }
+#panorama-full #mural #pigments button[aria-pressed=true] { border-color:#edbb75; background:linear-gradient(105deg,#573d43,#382a3d); box-shadow:inset 0 0 0 1px #8a6642; }
+#panorama-full #mural .activity-powder { --powder-size:34px; border:0; }
+#panorama-full #mural .activity-palette-label { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:2px 9px; width:100%; }
+.activity-palette-label strong { font:600 clamp(14px,1.22vw,18px)/1.1 var(--hud-face); }
+#panorama-full #mural #pigments small { color:#d5c5d8; font-size:12px; margin:0; }
+#panorama-full #mural #pixel-selection { margin:4px 0; min-height:0; }
+#panorama-full #mural #pixel-selection:empty { display:none; }
+#panorama-full #mural #paint-button { margin:9px 0 3px; }
+#panorama-full #mural .mural-detail > p:last-child { margin:4px 0 0; align-self:end; }
+#panorama-full #mural #activity-guild-tools[open] { padding:8px 12px; border:1px solid #624d6a; }
+#panorama-full #mural #community-studio { margin:7px 0 0; padding:0; }
+#panorama-full #mural .guild-controls { gap:7px 13px; }
+#panorama-full #mural .guild-controls select { width:auto; max-width:100%; }
+#panorama-full #gear .work-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr)); gap:8px; }
+#panorama-full #gear .work-row { grid-template-columns:60px 1fr; gap:5px 10px; background:#30243a; border:1px solid #705779; padding:8px; }
+#panorama-full #gear .work-row .art { grid-row:1 / span 2; width:60px; height:60px; margin:0; align-self:center; }
+#panorama-full #gear .work-row button { grid-column:2; justify-self:start; }
+@media(min-width:1500px) {
+  #panorama-full .activity-workspace,#panorama-stage[data-view=missions] #missions .panorama-master-detail,#panorama-full #mural .mural-body { max-width:1550px; margin-inline:auto; }
+}
+@media(max-width:800px) {
+  #panorama-full .activity-workspace,#panorama-stage[data-view=missions] #missions .panorama-master-detail { grid-template-columns:minmax(172px,.7fr) minmax(0,1.1fr); }
+  #panorama-full .activity-recipes,#panorama-stage[data-view=missions] #mission-list { padding:8px; }
+  #panorama-full .activity-recipe-tools { grid-template-columns:1fr; gap:2px; }
+  #panorama-full .activity-recipe-tools .check-filter { min-height:25px; }
+  #panorama-full #mural .mural-body { grid-template-columns:minmax(0,1fr) minmax(210px,.78fr); }
+}
+@media(max-width:600px) {
+  #panorama-full .activity-workspace,#panorama-stage[data-view=missions] #missions .panorama-master-detail,#panorama-full #mural .mural-body { display:flex; flex-direction:column; gap:8px; }
+  #panorama-full .activity-recipes { gap:3px; }
+  #panorama-full .activity-recipes #workshop-title { margin:0 0 4px; }
+  #panorama-full .activity-recipe-tools { grid-template-columns:minmax(0,1fr) auto; margin-bottom:3px; align-items:center; }
+  #panorama-full .activity-recipe-tools .check-filter { min-height:30px; }
+  #panorama-full #recipe-list { max-height:114px; gap:4px; }
+  #panorama-full #recipe-list [data-inspect-recipe] { min-height:34px; padding:3px 8px; font-size:15px; }
+  #panorama-full #recipe-list .swatch { --powder-size:27px; }
+  #panorama-full .activity-bench-scene,#panorama-full .activity-mission-scene { min-height:clamp(92px,27vw,156px); }
+  #panorama-full .activity-equation { padding:9px 5px 5px; gap:3px; }
+  #panorama-full .activity-component .activity-powder { --powder-size:42px; }
+  #panorama-full .activity-component strong { font-size:13px; }
+  #panorama-full .activity-component small { font-size:11px; }
+  #panorama-full .activity-operation { font-size:17px; margin-top:12px; }
+  #panorama-full .activity-stock { padding:8px; gap:6px; }
+  #panorama-full #activity-stock-title { max-width:8ch; font-size:15px; }
+  #panorama-stage[data-view=missions] #mission-list .activity-mission-list { max-height:145px; }
+  #panorama-stage[data-view=missions] #mission-list [data-track-mission] { min-height:44px; padding:4px 7px; }
+  #panorama-full .activity-mission-icon { width:33px; height:33px; }
+  #panorama-full .activity-mission-scene img { width:74px; height:74px; }
+  #panorama-full .activity-reward button { min-width:0; padding:5px 8px; font-size:14px; }
+  #panorama-full .activity-objective-meter { margin:10px 0; }
+  #panorama-full #mural .mural-scroll { width:min(100%,max(195px,37svh)); }
+  #panorama-full #mural.zoomed .mural-scroll { max-height:37svh; }
+  #panorama-full #mural .mural-controls { justify-content:space-evenly; font-size:12px; padding:0; }
+  #panorama-full #mural .mural-tabs a { min-height:31px; font-size:13px; padding:4px 7px; }
+  #panorama-full #mural #overlook-mural-reference canvas { width:68px; }
+  #panorama-full #mural #pigments { max-height:182px; }
+  #panorama-full #mural #pigments button { min-height:37px; }
+}
+#panorama-full #mural #overlook-mural-reference img {
+  width:clamp(105px,11.5vw,182px); height:auto; aspect-ratio:1; display:block; object-fit:cover; border:1px solid #aa835e; border-radius:4px;
+}
+#panorama-full .activity-mission-scene { position:relative; }
+#panorama-full .activity-mission-scene img { position:absolute; left:50%; bottom:24%; transform:translateX(-50%); margin:0; }
+@media(max-width:600px) {
+  #panorama-stage[data-view=missions] #missions .panorama-master-detail { align-items:stretch; }
+  #panorama-full #mural #overlook-mural-reference img { width:clamp(78px,24vw,115px); }
+}
+#panorama-full .activity-mission-steps { display:flex; align-items:center; justify-content:center; gap:clamp(12px,2.4vw,34px); margin:5px 0 14px; }
+#panorama-full .activity-mission-steps i { position:relative; display:block; width:clamp(20px,2.2vw,34px); aspect-ratio:1; border:1px solid #a58193; border-radius:50%; background:#24182c; }
+#panorama-full .activity-mission-steps i + i::before { content:""; position:absolute; top:50%; right:100%; width:clamp(12px,2.4vw,34px); height:1px; background:#927585; }
+#panorama-full .activity-mission-steps .done { background:radial-gradient(circle,#98f3cf 16%,#53c5a1 20% 43%,#315b59 47%); border-color:#c6e4c9; }
+@media(min-width:801px) {
+  #panorama-stage[data-view=missions] #panorama-full #missions { height:100%; display:grid; grid-template-rows:minmax(0,1fr) auto; min-height:0; }
+  #panorama-stage[data-view=missions] #missions .panorama-master-detail { grid-row:1; height:100%; min-height:0; align-items:stretch; }
+  #panorama-stage[data-view=missions] #mission-list { min-height:0; max-height:100%; display:flex; flex-direction:column; overflow:hidden; }
+  #panorama-stage[data-view=missions] #mission-list .activity-mission-list { flex:1 1 0; min-height:0; max-height:none; overflow:auto; align-content:start; }
+  #panorama-stage[data-view=missions] #mission-list .activity-completed { flex:0 1 auto; max-height:38%; overflow:auto; }
+  #panorama-full #panorama-mission-focus { min-height:0; overflow:auto; }
+  #panorama-full .activity-objective { height:100%; min-height:fit-content; display:flex; flex-direction:column; }
+  #panorama-full .activity-mission-scene { flex:1 1 0; min-height:0; overflow:hidden; }
+  #panorama-full .activity-mission-scene img { width:clamp(85px,13vw,200px); height:clamp(85px,15svh,165px); }
+  #panorama-full .activity-objective-body { flex:0 0 auto; }
+  #panorama-full #mission-preview { grid-row:2; padding:3px 0; }
+}
+#panorama-full #mural .activity-mural-action { display:flex; align-items:center; flex-wrap:wrap; gap:6px 9px; padding:7px 0; }
+#panorama-full #mural .activity-mural-action #paint-button { margin:0 0 0 auto; width:auto; }
+#panorama-full #mural #activity-current-colour { display:flex; align-items:center; gap:6px; min-width:0; flex:1 1 110px; }
+#activity-current-colour > span { display:grid; gap:2px; min-width:0; }
+#activity-current-colour strong { font:600 clamp(14px,1.2vw,19px)/1.12 var(--hud-face); }
+#activity-current-colour small { color:#e0cbdc; font-size:12px; }
+@media(max-width:600px) {
+  #panorama-full #workshop #workshop-title { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  #panorama-full #mural .mural-body { display:grid; grid-template-columns:minmax(0,1fr); gap:6px; }
+  #panorama-full #mural .mural-detail { display:contents; }
+  #panorama-full #mural .overlook-mural-heading { grid-row:1; padding:5px 8px; margin:0; gap:10px; background:#30233b; border:1px solid #74597d; border-radius:5px 2px; }
+  #panorama-full #mural .overlook-mural-heading .panq-form { margin:0; }
+  #panorama-full #mural #overlook-mural-reference :is(img,canvas) { width:clamp(65px,20vw,87px); }
+  #panorama-full #mural .mural-board { grid-row:2; }
+  #panorama-full #mural .mural-scroll { width:min(100%, clamp(180px,30svh,255px)); }
+  #panorama-full #mural.zoomed .mural-scroll { max-height:min(100vw,46svh); }
+  #panorama-full #mural .activity-mural-action { grid-row:3; padding:5px 8px; background:#33253e; border:1px solid #7c627d; border-radius:5px 2px; }
+  #panorama-full #mural .activity-mural-action #paint-button { padding:6px 10px; min-width:0; font-size:15px; }
+  #panorama-full #mural :is(#pixel-selection,#pixel-help) { margin:0; }
+}
+@media(min-width:801px) {
+  #panorama-stage[data-view=missions] #mission-list .activity-mission-list { gap:5px; }
+  #panorama-stage[data-view=missions] #mission-list [data-track-mission] { min-height:50px; padding-block:4px; }
+  #panorama-stage[data-view=missions] #mission-list .activity-mission-icon { width:38px; height:38px; }
+}
+@media(min-width:801px) and (min-height:640px) {
+  #panorama-full #workshop:not(:has(#palette-book[open])) { display:flex; flex-direction:column; height:100%; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-workspace { flex:1 1 0; min-height:0; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-recipes { min-height:0; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) #recipe-list { min-height:0; max-height:none; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-bench { min-height:0; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) #panorama-recipe-focus { flex:1; overflow:auto; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-formula { display:flex; flex-direction:column; min-height:100%; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-bench-scene { flex:1 0 auto; min-height:0; }
+  /* On a short window the recipe scrolls under Mix, which stays on the card's bottom edge. */
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-mix-actions { flex:none; position:sticky; bottom:-2px; background:#2b1f3a; }
+  #panorama-full #workshop:not(:has(#palette-book[open])) .activity-stock { flex:none; }
+}
+/* The working surface and the gallery reference are distinct, including at 0%. */
+.panq-grid-surface { position:relative; width:fit-content; height:fit-content; outline:1px solid #9983a3; }
+#panorama-quick .panq-grid-surface .panq-board { border:0; image-rendering:pixelated; }
+#panorama-quick .panq-mural .panq-form:not(.panq-live-board) { align-self:center; }
+#panorama-quick .panq-mural-guide { display:inline-flex; align-items:center; gap:3px; min-height:18px; margin:0; color:#e6d9e2; font:600 11px/1.08 system-ui,sans-serif; cursor:pointer; }
+#panorama-quick .panq-mural-guide input { appearance:auto; margin:0; width:13px; height:13px; accent-color:#f0bc75; cursor:pointer; }
+#panorama-quick .panq-mural .panq-live-board canvas:focus-visible { outline:2px solid #ffd17c; outline-offset:1px; }
+#panorama-stage .mural-stroke-mark,#panorama-stage #pixel-pulse.mural-stroke-mark { position:absolute; z-index:1; pointer-events:none; box-sizing:border-box;
+  outline:2px solid #ffe4a0; box-shadow:0 0 0 3px #302037; background:transparent; }
+#panorama-stage .mural-stock-readout[data-mural-stock-delta] { color:#ffe1a9; font-weight:700; }
+@media(prefers-reduced-motion:no-preference) {
+  .mural-stroke-mark:not([hidden]) { animation:mural-cell-confirm 780ms ease-out 1; }
+  @keyframes mural-cell-confirm { from { outline-offset:5px; } to { outline-offset:0; } }
+}
+@media(max-width:625px) {
+  #panorama-quick .panq-mural .panq-live-board .panq-board { width:clamp(63px,min(23cqw,56cqh),108px); height:clamp(63px,min(23cqw,56cqh),108px); }
+  #panorama-quick .panq-mural .panq-boards .panq-form:last-child .panq-board { width:32px; height:32px; }
+  #panorama-quick .panq-mural .panq-boards { align-items:center; }
+  #panorama-quick .panq-mural .panq-paint { gap:4px 7px; }
+  #panorama-stage[data-view=mural] #panorama-summary .panq-rail-text { display:grid; align-content:center; gap:1px; }
+  #panorama-stage[data-view=mural] #panorama-summary .panq-rail-main { text-overflow:ellipsis; white-space:nowrap; }
+}
+/* The fine outline encloses exactly the cell. The outer locator is legible on a phone-sized grid. */
+#panorama-quick .panq-live-board .mural-stroke-mark::before { content:""; display:block; position:absolute; top:50%; left:50%;
+  transform:translate(-50%,-50%); width:16px; height:16px; border:1px solid #fff1b7; border-radius:50%;
+  box-shadow:0 0 0 1px #322232; pointer-events:none; }
+@media(min-width:355px) and (max-width:625px) {
+  #panorama-quick .panq-mural .panq-live-board .panq-board { width:clamp(79px,min(29cqw,70cqh),119px); height:clamp(79px,min(29cqw,70cqh),119px); }
+}

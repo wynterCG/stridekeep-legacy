@@ -1,0 +1,66 @@
+/* PixelLab atlas: seven navigation symbols followed by the three inventory categories. */
+.game-masthead .play-nav a::before,
+.inventory-tabs [data-inventory-tab]::before,
+#empty-find::before {
+  content: "";
+  width: var(--field-icon-size, 24px);
+  height: var(--field-icon-size, 24px);
+  flex: none;
+  margin-inline-end: 5px;
+  background: url("ui-art/field-icons.png") no-repeat;
+  background-size: 1000% 100%;
+  background-position-x: calc(var(--field-icon) * 100% / 9);
+  image-rendering: pixelated;
+}
+.play-nav [href="#home"] { --field-icon: 0; }
+.play-nav [href="#journal"] { --field-icon: 1; }
+.play-nav [href="#workshop"] { --field-icon: 2; }
+.play-nav [href="#missions"] { --field-icon: 3; }
+.play-nav [href="#mural"] { --field-icon: 4; }
+.play-nav [href="#guild-expedition"] { --field-icon: 5; }
+.play-nav [data-guide] { --field-icon: 6; }
+[data-inventory-tab="minerals"] { --field-icon: 7; }
+[data-inventory-tab="pigments"] { --field-icon: 8; }
+[data-inventory-tab="materials"] { --field-icon: 9; }
+#empty-find::before {
+  --field-icon: 1;
+  --field-icon-size: 32px;
+  display: block;
+  margin: 0 0 6px;
+}
+
+@media (min-width: 1001px) {
+  .playtest .game-masthead {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "brand navigation profile";
+    column-gap: clamp(12px, 1.2vw, 20px);
+  }
+  .playtest .game-masthead .play-nav a { padding-inline: 6px; }
+}
+
+/* A separate layer keeps the frame's pixel rendering off the specimen and text. */
+.game-grid[data-view=home] .specimen-stage,
+.journal-art {
+  position: relative;
+  isolation: isolate;
+  padding: 12px;
+  background: none;
+}
+.game-grid[data-view=home] .specimen-stage::before,
+.journal-art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border: 16px solid transparent;
+  border-image: url("ui-art/specimen-case.png") 48 fill / 16px / 0 stretch;
+  image-rendering: pixelated;
+}
+.game-grid[data-home-mode=watch] .specimen-stage { padding: 6px; }
+@media (max-width: 710px) {
+  .game-masthead .play-nav { --field-icon-size: 18px; }
+  .inventory-tabs { --field-icon-size: 20px; }
+  .game-grid[data-view=home] .specimen-stage { padding: 6px; }
+}
