@@ -338,6 +338,11 @@ function run(action) {
           selectedPixel = null;
         }
         if (action.type === "new-personal-mural" || action.type.startsWith("community-")) selectedPixel = null;
+        if (result.mould) {
+          const { piece, tier, coins } = result.mould;
+          notify({ title: t(pieceNames[piece] ?? piece), tag: t(coins ? "Spare mould" : "Mould found"), rarity: tier, art: galleryIcon(piece) ?? "",
+            lines: [coins ? t`Sold for ${coins} coins.` : t("A new piece to paint is in your wardrobe.")] });
+        }
         for (const { piece } of result.unlocked ?? []) notify({ title: t(pieceNames[piece] ?? piece), tag: t("Unlocked"), art: galleryIcon(piece) ?? "", lines: [t("New piece in your wardrobe.")] });
         // A find, an empty strike and a painted pixel are already shown where the player looks: no second card for them.
         const shown = result.empty || ["mine", "collect", "expedition-claim", "buy-tip", "fit-tip"].includes(action.type);      // the shop panel already shows a tip bought or fitted
@@ -503,7 +508,7 @@ function tickMining() {
   const remaining = Math.max(0, state.mining.endsAt - Date.now());
   const label = remaining ? t`${Math.ceil(remaining / 1000)}s remaining` : t("Find ready");
   if (byId("mining-label").textContent !== label) write("mining-label", label);
-  byId("mining-meter").value = Math.max(0, 1 - remaining / (data.mine.seconds * 1000));
+  byId("mining-meter").value = Math.max(0, 1 - remaining / (rules.mineSeconds(data, state.equipped) * 1000));
   delete control.dataset.cooldown;
   control.disabled = remaining > 0;
   control.textContent = t(remaining > 0 ? "Mining…" : "Collect find");
@@ -1211,13 +1216,6 @@ function renderGear() {
   for (const gearTab of document.querySelectorAll(':is(#panorama-chapter-links, #panorama-side-links) a[href="#gear"]')) {
     if (gearNote) gearTab.dataset.note = gearNote; else delete gearTab.dataset.note;
   }
-  const compare = byId("compare-pick");
-  const alternatives = Object.entries(data.tools).filter(([id]) => id !== state.equipped);
-  const previous = compare.value;
-  compare.replaceChildren(...alternatives.map(([id, tool]) => option(id, tool.name)));
-  const next = alternatives.find(([, tool]) => tool.tier > data.tools[state.equipped].tier);
-  compare.value = alternatives.some(([id]) => id === previous) ? previous : (next ?? alternatives.at(-1))[0];
-  renderGearComparison();
 }
 
 // The tip on the pickaxe in hand and how many are left, for the places that name the pickaxe.
@@ -1235,20 +1233,68 @@ function chancesByRarity(toolId, tipId) {
   return totals;
 }
 
-function renderGearComparison() {
-  const preview = byId("compare-pick").value;
-  const equipped = chancesByRarity(state.equipped, rules.activeTip(state, data));
-  const compared = chancesByRarity(preview);
-  write("comparison-equipped", t`Equipped · ${data.tools[state.equipped].name}`);
-  write("comparison-preview", data.tools[preview].name);
-  const rows = rarityOrder.filter(tier => tier in equipped || tier in compared).map(tier => {
-    const row = element("tr");
-    const label = element("th", "", tier);
-    label.scope = "row";
-    row.append(label, element("td", "", chanceLabel(equipped[tier])), element("td", "", chanceLabel(compared[tier])));
-    return row;
+// A pickaxe's figures, a row each: name, value and, for a pickaxe that is not in hand, the change against the one that is.
+// A tab parts the columns. "▲" is better, "▼" is worse, "·" is neither. In the pickaxe's tooltip and, for players
+// without a pointer, in the shop beside the pickaxe.
+function toolRows(id) {
+  const compared = id !== state.equipped, mine = chancesByRarity(state.equipped, rules.activeTip(state, data)), theirs = chancesByRarity(id);
+  const percent = value => roughChance.format(value) + "%";
+  const row = (label, value, change, mark, written) => label + "\t" + value + (!compared ? "" : "\t" + (change ? mark + " " + (change > 0 ? "+" : "−") + written : ""));
+  const empty = rules.emptyChance(data, id) * 100, emptyChange = empty - rules.emptyChance(data, state.equipped) * 100;
+  const rest = rules.mineSeconds(data, id), restChange = rest - rules.mineSeconds(data, state.equipped);
+  const rows = [
+    row(t("Empty strike"), percent(empty), Math.abs(emptyChange) >= 0.05 && emptyChange, emptyChange < 0 ? "▲" : "▼", percent(Math.abs(emptyChange))),
+    row(t("Rest"), clock(rest * 1000), restChange, restChange < 0 ? "▲" : "▼", clock(Math.abs(restChange) * 1000)),
+  ];
+  for (const tier of rarityOrder) {
+    if (!theirs[tier] && !mine[tier]) continue;
+    const change = (theirs[tier] ?? 0) - (mine[tier] ?? 0);
+    // Fewer Common or Uncommon finds is the price of rarer ones, not a loss: those two stay neutral.
+    rows.push(row(t(tier), percent(theirs[tier] ?? 0), Math.abs(change) >= 0.005 && change, ["Common", "Uncommon"].includes(tier) ? "·" : change > 0 ? "▲" : "▼", percent(Math.abs(change))));
+  }
+  const held = t(data.tools[state.equipped].name);
+  return compared ? [t`Compared with ${held}, in your hand:`, ...rows] : rows;
+}
+
+// One meaning a colour, wherever figures are written: a rarity's name in that rarity's colour, coins in coin gold,
+// better or owned in green, worse or missing in red, and other figures brighter than the words around them.
+// Colour only repeats what the mark or the words already say.
+let inkWords = null;
+function inkLine(line) {
+  if (!inkWords) {
+    const escape = text => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const tiers = rarityOrder.map(tier => [t(tier), tier]).sort((a, b) => b[0].length - a[0].length);
+    const [before, after] = t("{0} more coins needed", "\u0000").split("\u0000");
+    inkWords = {
+      tiers: new Map(tiers.map(([name, tier]) => [name.toLowerCase(), tier])),
+      token: new RegExp("(?<![\\p{L}\\d])(" + tiers.map(([name]) => escape(name)).join("|") + ")(?![\\p{L}])|(\\d[\\d\\s.,]*\\s(?:moedas?|coins?))(?![\\p{L}])|([+−-]?\\d[\\d.,:]*\\s?%?)", "giu"),
+      good: [t("In your hand."), t("Yours."), t("Equipped")],
+      missing: line => line.startsWith(t("Requires {0}", "")) || (before || after) && line.startsWith(before) && line.endsWith(after) && /\d/.test(line),
+    };
+  }
+  const span = (kind, text, tier) => { const part = element("span", "ink-" + kind, text); if (tier) part.dataset.rarity = tier; return part; };
+  if (line.startsWith("▲") || inkWords.good.includes(line)) return [span("better", line)];
+  if (line.startsWith("▼") || inkWords.missing(line)) return [span("worse", line)];
+  const parts = []; let last = 0;
+  for (const match of line.matchAll(inkWords.token)) {
+    if (match.index > last) parts.push(line.slice(last, match.index));
+    parts.push(match[1] ? span("rarity", match[0], inkWords.tiers.get(match[0].toLowerCase())) : span(match[2] ? "coin" : "figure", match[0]));
+    last = match.index + match[0].length;
+  }
+  if (last < line.length) parts.push(line.slice(last));
+  return parts;
+}
+// Lines to nodes, a block each. Rows with tabs become one table: name, value, change.
+function inkBlock(lines, nameFirst = false) {
+  const blocks = []; let table = null;
+  lines.forEach((line, index) => {
+    if (!line.includes("\t")) { table = null; const block = element("div"); block.append(...(nameFirst && !index ? [line] : inkLine(line))); return blocks.push(block); }
+    if (!table) blocks.push(table = element("div", "ink-table"));
+    const [label, value, change = ""] = line.split("\t"), name = element("span");
+    name.append(...inkLine(label));
+    table.append(name, element("span", "ink-figure", value), element("span", change.startsWith("▲") ? "ink-better" : change.startsWith("▼") ? "ink-worse" : "", change));
   });
-  byId("gear-odds").replaceChildren(...rows);
+  return blocks;
 }
 
 function missionArtwork(mission) {
@@ -1948,6 +1994,9 @@ function showColours() {
     if (choice.parentElement.label === t("Preview colours")) swatch.dataset.locked = "";
     return swatch;
   }));
+  // A label parts the colours the player has from the ones still to find, with how many those are.
+  const locked = wardrobeColours.querySelectorAll("[data-locked]");
+  if (locked.length) locked[0].before(element("span", "colour-break", t`Still to find: ${locked.length}`));
 }
 wardrobeColours.addEventListener("click", event => {
   const swatch = event.target.closest("[data-dye]");
@@ -1960,7 +2009,7 @@ wardrobeColours.addEventListener("click", event => {
 
 // What a locked piece asks for, short enough for a tile.
 function lockText(lock) {
-  return lock.coins ? t`${lock.coins} coins` : lock.level ? t`Level ${lock.level}`
+  return lock.coins ? t`${lock.coins} coins` : lock.mould ? t`Mould: ${t(lock.mould)}` : lock.level ? t`Level ${lock.level}`
     : lock.mission ? t`Mission: ${t(data.missions[lock.mission]?.name ?? lock.mission)}` : lock.expedition ? t("Finish a Guild Expedition")
     : lock.mural ? t(lock.mural === "community" ? "Finish a guild mural" : "Finish a personal mural") : t`Find: ${t(lock.rarity)}`;
 }
@@ -2016,9 +2065,12 @@ function showPieceGallery() {
     tile.setAttribute("aria-pressed", String(tile.dataset.choice === control?.value));
     const lock = rules.pieceLock(state, data, slot, tile.dataset.choice);
     tile.toggleAttribute("data-locked", Boolean(lock));
+    tile.hidden = Boolean(lock);                       // the editor lists only what the player owns; the shop sells the rest
     // Ownership is said, not implied: the piece of the saved look, then the pieces earned or bought.
     const own = lock ? "" : state.character?.[slot] === tile.dataset.choice ? "Wearing" : rules.unlocks[slot]?.[tile.dataset.choice] ? "Owned" : "";
-    tile.querySelector(".piece-lock").textContent = lock ? lockText(lock) : t(own);
+    // A painted piece says its grade after its ownership.
+    const grade = state.designs?.[paintKey(slot, { [slot]: tile.dataset.choice }) ?? ""]?.grade;
+    tile.querySelector(".piece-lock").textContent = lock ? lockText(lock) : [own, grade].filter(Boolean).map(word => t(word)).join(" · ");
     tile.toggleAttribute("data-own", Boolean(own));
   }
   showPieceOffer();
@@ -2077,6 +2129,14 @@ function shopStock(zone) {
   }).sort((a, b) => a.owned - b.owned || a.coins - b.coins);
 }
 
+// A grade for everything the shop sells, on the scale the minerals already use: pickaxes and tips by their tier,
+// wardrobe pieces by their price. It only dresses the card; it changes no rule.
+function shopGrade(entry) {
+  const tier = entry.tool?.tier ?? entry.tip?.tier;
+  const step = tier ? [3, 6, 9, 11].findIndex(top => tier <= top) : [100, 300, 1000].findIndex(top => entry.coins <= top);
+  return rarityOrder[step < 0 ? (tier ? 4 : 3) : step];
+}
+
 // What the panel says under the name of the chosen thing.
 function shopNote(goods, chosen) {
   if (goods === "piece") return [chosen.owned ? "You own this piece. Wear it in the character editor." : "Trying it on is free. Buying adds it to your wardrobe."];
@@ -2115,6 +2175,8 @@ function renderShop() {
     icon.style.backgroundImage = `url("${entry.icon}")`;
     icon.setAttribute("aria-hidden", "true");
     card.prepend(icon);
+    card.dataset.rarity = shopGrade(entry);
+    card.append(element("small", "shop-grade", t(card.dataset.rarity)));
     card.append(element("small", "shop-price", entry.tag));
     if (entry.extra) card.append(element("small", "shop-tip tip-ready", entry.fitted ? entry.extra + " · " + t("on the pickaxe") : entry.extra));
     return card;
@@ -2123,14 +2185,13 @@ function renderShop() {
   byId("shop-preview").hidden = goods !== "piece";
   byId("shop-art").hidden = goods === "piece";
   byId("shop-edit").hidden = goods !== "piece";
-  byId("shop-compare").hidden = goods !== "tools";
   if (goods !== "piece") byId("shop-art").src = chosen.icon;
   else {
     fitFigure(byId("shop-preview"));      // the canvas was hidden on the other tabs, so its size was never set
     drawLook(byId("shop-preview"), { ...(state.character ?? starterLook), [shopSlot]: shopPiece }, state.background);
   }
   write("shop-preview-name", chosen.name);
-  byId("shop-preview-note").replaceChildren(...shopNote(goods, chosen).map(line => element("span", "", line)));
+  byId("shop-preview-note").replaceChildren(...inkBlock([...shopNote(goods, chosen), ...(goods === "tools" ? toolRows(chosen.id) : [])]));
   const buy = byId("shop-buy"), use = byId("shop-use");
   buy.hidden = chosen.owned && (goods !== "tools" || state.equipped === chosen.id);
   buy.disabled = chosen.short;
@@ -2178,6 +2239,222 @@ pieceGallery.addEventListener("click", event => {
   control.dispatchEvent(new Event("input", { bubbles: true }));
   showPieceGallery();
 });
+
+// Painted pieces. A player paints the cloth of a piece they own, pixel by pixel, with the colours they have found.
+const figureArt = globalThis.drawStrideCharacter;
+const paintDialog = byId("paint-dialog"), paintCanvas = byId("paint-canvas");
+// The piece of a zone that can be painted, as the key of its design, or null: hats drawn with the hair and the leather coat have no cloth of their own.
+function paintKey(slot, look) {
+  if (slot === "scarf") return look.scarf === "none" ? null : "scarf:scarf";
+  if (slot === "hat") return ["hood", "headband"].includes(look.hat) ? "hat:" + look.hat : null;
+  if (slot === "jacket") return look.jacket && look.jacket !== "leather" ? "jacket:" + look.jacket : null;
+  return slot === "trousers" && look.trousers ? "trousers:" + look.trousers : null;
+}
+// A painted pixel as the character art reads it: the colour, and the finish its pigment's rarity gives.
+// Common and Uncommon are matte; Rare sparkles; Very Rare and Exceptional are metallic; the three above are radiant.
+function paintColour(id) {
+  const finish = rules.freePaint(data, id) ? 0 : [0, 0, 1, 2, 2, 3, 3, 3][rarityOrder.indexOf(rules.pigmentRarity(data, id))] ?? 0;
+  return 0x1000000 + finish * 0x2000000 + parseInt(data.pigments[id].color.slice(1), 16);
+}
+const paintLayers = new Map();
+function paintLayer(runs) {
+  const key = JSON.stringify(runs);
+  if (!paintLayers.has(key)) {
+    if (paintLayers.size > 40) paintLayers.clear();
+    const layer = new Uint32Array(figureArt.W * figureArt.H);
+    for (const [id, list] of Object.entries(runs)) {
+      const colour = paintColour(id);
+      for (let at = 0; at < list.length; at += 2) layer.fill(colour, list[at], list[at] + list[at + 1]);
+    }
+    paintLayers.set(key, { key, layer });
+  }
+  return paintLayers.get(key);
+}
+let painting = null;                                   // the piece open in the paint dialog
+// What the character art needs to show a look's painted pieces: the saved designs, or the one being painted.
+function lookPaint(look) {
+  const painted = { key: "" };
+  for (const slot of ["jacket", "trousers", "hat", "scarf"]) {
+    const key = paintKey(slot, look);
+    const entry = key && key === painting?.key ? { key: "draft" + painting.revision, layer: painting.colours }
+      : state.designs?.[key] ? paintLayer(state.designs[key].runs) : null;
+    if (entry) { painted[slot] = entry.layer; painted.key += slot + entry.key; }
+  }
+  return painted.key ? painted : null;
+}
+
+function paintRuns() {
+  const runs = {};
+  for (let at = 0; at < painting.ids.length; at++) {
+    const index = painting.ids[at];
+    if (!index) continue;
+    let end = at + 1;
+    while (end < painting.ids.length && painting.ids[end] === index) end++;
+    (runs[painting.list[index - 1]] ??= []).push(at, end - at);
+    at = end - 1;
+  }
+  return runs;
+}
+
+function drawPainting() {
+  const { W, H } = figureArt, { box, base, atlas, end } = painting;
+  const pixels = figureArt.piece(atlas, base, null, undefined, painting.colours);
+  pixels.fill(0, end * W * 4);
+  const sheet = document.createElement("canvas");
+  sheet.width = W; sheet.height = H;
+  sheet.getContext("2d").putImageData(new ImageData(pixels, W, H), 0, 0);
+  const ctx = paintCanvas.getContext("2d");
+  ctx.imageSmoothingEnabled = false;
+  ctx.fillStyle = "#3e3546";
+  ctx.fillRect(0, 0, paintCanvas.width, paintCanvas.height);
+  ctx.drawImage(sheet, box.x, box.y, box.w, box.h, 0, 0, paintCanvas.width, paintCanvas.height);
+  if (document.activeElement === paintCanvas) {          // the keyboard's brush
+    const scale = paintCanvas.width / box.w, [cx, cy] = painting.cursor, side = painting.brush * scale;
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#2e222f"; ctx.strokeRect((cx - box.x) * scale - 1, (cy - box.y) * scale - 1, side + 2, side + 2);
+    ctx.strokeStyle = "#ffffff"; ctx.strokeRect((cx - box.x) * scale + 1, (cy - box.y) * scale + 1, side - 2, side - 2);
+  }
+  drawLook(byId("paint-preview"), painting.look, draftBackground);
+  // The bill: what saving would spend, and the grade the piece would have.
+  const runs = paintRuns(), cost = rules.paintCost(state, data, painting.key, runs) ?? {};
+  const short = Object.entries(cost).some(([id, units]) => amount(state.pigments, id) < units);
+  const list = Object.entries(cost).map(([id, units]) => t`${units} × ${t(data.pigments[id].name)} (you have ${amount(state.pigments, id)})`).join(", ");
+  const grade = rules.designGrade(data, runs, painting.cloth);
+  byId("paint-bill").textContent = (list ? t`Cost: ${list}.` : t("Free to save.")) + (grade ? " " + t`Grade: ${t(grade)}` : "");
+  byId("paint-bill").toggleAttribute("data-short", short);
+  byId("paint-save").disabled = short;
+}
+
+function choosePaint(id) {
+  painting.pigment = id;
+  for (const swatch of byId("paint-palette").children) swatch.setAttribute("aria-pressed", String((swatch.dataset.pigment ?? null) === id));
+  const rarity = id && !rules.freePaint(data, id) ? rules.pigmentRarity(data, id) : null;
+  byId("paint-colour").textContent = !id ? t("Eraser") : rules.freePaint(data, id) ? t`${t(data.pigments[id].name)} · free`
+    : t`${t(data.pigments[id].name)} · ${t(rarity ?? "Mixed colour")} · ${amount(state.pigments, id)} in stock`;
+  const finish = id ? ["", "Sparkle finish", "Metallic finish", "Radiant finish"][paintColour(id) >>> 25] : "";
+  if (finish) byId("paint-colour").append(" · " + t(finish));
+}
+
+async function openPaint() {
+  const look = readOutfit(), slot = pieceCategory.value, key = paintKey(slot, look);
+  if (!key) return;
+  const { W, H } = figureArt, piece = key.slice(key.indexOf(":") + 1);
+  const [atlas, boots] = await Promise.all([figureArt.atlas(figureArt.file(piece)), figureArt.atlas(look.boots)]);
+  // Trouser legs are tucked into the boots, as the figure draws them.
+  let end = H;
+  if (slot === "trousers") {
+    let bootTop = 0;
+    while (bootTop < H && !boots.subarray(bootTop * W * 4, (bootTop + 1) * W * 4).some((value, at) => at % 4 === 3 && value >= 128)) bootTop++;
+    end = Math.min(H, bootTop + 5);
+  }
+  const mask = new Uint8Array(W * H);
+  let x0 = W, y0 = H, x1 = 0, y1 = 0, cloth = 0;
+  for (let at = 0; at < W * end; at++) if (atlas[at * 4 + 3] >= 128) {
+    const x = at % W, y = (at - x) / W;
+    x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
+    if (atlas[W * H * 4 + at * 4 + 3]) { mask[at] = 1; cloth++; }
+  }
+  const box = { x: Math.max(0, x0 - 3), y: Math.max(0, y0 - 3) };
+  box.w = Math.min(W, x1 + 4) - box.x; box.h = Math.min(H, y1 + 4) - box.y;
+  const base = slot === "jacket" ? data.pigments[look.cloth]?.color ?? figureArt.linen
+    : slot === "trousers" ? piece === "work-pants" ? figureArt.workBrown : data.pigments[look.trouserDye]?.color ?? figureArt.linen
+    : slot === "scarf" ? data.pigments[look.scarf]?.color ?? "#d8b48b" : figureArt.linen;
+  painting = { slot, piece, key, look, atlas, mask, box, end, cloth, base, brush: 4, pigment: null, revision: 0,
+    cursor: [box.x + (box.w >> 1), box.y + (box.h >> 1)],
+    list: [], ids: new Uint16Array(W * H), colours: new Uint32Array(W * H) };
+  for (const [id, list] of Object.entries(state.designs?.[key]?.runs ?? {})) {
+    const index = painting.list.push(id), colour = paintColour(id);
+    for (let at = 0; at < list.length; at += 2) { painting.ids.fill(index, list[at], list[at] + list[at + 1]); painting.colours.fill(colour, list[at], list[at] + list[at + 1]); }
+  }
+  const scale = Math.max(2, Math.floor(440 / Math.max(box.w, box.h)));
+  paintCanvas.width = box.w * scale; paintCanvas.height = box.h * scale;
+  write("paint-title", t`Paint: ${t(pieceNames[piece] ?? piece)}`);
+  byId("paint-brushes").replaceChildren(...[1, 2, 4, 8].map(size => {
+    const choice = button(size + " px");
+    choice.dataset.brush = size;
+    choice.setAttribute("aria-pressed", String(size === painting.brush));
+    return choice;
+  }));
+  // Colours the player has met: the free base colours first, then the special ones by rarity.
+  const rank = id => rules.freePaint(data, id) ? -1 : rarityOrder.indexOf(rules.pigmentRarity(data, id) ?? "Common");
+  const found = Object.keys(data.pigments).filter(id => rules.colourFound(state, data, id))
+    .sort((a, b) => rank(a) - rank(b) || t(data.pigments[a].name).localeCompare(t(data.pigments[b].name), language));
+  const eraser = button("∅");
+  eraser.setAttribute("aria-label", t("Eraser"));
+  eraser.title = t("Eraser");
+  byId("paint-palette").replaceChildren(eraser, ...found.map(id => {
+    const swatch = button("");
+    swatch.dataset.pigment = id;
+    swatch.style.backgroundColor = data.pigments[id].color;
+    swatch.title = t(data.pigments[id].name) + (rules.freePaint(data, id) ? "" : " · " + amount(state.pigments, id));
+    swatch.setAttribute("aria-label", swatch.title);
+    if (!rules.freePaint(data, id)) swatch.dataset.special = "";
+    return swatch;
+  }));
+  choosePaint(found[0] ?? null);
+  paintDialog.showModal();
+  drawPainting();
+}
+
+function paintStroke(event) {
+  const { box, brush } = painting, frame = paintCanvas.getBoundingClientRect();
+  paintAt(box.x + Math.floor((event.clientX - frame.left) / frame.width * box.w) - (brush >> 1),
+    box.y + Math.floor((event.clientY - frame.top) / frame.height * box.h) - (brush >> 1));
+}
+// Paints the brush with its top left corner at a pixel of the figure.
+function paintAt(x, y) {
+  const { W, H } = figureArt, { mask, brush, pigment } = painting;
+  let index = 0, colour = 0;
+  if (pigment) {
+    index = painting.list.indexOf(pigment) + 1 || painting.list.push(pigment);
+    colour = paintColour(pigment);
+  }
+  // A fast drag skips pixels between two pointer events: fill the line from the last point.
+  const from = painting.last ?? [x, y], steps = Math.max(Math.abs(x - from[0]), Math.abs(y - from[1]), 1);
+  for (let step = 0; step <= steps; step++) {
+    const sx = Math.round(from[0] + (x - from[0]) * step / steps), sy = Math.round(from[1] + (y - from[1]) * step / steps);
+    for (let py = Math.max(0, sy); py < Math.min(H, sy + brush); py++) for (let px = Math.max(0, sx); px < Math.min(W, sx + brush); px++) {
+      const at = py * W + px;
+      if (mask[at]) { painting.ids[at] = index; painting.colours[at] = colour; }
+    }
+  }
+  painting.last = [x, y];
+  painting.revision++;
+  if (!painting.frame) painting.frame = requestAnimationFrame(() => { if (painting) { painting.frame = 0; drawPainting(); } });
+}
+paintCanvas.addEventListener("pointerdown", event => { paintCanvas.setPointerCapture(event.pointerId); painting.last = null; paintStroke(event); });
+paintCanvas.addEventListener("pointermove", event => { if (paintCanvas.hasPointerCapture(event.pointerId)) paintStroke(event); });
+// The keyboard: the arrows move the brush by its own size (one pixel with Shift); Space or Enter paints.
+paintCanvas.addEventListener("keydown", event => {
+  const move = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[event.key];
+  if (!move && event.key !== " " && event.key !== "Enter") return;
+  event.preventDefault();
+  const { box, brush, cursor } = painting, step = event.shiftKey ? 1 : brush;
+  if (move) {
+    cursor[0] = Math.max(box.x, Math.min(box.x + box.w - brush, cursor[0] + move[0] * step));
+    cursor[1] = Math.max(box.y, Math.min(box.y + box.h - brush, cursor[1] + move[1] * step));
+    drawPainting();
+  } else { painting.last = null; paintAt(cursor[0], cursor[1]); }
+});
+for (const type of ["focus", "blur"]) paintCanvas.addEventListener(type, () => painting && drawPainting());
+byId("paint-brushes").addEventListener("click", event => {
+  const choice = event.target.closest("[data-brush]");
+  if (!choice) return;
+  painting.brush = Number(choice.dataset.brush);
+  for (const other of byId("paint-brushes").children) other.setAttribute("aria-pressed", String(other === choice));
+});
+byId("paint-palette").addEventListener("click", event => {
+  const swatch = event.target.closest("button");
+  if (swatch) choosePaint(swatch.dataset.pigment ?? null);
+});
+byId("paint-clear").addEventListener("click", () => { painting.ids.fill(0); painting.colours.fill(0); painting.revision++; drawPainting(); });
+byId("paint-cancel").addEventListener("click", () => paintDialog.close());
+byId("paint-save").addEventListener("click", async () => {
+  const { slot, piece, cloth } = painting;
+  if (await run({ type: "paint-piece", slot, piece, cloth, runs: paintRuns() })) paintDialog.close();
+});
+paintDialog.addEventListener("close", () => { painting = null; showPieceGallery(); previewOutfit(); });
+byId("paint-piece").addEventListener("click", openPaint);
 
 function prepareDyes() {
   const unlocked = new Set(state.scarfDyes);
@@ -2271,7 +2548,7 @@ function drawLook(canvas, look, backgroundId = state.background, portrait = fals
   const background = completedBackground(backgroundId);
   const carry = data.tools[state.equipped].carry ?? state.equipped;
   globalThis.drawStrideCharacter(canvas, look, scarfColour, carry, portrait, data.pigments[cloth]?.color, background,
-    data.pigments[hairDye]?.color, data.pigments[trouserDye]?.color)
+    data.pigments[hairDye]?.color, data.pigments[trouserDye]?.color, lookPaint(look))
     .catch(() => announce("The character art could not be loaded.", { error: true }));
 }
 
@@ -2303,6 +2580,7 @@ function previewOutfit() {
   // The chosen colour by name: a swatch alone says it only on hover.
   const chosen = wardrobeColours.querySelector('[aria-pressed="true"]');
   if (chosen && !wardrobeColours.hidden) byId("dye-cost").prepend(element("strong", "", chosen.getAttribute("aria-label")), " · ");
+  byId("paint-piece").hidden = !paintKey(pieceCategory.value, look);
   updateSave();
 }
 
@@ -2338,6 +2616,11 @@ function renderProfile() {
   write("rail-next", nextPick ? t`Next pickaxe ${nextPick[1].cost}` : "");
   byId("side-species").textContent = Object.keys(state.records).length + " / " + catalogue.length;
   drawLook(byId("side-avatar"), state.character ?? starterLook, state.background);
+  // The best grade among the painted pieces the miner wears.
+  const worn = ["jacket", "trousers", "hat", "scarf"].map(slot => state.designs?.[paintKey(slot, state.character ?? starterLook) ?? ""]?.grade).filter(Boolean);
+  const best = worn.sort((a, b) => rarityOrder.indexOf(b) - rarityOrder.indexOf(a))[0];
+  byId("side-outfit-row").hidden = !best;
+  byId("side-outfit").textContent = best ? t(best) : "";
 }
 
 function renderCharacter() {
@@ -2420,7 +2703,6 @@ function onChoice(id, attribute, handler) {
   });
 }
 
-byId("compare-pick").addEventListener("change", renderGearComparison);
 byId("mine-button").addEventListener("click", () => run({ type: state.mining ? "collect" : "mine" }));
 // Names that can be cut with an ellipsis keep their full text as a tooltip.
 for (const id of ["find-name", "find-output-name", "overlook-objective-name"]) {
@@ -2544,8 +2826,9 @@ function rove(group) {
 }
 for (const id of ["wardrobe-tabs", "piece-gallery", "wardrobe-colours", "pigments", "shop-tabs", "shop-list"]) rove(byId(id));
 // A vertical wheel moves the one-row strips sideways.
-for (const id of ["piece-gallery", "wardrobe-colours"]) byId(id).addEventListener("wheel", event => {
-  const strip = event.currentTarget;
+for (const id of ["piece-gallery", "wardrobe-colours", "shop-list", "tool-list"]) byId(id).addEventListener("wheel", event => {
+  const strip = event.currentTarget, card = event.target.closest(".work-row");
+  if (card && card.scrollHeight > card.clientHeight + 1) return;   // a card that scrolls keeps the wheel
   if (strip.scrollWidth <= strip.clientWidth || getComputedStyle(strip).overflowY !== "hidden" && strip.scrollHeight > strip.clientHeight + 1 || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
   strip.scrollLeft += event.deltaY;
   event.preventDefault();

@@ -88,8 +88,8 @@
   function toolTip(id) {
     const tool = data.tools[id], tiers = chancesByRarity(id);
     return lines(t(tool.name) + " · " + t("tier {0}", tool.tier),
-      t("Empty strike: {0} of strikes.", share(rules.emptyChance(data, id) * 100)),
-      rarityShares(tiers),
+      t("Grade: {0}", t(shopGrade({ tool }))),
+      toolRows(id),
       id === state.equipped ? t("In your hand.") : state.owned.includes(id) ? t("Yours.") : t("Price: {0} coins.", tool.cost));
   }
   const chosenTip = () => { const item = state.items.find(piece => piece.id === selected); return item && mineralTip(item.mineral, item); };
@@ -113,7 +113,7 @@
     }],
     // The chances of the next strike live here and on the pickaxe; the full table is in the wiki.
     ["#mine-button", element => lines(off(element, t("You cannot strike now.") + " " + own(element) + ".", "Strike the rock. After each strike the miner rests before the next one. Key: M."),
-      t("Empty strike: {0} of strikes.", share(rules.emptyChance(data, state.equipped) * 100)) + " " + t("Rest: {0}.", clock(data.mine.seconds * 1000)),
+      t("Empty strike: {0} of strikes.", share(rules.emptyChance(data, state.equipped) * 100)) + " " + t("Rest: {0}.", clock(rules.mineSeconds(data, state.equipped) * 1000)),
       t("Of the finds:") + " " + rarityShares(chancesByRarity(state.equipped, rules.activeTip(state, data))),
       fittedTip(), t("Bag: {0} of {1}.", state.items.filter(item => !item.protected).length, rules.bags.general))],
     ["#side-pick, #wardrobe-tool", () => lines(toolTip(state.equipped), fittedTip())],
@@ -131,7 +131,7 @@
       const goods = shopGoods(shopSlot), entry = shopStock(shopSlot).find(item => item.id === element.dataset.piece);
       if (!entry) return null;
       return lines(goods === "tools" ? [toolTip(entry.id), entry.blocked && t("Requires {0}", data.tools[entry.tool.requires].name)]
-        : [t(entry.name) + (entry.owned ? " · " + t("Yours.") : " · " + t("{0} coins", entry.coins)), entry.have && t("You have {0}", entry.have), ...shopNote(goods, entry).map(line => t(line))],
+        : [t(entry.name) + (entry.owned ? " · " + t("Yours.") : " · " + t("{0} coins", entry.coins)), t("Grade: {0}", t(shopGrade(entry))), entry.have && t("You have {0}", entry.have), ...shopNote(goods, entry).map(line => t(line))],
         !entry.owned && state.coins < entry.coins && t("{0} more coins needed", entry.coins - state.coins));
     }],
     ["[data-track-mission]", element => missionTip(element.dataset.trackMission)],
@@ -216,11 +216,9 @@
     ["label:has(#journal-query)", "Find a species by its name or its catalogue number."],
     ["label:has(#journal-discovered)", "Show only the species you have found."],
     [".journal-form", "See this species raw or polished. The polished form shows once you have polished one."],
-    ["#compare-pick, label[for=compare-pick]", "Choose a pickaxe to compare with the one in your hand."],
-    [".gear-comparison table", "The share of finds of each rarity: your pickaxe on the left, the other on the right."],
     ["#tool-list button", element => off(element, own(element) === t("Equipped") ? "This pickaxe is in your hand." : "You cannot buy it yet: the row says what is missing.",
       own(element) === t("Equip") ? "Take this pickaxe in your hand." : "Buy this pickaxe. It goes straight into your hand.")],
-    ["#tool-list .work-row", "A pickaxe. A better one finds rarer minerals a little more often and misses less."],
+    ["#tool-list .work-row", "A pickaxe. A better one finds rarer minerals a little more often and misses less. Its figures are compared with the pickaxe in your hand."],
     // ----- missions, contracts, expedition -----
     ["#view-all-missions", "Show every mission, also the ones already claimed."],
     [".activity-goto", "Go to the page where this goal is done."],
@@ -327,7 +325,7 @@
     clearTimeout(timer);
     if (!found.element.isConnected) return;
     shown = found.element;
-    tip.textContent = found.text;
+    tip.replaceChildren(...inkBlock(found.text.split("\n"), true));      // the first line is the name: it keeps its one gold
     tip.toggleAttribute("data-rich", found.text.includes("\n"));
     tip.hidden = false;
     place_(found.element);

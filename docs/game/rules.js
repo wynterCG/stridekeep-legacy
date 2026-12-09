@@ -24,18 +24,36 @@ globalThis.StrideRules = (() => {
   };
   // How a piece is earned. A piece not listed is free from the start: the starter outfit, the first
   // seven faces, skin and freckles. coins: bought once in the creator; level: reached; mission: claimed;
-  // mural: finished; rarity: the first find of that rarity or rarer; expedition: a Guild Expedition finished.
+  // mural: finished; rarity: the first find of that rarity or rarer; expedition: a Guild Expedition finished;
+  // mould: turned up by a strike in the mine (the tier follows the amount of cloth: more cloth, rarer mould).
+  // The five largest tops stay in the shop: they are the shop skins.
   const unlocks = {
     hair: { "pigtails": { level: 10 }, "twin-braids": { level: 12 }, "undercut": { level: 13 }, "spiky": { level: 15 }, "dreads": { level: 17 }, "wavy-bob": { level: 3 }, "ponytail": { level: 4 }, "bowl": { level: 6 }, "bun": { level: 7 }, "long-straight": { level: 9 } },
     face: { "goatee": { level: 11 }, "sideburns": { level: 14 }, "long-beard": { level: 19 }, "Beard": { level: 5 }, "moustache": { level: 8 } },
-    hat: { "cowboy": { coins: 130 }, "bucket": { coins: 180 }, "fedora": { coins: 180 }, "bandana": { coins: 250 }, "headband": { coins: 250 }, "kepi": { coins: 350 }, "nightcap": { coins: 350 }, "watch-cap": { coins: 40 }, "baker": { coins: 40 }, "hood": { coins: 500 }, "trail": { coins: 60 }, "trapper": { coins: 60 }, "peaked": { coins: 90 }, "bowler": { coins: 90 }, "goggles": { mission: "first-pigment" }, "hard-hat": { mission: "routes" }, "pith-helmet": { expedition: true }, "beret": { mural: "community" }, "crown": { rarity: "Artifact" }, "straw": { rarity: "Exceptional" }, "turban": { rarity: "Mythic" } },
-    jacket: { "hoodie": { coins: 130 }, "tank": { coins: 130 }, "polo": { coins: 130 }, "flannel": { coins: 180 }, "turtleneck": { coins: 180 }, "cardigan": { coins: 180 }, "raincoat": { coins: 250 }, "tunic": { coins: 250 }, "wrap": { coins: 350 }, "denim": { coins: 350 }, "puffer-vest": { coins: 350 }, "Survey coat": { coins: 40 }, "waistcoat": { coins: 40 }, "capelet": { coins: 40 }, "striped": { coins: 500 }, "duster": { coins: 500 }, "lace-shirt": { coins: 60 }, "henley": { coins: 60 }, "sailor": { coins: 60 }, "cable-knit": { coins: 90 }, "quilted": { coins: 90 }, "lab-coat": { mission: "polish" }, "apron": { mission: "first-pixel" }, "poncho": { mural: "personal" }, "leather": { rarity: "Legendary" } },
-    trousers: { "bermudas": { coins: 130 }, "skirt": { coins: 180 }, "long-skirt": { coins: 180 }, "kilt": { coins: 250 }, "leggings": { coins: 250 }, "wide-leg": { coins: 350 }, "harem": { coins: 350 }, "cargo": { coins: 40 }, "corduroy": { coins: 40 }, "rolled": { coins: 500 }, "knee-patch": { coins: 60 }, "riding": { coins: 60 }, "pinstripe": { coins: 90 }, "joggers": { coins: 90 } },
+    hat: { "cowboy": { coins: 130 }, "bucket": { coins: 180 }, "fedora": { coins: 180 }, "bandana": { coins: 250 }, "headband": { mould: "Common" }, "kepi": { coins: 350 }, "nightcap": { coins: 350 }, "watch-cap": { coins: 40 }, "baker": { coins: 40 }, "hood": { mould: "Uncommon" }, "trail": { coins: 60 }, "trapper": { coins: 60 }, "peaked": { coins: 90 }, "bowler": { coins: 90 }, "goggles": { mission: "first-pigment" }, "hard-hat": { mission: "routes" }, "pith-helmet": { expedition: true }, "beret": { mural: "community" }, "crown": { rarity: "Artifact" }, "straw": { rarity: "Exceptional" }, "turban": { rarity: "Mythic" } },
+    jacket: { "hoodie": { coins: 130 }, "tank": { mould: "Common" }, "polo": { mould: "Uncommon" }, "flannel": { mould: "Rare" }, "turtleneck": { mould: "Rare" }, "cardigan": { mould: "Rare" }, "raincoat": { coins: 250 }, "tunic": { mould: "Uncommon" }, "wrap": { mould: "Rare" }, "denim": { coins: 350 }, "puffer-vest": { mould: "Uncommon" }, "Survey coat": { coins: 40 }, "waistcoat": { mould: "Common" }, "capelet": { mould: "Common" }, "striped": { mould: "Uncommon" }, "duster": { coins: 500 }, "lace-shirt": { mould: "Rare" }, "henley": { mould: "Rare" }, "sailor": { mould: "Uncommon" }, "cable-knit": { mould: "Rare" }, "quilted": { mould: "Rare" }, "lab-coat": { mission: "polish" }, "apron": { mission: "first-pixel" }, "poncho": { mural: "personal" }, "leather": { rarity: "Legendary" } },
+    trousers: { "bermudas": { mould: "Common" }, "skirt": { mould: "Uncommon" }, "long-skirt": { mould: "Uncommon" }, "kilt": { mould: "Common" }, "leggings": { mould: "Common" }, "wide-leg": { mould: "Uncommon" }, "harem": { mould: "Uncommon" }, "cargo": { mould: "Common" }, "corduroy": { mould: "Common" }, "rolled": { mould: "Common" }, "knee-patch": { mould: "Common" }, "riding": { mould: "Common" }, "pinstripe": { mould: "Common" }, "joggers": { mould: "Common" } },
     boots: { "waders": { coins: 130 }, "sandals": { coins: 180 }, "sneakers": { coins: 180 }, "clogs": { coins: 250 }, "slippers": { coins: 350 }, "hiking": { coins: 350 }, "ranger": { coins: 40 }, "steel-toe": { coins: 40 }, "moccasins": { coins: 500 }, "canvas-boots": { coins: 60 }, "buckle": { coins: 90 }, "brogue": { coins: 90 }, "riding-boots": { rarity: "Rare" }, "fur-boots": { rarity: "Very Rare" } },
     head: { "wink": { level: 2 }, "scar": { level: 16 }, "stern": { level: 18 }, "elder": { level: 20 }, "grin": { coins: 60 }, "sleepy": { coins: 90 }, "surprised": { coins: 130 }, "rosy": { coins: 180 }, "smirk": { coins: 250 }, "big-nose": { coins: 250 }, "lashes": { coins: 350 }, "tired": { coins: 350 } },
   };
   const rarities = ["Common", "Uncommon", "Rare", "Very Rare", "Exceptional", "Legendary", "Mythic", "Artifact"];
   const pieceKey = (slot, piece) => slot + ":" + piece;
+  // Moulds: every strike has a small chance of one, on top of the mineral; after `pity` strikes without, the next gives one.
+  // A mould the player already has is sold on the spot.
+  const mouldChance = 0.015, mouldPity = 100;
+  const mouldWeights = { Common: 55, Uncommon: 30, Rare: 15 }, spareMouldCoins = { Common: 25, Uncommon: 50, Rare: 75 };
+  const moulds = Object.entries(unlocks).flatMap(([slot, pieces]) => Object.entries(pieces).filter(([, rule]) => rule.mould)
+    .map(([piece, rule]) => ({ slot, piece, tier: rule.mould })));
+  for (const mould of moulds) mould.weight = mouldWeights[mould.tier] / moulds.filter(other => other.tier === mould.tier).length;
+  // Painted pieces. A design is the pixels a player painted on a piece, as runs along the rows of the 144 × 192 figure:
+  // { runs: { pigment: [start, length, ...] }, paid: { pigment: units already spent } }.
+  // The 64 colours of the base palette (Resurrect 64, by Kerrie Lake) paint for free; any other colour costs one unit of its pigment for every 16 pixels.
+  const figurePixels = 144 * 192, pixelsPerUnit = 16;
+  const paintSlots = ["jacket", "trousers", "hat", "scarf"];
+  const freeColours = new Set(("2e222f 3e3546 625565 966c6c ab947a 694f62 7f708a 9babb2 c7dcd0 ffffff 6e2727 b33831 ea4f36 f57d4a ae2334 e83b3b " +
+    "fb6b1d f79617 f9c22b 7a3045 9e4539 cd683d e6904e fbb954 4c3e24 676633 a2a947 d5e04b fbff86 165a4c 239063 1ebc73 " +
+    "91db69 cddf6c 313638 374e4a 547e64 92a984 b2ba90 0b5e65 0b8a8f 0eaf9b 30e1b9 8ff8e2 323353 484a77 4d65b4 4d9be6 " +
+    "8fd3ff 45293f 6b3e75 905ea9 a884f3 eaaded 753c54 a24b6f cf657f ed8099 831c5d c32454 f04f78 f68181 fca790 fdcbb0").split(" "));
   // Two bags. Finds land in the general one; the special pouch is smaller and keeps a specimen out of
   // sales, crushing and pickaxe tips (the save marks those pieces `protected`). A save from before the
   // limits may hold more: nothing is taken away, but mining waits until the general bag has room.
@@ -64,6 +82,55 @@ globalThis.StrideRules = (() => {
   const doubleYieldWeight = 220;
   const diamondPowder = "diamond-powder";
   const highGloss = "high-gloss";
+
+  const freePaint = (data, id) => freeColours.has(data.pigments[id]?.color?.slice(1).toLowerCase());
+  // A colour can be painted with once the player has met it: found its mineral, holds or held its pigment, or knows its recipe.
+  function colourFound(state, data, id) {
+    return count(state.pigments, id) > 0 || state.scarfDyes.includes(id) || state.recipeBook.includes(id) ||
+      Object.keys(state.records).some(mineral => data.minerals[mineral]?.pigment === id);
+  }
+  // The pixels each pigment covers in a set of runs, or null when the runs are not a valid drawing.
+  function paintedPixels(runs, data) {
+    if (!record(runs)) return null;
+    const seen = new Uint8Array(figurePixels), totals = {};
+    for (const [id, list] of Object.entries(runs)) {
+      if (!validPigment(id, data) || !Array.isArray(list) || !list.length || list.length % 2) return null;
+      totals[id] = 0;
+      for (let at = 0; at < list.length; at += 2) {
+        const start = list[at], length = list[at + 1];
+        if (!integer(start, 0, figurePixels - 1) || !integer(length, 1, figurePixels - start)) return null;
+        for (let pixel = start; pixel < start + length; pixel++) { if (seen[pixel]) return null; seen[pixel] = 1; }
+        totals[id] += length;
+      }
+    }
+    return totals;
+  }
+  // What saving these runs on a piece would cost now: units of each special pigment beyond what the piece already paid for.
+  function paintCost(state, data, key, runs) {
+    const totals = paintedPixels(runs, data);
+    if (!totals) return null;
+    const paid = state.designs?.[key]?.paid ?? {};
+    return Object.fromEntries(Object.entries(totals).filter(([id]) => !freePaint(data, id))
+      .map(([id, pixels]) => [id, Math.max(0, Math.ceil(pixels / pixelsPerUnit) - count(paid, id))]).filter(([, units]) => units));
+  }
+  // The lowest rarity among the minerals that give a pigment; a mixed colour has none.
+  function pigmentRarity(data, id) {
+    const found = Object.values(data.minerals).filter(mineral => mineral.pigment === id).map(mineral => rarities.indexOf(mineral.rarity));
+    return found.length ? rarities[Math.min(...found)] : null;
+  }
+  // The grade of a painted piece: the highest rarity that at least a tenth of its cloth reaches. Free colours never raise it.
+  function designGrade(data, runs, cloth) {
+    const totals = paintedPixels(runs, data) ?? {}, reach = rarities.map(() => 0);
+    for (const [id, pixels] of Object.entries(totals)) {
+      const tier = freePaint(data, id) ? -1 : rarities.indexOf(pigmentRarity(data, id));
+      for (let at = 0; at <= tier; at++) reach[at] += pixels;
+    }
+    for (let at = rarities.length - 1; at >= 0; at--) if (cloth > 0 && reach[at] >= cloth / 10) return rarities[at];
+    return null;
+  }
+  function ownsPiece(state, data, slot, piece) {
+    return slot === "scarf" ? piece === "scarf" : paintSlots.includes(slot) && styles[slot].includes(piece) && !pieceLock(state, data, slot, piece);
+  }
 
   function newOutfitDyes(state, look) {
     const colours = [look.cloth, look.scarf, look.hairDye];
@@ -106,7 +173,7 @@ globalThis.StrideRules = (() => {
       items: [], latest: null, records: {}, visits: {}, pigments: {}, materials: {}, painted: {}, claimed: [], contracts: [],
       muralId: data.mural.id, filledPixels: {},
       personalHistory: {}, personalSeed: validSeed(seed) ? seed : newPersonalSeed(), recipeBook: [], lessonUnlocks: [],
-      character: null, scarfDyes: [], background: "plain", wardrobe: [],
+      character: null, scarfDyes: [], background: "plain", wardrobe: [], designs: {}, mouldDry: 0,
       stats: Object.fromEntries(metrics.map((metric) => [metric, 0])),
     };
     state.personal = assignPersonalMural(state, data);
@@ -196,6 +263,12 @@ globalThis.StrideRules = (() => {
       const earlier = !Array.isArray(saved.wardrobe);
       saved.wardrobe = earlier ? [] : [...new Set(saved.wardrobe.filter(key => typeof key === "string" && unlocks[key.split(":")[0]]?.[key.slice(key.indexOf(":") + 1)]))];
       if (earlier && saved.character) for (const slot of Object.keys(unlocks)) if (unlocks[slot][saved.character[slot]]) saved.wardrobe.push(pieceKey(slot, saved.character[slot]));
+      // Moulds and painted pieces are newer than the save format: an older save has none, and a design that no longer reads is dropped.
+      if (!integer(saved.mouldDry, 0, mouldPity)) saved.mouldDry = 0;
+      saved.designs = Object.fromEntries(Object.entries(record(saved.designs) ? saved.designs : {}).filter(([key, design]) =>
+        paintSlots.includes(key.split(":")[0]) && record(design) && paintedPixels(design.runs, data) && record(design.paid) &&
+        Object.entries(design.paid).every(([id, units]) => validPigment(id, data) && integer(units, 1)) &&
+        (design.grade === undefined || rarities.includes(design.grade))));
       if (saved.character) {
         if (saved.character.scarf !== "none" && !saved.scarfDyes.includes(saved.character.scarf)) saved.character.scarf = undyed;
         Object.assign(saved.character, outfitDyeMaps(saved.scarfDyes, saved.character));
@@ -434,7 +507,9 @@ globalThis.StrideRules = (() => {
   }
 
   function affordablePersonalPalette(pattern, { miningCosts, requirements }, data, stock, random) {
-    const colors = [...requirements.keys()].sort();
+    // Personal murals keep to the base palette, like the guild murals; other colours only fill in when the base ones are too few.
+    const reachable = [...requirements.keys()].sort(), base = reachable.filter((id) => freePaint(data, id));
+    const colors = base.length >= pattern.slots ? base : reachable;
     const unitCost = new Map(colors.map((id) => [id, [...requirements.get(id)].reduce((total, [pigment, quantity]) =>
       total + quantity * miningCosts.get(pigment), 0)]));
     const byCost = colors.slice().sort((a, b) => unitCost.get(a) - unitCost.get(b));
@@ -656,6 +731,8 @@ globalThis.StrideRules = (() => {
   const stageStart = number => stageStarts[Math.min(stageStarts.length, Math.max(1, number)) - 1];
 
   // The chance that a strike finds nothing: 25% with the first pickaxe, falling evenly to 10% with the last.
+  // The rest between strikes: the mine's, unless the pickaxe in hand shortens it.
+  const mineSeconds = (data, toolId) => data.tools[toolId]?.seconds ?? data.mine.seconds;
   function emptyChance(data, toolId) {
     const tools = Object.keys(data.tools).sort((a, b) => data.tools[a].tier - data.tools[b].tier);
     return Math.round((0.25 - 0.15 * tools.indexOf(toolId) / Math.max(1, tools.length - 1)) * 1000) / 1000;
@@ -698,6 +775,17 @@ globalThis.StrideRules = (() => {
       purity: Math.max(previous.purity, item.purity), weight: Math.max(previous.weight, item.weight),
     };
     return { item, record };
+  }
+
+  function rollMould(state, random) {
+    state.mouldDry = (state.mouldDry ?? 0) + 1;
+    if (state.mouldDry < mouldPity && !(random() < mouldChance)) return;
+    state.mouldDry = 0;
+    let pick = random() * moulds.reduce((sum, mould) => sum + mould.weight, 0), found = moulds[0];
+    for (const mould of moulds) { pick -= mould.weight; if (pick < 0) { found = mould; break; } }
+    const key = pieceKey(found.slot, found.piece), spare = state.wardrobe.includes(key);
+    if (spare) state.coins += spareMouldCoins[found.tier]; else state.wardrobe.push(key);
+    state.mould = { slot: found.slot, piece: found.piece, tier: found.tier, coins: spare ? spareMouldCoins[found.tier] : 0 };
   }
 
   function recordMine(state, data, route, find) {
@@ -761,6 +849,21 @@ globalThis.StrideRules = (() => {
       state.wardrobe.push(pieceKey(slot, piece));
       return "Piece bought.";
     },
+    // Saves the painting of one piece. Runs replace the piece's design; pigment already spent on it is not returned.
+    // `cloth` is the number of pixels of cloth on the piece, which only the art knows: it sets the grade kept with the design.
+    "paint-piece"(state, data, { slot, piece, runs, cloth }) {
+      if (!ownsPiece(state, data, slot, piece)) fail("You do not own this piece.");
+      const key = pieceKey(slot, piece), cost = paintCost(state, data, key, runs);
+      if (!cost) fail("This painting cannot be saved.");
+      if (Object.keys(runs).some(id => !colourFound(state, data, id))) fail("You have not found this colour yet.");
+      if (Object.entries(cost).some(([id, units]) => count(state.pigments, id) < units)) fail("You need more of this pigment.");
+      const paid = { ...state.designs[key]?.paid };
+      for (const [id, units] of Object.entries(cost)) { state.pigments[id] -= units; paid[id] = count(paid, id) + units; }
+      state.designs[key] = { runs, paid };
+      const grade = integer(cloth, 1, figurePixels) ? designGrade(data, runs, cloth) : null;
+      if (grade) state.designs[key].grade = grade;
+      return "Painting saved.";
+    },
     wardrobe(state, data, { look, background }) {
       look = fittedDefaults(look, state.character);
       if (record(look) && Object.keys(unlocks).some(slot => pieceLock(state, data, slot, look[slot]))) fail("This piece is still locked.");
@@ -799,10 +902,11 @@ globalThis.StrideRules = (() => {
       const [minWeight, maxWeight] = data.minerals[mineral].weight ?? defaultWeightRange;
       const purity = Math.floor(random() * 10001);
       const weight = minWeight + Math.floor(random() * (maxWeight - minWeight + 1));
-      state.mineReadyAt = now + 1000 * data.mine.seconds;
+      state.mineReadyAt = now + 1000 * mineSeconds(data, state.equipped);
       // The empty roll comes last so the find rolls keep their order. The first strike ever never misses.
       const empty = (state.stats.strikes ?? 0) > 0 && random() < emptyChance(data, state.equipped);
       state.stats.strikes = (state.stats.strikes ?? 0) + 1;
+      rollMould(state, random);                          // after every other roll, so the finds keep theirs
       if (empty) { state.emptyStrike = true; return "The strike found nothing this time."; }
       // A find uses up one tip; an empty strike does not. The last one leaves the pickaxe bare.
       if (tip && --state.tips[tip] === 0) { delete state.tips[tip]; state.tip = null; }
@@ -1028,11 +1132,13 @@ globalThis.StrideRules = (() => {
     }
     updateLessons(draft, data);
     const empty = draft.emptyStrike === true; delete draft.emptyStrike;
-    return { state: draft, message, empty, unlocked: grantEarned(draft, data) };
+    const mould = draft.mould ?? null; delete draft.mould;
+    return { state: draft, message, empty, mould, unlocked: grantEarned(draft, data) };
   }
 
   return {
     create, restore, apply, salePrice, polishFee, yieldFrom, muralBoard, muralProgress, nextMuralPixel, missionProgress, backgroundMural, brushStroke,
-    rank, missionAvailable, hasStock, emptyChance, bags, stage, stageStart, pieceLock, activeTip, unlocks, contractSpecimens, styles, newOutfitDyes, crushOutput, miningOdds, crewOffers, expectedPigmentYield,
+    rank, missionAvailable, hasStock, emptyChance, bags, stage, stageStart, pieceLock, activeTip, unlocks, contractSpecimens, styles, newOutfitDyes, crushOutput, miningOdds, crewOffers, expectedPigmentYield, mineSeconds,
+    moulds, mouldChance, mouldPity, paintCost, colourFound, freePaint, pigmentRarity, designGrade, ownsPiece, pixelsPerUnit, rarities,
   };
 })();

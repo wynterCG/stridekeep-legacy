@@ -1451,3 +1451,167 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 @container quick (max-width: 625px) { .playtest .panq-pouch-name .panq-sell-common { display: none; } }
 
 /* Find chances, one block per rarity. */
+
+/* Paint a piece: the cloth zoomed on the left; the figure, the brushes, the colours found and the bill on the right. */
+#paint-piece { align-self: start; margin-top: 8px; }
+#paint-piece[hidden], #piece-gallery button[hidden] { display: none; }
+#paint-dialog { width: min(920px, 96vw); max-height: 96dvh; overflow: auto; }
+#paint-dialog .paint-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+#paint-dialog .paint-board { display: grid; place-items: center; background: #3e3546; outline: 2px solid #100818; }
+#paint-canvas { max-width: 100%; max-height: 68dvh; image-rendering: pixelated; touch-action: none; cursor: crosshair; }
+#paint-preview { display: block; width: 128px; height: 176px; margin: 0 auto 8px; image-rendering: pixelated; }
+#paint-brushes, #paint-palette { display: flex; flex-wrap: wrap; gap: 6px; }
+#paint-brushes button[aria-pressed=true] { outline: 2px solid #ffc64f; }
+#paint-palette { max-height: 30dvh; overflow: auto; padding: 6px; overscroll-behavior: contain; }
+#paint-palette button { width: 30px; height: 30px; min-height: 0; padding: 0; border: 0; border-image: none; outline: 2px solid #100818; box-shadow: inset 0 -3px 0 #00000040; line-height: 1; }
+#paint-palette button[data-special] { border-radius: 50%; }
+#paint-palette button[aria-pressed=true] { outline: 2px solid #100818; box-shadow: 0 0 0 4px #ffc64f; }
+#paint-colour { min-height: 1.4em; margin: 10px 0 6px; font-weight: 700; }
+#paint-bill[data-short] { color: #ff8a8a; }
+#paint-rule { font-size: .85em; opacity: .8; }
+@media (max-width: 640px) {
+  #paint-dialog .paint-layout { grid-template-columns: minmax(0, 1fr); }
+  #paint-canvas { max-height: 46dvh; }
+  #paint-preview { display: none; }
+  #paint-palette button { width: 44px; height: 44px; }
+}
+
+/* ---------- Layout review of 2026-12-09 (N1 to N8) ---------- */
+/* N1. The paint dialog's buttons stay in view: only the work area scrolls. */
+#paint-dialog[open] { display: flex; flex-direction: column; overflow: hidden; }
+#paint-dialog > :is(h2, .dialog-actions) { flex: none; }
+#paint-dialog .paint-layout { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; }
+#paint-dialog #paint-preview { width: auto; height: clamp(90px, 18dvh, 200px); justify-self: center; }
+#paint-palette { max-height: none; overflow: visible; }
+/* N8. The grip is a 24 px target. */
+.playtest #panorama-grip { height: 24px; }
+@media (min-width: 1001px) {
+  /* N2, N3, N4. Editor at a third: colours wrap into two rows that scroll down, the paint button has its own row, the dye note has two rows. */
+  .playtest #panorama-drawer[data-height=third] #wardrobe-form { grid-template-rows: auto minmax(0, 1fr) auto auto; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-colours { flex-wrap: wrap; max-height: 62px; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; align-content: start; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-colours button { width: 24px; height: 24px; }
+  .playtest #panorama-drawer[data-height=third] #paint-piece { grid-area: 4 / 1; margin: 0; min-height: 28px; padding-block: 2px; align-self: end; }
+  .playtest #panorama-drawer[data-height=third] #dye-cost { line-height: 1.25; overflow-y: auto; }
+  .playtest #panorama-drawer[data-height=third] .wardrobe-actions { grid-area: 3 / 2 / span 2; }
+  .playtest #panorama-drawer[data-height=third] :is(#piece-gallery, #shop-list, #tool-list) { scrollbar-width: thin; scrollbar-color: #ffc64f #1a1226; overscroll-behavior: contain; }
+  /* N5. Shop at a third: one row of cards, and the chosen item with its price and Buy always in view. */
+  .playtest #panorama-stage[data-view=shop] #panorama-drawer[data-height=third] #panorama-chapter { display: none; }
+  .playtest #panorama-stage[data-view=shop] #panorama-drawer[data-height=third] #panorama-full { display: block; top: 20px; padding: 10px 12px 8px; overflow: hidden; }
+  .playtest #panorama-drawer[data-height=third] #shop { height: 100%; padding: 0; display: grid; grid-template-rows: minmax(0, 1fr); }
+  .playtest #panorama-drawer[data-height=third] .shop-head { display: none; }
+  .playtest #panorama-drawer[data-height=third] .shop-layout { height: 100%; min-height: 0; grid-template-columns: minmax(0, 1fr) clamp(250px, 26vw, 340px); gap: 14px; align-items: stretch; }
+  .playtest #panorama-drawer[data-height=third] .shop-main { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 6px; min-width: 0; min-height: 0; }
+  .playtest #panorama-drawer[data-height=third] #shop-tabs { margin: 0; gap: 4px; flex-wrap: nowrap; overflow: hidden; }
+  .playtest #panorama-drawer[data-height=third] #shop-tabs button { min-height: 28px; padding: 0 8px; font-size: var(--sk-size-1); white-space: nowrap; }
+  .playtest #panorama-drawer[data-height=third] #shop-list { display: flex; gap: 6px; overflow-x: auto; overflow-y: hidden; min-height: 0; align-items: stretch; padding: 2px; }
+  .playtest #panorama-drawer[data-height=third] #shop-list button { flex: 0 0 116px; min-height: 0; grid-template-rows: minmax(40px, 1fr) auto; padding: 4px; }
+  .playtest #panorama-drawer[data-height=third] #shop-list .piece-icon { width: 100%; height: 100%; min-height: 40px; }
+  .playtest #panorama-drawer[data-height=third] .shop-try { position: static; display: grid; grid-template-columns: 84px minmax(0, 1fr); grid-auto-rows: min-content; align-content: start; gap: 4px 10px; text-align: left; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  .playtest #panorama-drawer[data-height=third] .shop-figure, .playtest #panorama-drawer[data-height=third] .shop-figure:has(#shop-art:not([hidden])) { grid-row: 1 / span 2; height: 96px; }
+  .playtest #panorama-drawer[data-height=third] #shop-preview-name { align-self: end; }
+  .playtest #panorama-drawer[data-height=third] .shop-try > :is(button, a) { grid-column: 1 / -1; min-height: 30px; padding-block: 2px; }
+  /* N6. Pickaxes at a third: one row of cards, then the comparison below, instead of a page six windows long. */
+  .playtest #panorama-drawer[data-height=third]:has(#gear:not([hidden])) #panorama-chapter { display: none; }
+  .playtest #panorama-drawer[data-height=third]:has(#gear:not([hidden])) #panorama-full { top: 20px; padding: 10px 12px 8px; }
+  .playtest #panorama-drawer[data-height=third] #gear .panel-head { padding: 0 0 4px; }
+  .playtest #panorama-drawer[data-height=third] :is(#gear, #gear-title) { scroll-margin-top: 24px; }
+  .playtest #panorama-drawer[data-height=third] #gear .panel-head h2 { font-size: var(--sk-size-3); margin: 0; }
+  .playtest #panorama-drawer[data-height=third] #tool-list { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(300px, 32%); grid-template-columns: none; grid-template-rows: 196px; gap: 8px; overflow-x: auto; overflow-y: hidden; padding-bottom: 4px; }
+  .playtest #panorama-drawer[data-height=third] #tool-list .work-row { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; grid-template-columns: 56px minmax(0, 1fr); }
+  .playtest #panorama-drawer[data-height=third] #tool-list .work-row .art { width: 56px; height: 56px; background-size: 56px 56px; }
+  .playtest #panorama-drawer[data-height=third] #tool-list .work-row > button { grid-column: 1 / -1; justify-self: start; white-space: nowrap; min-height: 30px; padding-block: 2px; }
+}
+/* ---------- Ink: one meaning a colour, in tooltips and beside the chosen item in the shop ---------- */
+.ink-better { color: var(--sk-progress, #7fe0b4); }
+.ink-worse { color: #ff8f7a; }
+.ink-coin { color: #ffd36b; }
+.ink-figure { color: #fff; }
+.ink-rarity { color: #cdb9d6; }
+.ink-rarity[data-rarity=Uncommon] { color: #9fe3a8; }
+.ink-rarity[data-rarity=Rare] { color: #8fc7ff; }
+.ink-rarity[data-rarity="Very Rare"] { color: #d2b7ff; }
+.ink-rarity[data-rarity=Exceptional] { color: #ffbd81; }
+.ink-rarity[data-rarity=Legendary] { color: #f7a6d6; }
+.ink-rarity[data-rarity=Mythic] { color: #b7f1ff; }
+.ink-rarity[data-rarity=Artifact] { color: #ffe2a1; }
+/* The words between the figures step back a little, so the figures lead. */
+#sk-tooltip[data-rich] { color: #d9cbb8; }
+@media (min-width: 1001px) {
+  /* The comparison makes the note long: at a third Buy sits above it, so it stays in view. */
+  .playtest #panorama-drawer[data-height=third] .shop-try > :is(#shop-buy, #shop-use) { order: 1; }
+  .playtest #panorama-drawer[data-height=third] .shop-try > #shop-preview-note { order: 2; grid-column: 1 / -1; }
+  .playtest #panorama-drawer[data-height=third] .shop-try > a { order: 3; }
+}
+/* Figures in rows: name, value, change against the pickaxe in hand. */
+.ink-table { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 1px 14px; margin: 4px 0; text-align: left; }
+.ink-table > span:not(:nth-child(3n + 1)) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#sk-tooltip { white-space: normal; }
+#sk-tooltip[data-rich] > div:first-child { color: #ffc64f; }
+/* The colours still to find start on their own row, under a label that counts them. */
+.playtest #wardrobe-colours .colour-break { flex: 0 0 100%; margin-top: 4px; font-size: var(--sk-size-1); color: var(--sk-dim); }
+@media (min-width: 1001px) {
+  /* Editor at a third, second pass: the drawer is wide and short, so the colours sit beside the pieces, not under them.
+     Pieces keep their whole name, and the colours get the full height to wrap in. */
+  .playtest #panorama-drawer[data-height=third] #wardrobe-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(190px, 240px); grid-template-rows: auto minmax(0, 1fr) auto; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-tabs { grid-area: 1 / 1 / 2 / 3; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-form #piece-gallery { grid-area: 2 / 1; }
+  .playtest #panorama-drawer[data-height=third] #paint-piece { grid-area: 3 / 1; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-colours { grid-area: 2 / 2 / 4 / 3; max-height: none; align-self: stretch; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-form:has(#wardrobe-colours[hidden]) :is(#piece-gallery, #paint-piece) { grid-column: 1 / 3; }
+  .playtest #panorama-drawer[data-height=third] #wardrobe-form > label { grid-area: 1 / 3; }
+  .playtest #panorama-drawer[data-height=third] :is(#dye-cost, #wardrobe-feedback) { grid-area: 2 / 3; }
+  /* The buttons share the tall row with the note, so the last row is only as tall as the paint button. */
+  .playtest #panorama-drawer[data-height=third] .wardrobe-actions { grid-area: 2 / 3 / 4 / 4; align-self: end; }
+}
+/* ---------- Shop cards by grade ----------
+   The grade's colour lights the card from behind the item and names the grade on a plate. Rays stand behind the two
+   highest grades. Every card answers the pointer; from Uncommon up a flash crosses the card, and the two highest spin their rays, only
+   under the pointer or keyboard focus. The layers sit behind the card's content and take no clicks. */
+@property --shop-spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.playtest #shop-list button[data-rarity] { --grade: #cdb9d6; --wash: 10%; --rays: 0%; position: relative; isolation: isolate; }
+.playtest #shop-list button[data-rarity=Uncommon] { --grade: #9fe3a8; --wash: 24%; }
+.playtest #shop-list button[data-rarity=Rare] { --grade: #8fc7ff; --wash: 34%; }
+.playtest #shop-list button[data-rarity="Very Rare"] { --grade: #d2b7ff; --wash: 44%; --rays: 20%; }
+.playtest #shop-list button[data-rarity=Exceptional] { --grade: #ffbd81; --wash: 56%; --rays: 34%; }
+.playtest #shop-list button[data-rarity]::before, .playtest #shop-list button[data-rarity]::after { content: ""; position: absolute; inset: 3px; z-index: -1; pointer-events: none; }
+.playtest #shop-list button[data-rarity]::before {
+  background:
+    linear-gradient(110deg, transparent 42%, color-mix(in srgb, var(--grade) 38%, transparent) 50%, transparent 58%) 140% 0 / 300% 100% no-repeat,
+    radial-gradient(circle at 50% 34%, color-mix(in srgb, var(--grade) var(--wash), transparent), transparent 62%),
+    linear-gradient(0deg, color-mix(in srgb, var(--grade) calc(var(--wash) * .35), transparent), transparent 40%);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--grade) calc(var(--wash) * 1.6), transparent), inset 0 0 16px color-mix(in srgb, var(--grade) calc(var(--wash) * .5), transparent);
+}
+.playtest #shop-list button[data-rarity]::after {
+  background: repeating-conic-gradient(from var(--shop-spin) at 50% 34%, color-mix(in srgb, var(--grade) var(--rays), transparent) 0 9deg, transparent 9deg 30deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 34%, #000 12%, transparent 66%); mask-image: radial-gradient(circle at 50% 34%, #000 12%, transparent 66%);
+}
+.playtest #shop-list button[data-rarity] .piece-icon { position: relative; filter: drop-shadow(0 3px 0 #0d071480); }
+.playtest #shop-list button[data-rarity][data-locked] .piece-icon { filter: grayscale(.85) brightness(.7) drop-shadow(0 3px 0 #0d071480); }
+/* The grade on a small plate, so it reads without the colour. */
+.playtest #shop-list .shop-grade {
+  justify-self: center; padding: 1px 7px; font: 700 var(--sk-size-1)/1.2 var(--sk-body); color: var(--grade);
+  background: color-mix(in srgb, var(--grade) 16%, #100818); box-shadow: 0 0 0 1px color-mix(in srgb, var(--grade) 55%, #100818), 0 2px 0 #0d0714;
+}
+.playtest #shop-list button[data-rarity]:is(:hover, :focus-visible)::before { filter: brightness(1.15); }
+@media (prefers-reduced-motion: no-preference) {
+  /* Every card: it rises to the pointer and sinks under the press; the item grows a little. */
+  .playtest #shop-list button[data-rarity] { transition: transform .12s ease-out; }
+  .playtest #shop-list button[data-rarity] .piece-icon { transition: transform .16s cubic-bezier(.3, 1.6, .5, 1); }
+  .playtest #shop-list button[data-rarity]:is(:hover, :focus-visible) { transform: translateY(-3px); }
+  .playtest #shop-list button[data-rarity]:active { transform: translateY(1px); transition-duration: .05s; }
+  .playtest #shop-list button[data-rarity]:is(:hover, :focus-visible) .piece-icon { transform: scale(1.08) rotate(-3deg); }
+  /* Uncommon and Rare: a flash crosses the card; on Rare the glow also breathes and the item floats. */
+  .playtest #shop-list button:is([data-rarity=Uncommon], [data-rarity=Rare]):is(:hover, :focus-visible)::before { animation: shop-shine 1.8s ease-in-out infinite; }
+  .playtest #shop-list button[data-rarity=Rare]:is(:hover, :focus-visible)::before { animation: shop-shine 1.8s ease-in-out infinite, shop-breathe 1.6s ease-in-out infinite alternate; }
+  .playtest #shop-list button[data-rarity=Rare]:is(:hover, :focus-visible) .piece-icon { animation: shop-float 1.6s ease-in-out infinite alternate; }
+  /* The two highest grades: a flash crosses the card and the rays turn. */
+  .playtest #shop-list button:is([data-rarity="Very Rare"], [data-rarity=Exceptional]):is(:hover, :focus-visible)::before { animation: shop-shine 1.8s ease-in-out infinite; }
+  .playtest #shop-list button:is([data-rarity="Very Rare"], [data-rarity=Exceptional]):is(:hover, :focus-visible)::after { animation: shop-spin 9s linear infinite; }
+  .playtest #shop-list button[data-rarity=Exceptional]:is(:hover, :focus-visible)::after { animation: shop-spin 6s linear infinite, shop-breathe 1.2s ease-in-out infinite alternate; }
+  .playtest #shop-list button[data-rarity=Exceptional]:is(:hover, :focus-visible) .piece-icon { animation: shop-lift .8s ease-in-out infinite alternate; }
+}
+@keyframes shop-shine { 0%, 35% { background-position: 140% 0, 0 0, 0 0; } 85%, 100% { background-position: -40% 0, 0 0, 0 0; } }
+@keyframes shop-spin { to { --shop-spin: 360deg; } }
+@keyframes shop-breathe { from { opacity: .65; } to { opacity: 1; } }
+@keyframes shop-float { from { transform: scale(1.08) rotate(-3deg); } to { transform: scale(1.08) rotate(-3deg) translateY(-3px); } }
+@keyframes shop-lift { from { transform: scale(1.08) rotate(-3deg); } to { transform: scale(1.12) rotate(2deg) translateY(-3px); } }

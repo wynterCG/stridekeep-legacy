@@ -19,94 +19,94 @@ globalThis.StrideData = {
     ],
     "odds": {
       "starter": {
-        "malachite": 3.72093,
+        "malachite": 3.47914,
         "chrysocolla": 0.94489,
         "azurite": 1.18111,
-        "cuprite": 1.11628,
+        "cuprite": 0.57986,
         "covellite": 0.0651,
         "chalcanthite": 0.0651,
-        "dolomite": 13.0,
-        "calcite": 3.72093,
-        "hematite": 38.0,
+        "dolomite": 6.0,
+        "calcite": 0.57986,
+        "hematite": 10.0,
         "lepidocrocite": 0.70866,
-        "goethite": 5.0,
-        "magnetite": 9.0,
+        "goethite": 6.0,
+        "magnetite": 6.0,
         "pyrolusite": 0.70866,
-        "manganite": 1.11628,
+        "manganite": 0.57986,
         "ferrihydrite": 0.70866,
-        "spodumene": 1.11628,
+        "spodumene": 0.02899,
         "kunzite": 0.02723,
         "elbaite": 0.94488,
         "fluor-liddicoatite": 0.00834,
-        "rutile": 0.74419,
-        "ilmenite": 0.74419,
+        "rutile": 1.39166,
+        "ilmenite": 3.47914,
         "sperrylite": 0.03215,
         "diamond": 0.01,
         "iridium": 0.021,
         "aragonite": 0.07874,
-        "gypsum": 0.09303,
+        "gypsum": 0.57986,
         "anhydrite": 0.07874,
-        "kaolinite": 0.09303,
+        "kaolinite": 0.02899,
         "dickite": 0.07874,
         "halloysite": 0.07874,
-        "talc": 0.09303,
+        "talc": 0.57986,
         "brucite": 0.07874,
         "maghemite": 0.07874,
         "romanechite": 0.0651,
         "birnessite": 0.0651,
         "tiger-s-eye": 0.0651,
         "copper": 0.07874,
-        "chalcopyrite": 0.09303,
+        "chalcopyrite": 0.02899,
         "bornite": 0.07874,
-        "chalcocite": 0.09303,
+        "chalcocite": 3.47914,
         "tenorite": 0.07874,
         "turquoise": 0.03215,
         "dioptase": 0.03215,
-        "brochantite": 0.09303,
-        "atacamite": 0.09303,
+        "brochantite": 0.02899,
+        "atacamite": 0.57986,
         "clinoatacamite": 0.07874,
         "shattuckite": 0.03215,
-        "plancheite": 0.09303,
+        "plancheite": 0.02899,
         "ajoite": 0.03215,
         "papagoite": 0.02723,
         "cornetite": 0.07874,
-        "halite": 0.09303,
-        "sylvite": 0.09303,
-        "carnallite": 0.09303,
-        "kieserite": 0.09303,
+        "halite": 0.02899,
+        "sylvite": 0.57986,
+        "carnallite": 0.57986,
+        "kieserite": 0.02899,
         "epsomite": 0.07874,
         "thenardite": 0.07874,
         "mirabilite": 0.0651,
         "glauberite": 0.07874,
         "celestine": 0.07874,
-        "baryte": 0.09303,
+        "baryte": 0.57986,
         "selenite": 0.07874,
         "pearl": 0.03215,
-        "borax": 0.09303,
+        "borax": 0.57986,
         "ulexite": 0.07874,
-        "colemanite": 0.09303,
+        "colemanite": 1.39166,
         "kernite": 0.07874,
         "hydroboracite": 0.0651,
         "searlesite": 0.0651,
-        "trona": 0.09303,
-        "nahcolite": 0.09303,
+        "trona": 0.57986,
+        "nahcolite": 0.02899,
         "gaylussite": 0.07874,
         "hanksite": 0.0651,
-        "quartz": 0.09303,
-        "albite": 0.09303,
-        "microcline": 0.09303,
-        "orthoclase": 0.09303,
-        "muscovite": 0.09303,
+        "quartz": 0.02899,
+        "albite": 0.57986,
+        "microcline": 0.57986,
+        "orthoclase": 1.39166,
+        "muscovite": 0.02899,
         "annite": 0.07874,
         "phlogopite": 0.07874,
-        "schorl": 0.09303,
+        "schorl": 1.39166,
         "beryl": 0.0651,
         "columbite-fe": 0.0651,
         "amethyst": 0.07874,
         "ametrine": 0.03215,
         "citrine": 0.07874,
         "rose-quartz": 0.07874,
-        "smoky-quartz": 0.09303,
+        "smoky-quartz": 1.39166,
         "emerald": 0.02722,
         "aquamarine": 0.03215,
         "amazonite": 0.07874,
@@ -114,12 +114,12 @@ globalThis.StrideData = {
         "bloodstone": 0.0651,
         "red-beryl": 0.00833,
         "rutilated-quartz": 0.03215,
-        "petalite": 0.09303,
+        "petalite": 0.02899,
         "eucryptite": 0.0651,
         "amblygonite": 0.07874,
-        "montebrasite": 0.09303,
-        "triphylite": 0.09302,
-        "lithiophilite": 0.09302,
+        "montebrasite": 1.39166,
+        "triphylite": 0.57986,
+        "lithiophilite": 0.57986,
         "polylithionite": 0.07874,
         "danburite": 0.07874,
         "pezzottaite-cs": 0.021,
@@ -128,15 +128,15 @@ globalThis.StrideData = {
         "watermelon-tourmaline": 0.03214,
         "paraiba-tourmaline": 0.01,
         "rainbow-fluorite": 0.03214,
-        "cassiterite": 0.09302,
-        "ferberite": 0.09302,
+        "cassiterite": 0.02899,
+        "ferberite": 0.57986,
         "hubnerite": 0.0651,
         "scheelite": 0.07874,
         "topaz": 0.0651,
-        "fluorite": 0.09302,
+        "fluorite": 0.57986,
         "bismuth": 0.03214,
         "bismuthinite": 0.07874,
-        "molybdenite": 0.09302,
+        "molybdenite": 0.57986,
         "sanmartinite": 0.0651,
         "imperial-topaz": 0.03214,
         "acanthite": 0.07874,
@@ -144,22 +144,22 @@ globalThis.StrideData = {
         "proustite": 0.02722,
         "stephanite": 0.0651,
         "polybasite": 0.0651,
-        "galena": 0.09302,
-        "sphalerite": 0.09302,
-        "siderite": 0.09302,
-        "marcasite": 0.09302,
+        "galena": 0.57986,
+        "sphalerite": 0.57986,
+        "siderite": 0.57986,
+        "marcasite": 0.57986,
         "pyrite": 0.07874,
-        "almandine": 0.09302,
+        "almandine": 0.57986,
         "pyrope": 0.0651,
         "spessartine": 0.0651,
-        "grossular": 0.09302,
+        "grossular": 1.39166,
         "andradite": 0.0651,
         "uvarovite": 0.03214,
-        "kyanite": 0.09302,
-        "sillimanite": 0.09302,
-        "andalusite": 0.09302,
+        "kyanite": 3.47914,
+        "sillimanite": 0.57986,
+        "andalusite": 0.57986,
         "staurolite": 0.07874,
-        "corundum": 0.09302,
+        "corundum": 0.02899,
         "chrysoberyl": 0.03214,
         "cordierite": 0.07874,
         "ruby": 0.03214,
@@ -168,13 +168,13 @@ globalThis.StrideData = {
         "painite": 0.01,
         "serendibite": 0.021,
         "jadeite": 0.0651,
-        "omphacite": 0.09302,
-        "diopside": 0.09302,
+        "omphacite": 0.57986,
+        "diopside": 0.02899,
         "aegirine": 0.07874,
-        "epidote": 0.09302,
-        "clinozoisite": 0.09302,
+        "epidote": 0.57986,
+        "clinozoisite": 0.57986,
         "vesuvianite": 0.06509,
-        "zoisite": 0.09302,
+        "zoisite": 0.57986,
         "rhodonite": 0.06509,
         "piemontite": 0.07874,
         "benitoite": 0.03214,
@@ -182,17 +182,17 @@ globalThis.StrideData = {
         "titanite": 0.07874,
         "charoite": 0.03214,
         "grandidierite": 0.01,
-        "clinochlore": 0.09302,
+        "clinochlore": 0.02899,
         "tanzanite": 0.02722,
         "nephrite": 0.07874,
         "jeremejevite": 0.021,
-        "celadonite": 0.09302,
-        "saponite": 0.09302,
-        "analcime": 0.09302,
-        "chabazite-ca": 0.09302,
-        "heulandite-ca": 0.09302,
+        "celadonite": 0.02899,
+        "saponite": 0.57986,
+        "analcime": 0.02899,
+        "chabazite-ca": 0.57986,
+        "heulandite-ca": 1.39166,
         "stilbite-ca": 0.07874,
-        "natrolite": 0.09302,
+        "natrolite": 0.57986,
         "mesolite": 0.07874,
         "okenite": 0.06509,
         "fluorapophyllite-k": 0.06509,
@@ -204,22 +204,22 @@ globalThis.StrideData = {
         "blue-lace-agate": 0.07874,
         "erythrite": 0.06509,
         "annabergite": 0.07874,
-        "cobaltite": 0.09302,
+        "cobaltite": 0.57986,
         "skutterudite": 0.07874,
-        "nickeline": 0.09302,
+        "nickeline": 0.57986,
         "gersdorffite": 0.06509,
         "millerite": 0.03214,
         "carrollite": 0.06509,
-        "heterogenite": 0.09302,
-        "asbolane": 0.09302,
+        "heterogenite": 0.57986,
+        "asbolane": 1.39166,
         "lazurite": 0.06509,
         "hauyne": 0.06509,
-        "sodalite": 0.09302,
-        "nosean": 0.09302,
-        "nepheline": 0.09302,
-        "cancrinite": 0.09302,
+        "sodalite": 0.57986,
+        "nosean": 0.02899,
+        "nepheline": 0.02899,
+        "cancrinite": 1.39166,
         "meionite": 0.07874,
-        "wollastonite": 0.09302,
+        "wollastonite": 0.02899,
         "forsterite": 0.07874,
         "spinel": 0.06509,
         "lapis-lazuli": 0.03214,
@@ -227,26 +227,26 @@ globalThis.StrideData = {
         "pietersite": 0.06509,
         "tugtupite": 0.03214,
         "eudialyte": 0.07874,
-        "vivianite": 0.09302,
+        "vivianite": 0.57986,
         "metavivianite": 0.07874,
         "santabarbaraite": 0.07874,
-        "ankerite": 0.09302,
+        "ankerite": 0.57986,
         "strengite": 0.06509,
         "phosphosiderite": 0.03214,
-        "rockbridgeite": 0.09302,
+        "rockbridgeite": 0.02899,
         "dufrenite": 0.06509,
         "wavellite": 0.07874,
         "variscite": 0.07874,
-        "fluorapatite": 0.09302,
-        "hydroxylapatite": 0.09302,
-        "brushite": 0.09302,
+        "fluorapatite": 0.57986,
+        "hydroxylapatite": 0.02899,
+        "brushite": 0.02899,
         "monetite": 0.07874,
-        "crandallite": 0.09302,
+        "crandallite": 0.02899,
         "goyazite": 0.06509,
         "wardite": 0.06509,
         "svanbergite": 0.06509,
         "rhodochrosite": 0.03214,
-        "kutnohorite": 0.09302,
+        "kutnohorite": 0.02899,
         "ammolite": 0.00833,
         "carnelian": 0.07874,
         "amber": 0.03214,
@@ -255,15 +255,15 @@ globalThis.StrideData = {
         "osmium": 0.021,
         "laurite": 0.06509,
         "zircon": 0.07874,
-        "chromite": 0.09302,
-        "sulphur": 0.09302,
-        "cristobalite": 0.09302,
+        "chromite": 1.39166,
+        "sulphur": 0.57986,
+        "cristobalite": 0.57986,
         "tridymite": 0.06509,
-        "sanidine": 0.09302,
-        "anorthite": 0.09302,
-        "augite": 0.09302,
-        "leucite": 0.09302,
-        "enstatite": 0.09302,
+        "sanidine": 0.57986,
+        "anorthite": 0.02899,
+        "augite": 0.02899,
+        "leucite": 0.57985,
+        "enstatite": 0.02899,
         "pseudobrookite": 0.06509,
         "hercynite": 0.06509,
         "opal": 0.07874,
@@ -277,13 +277,13 @@ globalThis.StrideData = {
         "rainbow-obsidian": 0.03214,
         "onyx": 0.07874,
         "laguna-agate": 0.06509,
-        "smithsonite": 0.09302,
-        "hemimorphite": 0.09302,
-        "hydrozincite": 0.09302,
+        "smithsonite": 0.57985,
+        "hemimorphite": 0.02899,
+        "hydrozincite": 0.02899,
         "aurichalcite": 0.06509,
         "rosasite": 0.07874,
         "willemite": 0.06509,
-        "franklinite": 0.09302,
+        "franklinite": 1.39166,
         "zincite": 0.02722,
         "anglesite": 0.07874,
         "cerussite": 0.07874,
@@ -292,3280 +292,3280 @@ globalThis.StrideData = {
         "vanadinite": 0.06509
       },
       "copper": {
-        "malachite": 3.61241,
-        "chrysocolla": 0.93701,
-        "azurite": 1.17126,
-        "cuprite": 1.08372,
-        "covellite": 0.07406,
-        "chalcanthite": 0.07406,
-        "dolomite": 13.0,
-        "calcite": 3.61241,
-        "hematite": 38.0,
-        "lepidocrocite": 0.70276,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.70276,
-        "manganite": 1.08372,
-        "ferrihydrite": 0.70276,
-        "spodumene": 1.08372,
-        "kunzite": 0.02894,
-        "elbaite": 0.93701,
-        "fluor-liddicoatite": 0.00931,
-        "rutile": 0.72248,
-        "ilmenite": 0.72248,
-        "sperrylite": 0.03661,
-        "diamond": 0.01167,
-        "iridium": 0.02275,
-        "aragonite": 0.07809,
-        "gypsum": 0.09031,
-        "anhydrite": 0.07809,
-        "kaolinite": 0.09031,
-        "dickite": 0.07809,
-        "halloysite": 0.07809,
-        "talc": 0.09031,
-        "brucite": 0.07809,
-        "maghemite": 0.07809,
-        "romanechite": 0.07406,
-        "birnessite": 0.07406,
-        "tiger-s-eye": 0.07406,
-        "copper": 0.07809,
-        "chalcopyrite": 0.09031,
-        "bornite": 0.07809,
-        "chalcocite": 0.09031,
-        "tenorite": 0.07809,
-        "turquoise": 0.03661,
-        "dioptase": 0.03661,
-        "brochantite": 0.09031,
-        "atacamite": 0.09031,
-        "clinoatacamite": 0.07809,
-        "shattuckite": 0.03661,
-        "plancheite": 0.09031,
-        "ajoite": 0.03661,
-        "papagoite": 0.02894,
-        "cornetite": 0.07809,
-        "halite": 0.09031,
-        "sylvite": 0.09031,
-        "carnallite": 0.09031,
-        "kieserite": 0.09031,
-        "epsomite": 0.07809,
-        "thenardite": 0.07809,
-        "mirabilite": 0.07406,
-        "glauberite": 0.07809,
-        "celestine": 0.07809,
-        "baryte": 0.09031,
-        "selenite": 0.07809,
-        "pearl": 0.03661,
-        "borax": 0.09031,
-        "ulexite": 0.07809,
-        "colemanite": 0.09031,
-        "kernite": 0.07809,
-        "hydroboracite": 0.07406,
-        "searlesite": 0.07406,
-        "trona": 0.09031,
-        "nahcolite": 0.09031,
-        "gaylussite": 0.07809,
-        "hanksite": 0.07406,
-        "quartz": 0.09031,
-        "albite": 0.09031,
-        "microcline": 0.09031,
-        "orthoclase": 0.09031,
-        "muscovite": 0.09031,
-        "annite": 0.07809,
-        "phlogopite": 0.07809,
-        "schorl": 0.09031,
-        "beryl": 0.07406,
-        "columbite-fe": 0.07406,
-        "amethyst": 0.07809,
-        "ametrine": 0.03661,
-        "citrine": 0.07809,
-        "rose-quartz": 0.07808,
-        "smoky-quartz": 0.09031,
-        "emerald": 0.02894,
-        "aquamarine": 0.03661,
-        "amazonite": 0.07808,
-        "moonstone": 0.03661,
-        "bloodstone": 0.07406,
-        "red-beryl": 0.0093,
-        "rutilated-quartz": 0.03661,
-        "petalite": 0.09031,
-        "eucryptite": 0.07406,
-        "amblygonite": 0.07808,
-        "montebrasite": 0.09031,
-        "triphylite": 0.09031,
-        "lithiophilite": 0.09031,
-        "polylithionite": 0.07808,
-        "danburite": 0.07808,
-        "pezzottaite-cs": 0.02275,
-        "morganite": 0.03661,
-        "heliodor": 0.07406,
-        "watermelon-tourmaline": 0.03661,
-        "paraiba-tourmaline": 0.01167,
-        "rainbow-fluorite": 0.03661,
-        "cassiterite": 0.09031,
-        "ferberite": 0.09031,
-        "hubnerite": 0.07406,
-        "scheelite": 0.07808,
-        "topaz": 0.07406,
-        "fluorite": 0.09031,
-        "bismuth": 0.03661,
-        "bismuthinite": 0.07808,
-        "molybdenite": 0.09031,
-        "sanmartinite": 0.07406,
-        "imperial-topaz": 0.03661,
-        "acanthite": 0.07808,
-        "pyrargyrite": 0.03661,
-        "proustite": 0.02894,
-        "stephanite": 0.07406,
-        "polybasite": 0.07406,
-        "galena": 0.09031,
-        "sphalerite": 0.09031,
-        "siderite": 0.09031,
-        "marcasite": 0.09031,
-        "pyrite": 0.07808,
-        "almandine": 0.09031,
-        "pyrope": 0.07406,
-        "spessartine": 0.07406,
-        "grossular": 0.09031,
-        "andradite": 0.07406,
-        "uvarovite": 0.03661,
-        "kyanite": 0.09031,
-        "sillimanite": 0.09031,
-        "andalusite": 0.09031,
-        "staurolite": 0.07808,
-        "corundum": 0.09031,
-        "chrysoberyl": 0.03661,
-        "cordierite": 0.07808,
-        "ruby": 0.03661,
-        "sapphire": 0.03661,
-        "alexandrite": 0.01167,
-        "painite": 0.01166,
-        "serendibite": 0.02275,
-        "jadeite": 0.07406,
-        "omphacite": 0.09031,
-        "diopside": 0.09031,
-        "aegirine": 0.07808,
-        "epidote": 0.09031,
-        "clinozoisite": 0.09031,
-        "vesuvianite": 0.07406,
-        "zoisite": 0.09031,
-        "rhodonite": 0.07406,
-        "piemontite": 0.07808,
-        "benitoite": 0.03661,
-        "sugilite": 0.07406,
-        "titanite": 0.07808,
-        "charoite": 0.03661,
-        "grandidierite": 0.01166,
-        "clinochlore": 0.09031,
-        "tanzanite": 0.02894,
-        "nephrite": 0.07808,
-        "jeremejevite": 0.02275,
-        "celadonite": 0.09031,
-        "saponite": 0.09031,
-        "analcime": 0.09031,
-        "chabazite-ca": 0.09031,
-        "heulandite-ca": 0.09031,
-        "stilbite-ca": 0.07808,
-        "natrolite": 0.09031,
-        "mesolite": 0.07808,
-        "okenite": 0.07406,
-        "fluorapophyllite-k": 0.07406,
-        "pectolite": 0.07808,
-        "cavansite": 0.02893,
-        "pentagonite": 0.03661,
-        "larimar": 0.03661,
-        "peridot": 0.07406,
-        "blue-lace-agate": 0.07808,
-        "erythrite": 0.07406,
-        "annabergite": 0.07808,
-        "cobaltite": 0.09031,
-        "skutterudite": 0.07808,
-        "nickeline": 0.09031,
-        "gersdorffite": 0.07406,
-        "millerite": 0.03661,
-        "carrollite": 0.07406,
-        "heterogenite": 0.09031,
-        "asbolane": 0.09031,
-        "lazurite": 0.07406,
-        "hauyne": 0.07406,
-        "sodalite": 0.09031,
-        "nosean": 0.09031,
-        "nepheline": 0.09031,
-        "cancrinite": 0.09031,
-        "meionite": 0.07808,
-        "wollastonite": 0.09031,
-        "forsterite": 0.07808,
-        "spinel": 0.07406,
-        "lapis-lazuli": 0.0366,
-        "hackmanite": 0.0366,
-        "pietersite": 0.07405,
-        "tugtupite": 0.0366,
-        "eudialyte": 0.07808,
-        "vivianite": 0.09031,
-        "metavivianite": 0.07808,
-        "santabarbaraite": 0.07808,
-        "ankerite": 0.09031,
-        "strengite": 0.07405,
-        "phosphosiderite": 0.0366,
-        "rockbridgeite": 0.09031,
-        "dufrenite": 0.07405,
-        "wavellite": 0.07808,
-        "variscite": 0.07808,
-        "fluorapatite": 0.09031,
-        "hydroxylapatite": 0.09031,
-        "brushite": 0.09031,
-        "monetite": 0.07808,
-        "crandallite": 0.09031,
-        "goyazite": 0.07405,
-        "wardite": 0.07405,
-        "svanbergite": 0.07405,
-        "rhodochrosite": 0.0366,
-        "kutnohorite": 0.09031,
-        "ammolite": 0.0093,
-        "carnelian": 0.07808,
-        "amber": 0.0366,
-        "gold": 0.07405,
-        "platinum": 0.02893,
-        "osmium": 0.02275,
-        "laurite": 0.07405,
-        "zircon": 0.07808,
-        "chromite": 0.09031,
-        "sulphur": 0.09031,
-        "cristobalite": 0.09031,
-        "tridymite": 0.07405,
-        "sanidine": 0.09031,
-        "anorthite": 0.09031,
-        "augite": 0.09031,
-        "leucite": 0.09031,
-        "enstatite": 0.09031,
-        "pseudobrookite": 0.07405,
-        "hercynite": 0.07405,
-        "opal": 0.07808,
-        "black-opal": 0.02893,
-        "fire-opal": 0.07405,
-        "boulder-opal": 0.07405,
-        "labradorite": 0.07405,
-        "sunstone": 0.07808,
-        "fire-agate": 0.0366,
-        "moss-agate": 0.07808,
-        "rainbow-obsidian": 0.0366,
-        "onyx": 0.07808,
-        "laguna-agate": 0.07405,
-        "smithsonite": 0.09031,
-        "hemimorphite": 0.09031,
-        "hydrozincite": 0.09031,
-        "aurichalcite": 0.07405,
-        "rosasite": 0.07808,
-        "willemite": 0.07405,
-        "franklinite": 0.09031,
-        "zincite": 0.02893,
-        "anglesite": 0.07808,
-        "cerussite": 0.07808,
-        "crocoite": 0.0366,
-        "wulfenite": 0.0366,
-        "vanadinite": 0.07405
-      },
-      "fine-tip": {
-        "malachite": 3.50388,
-        "chrysocolla": 0.92913,
-        "azurite": 1.16141,
-        "cuprite": 1.05116,
-        "covellite": 0.08302,
-        "chalcanthite": 0.08302,
-        "dolomite": 13.0,
-        "calcite": 3.50388,
-        "hematite": 38.0,
-        "lepidocrocite": 0.69685,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.69685,
-        "manganite": 1.05116,
-        "ferrihydrite": 0.69685,
-        "spodumene": 1.05116,
-        "kunzite": 0.03065,
-        "elbaite": 0.92913,
-        "fluor-liddicoatite": 0.01028,
-        "rutile": 0.70077,
-        "ilmenite": 0.70077,
-        "sperrylite": 0.04108,
-        "diamond": 0.01334,
-        "iridium": 0.0245,
-        "aragonite": 0.07743,
-        "gypsum": 0.0876,
-        "anhydrite": 0.07743,
-        "kaolinite": 0.0876,
-        "dickite": 0.07743,
-        "halloysite": 0.07743,
-        "talc": 0.0876,
-        "brucite": 0.07743,
-        "maghemite": 0.07743,
-        "romanechite": 0.08302,
-        "birnessite": 0.08302,
-        "tiger-s-eye": 0.08302,
-        "copper": 0.07743,
-        "chalcopyrite": 0.0876,
-        "bornite": 0.07743,
-        "chalcocite": 0.0876,
-        "tenorite": 0.07743,
-        "turquoise": 0.04108,
-        "dioptase": 0.04108,
-        "brochantite": 0.0876,
-        "atacamite": 0.0876,
-        "clinoatacamite": 0.07743,
-        "shattuckite": 0.04108,
-        "plancheite": 0.0876,
-        "ajoite": 0.04108,
-        "papagoite": 0.03065,
-        "cornetite": 0.07743,
-        "halite": 0.0876,
-        "sylvite": 0.0876,
-        "carnallite": 0.0876,
-        "kieserite": 0.0876,
-        "epsomite": 0.07743,
-        "thenardite": 0.07743,
-        "mirabilite": 0.08302,
-        "glauberite": 0.07743,
-        "celestine": 0.07743,
-        "baryte": 0.0876,
-        "selenite": 0.07743,
-        "pearl": 0.04107,
-        "borax": 0.0876,
-        "ulexite": 0.07743,
-        "colemanite": 0.0876,
-        "kernite": 0.07743,
-        "hydroboracite": 0.08302,
-        "searlesite": 0.08302,
-        "trona": 0.0876,
-        "nahcolite": 0.0876,
-        "gaylussite": 0.07743,
-        "hanksite": 0.08302,
-        "quartz": 0.0876,
-        "albite": 0.0876,
-        "microcline": 0.0876,
-        "orthoclase": 0.0876,
-        "muscovite": 0.0876,
-        "annite": 0.07743,
-        "phlogopite": 0.07743,
-        "schorl": 0.0876,
-        "beryl": 0.08302,
-        "columbite-fe": 0.08302,
-        "amethyst": 0.07743,
-        "ametrine": 0.04107,
-        "citrine": 0.07743,
-        "rose-quartz": 0.07743,
-        "smoky-quartz": 0.0876,
-        "emerald": 0.03065,
-        "aquamarine": 0.04107,
-        "amazonite": 0.07743,
-        "moonstone": 0.04107,
-        "bloodstone": 0.08302,
-        "red-beryl": 0.01028,
-        "rutilated-quartz": 0.04107,
-        "petalite": 0.0876,
-        "eucryptite": 0.08302,
-        "amblygonite": 0.07743,
-        "montebrasite": 0.0876,
-        "triphylite": 0.0876,
-        "lithiophilite": 0.0876,
-        "polylithionite": 0.07743,
-        "danburite": 0.07743,
-        "pezzottaite-cs": 0.0245,
-        "morganite": 0.04107,
-        "heliodor": 0.08302,
-        "watermelon-tourmaline": 0.04107,
-        "paraiba-tourmaline": 0.01334,
-        "rainbow-fluorite": 0.04107,
-        "cassiterite": 0.0876,
-        "ferberite": 0.0876,
-        "hubnerite": 0.08302,
-        "scheelite": 0.07743,
-        "topaz": 0.08302,
-        "fluorite": 0.0876,
-        "bismuth": 0.04107,
-        "bismuthinite": 0.07743,
-        "molybdenite": 0.0876,
-        "sanmartinite": 0.08302,
-        "imperial-topaz": 0.04107,
-        "acanthite": 0.07743,
-        "pyrargyrite": 0.04107,
-        "proustite": 0.03065,
-        "stephanite": 0.08302,
-        "polybasite": 0.08302,
-        "galena": 0.0876,
-        "sphalerite": 0.0876,
-        "siderite": 0.0876,
-        "marcasite": 0.0876,
-        "pyrite": 0.07743,
-        "almandine": 0.0876,
-        "pyrope": 0.08302,
-        "spessartine": 0.08302,
-        "grossular": 0.0876,
-        "andradite": 0.08302,
-        "uvarovite": 0.04107,
-        "kyanite": 0.0876,
-        "sillimanite": 0.0876,
-        "andalusite": 0.0876,
-        "staurolite": 0.07743,
-        "corundum": 0.0876,
-        "chrysoberyl": 0.04107,
-        "cordierite": 0.07743,
-        "ruby": 0.04107,
-        "sapphire": 0.04107,
-        "alexandrite": 0.01333,
-        "painite": 0.01333,
-        "serendibite": 0.0245,
-        "jadeite": 0.08302,
-        "omphacite": 0.0876,
-        "diopside": 0.0876,
-        "aegirine": 0.07743,
-        "epidote": 0.0876,
-        "clinozoisite": 0.0876,
-        "vesuvianite": 0.08302,
-        "zoisite": 0.0876,
-        "rhodonite": 0.08302,
-        "piemontite": 0.07743,
-        "benitoite": 0.04107,
-        "sugilite": 0.08302,
-        "titanite": 0.07743,
-        "charoite": 0.04107,
-        "grandidierite": 0.01333,
-        "clinochlore": 0.0876,
-        "tanzanite": 0.03065,
-        "nephrite": 0.07743,
-        "jeremejevite": 0.0245,
-        "celadonite": 0.0876,
-        "saponite": 0.0876,
-        "analcime": 0.0876,
-        "chabazite-ca": 0.0876,
-        "heulandite-ca": 0.0876,
-        "stilbite-ca": 0.07743,
-        "natrolite": 0.0876,
-        "mesolite": 0.07743,
-        "okenite": 0.08302,
-        "fluorapophyllite-k": 0.08302,
-        "pectolite": 0.07743,
-        "cavansite": 0.03065,
-        "pentagonite": 0.04107,
-        "larimar": 0.04107,
-        "peridot": 0.08302,
-        "blue-lace-agate": 0.07743,
-        "erythrite": 0.08302,
-        "annabergite": 0.07743,
-        "cobaltite": 0.0876,
-        "skutterudite": 0.07743,
-        "nickeline": 0.0876,
-        "gersdorffite": 0.08302,
-        "millerite": 0.04107,
-        "carrollite": 0.08302,
-        "heterogenite": 0.0876,
-        "asbolane": 0.0876,
-        "lazurite": 0.08302,
-        "hauyne": 0.08302,
-        "sodalite": 0.0876,
-        "nosean": 0.08759,
-        "nepheline": 0.08759,
-        "cancrinite": 0.08759,
-        "meionite": 0.07743,
-        "wollastonite": 0.08759,
-        "forsterite": 0.07743,
-        "spinel": 0.08302,
-        "lapis-lazuli": 0.04107,
-        "hackmanite": 0.04107,
-        "pietersite": 0.08302,
-        "tugtupite": 0.04107,
-        "eudialyte": 0.07743,
-        "vivianite": 0.08759,
-        "metavivianite": 0.07743,
-        "santabarbaraite": 0.07743,
-        "ankerite": 0.08759,
-        "strengite": 0.08302,
-        "phosphosiderite": 0.04107,
-        "rockbridgeite": 0.08759,
-        "dufrenite": 0.08302,
-        "wavellite": 0.07742,
-        "variscite": 0.07742,
-        "fluorapatite": 0.08759,
-        "hydroxylapatite": 0.08759,
-        "brushite": 0.08759,
-        "monetite": 0.07742,
-        "crandallite": 0.08759,
-        "goyazite": 0.08302,
-        "wardite": 0.08302,
-        "svanbergite": 0.08302,
-        "rhodochrosite": 0.04107,
-        "kutnohorite": 0.08759,
-        "ammolite": 0.01027,
-        "carnelian": 0.07742,
-        "amber": 0.04107,
-        "gold": 0.08302,
-        "platinum": 0.03065,
-        "osmium": 0.0245,
-        "laurite": 0.08302,
-        "zircon": 0.07742,
-        "chromite": 0.08759,
-        "sulphur": 0.08759,
-        "cristobalite": 0.08759,
-        "tridymite": 0.08302,
-        "sanidine": 0.08759,
-        "anorthite": 0.08759,
-        "augite": 0.08759,
-        "leucite": 0.08759,
-        "enstatite": 0.08759,
-        "pseudobrookite": 0.08302,
-        "hercynite": 0.08302,
-        "opal": 0.07742,
-        "black-opal": 0.03064,
-        "fire-opal": 0.08302,
-        "boulder-opal": 0.08301,
-        "labradorite": 0.08301,
-        "sunstone": 0.07742,
-        "fire-agate": 0.04107,
-        "moss-agate": 0.07742,
-        "rainbow-obsidian": 0.04107,
-        "onyx": 0.07742,
-        "laguna-agate": 0.08301,
-        "smithsonite": 0.08759,
-        "hemimorphite": 0.08759,
-        "hydrozincite": 0.08759,
-        "aurichalcite": 0.08301,
-        "rosasite": 0.07742,
-        "willemite": 0.08301,
-        "franklinite": 0.08759,
-        "zincite": 0.03064,
-        "anglesite": 0.07742,
-        "cerussite": 0.07742,
-        "crocoite": 0.04107,
-        "wulfenite": 0.04107,
-        "vanadinite": 0.08301
-      },
-      "iron": {
-        "malachite": 3.39535,
-        "chrysocolla": 0.92126,
-        "azurite": 1.15158,
-        "cuprite": 1.01861,
-        "covellite": 0.09199,
-        "chalcanthite": 0.09199,
-        "dolomite": 13.0,
-        "calcite": 3.39535,
-        "hematite": 38.0,
-        "lepidocrocite": 0.69095,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.69095,
-        "manganite": 1.01861,
-        "ferrihydrite": 0.69095,
-        "spodumene": 1.01861,
-        "kunzite": 0.03237,
-        "elbaite": 0.92126,
-        "fluor-liddicoatite": 0.01125,
-        "rutile": 0.67907,
-        "ilmenite": 0.67907,
-        "sperrylite": 0.04554,
-        "diamond": 0.015,
-        "iridium": 0.02625,
-        "aragonite": 0.07678,
-        "gypsum": 0.08489,
-        "anhydrite": 0.07678,
-        "kaolinite": 0.08489,
-        "dickite": 0.07678,
-        "halloysite": 0.07678,
-        "talc": 0.08489,
-        "brucite": 0.07678,
-        "maghemite": 0.07678,
-        "romanechite": 0.09199,
-        "birnessite": 0.09199,
-        "tiger-s-eye": 0.09199,
-        "copper": 0.07678,
-        "chalcopyrite": 0.08489,
-        "bornite": 0.07678,
-        "chalcocite": 0.08489,
-        "tenorite": 0.07677,
-        "turquoise": 0.04554,
-        "dioptase": 0.04554,
-        "brochantite": 0.08489,
-        "atacamite": 0.08489,
-        "clinoatacamite": 0.07677,
-        "shattuckite": 0.04554,
-        "plancheite": 0.08489,
-        "ajoite": 0.04554,
-        "papagoite": 0.03236,
-        "cornetite": 0.07677,
-        "halite": 0.08489,
-        "sylvite": 0.08489,
-        "carnallite": 0.08489,
-        "kieserite": 0.08489,
-        "epsomite": 0.07677,
-        "thenardite": 0.07677,
-        "mirabilite": 0.09199,
-        "glauberite": 0.07677,
-        "celestine": 0.07677,
-        "baryte": 0.08489,
-        "selenite": 0.07677,
-        "pearl": 0.04554,
-        "borax": 0.08489,
-        "ulexite": 0.07677,
-        "colemanite": 0.08489,
-        "kernite": 0.07677,
-        "hydroboracite": 0.09198,
-        "searlesite": 0.09198,
-        "trona": 0.08489,
-        "nahcolite": 0.08489,
-        "gaylussite": 0.07677,
-        "hanksite": 0.09198,
-        "quartz": 0.08489,
-        "albite": 0.08489,
-        "microcline": 0.08489,
-        "orthoclase": 0.08489,
-        "muscovite": 0.08489,
-        "annite": 0.07677,
-        "phlogopite": 0.07677,
-        "schorl": 0.08489,
-        "beryl": 0.09198,
-        "columbite-fe": 0.09198,
-        "amethyst": 0.07677,
-        "ametrine": 0.04554,
-        "citrine": 0.07677,
-        "rose-quartz": 0.07677,
-        "smoky-quartz": 0.08489,
-        "emerald": 0.03236,
-        "aquamarine": 0.04554,
-        "amazonite": 0.07677,
-        "moonstone": 0.04554,
-        "bloodstone": 0.09198,
-        "red-beryl": 0.01125,
-        "rutilated-quartz": 0.04554,
-        "petalite": 0.08489,
-        "eucryptite": 0.09198,
-        "amblygonite": 0.07677,
-        "montebrasite": 0.08489,
-        "triphylite": 0.08489,
-        "lithiophilite": 0.08489,
-        "polylithionite": 0.07677,
-        "danburite": 0.07677,
-        "pezzottaite-cs": 0.02625,
-        "morganite": 0.04554,
-        "heliodor": 0.09198,
-        "watermelon-tourmaline": 0.04554,
-        "paraiba-tourmaline": 0.015,
-        "rainbow-fluorite": 0.04554,
-        "cassiterite": 0.08489,
-        "ferberite": 0.08488,
-        "hubnerite": 0.09198,
-        "scheelite": 0.07677,
-        "topaz": 0.09198,
-        "fluorite": 0.08488,
-        "bismuth": 0.04554,
-        "bismuthinite": 0.07677,
-        "molybdenite": 0.08488,
-        "sanmartinite": 0.09198,
-        "imperial-topaz": 0.04554,
-        "acanthite": 0.07677,
-        "pyrargyrite": 0.04554,
-        "proustite": 0.03236,
-        "stephanite": 0.09198,
-        "polybasite": 0.09198,
-        "galena": 0.08488,
-        "sphalerite": 0.08488,
-        "siderite": 0.08488,
-        "marcasite": 0.08488,
-        "pyrite": 0.07677,
-        "almandine": 0.08488,
-        "pyrope": 0.09198,
-        "spessartine": 0.09198,
-        "grossular": 0.08488,
-        "andradite": 0.09198,
-        "uvarovite": 0.04554,
-        "kyanite": 0.08488,
-        "sillimanite": 0.08488,
-        "andalusite": 0.08488,
-        "staurolite": 0.07677,
-        "corundum": 0.08488,
-        "chrysoberyl": 0.04554,
-        "cordierite": 0.07677,
-        "ruby": 0.04554,
-        "sapphire": 0.04554,
-        "alexandrite": 0.015,
-        "painite": 0.015,
-        "serendibite": 0.02625,
-        "jadeite": 0.09198,
-        "omphacite": 0.08488,
-        "diopside": 0.08488,
-        "aegirine": 0.07677,
-        "epidote": 0.08488,
-        "clinozoisite": 0.08488,
-        "vesuvianite": 0.09198,
-        "zoisite": 0.08488,
-        "rhodonite": 0.09198,
-        "piemontite": 0.07677,
-        "benitoite": 0.04553,
-        "sugilite": 0.09198,
-        "titanite": 0.07677,
-        "charoite": 0.04553,
-        "grandidierite": 0.015,
-        "clinochlore": 0.08488,
-        "tanzanite": 0.03236,
-        "nephrite": 0.07677,
-        "jeremejevite": 0.02625,
-        "celadonite": 0.08488,
-        "saponite": 0.08488,
-        "analcime": 0.08488,
-        "chabazite-ca": 0.08488,
-        "heulandite-ca": 0.08488,
-        "stilbite-ca": 0.07677,
-        "natrolite": 0.08488,
-        "mesolite": 0.07677,
-        "okenite": 0.09198,
-        "fluorapophyllite-k": 0.09198,
-        "pectolite": 0.07677,
-        "cavansite": 0.03236,
-        "pentagonite": 0.04553,
-        "larimar": 0.04553,
-        "peridot": 0.09198,
-        "blue-lace-agate": 0.07677,
-        "erythrite": 0.09198,
-        "annabergite": 0.07677,
-        "cobaltite": 0.08488,
-        "skutterudite": 0.07677,
-        "nickeline": 0.08488,
-        "gersdorffite": 0.09198,
-        "millerite": 0.04553,
-        "carrollite": 0.09198,
-        "heterogenite": 0.08488,
-        "asbolane": 0.08488,
-        "lazurite": 0.09198,
-        "hauyne": 0.09198,
-        "sodalite": 0.08488,
-        "nosean": 0.08488,
-        "nepheline": 0.08488,
-        "cancrinite": 0.08488,
-        "meionite": 0.07677,
-        "wollastonite": 0.08488,
-        "forsterite": 0.07677,
-        "spinel": 0.09198,
-        "lapis-lazuli": 0.04553,
-        "hackmanite": 0.04553,
-        "pietersite": 0.09198,
-        "tugtupite": 0.04553,
-        "eudialyte": 0.07677,
-        "vivianite": 0.08488,
-        "metavivianite": 0.07677,
-        "santabarbaraite": 0.07677,
-        "ankerite": 0.08488,
-        "strengite": 0.09198,
-        "phosphosiderite": 0.04553,
-        "rockbridgeite": 0.08488,
-        "dufrenite": 0.09198,
-        "wavellite": 0.07677,
-        "variscite": 0.07677,
-        "fluorapatite": 0.08488,
-        "hydroxylapatite": 0.08488,
-        "brushite": 0.08488,
-        "monetite": 0.07677,
-        "crandallite": 0.08488,
-        "goyazite": 0.09198,
-        "wardite": 0.09198,
-        "svanbergite": 0.09198,
-        "rhodochrosite": 0.04553,
-        "kutnohorite": 0.08488,
-        "ammolite": 0.01125,
-        "carnelian": 0.07677,
-        "amber": 0.04553,
-        "gold": 0.09198,
-        "platinum": 0.03236,
-        "osmium": 0.02625,
-        "laurite": 0.09198,
-        "zircon": 0.07677,
-        "chromite": 0.08488,
-        "sulphur": 0.08488,
-        "cristobalite": 0.08488,
-        "tridymite": 0.09198,
-        "sanidine": 0.08488,
-        "anorthite": 0.08488,
-        "augite": 0.08488,
-        "leucite": 0.08488,
-        "enstatite": 0.08488,
-        "pseudobrookite": 0.09198,
-        "hercynite": 0.09198,
-        "opal": 0.07677,
-        "black-opal": 0.03236,
-        "fire-opal": 0.09198,
-        "boulder-opal": 0.09198,
-        "labradorite": 0.09198,
-        "sunstone": 0.07677,
-        "fire-agate": 0.04553,
-        "moss-agate": 0.07677,
-        "rainbow-obsidian": 0.04553,
-        "onyx": 0.07677,
-        "laguna-agate": 0.09198,
-        "smithsonite": 0.08488,
-        "hemimorphite": 0.08488,
-        "hydrozincite": 0.08488,
-        "aurichalcite": 0.09198,
-        "rosasite": 0.07677,
-        "willemite": 0.09198,
-        "franklinite": 0.08488,
-        "zincite": 0.03236,
-        "anglesite": 0.07677,
-        "cerussite": 0.07677,
-        "crocoite": 0.04553,
-        "wulfenite": 0.04553,
-        "vanadinite": 0.09198
-      },
-      "quarry": {
-        "malachite": 3.28683,
+        "malachite": 3.40794,
         "chrysocolla": 0.91339,
         "azurite": 1.14173,
-        "cuprite": 0.98605,
-        "covellite": 0.10095,
-        "chalcanthite": 0.10095,
-        "dolomite": 13.0,
-        "calcite": 3.28683,
-        "hematite": 38.0,
+        "cuprite": 0.56799,
+        "covellite": 0.08326,
+        "chalcanthite": 0.08326,
+        "dolomite": 6.0,
+        "calcite": 0.56799,
+        "hematite": 10.0,
         "lepidocrocite": 0.68504,
-        "goethite": 5.0,
-        "magnetite": 9.0,
+        "goethite": 6.0,
+        "magnetite": 6.0,
         "pyrolusite": 0.68504,
-        "manganite": 0.98605,
+        "manganite": 0.56799,
         "ferrihydrite": 0.68504,
-        "spodumene": 0.98605,
-        "kunzite": 0.03408,
+        "spodumene": 0.0284,
+        "kunzite": 0.03607,
         "elbaite": 0.91339,
-        "fluor-liddicoatite": 0.01222,
-        "rutile": 0.65737,
-        "ilmenite": 0.65737,
-        "sperrylite": 0.05,
-        "diamond": 0.01667,
-        "iridium": 0.028,
+        "fluor-liddicoatite": 0.00986,
+        "rutile": 1.36317,
+        "ilmenite": 3.40793,
+        "sperrylite": 0.04375,
+        "diamond": 0.01284,
+        "iridium": 0.02759,
         "aragonite": 0.07612,
-        "gypsum": 0.08218,
+        "gypsum": 0.56799,
         "anhydrite": 0.07612,
-        "kaolinite": 0.08217,
+        "kaolinite": 0.0284,
         "dickite": 0.07612,
         "halloysite": 0.07612,
-        "talc": 0.08217,
+        "talc": 0.56799,
         "brucite": 0.07612,
         "maghemite": 0.07612,
-        "romanechite": 0.10095,
-        "birnessite": 0.10095,
-        "tiger-s-eye": 0.10095,
+        "romanechite": 0.08326,
+        "birnessite": 0.08326,
+        "tiger-s-eye": 0.08326,
         "copper": 0.07612,
-        "chalcopyrite": 0.08217,
+        "chalcopyrite": 0.0284,
         "bornite": 0.07612,
-        "chalcocite": 0.08217,
+        "chalcocite": 3.40793,
         "tenorite": 0.07612,
-        "turquoise": 0.05,
-        "dioptase": 0.05,
-        "brochantite": 0.08217,
-        "atacamite": 0.08217,
+        "turquoise": 0.04375,
+        "dioptase": 0.04375,
+        "brochantite": 0.0284,
+        "atacamite": 0.56799,
         "clinoatacamite": 0.07612,
-        "shattuckite": 0.05,
-        "plancheite": 0.08217,
-        "ajoite": 0.05,
-        "papagoite": 0.03408,
+        "shattuckite": 0.04375,
+        "plancheite": 0.0284,
+        "ajoite": 0.04375,
+        "papagoite": 0.03607,
         "cornetite": 0.07612,
-        "halite": 0.08217,
-        "sylvite": 0.08217,
-        "carnallite": 0.08217,
-        "kieserite": 0.08217,
+        "halite": 0.0284,
+        "sylvite": 0.56799,
+        "carnallite": 0.56799,
+        "kieserite": 0.0284,
         "epsomite": 0.07612,
         "thenardite": 0.07612,
-        "mirabilite": 0.10095,
+        "mirabilite": 0.08326,
         "glauberite": 0.07612,
         "celestine": 0.07612,
-        "baryte": 0.08217,
+        "baryte": 0.56799,
         "selenite": 0.07612,
-        "pearl": 0.05,
-        "borax": 0.08217,
+        "pearl": 0.04375,
+        "borax": 0.56799,
         "ulexite": 0.07612,
-        "colemanite": 0.08217,
+        "colemanite": 1.36317,
         "kernite": 0.07612,
-        "hydroboracite": 0.10095,
-        "searlesite": 0.10095,
-        "trona": 0.08217,
-        "nahcolite": 0.08217,
+        "hydroboracite": 0.08326,
+        "searlesite": 0.08326,
+        "trona": 0.56799,
+        "nahcolite": 0.0284,
         "gaylussite": 0.07612,
-        "hanksite": 0.10095,
-        "quartz": 0.08217,
-        "albite": 0.08217,
-        "microcline": 0.08217,
-        "orthoclase": 0.08217,
-        "muscovite": 0.08217,
+        "hanksite": 0.08326,
+        "quartz": 0.0284,
+        "albite": 0.56799,
+        "microcline": 0.56799,
+        "orthoclase": 1.36317,
+        "muscovite": 0.0284,
         "annite": 0.07612,
         "phlogopite": 0.07612,
-        "schorl": 0.08217,
-        "beryl": 0.10095,
-        "columbite-fe": 0.10095,
+        "schorl": 1.36317,
+        "beryl": 0.08326,
+        "columbite-fe": 0.08326,
         "amethyst": 0.07612,
-        "ametrine": 0.05,
+        "ametrine": 0.04375,
         "citrine": 0.07612,
         "rose-quartz": 0.07612,
-        "smoky-quartz": 0.08217,
-        "emerald": 0.03408,
-        "aquamarine": 0.05,
+        "smoky-quartz": 1.36317,
+        "emerald": 0.03607,
+        "aquamarine": 0.04375,
         "amazonite": 0.07612,
-        "moonstone": 0.05,
-        "bloodstone": 0.10095,
-        "red-beryl": 0.01222,
-        "rutilated-quartz": 0.05,
-        "petalite": 0.08217,
-        "eucryptite": 0.10095,
+        "moonstone": 0.04375,
+        "bloodstone": 0.08326,
+        "red-beryl": 0.00986,
+        "rutilated-quartz": 0.04375,
+        "petalite": 0.0284,
+        "eucryptite": 0.08326,
         "amblygonite": 0.07612,
-        "montebrasite": 0.08217,
-        "triphylite": 0.08217,
-        "lithiophilite": 0.08217,
+        "montebrasite": 1.36317,
+        "triphylite": 0.56799,
+        "lithiophilite": 0.56799,
         "polylithionite": 0.07612,
         "danburite": 0.07612,
-        "pezzottaite-cs": 0.028,
-        "morganite": 0.05,
-        "heliodor": 0.10095,
-        "watermelon-tourmaline": 0.05,
-        "paraiba-tourmaline": 0.01667,
-        "rainbow-fluorite": 0.05,
-        "cassiterite": 0.08217,
-        "ferberite": 0.08217,
-        "hubnerite": 0.10095,
+        "pezzottaite-cs": 0.02759,
+        "morganite": 0.04375,
+        "heliodor": 0.08326,
+        "watermelon-tourmaline": 0.04375,
+        "paraiba-tourmaline": 0.01284,
+        "rainbow-fluorite": 0.04375,
+        "cassiterite": 0.0284,
+        "ferberite": 0.56799,
+        "hubnerite": 0.08326,
         "scheelite": 0.07612,
-        "topaz": 0.10095,
-        "fluorite": 0.08217,
-        "bismuth": 0.05,
+        "topaz": 0.08326,
+        "fluorite": 0.56799,
+        "bismuth": 0.04375,
         "bismuthinite": 0.07612,
-        "molybdenite": 0.08217,
-        "sanmartinite": 0.10095,
-        "imperial-topaz": 0.05,
+        "molybdenite": 0.56799,
+        "sanmartinite": 0.08326,
+        "imperial-topaz": 0.04375,
         "acanthite": 0.07612,
-        "pyrargyrite": 0.05,
-        "proustite": 0.03408,
-        "stephanite": 0.10095,
-        "polybasite": 0.10094,
-        "galena": 0.08217,
-        "sphalerite": 0.08217,
-        "siderite": 0.08217,
-        "marcasite": 0.08217,
+        "pyrargyrite": 0.04375,
+        "proustite": 0.03607,
+        "stephanite": 0.08326,
+        "polybasite": 0.08326,
+        "galena": 0.56799,
+        "sphalerite": 0.56799,
+        "siderite": 0.56799,
+        "marcasite": 0.56799,
         "pyrite": 0.07612,
-        "almandine": 0.08217,
-        "pyrope": 0.10094,
-        "spessartine": 0.10094,
-        "grossular": 0.08217,
-        "andradite": 0.10094,
-        "uvarovite": 0.05,
-        "kyanite": 0.08217,
-        "sillimanite": 0.08217,
-        "andalusite": 0.08217,
+        "almandine": 0.56799,
+        "pyrope": 0.08326,
+        "spessartine": 0.08326,
+        "grossular": 1.36317,
+        "andradite": 0.08326,
+        "uvarovite": 0.04375,
+        "kyanite": 3.40793,
+        "sillimanite": 0.56799,
+        "andalusite": 0.56799,
         "staurolite": 0.07612,
-        "corundum": 0.08217,
-        "chrysoberyl": 0.05,
+        "corundum": 0.0284,
+        "chrysoberyl": 0.04375,
         "cordierite": 0.07611,
-        "ruby": 0.05,
-        "sapphire": 0.05,
-        "alexandrite": 0.01667,
-        "painite": 0.01666,
-        "serendibite": 0.028,
-        "jadeite": 0.10094,
-        "omphacite": 0.08217,
-        "diopside": 0.08217,
+        "ruby": 0.04375,
+        "sapphire": 0.04375,
+        "alexandrite": 0.01283,
+        "painite": 0.01283,
+        "serendibite": 0.02758,
+        "jadeite": 0.08326,
+        "omphacite": 0.56799,
+        "diopside": 0.0284,
         "aegirine": 0.07611,
-        "epidote": 0.08217,
-        "clinozoisite": 0.08217,
-        "vesuvianite": 0.10094,
-        "zoisite": 0.08217,
-        "rhodonite": 0.10094,
+        "epidote": 0.56799,
+        "clinozoisite": 0.56799,
+        "vesuvianite": 0.08326,
+        "zoisite": 0.56799,
+        "rhodonite": 0.08326,
         "piemontite": 0.07611,
-        "benitoite": 0.05,
-        "sugilite": 0.10094,
+        "benitoite": 0.04375,
+        "sugilite": 0.08325,
         "titanite": 0.07611,
-        "charoite": 0.05,
-        "grandidierite": 0.01666,
-        "clinochlore": 0.08217,
-        "tanzanite": 0.03407,
+        "charoite": 0.04375,
+        "grandidierite": 0.01283,
+        "clinochlore": 0.0284,
+        "tanzanite": 0.03606,
         "nephrite": 0.07611,
-        "jeremejevite": 0.028,
-        "celadonite": 0.08217,
-        "saponite": 0.08217,
-        "analcime": 0.08217,
-        "chabazite-ca": 0.08217,
-        "heulandite-ca": 0.08217,
+        "jeremejevite": 0.02758,
+        "celadonite": 0.0284,
+        "saponite": 0.56799,
+        "analcime": 0.0284,
+        "chabazite-ca": 0.56799,
+        "heulandite-ca": 1.36317,
         "stilbite-ca": 0.07611,
-        "natrolite": 0.08217,
+        "natrolite": 0.56799,
         "mesolite": 0.07611,
-        "okenite": 0.10094,
-        "fluorapophyllite-k": 0.10094,
+        "okenite": 0.08325,
+        "fluorapophyllite-k": 0.08325,
         "pectolite": 0.07611,
-        "cavansite": 0.03407,
-        "pentagonite": 0.05,
-        "larimar": 0.05,
-        "peridot": 0.10094,
+        "cavansite": 0.03606,
+        "pentagonite": 0.04375,
+        "larimar": 0.04375,
+        "peridot": 0.08325,
         "blue-lace-agate": 0.07611,
-        "erythrite": 0.10094,
+        "erythrite": 0.08325,
         "annabergite": 0.07611,
-        "cobaltite": 0.08217,
+        "cobaltite": 0.56799,
         "skutterudite": 0.07611,
-        "nickeline": 0.08217,
-        "gersdorffite": 0.10094,
-        "millerite": 0.05,
-        "carrollite": 0.10094,
-        "heterogenite": 0.08217,
-        "asbolane": 0.08217,
-        "lazurite": 0.10094,
-        "hauyne": 0.10094,
-        "sodalite": 0.08217,
-        "nosean": 0.08217,
-        "nepheline": 0.08217,
-        "cancrinite": 0.08217,
+        "nickeline": 0.56799,
+        "gersdorffite": 0.08325,
+        "millerite": 0.04375,
+        "carrollite": 0.08325,
+        "heterogenite": 0.56799,
+        "asbolane": 1.36317,
+        "lazurite": 0.08325,
+        "hauyne": 0.08325,
+        "sodalite": 0.56799,
+        "nosean": 0.0284,
+        "nepheline": 0.0284,
+        "cancrinite": 1.36317,
         "meionite": 0.07611,
-        "wollastonite": 0.08217,
+        "wollastonite": 0.0284,
         "forsterite": 0.07611,
-        "spinel": 0.10094,
-        "lapis-lazuli": 0.05,
-        "hackmanite": 0.05,
-        "pietersite": 0.10094,
-        "tugtupite": 0.05,
+        "spinel": 0.08325,
+        "lapis-lazuli": 0.04375,
+        "hackmanite": 0.04375,
+        "pietersite": 0.08325,
+        "tugtupite": 0.04375,
         "eudialyte": 0.07611,
-        "vivianite": 0.08217,
+        "vivianite": 0.56799,
         "metavivianite": 0.07611,
         "santabarbaraite": 0.07611,
-        "ankerite": 0.08217,
-        "strengite": 0.10094,
-        "phosphosiderite": 0.05,
-        "rockbridgeite": 0.08217,
-        "dufrenite": 0.10094,
+        "ankerite": 0.56799,
+        "strengite": 0.08325,
+        "phosphosiderite": 0.04375,
+        "rockbridgeite": 0.0284,
+        "dufrenite": 0.08325,
         "wavellite": 0.07611,
         "variscite": 0.07611,
-        "fluorapatite": 0.08217,
-        "hydroxylapatite": 0.08217,
-        "brushite": 0.08217,
+        "fluorapatite": 0.56799,
+        "hydroxylapatite": 0.0284,
+        "brushite": 0.0284,
         "monetite": 0.07611,
-        "crandallite": 0.08217,
-        "goyazite": 0.10094,
-        "wardite": 0.10094,
-        "svanbergite": 0.10094,
-        "rhodochrosite": 0.05,
-        "kutnohorite": 0.08217,
-        "ammolite": 0.01222,
+        "crandallite": 0.0284,
+        "goyazite": 0.08325,
+        "wardite": 0.08325,
+        "svanbergite": 0.08325,
+        "rhodochrosite": 0.04375,
+        "kutnohorite": 0.0284,
+        "ammolite": 0.00986,
         "carnelian": 0.07611,
-        "amber": 0.05,
-        "gold": 0.10094,
-        "platinum": 0.03407,
-        "osmium": 0.028,
-        "laurite": 0.10094,
+        "amber": 0.04375,
+        "gold": 0.08325,
+        "platinum": 0.03606,
+        "osmium": 0.02758,
+        "laurite": 0.08325,
         "zircon": 0.07611,
-        "chromite": 0.08217,
-        "sulphur": 0.08217,
-        "cristobalite": 0.08217,
-        "tridymite": 0.10094,
-        "sanidine": 0.08217,
-        "anorthite": 0.08217,
-        "augite": 0.08217,
-        "leucite": 0.08217,
-        "enstatite": 0.08217,
-        "pseudobrookite": 0.10094,
-        "hercynite": 0.10094,
+        "chromite": 1.36317,
+        "sulphur": 0.56799,
+        "cristobalite": 0.56799,
+        "tridymite": 0.08325,
+        "sanidine": 0.56799,
+        "anorthite": 0.0284,
+        "augite": 0.0284,
+        "leucite": 0.56799,
+        "enstatite": 0.0284,
+        "pseudobrookite": 0.08325,
+        "hercynite": 0.08325,
         "opal": 0.07611,
-        "black-opal": 0.03407,
-        "fire-opal": 0.10094,
-        "boulder-opal": 0.10094,
-        "labradorite": 0.10094,
+        "black-opal": 0.03606,
+        "fire-opal": 0.08325,
+        "boulder-opal": 0.08325,
+        "labradorite": 0.08325,
         "sunstone": 0.07611,
-        "fire-agate": 0.05,
+        "fire-agate": 0.04375,
         "moss-agate": 0.07611,
-        "rainbow-obsidian": 0.05,
+        "rainbow-obsidian": 0.04375,
         "onyx": 0.07611,
-        "laguna-agate": 0.10094,
-        "smithsonite": 0.08217,
-        "hemimorphite": 0.08217,
-        "hydrozincite": 0.08217,
-        "aurichalcite": 0.10094,
+        "laguna-agate": 0.08325,
+        "smithsonite": 0.56799,
+        "hemimorphite": 0.0284,
+        "hydrozincite": 0.0284,
+        "aurichalcite": 0.08325,
         "rosasite": 0.07611,
-        "willemite": 0.10094,
-        "franklinite": 0.08217,
-        "zincite": 0.03407,
+        "willemite": 0.08325,
+        "franklinite": 1.36317,
+        "zincite": 0.03606,
         "anglesite": 0.07611,
         "cerussite": 0.07611,
-        "crocoite": 0.05,
-        "wulfenite": 0.05,
-        "vanadinite": 0.10094
+        "crocoite": 0.04375,
+        "wulfenite": 0.04375,
+        "vanadinite": 0.08325
       },
-      "survey": {
-        "malachite": 3.17829,
-        "chrysocolla": 0.90551,
-        "azurite": 1.13189,
-        "cuprite": 0.95349,
-        "covellite": 0.10991,
-        "chalcanthite": 0.10991,
-        "dolomite": 13.0,
-        "calcite": 3.17829,
-        "hematite": 38.0,
-        "lepidocrocite": 0.67913,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.67913,
-        "manganite": 0.95349,
-        "ferrihydrite": 0.67913,
-        "spodumene": 0.95349,
-        "kunzite": 0.03579,
-        "elbaite": 0.90551,
-        "fluor-liddicoatite": 0.0132,
-        "rutile": 0.63566,
-        "ilmenite": 0.63566,
-        "sperrylite": 0.05447,
-        "diamond": 0.01834,
-        "iridium": 0.02975,
-        "aragonite": 0.07546,
-        "gypsum": 0.07946,
-        "anhydrite": 0.07546,
-        "kaolinite": 0.07946,
-        "dickite": 0.07546,
-        "halloysite": 0.07546,
-        "talc": 0.07946,
-        "brucite": 0.07546,
-        "maghemite": 0.07546,
-        "romanechite": 0.10991,
-        "birnessite": 0.10991,
-        "tiger-s-eye": 0.10991,
-        "copper": 0.07546,
-        "chalcopyrite": 0.07946,
-        "bornite": 0.07546,
-        "chalcocite": 0.07946,
-        "tenorite": 0.07546,
-        "turquoise": 0.05447,
-        "dioptase": 0.05447,
-        "brochantite": 0.07946,
-        "atacamite": 0.07946,
-        "clinoatacamite": 0.07546,
-        "shattuckite": 0.05447,
-        "plancheite": 0.07946,
-        "ajoite": 0.05447,
-        "papagoite": 0.03579,
-        "cornetite": 0.07546,
-        "halite": 0.07946,
-        "sylvite": 0.07946,
-        "carnallite": 0.07946,
-        "kieserite": 0.07946,
-        "epsomite": 0.07546,
-        "thenardite": 0.07546,
-        "mirabilite": 0.10991,
-        "glauberite": 0.07546,
-        "celestine": 0.07546,
-        "baryte": 0.07946,
-        "selenite": 0.07546,
-        "pearl": 0.05447,
-        "borax": 0.07946,
-        "ulexite": 0.07546,
-        "colemanite": 0.07946,
-        "kernite": 0.07546,
-        "hydroboracite": 0.10991,
-        "searlesite": 0.10991,
-        "trona": 0.07946,
-        "nahcolite": 0.07946,
-        "gaylussite": 0.07546,
-        "hanksite": 0.10991,
-        "quartz": 0.07946,
-        "albite": 0.07946,
-        "microcline": 0.07946,
-        "orthoclase": 0.07946,
-        "muscovite": 0.07946,
-        "annite": 0.07546,
-        "phlogopite": 0.07546,
-        "schorl": 0.07946,
-        "beryl": 0.10991,
-        "columbite-fe": 0.10991,
-        "amethyst": 0.07546,
-        "ametrine": 0.05447,
-        "citrine": 0.07546,
-        "rose-quartz": 0.07546,
-        "smoky-quartz": 0.07946,
-        "emerald": 0.03579,
-        "aquamarine": 0.05447,
-        "amazonite": 0.07546,
-        "moonstone": 0.05447,
-        "bloodstone": 0.10991,
-        "red-beryl": 0.01319,
-        "rutilated-quartz": 0.05447,
-        "petalite": 0.07946,
-        "eucryptite": 0.10991,
-        "amblygonite": 0.07546,
-        "montebrasite": 0.07946,
-        "triphylite": 0.07946,
-        "lithiophilite": 0.07946,
-        "polylithionite": 0.07546,
-        "danburite": 0.07546,
-        "pezzottaite-cs": 0.02975,
-        "morganite": 0.05447,
-        "heliodor": 0.10991,
-        "watermelon-tourmaline": 0.05447,
-        "paraiba-tourmaline": 0.01834,
-        "rainbow-fluorite": 0.05447,
-        "cassiterite": 0.07946,
-        "ferberite": 0.07946,
-        "hubnerite": 0.10991,
-        "scheelite": 0.07546,
-        "topaz": 0.10991,
-        "fluorite": 0.07946,
-        "bismuth": 0.05447,
-        "bismuthinite": 0.07546,
-        "molybdenite": 0.07946,
-        "sanmartinite": 0.10991,
-        "imperial-topaz": 0.05447,
-        "acanthite": 0.07546,
-        "pyrargyrite": 0.05446,
-        "proustite": 0.03579,
-        "stephanite": 0.10991,
-        "polybasite": 0.10991,
-        "galena": 0.07946,
-        "sphalerite": 0.07946,
-        "siderite": 0.07946,
-        "marcasite": 0.07946,
-        "pyrite": 0.07546,
-        "almandine": 0.07946,
-        "pyrope": 0.10991,
-        "spessartine": 0.10991,
-        "grossular": 0.07946,
-        "andradite": 0.10991,
-        "uvarovite": 0.05446,
-        "kyanite": 0.07946,
-        "sillimanite": 0.07946,
-        "andalusite": 0.07946,
-        "staurolite": 0.07546,
-        "corundum": 0.07946,
-        "chrysoberyl": 0.05446,
-        "cordierite": 0.07546,
-        "ruby": 0.05446,
-        "sapphire": 0.05446,
-        "alexandrite": 0.01833,
-        "painite": 0.01833,
-        "serendibite": 0.02975,
-        "jadeite": 0.10991,
-        "omphacite": 0.07946,
-        "diopside": 0.07946,
-        "aegirine": 0.07546,
-        "epidote": 0.07946,
-        "clinozoisite": 0.07946,
-        "vesuvianite": 0.10991,
-        "zoisite": 0.07946,
-        "rhodonite": 0.10991,
-        "piemontite": 0.07546,
-        "benitoite": 0.05446,
-        "sugilite": 0.10991,
-        "titanite": 0.07546,
-        "charoite": 0.05446,
-        "grandidierite": 0.01833,
-        "clinochlore": 0.07946,
-        "tanzanite": 0.03579,
-        "nephrite": 0.07546,
-        "jeremejevite": 0.02975,
-        "celadonite": 0.07946,
-        "saponite": 0.07946,
-        "analcime": 0.07946,
-        "chabazite-ca": 0.07946,
-        "heulandite-ca": 0.07946,
-        "stilbite-ca": 0.07546,
-        "natrolite": 0.07946,
-        "mesolite": 0.07546,
-        "okenite": 0.10991,
-        "fluorapophyllite-k": 0.10991,
-        "pectolite": 0.07546,
-        "cavansite": 0.03579,
-        "pentagonite": 0.05446,
-        "larimar": 0.05446,
-        "peridot": 0.10991,
-        "blue-lace-agate": 0.07546,
-        "erythrite": 0.10991,
-        "annabergite": 0.07546,
-        "cobaltite": 0.07946,
-        "skutterudite": 0.07546,
-        "nickeline": 0.07946,
-        "gersdorffite": 0.1099,
-        "millerite": 0.05446,
-        "carrollite": 0.1099,
-        "heterogenite": 0.07946,
-        "asbolane": 0.07946,
-        "lazurite": 0.1099,
-        "hauyne": 0.1099,
-        "sodalite": 0.07946,
-        "nosean": 0.07946,
-        "nepheline": 0.07946,
-        "cancrinite": 0.07946,
-        "meionite": 0.07546,
-        "wollastonite": 0.07945,
-        "forsterite": 0.07546,
-        "spinel": 0.1099,
-        "lapis-lazuli": 0.05446,
-        "hackmanite": 0.05446,
-        "pietersite": 0.1099,
-        "tugtupite": 0.05446,
-        "eudialyte": 0.07546,
-        "vivianite": 0.07945,
-        "metavivianite": 0.07546,
-        "santabarbaraite": 0.07546,
-        "ankerite": 0.07945,
-        "strengite": 0.1099,
-        "phosphosiderite": 0.05446,
-        "rockbridgeite": 0.07945,
-        "dufrenite": 0.1099,
-        "wavellite": 0.07546,
-        "variscite": 0.07546,
-        "fluorapatite": 0.07945,
-        "hydroxylapatite": 0.07945,
-        "brushite": 0.07945,
-        "monetite": 0.07546,
-        "crandallite": 0.07945,
-        "goyazite": 0.1099,
-        "wardite": 0.1099,
-        "svanbergite": 0.1099,
-        "rhodochrosite": 0.05446,
-        "kutnohorite": 0.07945,
-        "ammolite": 0.01319,
-        "carnelian": 0.07546,
-        "amber": 0.05446,
-        "gold": 0.1099,
-        "platinum": 0.03578,
-        "osmium": 0.02975,
-        "laurite": 0.1099,
-        "zircon": 0.07546,
-        "chromite": 0.07945,
-        "sulphur": 0.07945,
-        "cristobalite": 0.07945,
-        "tridymite": 0.1099,
-        "sanidine": 0.07945,
-        "anorthite": 0.07945,
-        "augite": 0.07945,
-        "leucite": 0.07945,
-        "enstatite": 0.07945,
-        "pseudobrookite": 0.1099,
-        "hercynite": 0.1099,
-        "opal": 0.07546,
-        "black-opal": 0.03578,
-        "fire-opal": 0.1099,
-        "boulder-opal": 0.1099,
-        "labradorite": 0.1099,
-        "sunstone": 0.07546,
-        "fire-agate": 0.05446,
-        "moss-agate": 0.07546,
-        "rainbow-obsidian": 0.05446,
-        "onyx": 0.07546,
-        "laguna-agate": 0.1099,
-        "smithsonite": 0.07945,
-        "hemimorphite": 0.07945,
-        "hydrozincite": 0.07945,
-        "aurichalcite": 0.1099,
-        "rosasite": 0.07545,
-        "willemite": 0.1099,
-        "franklinite": 0.07945,
-        "zincite": 0.03578,
-        "anglesite": 0.07545,
-        "cerussite": 0.07545,
-        "crocoite": 0.05446,
-        "wulfenite": 0.05446,
-        "vanadinite": 0.1099
-      },
-      "deep-vein": {
-        "malachite": 3.06977,
-        "chrysocolla": 0.89764,
-        "azurite": 1.12205,
-        "cuprite": 0.92093,
-        "covellite": 0.11887,
-        "chalcanthite": 0.11887,
-        "dolomite": 13.0,
-        "calcite": 3.06977,
-        "hematite": 38.0,
-        "lepidocrocite": 0.67323,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.67323,
-        "manganite": 0.92093,
-        "ferrihydrite": 0.67323,
-        "spodumene": 0.92093,
-        "kunzite": 0.0375,
-        "elbaite": 0.89764,
-        "fluor-liddicoatite": 0.01417,
-        "rutile": 0.61395,
-        "ilmenite": 0.61395,
-        "sperrylite": 0.05893,
-        "diamond": 0.02,
-        "iridium": 0.0315,
-        "aragonite": 0.07481,
-        "gypsum": 0.07675,
-        "anhydrite": 0.07481,
-        "kaolinite": 0.07675,
-        "dickite": 0.07481,
-        "halloysite": 0.07481,
-        "talc": 0.07675,
-        "brucite": 0.07481,
-        "maghemite": 0.07481,
-        "romanechite": 0.11887,
-        "birnessite": 0.11887,
-        "tiger-s-eye": 0.11887,
-        "copper": 0.07481,
-        "chalcopyrite": 0.07675,
-        "bornite": 0.07481,
-        "chalcocite": 0.07675,
-        "tenorite": 0.07481,
-        "turquoise": 0.05893,
-        "dioptase": 0.05893,
-        "brochantite": 0.07675,
-        "atacamite": 0.07675,
-        "clinoatacamite": 0.07481,
-        "shattuckite": 0.05893,
-        "plancheite": 0.07675,
-        "ajoite": 0.05893,
-        "papagoite": 0.0375,
-        "cornetite": 0.07481,
-        "halite": 0.07675,
-        "sylvite": 0.07675,
-        "carnallite": 0.07675,
-        "kieserite": 0.07675,
-        "epsomite": 0.07481,
-        "thenardite": 0.07481,
-        "mirabilite": 0.11887,
-        "glauberite": 0.07481,
-        "celestine": 0.07481,
-        "baryte": 0.07675,
-        "selenite": 0.07481,
-        "pearl": 0.05893,
-        "borax": 0.07675,
-        "ulexite": 0.07481,
-        "colemanite": 0.07675,
-        "kernite": 0.07481,
-        "hydroboracite": 0.11887,
-        "searlesite": 0.11887,
-        "trona": 0.07675,
-        "nahcolite": 0.07675,
-        "gaylussite": 0.0748,
-        "hanksite": 0.11887,
-        "quartz": 0.07675,
-        "albite": 0.07675,
-        "microcline": 0.07675,
-        "orthoclase": 0.07675,
-        "muscovite": 0.07675,
-        "annite": 0.0748,
-        "phlogopite": 0.0748,
-        "schorl": 0.07675,
-        "beryl": 0.11887,
-        "columbite-fe": 0.11887,
-        "amethyst": 0.0748,
-        "ametrine": 0.05893,
-        "citrine": 0.0748,
-        "rose-quartz": 0.0748,
-        "smoky-quartz": 0.07675,
-        "emerald": 0.0375,
-        "aquamarine": 0.05893,
-        "amazonite": 0.0748,
-        "moonstone": 0.05893,
-        "bloodstone": 0.11887,
-        "red-beryl": 0.01417,
-        "rutilated-quartz": 0.05893,
-        "petalite": 0.07675,
-        "eucryptite": 0.11887,
-        "amblygonite": 0.0748,
-        "montebrasite": 0.07675,
-        "triphylite": 0.07675,
-        "lithiophilite": 0.07675,
-        "polylithionite": 0.0748,
-        "danburite": 0.0748,
-        "pezzottaite-cs": 0.0315,
-        "morganite": 0.05893,
-        "heliodor": 0.11887,
-        "watermelon-tourmaline": 0.05893,
-        "paraiba-tourmaline": 0.02,
-        "rainbow-fluorite": 0.05893,
-        "cassiterite": 0.07675,
-        "ferberite": 0.07675,
-        "hubnerite": 0.11887,
-        "scheelite": 0.0748,
-        "topaz": 0.11887,
-        "fluorite": 0.07675,
-        "bismuth": 0.05893,
-        "bismuthinite": 0.0748,
-        "molybdenite": 0.07675,
-        "sanmartinite": 0.11887,
-        "imperial-topaz": 0.05893,
-        "acanthite": 0.0748,
-        "pyrargyrite": 0.05893,
-        "proustite": 0.0375,
-        "stephanite": 0.11887,
-        "polybasite": 0.11887,
-        "galena": 0.07675,
-        "sphalerite": 0.07675,
-        "siderite": 0.07675,
-        "marcasite": 0.07674,
-        "pyrite": 0.0748,
-        "almandine": 0.07674,
-        "pyrope": 0.11887,
-        "spessartine": 0.11887,
-        "grossular": 0.07674,
-        "andradite": 0.11887,
-        "uvarovite": 0.05893,
-        "kyanite": 0.07674,
-        "sillimanite": 0.07674,
-        "andalusite": 0.07674,
-        "staurolite": 0.0748,
-        "corundum": 0.07674,
-        "chrysoberyl": 0.05893,
-        "cordierite": 0.0748,
-        "ruby": 0.05893,
-        "sapphire": 0.05893,
-        "alexandrite": 0.02,
-        "painite": 0.02,
-        "serendibite": 0.0315,
-        "jadeite": 0.11887,
-        "omphacite": 0.07674,
-        "diopside": 0.07674,
-        "aegirine": 0.0748,
-        "epidote": 0.07674,
-        "clinozoisite": 0.07674,
-        "vesuvianite": 0.11887,
-        "zoisite": 0.07674,
-        "rhodonite": 0.11887,
-        "piemontite": 0.0748,
-        "benitoite": 0.05893,
-        "sugilite": 0.11887,
-        "titanite": 0.0748,
-        "charoite": 0.05893,
-        "grandidierite": 0.02,
-        "clinochlore": 0.07674,
-        "tanzanite": 0.0375,
-        "nephrite": 0.0748,
-        "jeremejevite": 0.0315,
-        "celadonite": 0.07674,
-        "saponite": 0.07674,
-        "analcime": 0.07674,
-        "chabazite-ca": 0.07674,
-        "heulandite-ca": 0.07674,
-        "stilbite-ca": 0.0748,
-        "natrolite": 0.07674,
-        "mesolite": 0.0748,
-        "okenite": 0.11887,
-        "fluorapophyllite-k": 0.11887,
-        "pectolite": 0.0748,
-        "cavansite": 0.0375,
-        "pentagonite": 0.05893,
-        "larimar": 0.05893,
-        "peridot": 0.11887,
-        "blue-lace-agate": 0.0748,
-        "erythrite": 0.11887,
-        "annabergite": 0.0748,
-        "cobaltite": 0.07674,
-        "skutterudite": 0.0748,
-        "nickeline": 0.07674,
-        "gersdorffite": 0.11887,
-        "millerite": 0.05893,
-        "carrollite": 0.11887,
-        "heterogenite": 0.07674,
-        "asbolane": 0.07674,
-        "lazurite": 0.11887,
-        "hauyne": 0.11887,
-        "sodalite": 0.07674,
-        "nosean": 0.07674,
-        "nepheline": 0.07674,
-        "cancrinite": 0.07674,
-        "meionite": 0.0748,
-        "wollastonite": 0.07674,
-        "forsterite": 0.0748,
-        "spinel": 0.11887,
-        "lapis-lazuli": 0.05893,
-        "hackmanite": 0.05893,
-        "pietersite": 0.11887,
-        "tugtupite": 0.05893,
-        "eudialyte": 0.0748,
-        "vivianite": 0.07674,
-        "metavivianite": 0.0748,
-        "santabarbaraite": 0.0748,
-        "ankerite": 0.07674,
-        "strengite": 0.11887,
-        "phosphosiderite": 0.05893,
-        "rockbridgeite": 0.07674,
-        "dufrenite": 0.11887,
-        "wavellite": 0.0748,
-        "variscite": 0.0748,
-        "fluorapatite": 0.07674,
-        "hydroxylapatite": 0.07674,
-        "brushite": 0.07674,
-        "monetite": 0.0748,
-        "crandallite": 0.07674,
-        "goyazite": 0.11887,
-        "wardite": 0.11887,
-        "svanbergite": 0.11887,
-        "rhodochrosite": 0.05893,
-        "kutnohorite": 0.07674,
-        "ammolite": 0.01416,
-        "carnelian": 0.0748,
-        "amber": 0.05892,
-        "gold": 0.11887,
-        "platinum": 0.0375,
-        "osmium": 0.0315,
-        "laurite": 0.11886,
-        "zircon": 0.0748,
-        "chromite": 0.07674,
-        "sulphur": 0.07674,
-        "cristobalite": 0.07674,
-        "tridymite": 0.11886,
-        "sanidine": 0.07674,
-        "anorthite": 0.07674,
-        "augite": 0.07674,
-        "leucite": 0.07674,
-        "enstatite": 0.07674,
-        "pseudobrookite": 0.11886,
-        "hercynite": 0.11886,
-        "opal": 0.0748,
-        "black-opal": 0.0375,
-        "fire-opal": 0.11886,
-        "boulder-opal": 0.11886,
-        "labradorite": 0.11886,
-        "sunstone": 0.0748,
-        "fire-agate": 0.05892,
-        "moss-agate": 0.0748,
-        "rainbow-obsidian": 0.05892,
-        "onyx": 0.0748,
-        "laguna-agate": 0.11886,
-        "smithsonite": 0.07674,
-        "hemimorphite": 0.07674,
-        "hydrozincite": 0.07674,
-        "aurichalcite": 0.11886,
-        "rosasite": 0.0748,
-        "willemite": 0.11886,
-        "franklinite": 0.07674,
-        "zincite": 0.0375,
-        "anglesite": 0.0748,
-        "cerussite": 0.0748,
-        "crocoite": 0.05892,
-        "wulfenite": 0.05892,
-        "vanadinite": 0.11886
-      },
-      "crystal": {
-        "malachite": 2.96124,
-        "chrysocolla": 0.88976,
-        "azurite": 1.1122,
-        "cuprite": 0.88838,
-        "covellite": 0.12784,
-        "chalcanthite": 0.12783,
-        "dolomite": 13.0,
-        "calcite": 2.96124,
-        "hematite": 38.0,
-        "lepidocrocite": 0.66732,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.66732,
-        "manganite": 0.88838,
-        "ferrihydrite": 0.66732,
-        "spodumene": 0.88838,
-        "kunzite": 0.03922,
-        "elbaite": 0.88976,
-        "fluor-liddicoatite": 0.01514,
-        "rutile": 0.59225,
-        "ilmenite": 0.59225,
-        "sperrylite": 0.0634,
-        "diamond": 0.02167,
-        "iridium": 0.03325,
-        "aragonite": 0.07415,
-        "gypsum": 0.07404,
-        "anhydrite": 0.07415,
-        "kaolinite": 0.07404,
-        "dickite": 0.07415,
-        "halloysite": 0.07415,
-        "talc": 0.07404,
-        "brucite": 0.07415,
-        "maghemite": 0.07415,
-        "romanechite": 0.12783,
-        "birnessite": 0.12783,
-        "tiger-s-eye": 0.12783,
-        "copper": 0.07415,
-        "chalcopyrite": 0.07404,
-        "bornite": 0.07415,
-        "chalcocite": 0.07404,
-        "tenorite": 0.07415,
-        "turquoise": 0.0634,
-        "dioptase": 0.0634,
-        "brochantite": 0.07404,
-        "atacamite": 0.07403,
-        "clinoatacamite": 0.07415,
-        "shattuckite": 0.0634,
-        "plancheite": 0.07403,
-        "ajoite": 0.0634,
-        "papagoite": 0.03922,
-        "cornetite": 0.07415,
-        "halite": 0.07403,
-        "sylvite": 0.07403,
-        "carnallite": 0.07403,
-        "kieserite": 0.07403,
-        "epsomite": 0.07415,
-        "thenardite": 0.07415,
-        "mirabilite": 0.12783,
-        "glauberite": 0.07415,
-        "celestine": 0.07415,
-        "baryte": 0.07403,
-        "selenite": 0.07415,
-        "pearl": 0.0634,
-        "borax": 0.07403,
-        "ulexite": 0.07415,
-        "colemanite": 0.07403,
-        "kernite": 0.07415,
-        "hydroboracite": 0.12783,
-        "searlesite": 0.12783,
-        "trona": 0.07403,
-        "nahcolite": 0.07403,
-        "gaylussite": 0.07415,
-        "hanksite": 0.12783,
-        "quartz": 0.07403,
-        "albite": 0.07403,
-        "microcline": 0.07403,
-        "orthoclase": 0.07403,
-        "muscovite": 0.07403,
-        "annite": 0.07415,
-        "phlogopite": 0.07415,
-        "schorl": 0.07403,
-        "beryl": 0.12783,
-        "columbite-fe": 0.12783,
-        "amethyst": 0.07415,
-        "ametrine": 0.0634,
-        "citrine": 0.07415,
-        "rose-quartz": 0.07415,
-        "smoky-quartz": 0.07403,
-        "emerald": 0.03922,
-        "aquamarine": 0.0634,
-        "amazonite": 0.07415,
-        "moonstone": 0.0634,
-        "bloodstone": 0.12783,
-        "red-beryl": 0.01514,
-        "rutilated-quartz": 0.0634,
-        "petalite": 0.07403,
-        "eucryptite": 0.12783,
-        "amblygonite": 0.07415,
-        "montebrasite": 0.07403,
-        "triphylite": 0.07403,
-        "lithiophilite": 0.07403,
-        "polylithionite": 0.07415,
-        "danburite": 0.07415,
-        "pezzottaite-cs": 0.03325,
-        "morganite": 0.06339,
-        "heliodor": 0.12783,
-        "watermelon-tourmaline": 0.06339,
-        "paraiba-tourmaline": 0.02167,
-        "rainbow-fluorite": 0.06339,
-        "cassiterite": 0.07403,
-        "ferberite": 0.07403,
-        "hubnerite": 0.12783,
-        "scheelite": 0.07415,
-        "topaz": 0.12783,
-        "fluorite": 0.07403,
-        "bismuth": 0.06339,
-        "bismuthinite": 0.07415,
-        "molybdenite": 0.07403,
-        "sanmartinite": 0.12783,
-        "imperial-topaz": 0.06339,
-        "acanthite": 0.07415,
-        "pyrargyrite": 0.06339,
-        "proustite": 0.03921,
-        "stephanite": 0.12783,
-        "polybasite": 0.12783,
-        "galena": 0.07403,
-        "sphalerite": 0.07403,
-        "siderite": 0.07403,
-        "marcasite": 0.07403,
-        "pyrite": 0.07415,
-        "almandine": 0.07403,
-        "pyrope": 0.12783,
-        "spessartine": 0.12783,
-        "grossular": 0.07403,
-        "andradite": 0.12783,
-        "uvarovite": 0.06339,
-        "kyanite": 0.07403,
-        "sillimanite": 0.07403,
-        "andalusite": 0.07403,
-        "staurolite": 0.07415,
-        "corundum": 0.07403,
-        "chrysoberyl": 0.06339,
-        "cordierite": 0.07415,
-        "ruby": 0.06339,
-        "sapphire": 0.06339,
-        "alexandrite": 0.02167,
-        "painite": 0.02166,
-        "serendibite": 0.03325,
-        "jadeite": 0.12783,
-        "omphacite": 0.07403,
-        "diopside": 0.07403,
-        "aegirine": 0.07415,
-        "epidote": 0.07403,
-        "clinozoisite": 0.07403,
-        "vesuvianite": 0.12783,
-        "zoisite": 0.07403,
-        "rhodonite": 0.12783,
-        "piemontite": 0.07415,
-        "benitoite": 0.06339,
-        "sugilite": 0.12783,
-        "titanite": 0.07415,
-        "charoite": 0.06339,
-        "grandidierite": 0.02166,
-        "clinochlore": 0.07403,
-        "tanzanite": 0.03921,
-        "nephrite": 0.07415,
-        "jeremejevite": 0.03325,
-        "celadonite": 0.07403,
-        "saponite": 0.07403,
-        "analcime": 0.07403,
-        "chabazite-ca": 0.07403,
-        "heulandite-ca": 0.07403,
-        "stilbite-ca": 0.07415,
-        "natrolite": 0.07403,
-        "mesolite": 0.07415,
-        "okenite": 0.12783,
-        "fluorapophyllite-k": 0.12783,
-        "pectolite": 0.07415,
-        "cavansite": 0.03921,
-        "pentagonite": 0.06339,
-        "larimar": 0.06339,
-        "peridot": 0.12783,
-        "blue-lace-agate": 0.07415,
-        "erythrite": 0.12783,
-        "annabergite": 0.07415,
-        "cobaltite": 0.07403,
-        "skutterudite": 0.07415,
-        "nickeline": 0.07403,
-        "gersdorffite": 0.12783,
-        "millerite": 0.06339,
-        "carrollite": 0.12783,
-        "heterogenite": 0.07403,
-        "asbolane": 0.07403,
-        "lazurite": 0.12783,
-        "hauyne": 0.12783,
-        "sodalite": 0.07403,
-        "nosean": 0.07403,
-        "nepheline": 0.07403,
-        "cancrinite": 0.07403,
-        "meionite": 0.07415,
-        "wollastonite": 0.07403,
-        "forsterite": 0.07414,
-        "spinel": 0.12783,
-        "lapis-lazuli": 0.06339,
-        "hackmanite": 0.06339,
-        "pietersite": 0.12783,
-        "tugtupite": 0.06339,
-        "eudialyte": 0.07414,
-        "vivianite": 0.07403,
-        "metavivianite": 0.07414,
-        "santabarbaraite": 0.07414,
-        "ankerite": 0.07403,
-        "strengite": 0.12783,
-        "phosphosiderite": 0.06339,
-        "rockbridgeite": 0.07403,
-        "dufrenite": 0.12783,
-        "wavellite": 0.07414,
-        "variscite": 0.07414,
-        "fluorapatite": 0.07403,
-        "hydroxylapatite": 0.07403,
-        "brushite": 0.07403,
-        "monetite": 0.07414,
-        "crandallite": 0.07403,
-        "goyazite": 0.12783,
-        "wardite": 0.12783,
-        "svanbergite": 0.12783,
-        "rhodochrosite": 0.06339,
-        "kutnohorite": 0.07403,
-        "ammolite": 0.01513,
-        "carnelian": 0.07414,
-        "amber": 0.06339,
-        "gold": 0.12783,
-        "platinum": 0.03921,
-        "osmium": 0.03325,
-        "laurite": 0.12783,
-        "zircon": 0.07414,
-        "chromite": 0.07403,
-        "sulphur": 0.07403,
-        "cristobalite": 0.07403,
-        "tridymite": 0.12783,
-        "sanidine": 0.07403,
-        "anorthite": 0.07403,
-        "augite": 0.07403,
-        "leucite": 0.07403,
-        "enstatite": 0.07403,
-        "pseudobrookite": 0.12783,
-        "hercynite": 0.12783,
-        "opal": 0.07414,
-        "black-opal": 0.03921,
-        "fire-opal": 0.12783,
-        "boulder-opal": 0.12783,
-        "labradorite": 0.12783,
-        "sunstone": 0.07414,
-        "fire-agate": 0.06339,
-        "moss-agate": 0.07414,
-        "rainbow-obsidian": 0.06339,
-        "onyx": 0.07414,
-        "laguna-agate": 0.12783,
-        "smithsonite": 0.07403,
-        "hemimorphite": 0.07403,
-        "hydrozincite": 0.07403,
-        "aurichalcite": 0.12783,
-        "rosasite": 0.07414,
-        "willemite": 0.12783,
-        "franklinite": 0.07403,
-        "zincite": 0.03921,
-        "anglesite": 0.07414,
-        "cerussite": 0.07414,
-        "crocoite": 0.06339,
-        "wulfenite": 0.06339,
-        "vanadinite": 0.12783
-      },
-      "counterweight": {
-        "malachite": 2.85271,
+      "fine-tip": {
+        "malachite": 3.33672,
         "chrysocolla": 0.88189,
         "azurite": 1.10237,
-        "cuprite": 0.85581,
-        "covellite": 0.1368,
-        "chalcanthite": 0.1368,
-        "dolomite": 13.0,
-        "calcite": 2.85271,
-        "hematite": 38.0,
+        "cuprite": 0.55612,
+        "covellite": 0.10142,
+        "chalcanthite": 0.10142,
+        "dolomite": 6.0,
+        "calcite": 0.55612,
+        "hematite": 10.0,
         "lepidocrocite": 0.66142,
-        "goethite": 5.0,
-        "magnetite": 9.0,
+        "goethite": 6.0,
+        "magnetite": 6.0,
         "pyrolusite": 0.66142,
-        "manganite": 0.85581,
+        "manganite": 0.55612,
         "ferrihydrite": 0.66142,
-        "spodumene": 0.85581,
-        "kunzite": 0.04093,
+        "spodumene": 0.02781,
+        "kunzite": 0.04491,
         "elbaite": 0.88189,
-        "fluor-liddicoatite": 0.01611,
-        "rutile": 0.57054,
-        "ilmenite": 0.57054,
-        "sperrylite": 0.06786,
-        "diamond": 0.02334,
-        "iridium": 0.035,
+        "fluor-liddicoatite": 0.01139,
+        "rutile": 1.33469,
+        "ilmenite": 3.33672,
+        "sperrylite": 0.05536,
+        "diamond": 0.01567,
+        "iridium": 0.03417,
         "aragonite": 0.0735,
-        "gypsum": 0.07132,
+        "gypsum": 0.55612,
         "anhydrite": 0.0735,
-        "kaolinite": 0.07132,
+        "kaolinite": 0.02781,
         "dickite": 0.0735,
         "halloysite": 0.07349,
-        "talc": 0.07132,
+        "talc": 0.55612,
         "brucite": 0.07349,
         "maghemite": 0.07349,
-        "romanechite": 0.1368,
-        "birnessite": 0.1368,
-        "tiger-s-eye": 0.1368,
+        "romanechite": 0.10142,
+        "birnessite": 0.10142,
+        "tiger-s-eye": 0.10142,
         "copper": 0.07349,
-        "chalcopyrite": 0.07132,
+        "chalcopyrite": 0.02781,
         "bornite": 0.07349,
-        "chalcocite": 0.07132,
+        "chalcocite": 3.33672,
         "tenorite": 0.07349,
-        "turquoise": 0.06786,
-        "dioptase": 0.06786,
-        "brochantite": 0.07132,
-        "atacamite": 0.07132,
+        "turquoise": 0.05536,
+        "dioptase": 0.05536,
+        "brochantite": 0.02781,
+        "atacamite": 0.55612,
         "clinoatacamite": 0.07349,
-        "shattuckite": 0.06786,
-        "plancheite": 0.07132,
-        "ajoite": 0.06786,
-        "papagoite": 0.04093,
+        "shattuckite": 0.05536,
+        "plancheite": 0.02781,
+        "ajoite": 0.05536,
+        "papagoite": 0.04491,
         "cornetite": 0.07349,
-        "halite": 0.07132,
-        "sylvite": 0.07132,
-        "carnallite": 0.07132,
-        "kieserite": 0.07132,
+        "halite": 0.02781,
+        "sylvite": 0.55612,
+        "carnallite": 0.55612,
+        "kieserite": 0.02781,
         "epsomite": 0.07349,
         "thenardite": 0.07349,
-        "mirabilite": 0.1368,
+        "mirabilite": 0.10142,
         "glauberite": 0.07349,
         "celestine": 0.07349,
-        "baryte": 0.07132,
+        "baryte": 0.55612,
         "selenite": 0.07349,
-        "pearl": 0.06786,
-        "borax": 0.07132,
+        "pearl": 0.05536,
+        "borax": 0.55612,
         "ulexite": 0.07349,
-        "colemanite": 0.07132,
+        "colemanite": 1.33469,
         "kernite": 0.07349,
-        "hydroboracite": 0.1368,
-        "searlesite": 0.1368,
-        "trona": 0.07132,
-        "nahcolite": 0.07132,
+        "hydroboracite": 0.10142,
+        "searlesite": 0.10142,
+        "trona": 0.55612,
+        "nahcolite": 0.02781,
         "gaylussite": 0.07349,
-        "hanksite": 0.1368,
-        "quartz": 0.07132,
-        "albite": 0.07132,
-        "microcline": 0.07132,
-        "orthoclase": 0.07132,
-        "muscovite": 0.07132,
+        "hanksite": 0.10142,
+        "quartz": 0.02781,
+        "albite": 0.55612,
+        "microcline": 0.55612,
+        "orthoclase": 1.33469,
+        "muscovite": 0.02781,
         "annite": 0.07349,
         "phlogopite": 0.07349,
-        "schorl": 0.07132,
-        "beryl": 0.1368,
-        "columbite-fe": 0.1368,
+        "schorl": 1.33469,
+        "beryl": 0.10142,
+        "columbite-fe": 0.10142,
         "amethyst": 0.07349,
-        "ametrine": 0.06786,
+        "ametrine": 0.05536,
         "citrine": 0.07349,
         "rose-quartz": 0.07349,
-        "smoky-quartz": 0.07132,
-        "emerald": 0.04093,
-        "aquamarine": 0.06786,
+        "smoky-quartz": 1.33469,
+        "emerald": 0.04491,
+        "aquamarine": 0.05536,
         "amazonite": 0.07349,
-        "moonstone": 0.06786,
-        "bloodstone": 0.1368,
-        "red-beryl": 0.01611,
-        "rutilated-quartz": 0.06786,
-        "petalite": 0.07132,
-        "eucryptite": 0.1368,
+        "moonstone": 0.05536,
+        "bloodstone": 0.10142,
+        "red-beryl": 0.01139,
+        "rutilated-quartz": 0.05536,
+        "petalite": 0.02781,
+        "eucryptite": 0.10142,
         "amblygonite": 0.07349,
-        "montebrasite": 0.07132,
-        "triphylite": 0.07132,
-        "lithiophilite": 0.07132,
+        "montebrasite": 1.33469,
+        "triphylite": 0.55612,
+        "lithiophilite": 0.55612,
         "polylithionite": 0.07349,
         "danburite": 0.07349,
-        "pezzottaite-cs": 0.035,
-        "morganite": 0.06786,
-        "heliodor": 0.13679,
-        "watermelon-tourmaline": 0.06786,
-        "paraiba-tourmaline": 0.02334,
-        "rainbow-fluorite": 0.06786,
-        "cassiterite": 0.07132,
-        "ferberite": 0.07132,
-        "hubnerite": 0.13679,
+        "pezzottaite-cs": 0.03417,
+        "morganite": 0.05536,
+        "heliodor": 0.10142,
+        "watermelon-tourmaline": 0.05536,
+        "paraiba-tourmaline": 0.01567,
+        "rainbow-fluorite": 0.05536,
+        "cassiterite": 0.02781,
+        "ferberite": 0.55612,
+        "hubnerite": 0.10142,
         "scheelite": 0.07349,
-        "topaz": 0.13679,
-        "fluorite": 0.07132,
-        "bismuth": 0.06786,
+        "topaz": 0.10142,
+        "fluorite": 0.55612,
+        "bismuth": 0.05536,
         "bismuthinite": 0.07349,
-        "molybdenite": 0.07132,
-        "sanmartinite": 0.13679,
-        "imperial-topaz": 0.06786,
+        "molybdenite": 0.55612,
+        "sanmartinite": 0.10142,
+        "imperial-topaz": 0.05536,
         "acanthite": 0.07349,
-        "pyrargyrite": 0.06786,
-        "proustite": 0.04093,
-        "stephanite": 0.13679,
-        "polybasite": 0.13679,
-        "galena": 0.07132,
-        "sphalerite": 0.07132,
-        "siderite": 0.07132,
-        "marcasite": 0.07132,
+        "pyrargyrite": 0.05536,
+        "proustite": 0.04491,
+        "stephanite": 0.10142,
+        "polybasite": 0.10142,
+        "galena": 0.55612,
+        "sphalerite": 0.55612,
+        "siderite": 0.55612,
+        "marcasite": 0.55612,
         "pyrite": 0.07349,
-        "almandine": 0.07132,
-        "pyrope": 0.13679,
-        "spessartine": 0.13679,
-        "grossular": 0.07132,
-        "andradite": 0.13679,
-        "uvarovite": 0.06786,
-        "kyanite": 0.07132,
-        "sillimanite": 0.07132,
-        "andalusite": 0.07132,
+        "almandine": 0.55612,
+        "pyrope": 0.10142,
+        "spessartine": 0.10142,
+        "grossular": 1.33469,
+        "andradite": 0.10142,
+        "uvarovite": 0.05536,
+        "kyanite": 3.33672,
+        "sillimanite": 0.55612,
+        "andalusite": 0.55612,
         "staurolite": 0.07349,
-        "corundum": 0.07132,
-        "chrysoberyl": 0.06786,
+        "corundum": 0.02781,
+        "chrysoberyl": 0.05536,
         "cordierite": 0.07349,
-        "ruby": 0.06786,
-        "sapphire": 0.06786,
-        "alexandrite": 0.02333,
-        "painite": 0.02333,
-        "serendibite": 0.035,
-        "jadeite": 0.13679,
-        "omphacite": 0.07132,
-        "diopside": 0.07132,
+        "ruby": 0.05536,
+        "sapphire": 0.05536,
+        "alexandrite": 0.01567,
+        "painite": 0.01566,
+        "serendibite": 0.03417,
+        "jadeite": 0.10142,
+        "omphacite": 0.55612,
+        "diopside": 0.02781,
         "aegirine": 0.07349,
-        "epidote": 0.07132,
-        "clinozoisite": 0.07132,
-        "vesuvianite": 0.13679,
-        "zoisite": 0.07132,
-        "rhodonite": 0.13679,
+        "epidote": 0.55612,
+        "clinozoisite": 0.55612,
+        "vesuvianite": 0.10142,
+        "zoisite": 0.55612,
+        "rhodonite": 0.10142,
         "piemontite": 0.07349,
-        "benitoite": 0.06786,
-        "sugilite": 0.13679,
+        "benitoite": 0.05536,
+        "sugilite": 0.10142,
         "titanite": 0.07349,
-        "charoite": 0.06786,
-        "grandidierite": 0.02333,
-        "clinochlore": 0.07132,
-        "tanzanite": 0.04093,
+        "charoite": 0.05536,
+        "grandidierite": 0.01566,
+        "clinochlore": 0.02781,
+        "tanzanite": 0.04491,
         "nephrite": 0.07349,
-        "jeremejevite": 0.035,
-        "celadonite": 0.07132,
-        "saponite": 0.07132,
-        "analcime": 0.07132,
-        "chabazite-ca": 0.07132,
-        "heulandite-ca": 0.07132,
+        "jeremejevite": 0.03416,
+        "celadonite": 0.02781,
+        "saponite": 0.55612,
+        "analcime": 0.02781,
+        "chabazite-ca": 0.55612,
+        "heulandite-ca": 1.33469,
         "stilbite-ca": 0.07349,
-        "natrolite": 0.07132,
+        "natrolite": 0.55612,
         "mesolite": 0.07349,
-        "okenite": 0.13679,
-        "fluorapophyllite-k": 0.13679,
+        "okenite": 0.10142,
+        "fluorapophyllite-k": 0.10141,
         "pectolite": 0.07349,
-        "cavansite": 0.04092,
-        "pentagonite": 0.06786,
-        "larimar": 0.06786,
-        "peridot": 0.13679,
+        "cavansite": 0.04491,
+        "pentagonite": 0.05536,
+        "larimar": 0.05536,
+        "peridot": 0.10141,
         "blue-lace-agate": 0.07349,
-        "erythrite": 0.13679,
+        "erythrite": 0.10141,
         "annabergite": 0.07349,
-        "cobaltite": 0.07132,
+        "cobaltite": 0.55612,
         "skutterudite": 0.07349,
-        "nickeline": 0.07132,
-        "gersdorffite": 0.13679,
-        "millerite": 0.06786,
-        "carrollite": 0.13679,
-        "heterogenite": 0.07132,
-        "asbolane": 0.07132,
-        "lazurite": 0.13679,
-        "hauyne": 0.13679,
-        "sodalite": 0.07132,
-        "nosean": 0.07132,
-        "nepheline": 0.07132,
-        "cancrinite": 0.07132,
+        "nickeline": 0.55612,
+        "gersdorffite": 0.10141,
+        "millerite": 0.05536,
+        "carrollite": 0.10141,
+        "heterogenite": 0.55612,
+        "asbolane": 1.33469,
+        "lazurite": 0.10141,
+        "hauyne": 0.10141,
+        "sodalite": 0.55612,
+        "nosean": 0.02781,
+        "nepheline": 0.02781,
+        "cancrinite": 1.33469,
         "meionite": 0.07349,
-        "wollastonite": 0.07132,
+        "wollastonite": 0.02781,
         "forsterite": 0.07349,
-        "spinel": 0.13679,
-        "lapis-lazuli": 0.06785,
-        "hackmanite": 0.06785,
-        "pietersite": 0.13679,
-        "tugtupite": 0.06785,
+        "spinel": 0.10141,
+        "lapis-lazuli": 0.05535,
+        "hackmanite": 0.05535,
+        "pietersite": 0.10141,
+        "tugtupite": 0.05535,
         "eudialyte": 0.07349,
-        "vivianite": 0.07132,
+        "vivianite": 0.55612,
         "metavivianite": 0.07349,
         "santabarbaraite": 0.07349,
-        "ankerite": 0.07132,
-        "strengite": 0.13679,
-        "phosphosiderite": 0.06785,
-        "rockbridgeite": 0.07132,
-        "dufrenite": 0.13679,
+        "ankerite": 0.55612,
+        "strengite": 0.10141,
+        "phosphosiderite": 0.05535,
+        "rockbridgeite": 0.02781,
+        "dufrenite": 0.10141,
         "wavellite": 0.07349,
         "variscite": 0.07349,
-        "fluorapatite": 0.07132,
-        "hydroxylapatite": 0.07132,
-        "brushite": 0.07131,
+        "fluorapatite": 0.55612,
+        "hydroxylapatite": 0.02781,
+        "brushite": 0.02781,
         "monetite": 0.07349,
-        "crandallite": 0.07131,
-        "goyazite": 0.13679,
-        "wardite": 0.13679,
-        "svanbergite": 0.13679,
-        "rhodochrosite": 0.06785,
-        "kutnohorite": 0.07131,
-        "ammolite": 0.01611,
+        "crandallite": 0.0278,
+        "goyazite": 0.10141,
+        "wardite": 0.10141,
+        "svanbergite": 0.10141,
+        "rhodochrosite": 0.05535,
+        "kutnohorite": 0.0278,
+        "ammolite": 0.01139,
         "carnelian": 0.07349,
-        "amber": 0.06785,
-        "gold": 0.13679,
-        "platinum": 0.04092,
-        "osmium": 0.035,
-        "laurite": 0.13679,
+        "amber": 0.05535,
+        "gold": 0.10141,
+        "platinum": 0.04491,
+        "osmium": 0.03416,
+        "laurite": 0.10141,
         "zircon": 0.07349,
-        "chromite": 0.07131,
-        "sulphur": 0.07131,
-        "cristobalite": 0.07131,
-        "tridymite": 0.13679,
-        "sanidine": 0.07131,
-        "anorthite": 0.07131,
-        "augite": 0.07131,
-        "leucite": 0.07131,
-        "enstatite": 0.07131,
-        "pseudobrookite": 0.13679,
-        "hercynite": 0.13679,
+        "chromite": 1.33469,
+        "sulphur": 0.55612,
+        "cristobalite": 0.55612,
+        "tridymite": 0.10141,
+        "sanidine": 0.55612,
+        "anorthite": 0.0278,
+        "augite": 0.0278,
+        "leucite": 0.55612,
+        "enstatite": 0.0278,
+        "pseudobrookite": 0.10141,
+        "hercynite": 0.10141,
         "opal": 0.07349,
-        "black-opal": 0.04092,
-        "fire-opal": 0.13679,
-        "boulder-opal": 0.13679,
-        "labradorite": 0.13679,
+        "black-opal": 0.0449,
+        "fire-opal": 0.10141,
+        "boulder-opal": 0.10141,
+        "labradorite": 0.10141,
         "sunstone": 0.07349,
-        "fire-agate": 0.06785,
+        "fire-agate": 0.05535,
         "moss-agate": 0.07349,
-        "rainbow-obsidian": 0.06785,
+        "rainbow-obsidian": 0.05535,
         "onyx": 0.07349,
-        "laguna-agate": 0.13679,
-        "smithsonite": 0.07131,
-        "hemimorphite": 0.07131,
-        "hydrozincite": 0.07131,
-        "aurichalcite": 0.13679,
+        "laguna-agate": 0.10141,
+        "smithsonite": 0.55612,
+        "hemimorphite": 0.0278,
+        "hydrozincite": 0.0278,
+        "aurichalcite": 0.10141,
         "rosasite": 0.07349,
-        "willemite": 0.13679,
-        "franklinite": 0.07131,
-        "zincite": 0.04092,
+        "willemite": 0.10141,
+        "franklinite": 1.33469,
+        "zincite": 0.0449,
         "anglesite": 0.07349,
         "cerussite": 0.07349,
-        "crocoite": 0.06785,
-        "wulfenite": 0.06785,
-        "vanadinite": 0.13679
+        "crocoite": 0.05535,
+        "wulfenite": 0.05535,
+        "vanadinite": 0.10141
       },
-      "faultbreaker": {
-        "malachite": 2.74419,
-        "chrysocolla": 0.87402,
-        "azurite": 1.09252,
-        "cuprite": 0.82326,
-        "covellite": 0.14576,
-        "chalcanthite": 0.14576,
-        "dolomite": 13.0,
-        "calcite": 2.74419,
-        "hematite": 38.0,
-        "lepidocrocite": 0.65551,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.65551,
-        "manganite": 0.82326,
-        "ferrihydrite": 0.65551,
-        "spodumene": 0.82326,
-        "kunzite": 0.04264,
-        "elbaite": 0.87402,
-        "fluor-liddicoatite": 0.01709,
-        "rutile": 0.54884,
-        "ilmenite": 0.54884,
-        "sperrylite": 0.07233,
-        "diamond": 0.025,
-        "iridium": 0.03675,
-        "aragonite": 0.07284,
-        "gypsum": 0.06861,
-        "anhydrite": 0.07284,
-        "kaolinite": 0.06861,
-        "dickite": 0.07284,
-        "halloysite": 0.07284,
-        "talc": 0.06861,
-        "brucite": 0.07284,
-        "maghemite": 0.07284,
-        "romanechite": 0.14576,
-        "birnessite": 0.14576,
-        "tiger-s-eye": 0.14576,
-        "copper": 0.07284,
-        "chalcopyrite": 0.06861,
-        "bornite": 0.07284,
-        "chalcocite": 0.06861,
-        "tenorite": 0.07284,
-        "turquoise": 0.07233,
-        "dioptase": 0.07233,
-        "brochantite": 0.06861,
-        "atacamite": 0.06861,
-        "clinoatacamite": 0.07284,
-        "shattuckite": 0.07233,
-        "plancheite": 0.06861,
-        "ajoite": 0.07233,
-        "papagoite": 0.04264,
-        "cornetite": 0.07284,
-        "halite": 0.06861,
-        "sylvite": 0.06861,
-        "carnallite": 0.06861,
-        "kieserite": 0.06861,
-        "epsomite": 0.07284,
-        "thenardite": 0.07284,
-        "mirabilite": 0.14576,
-        "glauberite": 0.07284,
-        "celestine": 0.07284,
-        "baryte": 0.06861,
-        "selenite": 0.07284,
-        "pearl": 0.07232,
-        "borax": 0.06861,
-        "ulexite": 0.07284,
-        "colemanite": 0.06861,
-        "kernite": 0.07284,
-        "hydroboracite": 0.14576,
-        "searlesite": 0.14576,
-        "trona": 0.06861,
-        "nahcolite": 0.06861,
-        "gaylussite": 0.07284,
-        "hanksite": 0.14576,
-        "quartz": 0.06861,
-        "albite": 0.06861,
-        "microcline": 0.06861,
-        "orthoclase": 0.06861,
-        "muscovite": 0.06861,
-        "annite": 0.07284,
-        "phlogopite": 0.07284,
-        "schorl": 0.06861,
-        "beryl": 0.14576,
-        "columbite-fe": 0.14576,
-        "amethyst": 0.07284,
-        "ametrine": 0.07232,
-        "citrine": 0.07284,
-        "rose-quartz": 0.07284,
-        "smoky-quartz": 0.06861,
-        "emerald": 0.04264,
-        "aquamarine": 0.07232,
-        "amazonite": 0.07284,
-        "moonstone": 0.07232,
-        "bloodstone": 0.14576,
-        "red-beryl": 0.01708,
-        "rutilated-quartz": 0.07232,
-        "petalite": 0.06861,
-        "eucryptite": 0.14576,
-        "amblygonite": 0.07284,
-        "montebrasite": 0.06861,
-        "triphylite": 0.06861,
-        "lithiophilite": 0.06861,
-        "polylithionite": 0.07284,
-        "danburite": 0.07284,
-        "pezzottaite-cs": 0.03675,
-        "morganite": 0.07232,
-        "heliodor": 0.14576,
-        "watermelon-tourmaline": 0.07232,
-        "paraiba-tourmaline": 0.025,
-        "rainbow-fluorite": 0.07232,
-        "cassiterite": 0.06861,
-        "ferberite": 0.06861,
-        "hubnerite": 0.14576,
-        "scheelite": 0.07283,
-        "topaz": 0.14576,
-        "fluorite": 0.06861,
-        "bismuth": 0.07232,
-        "bismuthinite": 0.07283,
-        "molybdenite": 0.06861,
-        "sanmartinite": 0.14576,
-        "imperial-topaz": 0.07232,
-        "acanthite": 0.07283,
-        "pyrargyrite": 0.07232,
-        "proustite": 0.04264,
-        "stephanite": 0.14576,
-        "polybasite": 0.14576,
-        "galena": 0.06861,
-        "sphalerite": 0.06861,
-        "siderite": 0.06861,
-        "marcasite": 0.06861,
-        "pyrite": 0.07283,
-        "almandine": 0.0686,
-        "pyrope": 0.14576,
-        "spessartine": 0.14576,
-        "grossular": 0.0686,
-        "andradite": 0.14576,
-        "uvarovite": 0.07232,
-        "kyanite": 0.0686,
-        "sillimanite": 0.0686,
-        "andalusite": 0.0686,
-        "staurolite": 0.07283,
-        "corundum": 0.0686,
-        "chrysoberyl": 0.07232,
-        "cordierite": 0.07283,
-        "ruby": 0.07232,
-        "sapphire": 0.07232,
-        "alexandrite": 0.025,
-        "painite": 0.025,
-        "serendibite": 0.03675,
-        "jadeite": 0.14576,
-        "omphacite": 0.0686,
-        "diopside": 0.0686,
-        "aegirine": 0.07283,
-        "epidote": 0.0686,
-        "clinozoisite": 0.0686,
-        "vesuvianite": 0.14576,
-        "zoisite": 0.0686,
-        "rhodonite": 0.14576,
-        "piemontite": 0.07283,
-        "benitoite": 0.07232,
-        "sugilite": 0.14575,
-        "titanite": 0.07283,
-        "charoite": 0.07232,
-        "grandidierite": 0.025,
-        "clinochlore": 0.0686,
-        "tanzanite": 0.04264,
-        "nephrite": 0.07283,
-        "jeremejevite": 0.03675,
-        "celadonite": 0.0686,
-        "saponite": 0.0686,
-        "analcime": 0.0686,
-        "chabazite-ca": 0.0686,
-        "heulandite-ca": 0.0686,
-        "stilbite-ca": 0.07283,
-        "natrolite": 0.0686,
-        "mesolite": 0.07283,
-        "okenite": 0.14575,
-        "fluorapophyllite-k": 0.14575,
-        "pectolite": 0.07283,
-        "cavansite": 0.04264,
-        "pentagonite": 0.07232,
-        "larimar": 0.07232,
-        "peridot": 0.14575,
-        "blue-lace-agate": 0.07283,
-        "erythrite": 0.14575,
-        "annabergite": 0.07283,
-        "cobaltite": 0.0686,
-        "skutterudite": 0.07283,
-        "nickeline": 0.0686,
-        "gersdorffite": 0.14575,
-        "millerite": 0.07232,
-        "carrollite": 0.14575,
-        "heterogenite": 0.0686,
-        "asbolane": 0.0686,
-        "lazurite": 0.14575,
-        "hauyne": 0.14575,
-        "sodalite": 0.0686,
-        "nosean": 0.0686,
-        "nepheline": 0.0686,
-        "cancrinite": 0.0686,
-        "meionite": 0.07283,
-        "wollastonite": 0.0686,
-        "forsterite": 0.07283,
-        "spinel": 0.14575,
-        "lapis-lazuli": 0.07232,
-        "hackmanite": 0.07232,
-        "pietersite": 0.14575,
-        "tugtupite": 0.07232,
-        "eudialyte": 0.07283,
-        "vivianite": 0.0686,
-        "metavivianite": 0.07283,
-        "santabarbaraite": 0.07283,
-        "ankerite": 0.0686,
-        "strengite": 0.14575,
-        "phosphosiderite": 0.07232,
-        "rockbridgeite": 0.0686,
-        "dufrenite": 0.14575,
-        "wavellite": 0.07283,
-        "variscite": 0.07283,
-        "fluorapatite": 0.0686,
-        "hydroxylapatite": 0.0686,
-        "brushite": 0.0686,
-        "monetite": 0.07283,
-        "crandallite": 0.0686,
-        "goyazite": 0.14575,
-        "wardite": 0.14575,
-        "svanbergite": 0.14575,
-        "rhodochrosite": 0.07232,
-        "kutnohorite": 0.0686,
-        "ammolite": 0.01708,
-        "carnelian": 0.07283,
-        "amber": 0.07232,
-        "gold": 0.14575,
-        "platinum": 0.04264,
-        "osmium": 0.03675,
-        "laurite": 0.14575,
-        "zircon": 0.07283,
-        "chromite": 0.0686,
-        "sulphur": 0.0686,
-        "cristobalite": 0.0686,
-        "tridymite": 0.14575,
-        "sanidine": 0.0686,
-        "anorthite": 0.0686,
-        "augite": 0.0686,
-        "leucite": 0.0686,
-        "enstatite": 0.0686,
-        "pseudobrookite": 0.14575,
-        "hercynite": 0.14575,
-        "opal": 0.07283,
-        "black-opal": 0.04264,
-        "fire-opal": 0.14575,
-        "boulder-opal": 0.14575,
-        "labradorite": 0.14575,
-        "sunstone": 0.07283,
-        "fire-agate": 0.07232,
-        "moss-agate": 0.07283,
-        "rainbow-obsidian": 0.07232,
-        "onyx": 0.07283,
-        "laguna-agate": 0.14575,
-        "smithsonite": 0.0686,
-        "hemimorphite": 0.0686,
-        "hydrozincite": 0.0686,
-        "aurichalcite": 0.14575,
-        "rosasite": 0.07283,
-        "willemite": 0.14575,
-        "franklinite": 0.0686,
-        "zincite": 0.04263,
-        "anglesite": 0.07283,
-        "cerussite": 0.07283,
-        "crocoite": 0.07232,
-        "wulfenite": 0.07232,
-        "vanadinite": 0.14575
-      },
-      "seamfinder": {
-        "malachite": 2.63566,
-        "chrysocolla": 0.86614,
-        "azurite": 1.08267,
-        "cuprite": 0.7907,
-        "covellite": 0.15472,
-        "chalcanthite": 0.15472,
-        "dolomite": 13.0,
-        "calcite": 2.63566,
-        "hematite": 38.0,
-        "lepidocrocite": 0.6496,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.6496,
-        "manganite": 0.7907,
-        "ferrihydrite": 0.6496,
-        "spodumene": 0.7907,
-        "kunzite": 0.04436,
-        "elbaite": 0.86614,
-        "fluor-liddicoatite": 0.01806,
-        "rutile": 0.52714,
-        "ilmenite": 0.52714,
-        "sperrylite": 0.07679,
-        "diamond": 0.02667,
-        "iridium": 0.0385,
-        "aragonite": 0.07218,
-        "gypsum": 0.0659,
-        "anhydrite": 0.07218,
-        "kaolinite": 0.0659,
-        "dickite": 0.07218,
-        "halloysite": 0.07218,
-        "talc": 0.0659,
-        "brucite": 0.07218,
-        "maghemite": 0.07218,
-        "romanechite": 0.15472,
-        "birnessite": 0.15472,
-        "tiger-s-eye": 0.15472,
-        "copper": 0.07218,
-        "chalcopyrite": 0.0659,
-        "bornite": 0.07218,
-        "chalcocite": 0.0659,
-        "tenorite": 0.07218,
-        "turquoise": 0.07679,
-        "dioptase": 0.07679,
-        "brochantite": 0.0659,
-        "atacamite": 0.0659,
-        "clinoatacamite": 0.07218,
-        "shattuckite": 0.07679,
-        "plancheite": 0.0659,
-        "ajoite": 0.07679,
-        "papagoite": 0.04436,
-        "cornetite": 0.07218,
-        "halite": 0.0659,
-        "sylvite": 0.0659,
-        "carnallite": 0.06589,
-        "kieserite": 0.06589,
-        "epsomite": 0.07218,
-        "thenardite": 0.07218,
-        "mirabilite": 0.15472,
-        "glauberite": 0.07218,
-        "celestine": 0.07218,
-        "baryte": 0.06589,
-        "selenite": 0.07218,
-        "pearl": 0.07679,
-        "borax": 0.06589,
-        "ulexite": 0.07218,
-        "colemanite": 0.06589,
-        "kernite": 0.07218,
-        "hydroboracite": 0.15472,
-        "searlesite": 0.15472,
-        "trona": 0.06589,
-        "nahcolite": 0.06589,
-        "gaylussite": 0.07218,
-        "hanksite": 0.15472,
-        "quartz": 0.06589,
-        "albite": 0.06589,
-        "microcline": 0.06589,
-        "orthoclase": 0.06589,
-        "muscovite": 0.06589,
-        "annite": 0.07218,
-        "phlogopite": 0.07218,
-        "schorl": 0.06589,
-        "beryl": 0.15472,
-        "columbite-fe": 0.15472,
-        "amethyst": 0.07218,
-        "ametrine": 0.07679,
-        "citrine": 0.07218,
-        "rose-quartz": 0.07218,
-        "smoky-quartz": 0.06589,
-        "emerald": 0.04435,
-        "aquamarine": 0.07679,
-        "amazonite": 0.07218,
-        "moonstone": 0.07679,
-        "bloodstone": 0.15472,
-        "red-beryl": 0.01805,
-        "rutilated-quartz": 0.07679,
-        "petalite": 0.06589,
-        "eucryptite": 0.15472,
-        "amblygonite": 0.07218,
-        "montebrasite": 0.06589,
-        "triphylite": 0.06589,
-        "lithiophilite": 0.06589,
-        "polylithionite": 0.07218,
-        "danburite": 0.07218,
-        "pezzottaite-cs": 0.0385,
-        "morganite": 0.07679,
-        "heliodor": 0.15472,
-        "watermelon-tourmaline": 0.07679,
-        "paraiba-tourmaline": 0.02667,
-        "rainbow-fluorite": 0.07679,
-        "cassiterite": 0.06589,
-        "ferberite": 0.06589,
-        "hubnerite": 0.15472,
-        "scheelite": 0.07218,
-        "topaz": 0.15472,
-        "fluorite": 0.06589,
-        "bismuth": 0.07679,
-        "bismuthinite": 0.07218,
-        "molybdenite": 0.06589,
-        "sanmartinite": 0.15472,
-        "imperial-topaz": 0.07679,
-        "acanthite": 0.07218,
-        "pyrargyrite": 0.07679,
-        "proustite": 0.04435,
-        "stephanite": 0.15472,
-        "polybasite": 0.15472,
-        "galena": 0.06589,
-        "sphalerite": 0.06589,
-        "siderite": 0.06589,
-        "marcasite": 0.06589,
-        "pyrite": 0.07218,
-        "almandine": 0.06589,
-        "pyrope": 0.15472,
-        "spessartine": 0.15472,
-        "grossular": 0.06589,
-        "andradite": 0.15472,
-        "uvarovite": 0.07679,
-        "kyanite": 0.06589,
-        "sillimanite": 0.06589,
-        "andalusite": 0.06589,
-        "staurolite": 0.07218,
-        "corundum": 0.06589,
-        "chrysoberyl": 0.07679,
-        "cordierite": 0.07218,
-        "ruby": 0.07679,
-        "sapphire": 0.07679,
-        "alexandrite": 0.02667,
-        "painite": 0.02666,
-        "serendibite": 0.0385,
-        "jadeite": 0.15472,
-        "omphacite": 0.06589,
-        "diopside": 0.06589,
-        "aegirine": 0.07218,
-        "epidote": 0.06589,
-        "clinozoisite": 0.06589,
-        "vesuvianite": 0.15472,
-        "zoisite": 0.06589,
-        "rhodonite": 0.15472,
-        "piemontite": 0.07218,
-        "benitoite": 0.07678,
-        "sugilite": 0.15472,
-        "titanite": 0.07218,
-        "charoite": 0.07678,
-        "grandidierite": 0.02666,
-        "clinochlore": 0.06589,
-        "tanzanite": 0.04435,
-        "nephrite": 0.07218,
-        "jeremejevite": 0.0385,
-        "celadonite": 0.06589,
-        "saponite": 0.06589,
-        "analcime": 0.06589,
-        "chabazite-ca": 0.06589,
-        "heulandite-ca": 0.06589,
-        "stilbite-ca": 0.07218,
-        "natrolite": 0.06589,
-        "mesolite": 0.07218,
-        "okenite": 0.15472,
-        "fluorapophyllite-k": 0.15472,
-        "pectolite": 0.07218,
-        "cavansite": 0.04435,
-        "pentagonite": 0.07678,
-        "larimar": 0.07678,
-        "peridot": 0.15472,
-        "blue-lace-agate": 0.07218,
-        "erythrite": 0.15472,
-        "annabergite": 0.07218,
-        "cobaltite": 0.06589,
-        "skutterudite": 0.07218,
-        "nickeline": 0.06589,
-        "gersdorffite": 0.15472,
-        "millerite": 0.07678,
-        "carrollite": 0.15472,
-        "heterogenite": 0.06589,
-        "asbolane": 0.06589,
-        "lazurite": 0.15472,
-        "hauyne": 0.15472,
-        "sodalite": 0.06589,
-        "nosean": 0.06589,
-        "nepheline": 0.06589,
-        "cancrinite": 0.06589,
-        "meionite": 0.07218,
-        "wollastonite": 0.06589,
-        "forsterite": 0.07218,
-        "spinel": 0.15472,
-        "lapis-lazuli": 0.07678,
-        "hackmanite": 0.07678,
-        "pietersite": 0.15472,
-        "tugtupite": 0.07678,
-        "eudialyte": 0.07218,
-        "vivianite": 0.06589,
-        "metavivianite": 0.07218,
-        "santabarbaraite": 0.07218,
-        "ankerite": 0.06589,
-        "strengite": 0.15472,
-        "phosphosiderite": 0.07678,
-        "rockbridgeite": 0.06589,
-        "dufrenite": 0.15471,
-        "wavellite": 0.07218,
-        "variscite": 0.07218,
-        "fluorapatite": 0.06589,
-        "hydroxylapatite": 0.06589,
-        "brushite": 0.06589,
-        "monetite": 0.07218,
-        "crandallite": 0.06589,
-        "goyazite": 0.15471,
-        "wardite": 0.15471,
-        "svanbergite": 0.15471,
-        "rhodochrosite": 0.07678,
-        "kutnohorite": 0.06589,
-        "ammolite": 0.01805,
-        "carnelian": 0.07218,
-        "amber": 0.07678,
-        "gold": 0.15471,
-        "platinum": 0.04435,
-        "osmium": 0.0385,
-        "laurite": 0.15471,
-        "zircon": 0.07218,
-        "chromite": 0.06589,
-        "sulphur": 0.06589,
-        "cristobalite": 0.06589,
-        "tridymite": 0.15471,
-        "sanidine": 0.06589,
-        "anorthite": 0.06589,
-        "augite": 0.06589,
-        "leucite": 0.06589,
-        "enstatite": 0.06589,
-        "pseudobrookite": 0.15471,
-        "hercynite": 0.15471,
-        "opal": 0.07218,
-        "black-opal": 0.04435,
-        "fire-opal": 0.15471,
-        "boulder-opal": 0.15471,
-        "labradorite": 0.15471,
-        "sunstone": 0.07217,
-        "fire-agate": 0.07678,
-        "moss-agate": 0.07217,
-        "rainbow-obsidian": 0.07678,
-        "onyx": 0.07217,
-        "laguna-agate": 0.15471,
-        "smithsonite": 0.06589,
-        "hemimorphite": 0.06589,
-        "hydrozincite": 0.06589,
-        "aurichalcite": 0.15471,
-        "rosasite": 0.07217,
-        "willemite": 0.15471,
-        "franklinite": 0.06589,
-        "zincite": 0.04435,
-        "anglesite": 0.07217,
-        "cerussite": 0.07217,
-        "crocoite": 0.07678,
-        "wulfenite": 0.07678,
-        "vanadinite": 0.15471
-      },
-      "rift": {
-        "malachite": 2.52713,
-        "chrysocolla": 0.85827,
-        "azurite": 1.07284,
-        "cuprite": 0.75814,
-        "covellite": 0.16368,
-        "chalcanthite": 0.16368,
-        "dolomite": 13.0,
-        "calcite": 2.52713,
-        "hematite": 38.0,
-        "lepidocrocite": 0.6437,
-        "goethite": 5.0,
-        "magnetite": 9.0,
-        "pyrolusite": 0.6437,
-        "manganite": 0.75814,
-        "ferrihydrite": 0.6437,
-        "spodumene": 0.75814,
-        "kunzite": 0.04607,
-        "elbaite": 0.85827,
-        "fluor-liddicoatite": 0.01903,
-        "rutile": 0.50542,
-        "ilmenite": 0.50542,
-        "sperrylite": 0.08125,
-        "diamond": 0.02834,
-        "iridium": 0.04025,
-        "aragonite": 0.07153,
-        "gypsum": 0.06318,
-        "anhydrite": 0.07153,
-        "kaolinite": 0.06318,
-        "dickite": 0.07153,
-        "halloysite": 0.07153,
-        "talc": 0.06318,
-        "brucite": 0.07153,
-        "maghemite": 0.07153,
-        "romanechite": 0.16368,
-        "birnessite": 0.16368,
-        "tiger-s-eye": 0.16368,
-        "copper": 0.07153,
-        "chalcopyrite": 0.06318,
-        "bornite": 0.07153,
-        "chalcocite": 0.06318,
-        "tenorite": 0.07153,
-        "turquoise": 0.08125,
-        "dioptase": 0.08125,
-        "brochantite": 0.06318,
-        "atacamite": 0.06318,
-        "clinoatacamite": 0.07153,
-        "shattuckite": 0.08125,
-        "plancheite": 0.06318,
-        "ajoite": 0.08125,
-        "papagoite": 0.04607,
-        "cornetite": 0.07153,
-        "halite": 0.06318,
-        "sylvite": 0.06318,
-        "carnallite": 0.06318,
-        "kieserite": 0.06318,
-        "epsomite": 0.07153,
-        "thenardite": 0.07153,
-        "mirabilite": 0.16368,
-        "glauberite": 0.07152,
-        "celestine": 0.07152,
-        "baryte": 0.06318,
-        "selenite": 0.07152,
-        "pearl": 0.08125,
-        "borax": 0.06318,
-        "ulexite": 0.07152,
-        "colemanite": 0.06318,
-        "kernite": 0.07152,
-        "hydroboracite": 0.16368,
-        "searlesite": 0.16368,
-        "trona": 0.06318,
-        "nahcolite": 0.06318,
-        "gaylussite": 0.07152,
-        "hanksite": 0.16368,
-        "quartz": 0.06318,
-        "albite": 0.06318,
-        "microcline": 0.06318,
-        "orthoclase": 0.06318,
-        "muscovite": 0.06318,
-        "annite": 0.07152,
-        "phlogopite": 0.07152,
-        "schorl": 0.06318,
-        "beryl": 0.16368,
-        "columbite-fe": 0.16368,
-        "amethyst": 0.07152,
-        "ametrine": 0.08125,
-        "citrine": 0.07152,
-        "rose-quartz": 0.07152,
-        "smoky-quartz": 0.06318,
-        "emerald": 0.04607,
-        "aquamarine": 0.08125,
-        "amazonite": 0.07152,
-        "moonstone": 0.08125,
-        "bloodstone": 0.16368,
-        "red-beryl": 0.01903,
-        "rutilated-quartz": 0.08125,
-        "petalite": 0.06318,
-        "eucryptite": 0.16368,
-        "amblygonite": 0.07152,
-        "montebrasite": 0.06318,
-        "triphylite": 0.06318,
-        "lithiophilite": 0.06318,
-        "polylithionite": 0.07152,
-        "danburite": 0.07152,
-        "pezzottaite-cs": 0.04025,
-        "morganite": 0.08125,
-        "heliodor": 0.16368,
-        "watermelon-tourmaline": 0.08125,
-        "paraiba-tourmaline": 0.02834,
-        "rainbow-fluorite": 0.08125,
-        "cassiterite": 0.06318,
-        "ferberite": 0.06318,
-        "hubnerite": 0.16368,
-        "scheelite": 0.07152,
-        "topaz": 0.16368,
-        "fluorite": 0.06318,
-        "bismuth": 0.08125,
-        "bismuthinite": 0.07152,
-        "molybdenite": 0.06318,
-        "sanmartinite": 0.16368,
-        "imperial-topaz": 0.08125,
-        "acanthite": 0.07152,
-        "pyrargyrite": 0.08125,
-        "proustite": 0.04607,
-        "stephanite": 0.16368,
-        "polybasite": 0.16368,
-        "galena": 0.06318,
-        "sphalerite": 0.06318,
-        "siderite": 0.06318,
-        "marcasite": 0.06318,
-        "pyrite": 0.07152,
-        "almandine": 0.06318,
-        "pyrope": 0.16368,
-        "spessartine": 0.16368,
-        "grossular": 0.06318,
-        "andradite": 0.16368,
-        "uvarovite": 0.08125,
-        "kyanite": 0.06318,
-        "sillimanite": 0.06318,
-        "andalusite": 0.06318,
-        "staurolite": 0.07152,
-        "corundum": 0.06318,
-        "chrysoberyl": 0.08125,
-        "cordierite": 0.07152,
-        "ruby": 0.08125,
-        "sapphire": 0.08125,
-        "alexandrite": 0.02833,
-        "painite": 0.02833,
-        "serendibite": 0.04025,
-        "jadeite": 0.16368,
-        "omphacite": 0.06318,
-        "diopside": 0.06318,
-        "aegirine": 0.07152,
-        "epidote": 0.06318,
-        "clinozoisite": 0.06318,
-        "vesuvianite": 0.16368,
-        "zoisite": 0.06318,
-        "rhodonite": 0.16368,
-        "piemontite": 0.07152,
-        "benitoite": 0.08125,
-        "sugilite": 0.16368,
-        "titanite": 0.07152,
-        "charoite": 0.08125,
-        "grandidierite": 0.02833,
-        "clinochlore": 0.06318,
-        "tanzanite": 0.04606,
-        "nephrite": 0.07152,
-        "jeremejevite": 0.04025,
-        "celadonite": 0.06318,
-        "saponite": 0.06318,
-        "analcime": 0.06318,
-        "chabazite-ca": 0.06318,
-        "heulandite-ca": 0.06318,
-        "stilbite-ca": 0.07152,
-        "natrolite": 0.06318,
-        "mesolite": 0.07152,
-        "okenite": 0.16368,
-        "fluorapophyllite-k": 0.16368,
-        "pectolite": 0.07152,
-        "cavansite": 0.04606,
-        "pentagonite": 0.08125,
-        "larimar": 0.08125,
-        "peridot": 0.16368,
-        "blue-lace-agate": 0.07152,
-        "erythrite": 0.16368,
-        "annabergite": 0.07152,
-        "cobaltite": 0.06318,
-        "skutterudite": 0.07152,
-        "nickeline": 0.06318,
-        "gersdorffite": 0.16368,
-        "millerite": 0.08125,
-        "carrollite": 0.16368,
-        "heterogenite": 0.06318,
-        "asbolane": 0.06318,
-        "lazurite": 0.16368,
-        "hauyne": 0.16368,
-        "sodalite": 0.06318,
-        "nosean": 0.06318,
-        "nepheline": 0.06318,
-        "cancrinite": 0.06318,
-        "meionite": 0.07152,
-        "wollastonite": 0.06318,
-        "forsterite": 0.07152,
-        "spinel": 0.16368,
-        "lapis-lazuli": 0.08125,
-        "hackmanite": 0.08125,
-        "pietersite": 0.16368,
-        "tugtupite": 0.08125,
-        "eudialyte": 0.07152,
-        "vivianite": 0.06318,
-        "metavivianite": 0.07152,
-        "santabarbaraite": 0.07152,
-        "ankerite": 0.06318,
-        "strengite": 0.16368,
-        "phosphosiderite": 0.08125,
-        "rockbridgeite": 0.06318,
-        "dufrenite": 0.16368,
-        "wavellite": 0.07152,
-        "variscite": 0.07152,
-        "fluorapatite": 0.06318,
-        "hydroxylapatite": 0.06318,
-        "brushite": 0.06318,
-        "monetite": 0.07152,
-        "crandallite": 0.06318,
-        "goyazite": 0.16368,
-        "wardite": 0.16368,
-        "svanbergite": 0.16368,
-        "rhodochrosite": 0.08125,
-        "kutnohorite": 0.06318,
-        "ammolite": 0.01902,
-        "carnelian": 0.07152,
-        "amber": 0.08125,
-        "gold": 0.16368,
-        "platinum": 0.04606,
-        "osmium": 0.04025,
-        "laurite": 0.16368,
-        "zircon": 0.07152,
-        "chromite": 0.06317,
-        "sulphur": 0.06317,
-        "cristobalite": 0.06317,
-        "tridymite": 0.16368,
-        "sanidine": 0.06317,
-        "anorthite": 0.06317,
-        "augite": 0.06317,
-        "leucite": 0.06317,
-        "enstatite": 0.06317,
-        "pseudobrookite": 0.16368,
-        "hercynite": 0.16368,
-        "opal": 0.07152,
-        "black-opal": 0.04606,
-        "fire-opal": 0.16368,
-        "boulder-opal": 0.16368,
-        "labradorite": 0.16368,
-        "sunstone": 0.07152,
-        "fire-agate": 0.08125,
-        "moss-agate": 0.07152,
-        "rainbow-obsidian": 0.08125,
-        "onyx": 0.07152,
-        "laguna-agate": 0.16367,
-        "smithsonite": 0.06317,
-        "hemimorphite": 0.06317,
-        "hydrozincite": 0.06317,
-        "aurichalcite": 0.16367,
-        "rosasite": 0.07152,
-        "willemite": 0.16367,
-        "franklinite": 0.06317,
-        "zincite": 0.04606,
-        "anglesite": 0.07152,
-        "cerussite": 0.07152,
-        "crocoite": 0.08125,
-        "wulfenite": 0.08125,
-        "vanadinite": 0.16367
-      },
-      "masterwork": {
-        "malachite": 2.4186,
+      "iron": {
+        "malachite": 3.26552,
         "chrysocolla": 0.85039,
         "azurite": 1.06299,
-        "cuprite": 0.72558,
-        "covellite": 0.17265,
-        "chalcanthite": 0.17265,
-        "dolomite": 13.0,
-        "calcite": 2.4186,
-        "hematite": 38.0,
+        "cuprite": 0.54425,
+        "covellite": 0.11958,
+        "chalcanthite": 0.11958,
+        "dolomite": 6.0,
+        "calcite": 0.54425,
+        "hematite": 10.0,
         "lepidocrocite": 0.63779,
-        "goethite": 5.0,
-        "magnetite": 9.0,
+        "goethite": 6.0,
+        "magnetite": 6.0,
         "pyrolusite": 0.63779,
-        "manganite": 0.72558,
+        "manganite": 0.54425,
         "ferrihydrite": 0.63779,
-        "spodumene": 0.72558,
-        "kunzite": 0.04778,
+        "spodumene": 0.02722,
+        "kunzite": 0.05375,
         "elbaite": 0.85039,
-        "fluor-liddicoatite": 0.02,
-        "rutile": 0.48372,
-        "ilmenite": 0.48372,
-        "sperrylite": 0.08572,
-        "diamond": 0.03,
-        "iridium": 0.042,
+        "fluor-liddicoatite": 0.01292,
+        "rutile": 1.30621,
+        "ilmenite": 3.26552,
+        "sperrylite": 0.06697,
+        "diamond": 0.0185,
+        "iridium": 0.04075,
         "aragonite": 0.07087,
-        "gypsum": 0.06047,
+        "gypsum": 0.54425,
         "anhydrite": 0.07087,
-        "kaolinite": 0.06047,
+        "kaolinite": 0.02722,
         "dickite": 0.07087,
         "halloysite": 0.07087,
-        "talc": 0.06047,
+        "talc": 0.54425,
         "brucite": 0.07087,
         "maghemite": 0.07087,
-        "romanechite": 0.17265,
-        "birnessite": 0.17265,
-        "tiger-s-eye": 0.17265,
+        "romanechite": 0.11958,
+        "birnessite": 0.11958,
+        "tiger-s-eye": 0.11958,
         "copper": 0.07087,
-        "chalcopyrite": 0.06047,
+        "chalcopyrite": 0.02722,
         "bornite": 0.07087,
-        "chalcocite": 0.06047,
+        "chalcocite": 3.26552,
         "tenorite": 0.07087,
-        "turquoise": 0.08572,
-        "dioptase": 0.08572,
-        "brochantite": 0.06047,
-        "atacamite": 0.06047,
+        "turquoise": 0.06697,
+        "dioptase": 0.06697,
+        "brochantite": 0.02722,
+        "atacamite": 0.54425,
         "clinoatacamite": 0.07087,
-        "shattuckite": 0.08572,
-        "plancheite": 0.06047,
-        "ajoite": 0.08572,
-        "papagoite": 0.04778,
+        "shattuckite": 0.06697,
+        "plancheite": 0.02722,
+        "ajoite": 0.06697,
+        "papagoite": 0.05375,
         "cornetite": 0.07087,
-        "halite": 0.06047,
-        "sylvite": 0.06047,
-        "carnallite": 0.06047,
-        "kieserite": 0.06047,
+        "halite": 0.02722,
+        "sylvite": 0.54425,
+        "carnallite": 0.54425,
+        "kieserite": 0.02722,
         "epsomite": 0.07087,
         "thenardite": 0.07087,
-        "mirabilite": 0.17265,
+        "mirabilite": 0.11958,
         "glauberite": 0.07087,
         "celestine": 0.07087,
-        "baryte": 0.06047,
+        "baryte": 0.54425,
         "selenite": 0.07087,
-        "pearl": 0.08572,
-        "borax": 0.06047,
+        "pearl": 0.06697,
+        "borax": 0.54425,
         "ulexite": 0.07087,
-        "colemanite": 0.06047,
+        "colemanite": 1.30621,
         "kernite": 0.07087,
-        "hydroboracite": 0.17265,
-        "searlesite": 0.17265,
-        "trona": 0.06047,
-        "nahcolite": 0.06047,
+        "hydroboracite": 0.11958,
+        "searlesite": 0.11958,
+        "trona": 0.54425,
+        "nahcolite": 0.02722,
         "gaylussite": 0.07087,
-        "hanksite": 0.17264,
-        "quartz": 0.06047,
-        "albite": 0.06047,
-        "microcline": 0.06047,
-        "orthoclase": 0.06047,
-        "muscovite": 0.06047,
+        "hanksite": 0.11958,
+        "quartz": 0.02722,
+        "albite": 0.54425,
+        "microcline": 0.54425,
+        "orthoclase": 1.30621,
+        "muscovite": 0.02722,
         "annite": 0.07087,
         "phlogopite": 0.07087,
-        "schorl": 0.06047,
-        "beryl": 0.17264,
-        "columbite-fe": 0.17264,
+        "schorl": 1.30621,
+        "beryl": 0.11958,
+        "columbite-fe": 0.11958,
         "amethyst": 0.07087,
-        "ametrine": 0.08572,
+        "ametrine": 0.06697,
         "citrine": 0.07087,
         "rose-quartz": 0.07087,
-        "smoky-quartz": 0.06047,
-        "emerald": 0.04778,
-        "aquamarine": 0.08572,
+        "smoky-quartz": 1.30621,
+        "emerald": 0.05375,
+        "aquamarine": 0.06697,
         "amazonite": 0.07087,
-        "moonstone": 0.08572,
-        "bloodstone": 0.17264,
-        "red-beryl": 0.02,
-        "rutilated-quartz": 0.08572,
-        "petalite": 0.06047,
-        "eucryptite": 0.17264,
+        "moonstone": 0.06697,
+        "bloodstone": 0.11958,
+        "red-beryl": 0.01292,
+        "rutilated-quartz": 0.06697,
+        "petalite": 0.02721,
+        "eucryptite": 0.11958,
         "amblygonite": 0.07087,
-        "montebrasite": 0.06047,
-        "triphylite": 0.06047,
-        "lithiophilite": 0.06047,
+        "montebrasite": 1.30621,
+        "triphylite": 0.54425,
+        "lithiophilite": 0.54425,
         "polylithionite": 0.07087,
         "danburite": 0.07087,
-        "pezzottaite-cs": 0.042,
-        "morganite": 0.08572,
-        "heliodor": 0.17264,
-        "watermelon-tourmaline": 0.08572,
-        "paraiba-tourmaline": 0.03,
-        "rainbow-fluorite": 0.08572,
-        "cassiterite": 0.06047,
-        "ferberite": 0.06047,
-        "hubnerite": 0.17264,
+        "pezzottaite-cs": 0.04075,
+        "morganite": 0.06697,
+        "heliodor": 0.11958,
+        "watermelon-tourmaline": 0.06697,
+        "paraiba-tourmaline": 0.0185,
+        "rainbow-fluorite": 0.06697,
+        "cassiterite": 0.02721,
+        "ferberite": 0.54425,
+        "hubnerite": 0.11958,
         "scheelite": 0.07087,
-        "topaz": 0.17264,
-        "fluorite": 0.06047,
-        "bismuth": 0.08572,
+        "topaz": 0.11958,
+        "fluorite": 0.54425,
+        "bismuth": 0.06697,
         "bismuthinite": 0.07087,
-        "molybdenite": 0.06047,
-        "sanmartinite": 0.17264,
-        "imperial-topaz": 0.08572,
+        "molybdenite": 0.54425,
+        "sanmartinite": 0.11958,
+        "imperial-topaz": 0.06697,
         "acanthite": 0.07087,
-        "pyrargyrite": 0.08571,
-        "proustite": 0.04778,
-        "stephanite": 0.17264,
-        "polybasite": 0.17264,
-        "galena": 0.06047,
-        "sphalerite": 0.06047,
-        "siderite": 0.06047,
-        "marcasite": 0.06047,
+        "pyrargyrite": 0.06696,
+        "proustite": 0.05375,
+        "stephanite": 0.11958,
+        "polybasite": 0.11958,
+        "galena": 0.54425,
+        "sphalerite": 0.54425,
+        "siderite": 0.54425,
+        "marcasite": 0.54425,
         "pyrite": 0.07087,
-        "almandine": 0.06047,
-        "pyrope": 0.17264,
-        "spessartine": 0.17264,
-        "grossular": 0.06047,
-        "andradite": 0.17264,
-        "uvarovite": 0.08571,
-        "kyanite": 0.06047,
-        "sillimanite": 0.06047,
-        "andalusite": 0.06047,
+        "almandine": 0.54425,
+        "pyrope": 0.11958,
+        "spessartine": 0.11958,
+        "grossular": 1.30621,
+        "andradite": 0.11958,
+        "uvarovite": 0.06696,
+        "kyanite": 3.26552,
+        "sillimanite": 0.54425,
+        "andalusite": 0.54425,
         "staurolite": 0.07087,
-        "corundum": 0.06047,
-        "chrysoberyl": 0.08571,
+        "corundum": 0.02721,
+        "chrysoberyl": 0.06696,
         "cordierite": 0.07087,
-        "ruby": 0.08571,
-        "sapphire": 0.08571,
-        "alexandrite": 0.03,
-        "painite": 0.03,
-        "serendibite": 0.042,
-        "jadeite": 0.17264,
-        "omphacite": 0.06047,
-        "diopside": 0.06047,
+        "ruby": 0.06696,
+        "sapphire": 0.06696,
+        "alexandrite": 0.0185,
+        "painite": 0.0185,
+        "serendibite": 0.04075,
+        "jadeite": 0.11958,
+        "omphacite": 0.54425,
+        "diopside": 0.02721,
         "aegirine": 0.07087,
-        "epidote": 0.06046,
-        "clinozoisite": 0.06046,
-        "vesuvianite": 0.17264,
-        "zoisite": 0.06046,
-        "rhodonite": 0.17264,
+        "epidote": 0.54425,
+        "clinozoisite": 0.54425,
+        "vesuvianite": 0.11958,
+        "zoisite": 0.54425,
+        "rhodonite": 0.11958,
         "piemontite": 0.07087,
-        "benitoite": 0.08571,
-        "sugilite": 0.17264,
+        "benitoite": 0.06696,
+        "sugilite": 0.11958,
         "titanite": 0.07087,
-        "charoite": 0.08571,
-        "grandidierite": 0.03,
-        "clinochlore": 0.06046,
-        "tanzanite": 0.04778,
+        "charoite": 0.06696,
+        "grandidierite": 0.0185,
+        "clinochlore": 0.02721,
+        "tanzanite": 0.05375,
         "nephrite": 0.07087,
-        "jeremejevite": 0.042,
-        "celadonite": 0.06046,
-        "saponite": 0.06046,
-        "analcime": 0.06046,
-        "chabazite-ca": 0.06046,
-        "heulandite-ca": 0.06046,
+        "jeremejevite": 0.04075,
+        "celadonite": 0.02721,
+        "saponite": 0.54425,
+        "analcime": 0.02721,
+        "chabazite-ca": 0.54425,
+        "heulandite-ca": 1.30621,
         "stilbite-ca": 0.07087,
-        "natrolite": 0.06046,
+        "natrolite": 0.54425,
         "mesolite": 0.07087,
-        "okenite": 0.17264,
-        "fluorapophyllite-k": 0.17264,
+        "okenite": 0.11958,
+        "fluorapophyllite-k": 0.11958,
         "pectolite": 0.07086,
-        "cavansite": 0.04778,
-        "pentagonite": 0.08571,
-        "larimar": 0.08571,
-        "peridot": 0.17264,
+        "cavansite": 0.05375,
+        "pentagonite": 0.06696,
+        "larimar": 0.06696,
+        "peridot": 0.11958,
         "blue-lace-agate": 0.07086,
-        "erythrite": 0.17264,
+        "erythrite": 0.11957,
         "annabergite": 0.07086,
-        "cobaltite": 0.06046,
+        "cobaltite": 0.54425,
         "skutterudite": 0.07086,
-        "nickeline": 0.06046,
-        "gersdorffite": 0.17264,
-        "millerite": 0.08571,
-        "carrollite": 0.17264,
-        "heterogenite": 0.06046,
-        "asbolane": 0.06046,
-        "lazurite": 0.17264,
-        "hauyne": 0.17264,
-        "sodalite": 0.06046,
-        "nosean": 0.06046,
-        "nepheline": 0.06046,
-        "cancrinite": 0.06046,
+        "nickeline": 0.54425,
+        "gersdorffite": 0.11957,
+        "millerite": 0.06696,
+        "carrollite": 0.11957,
+        "heterogenite": 0.54425,
+        "asbolane": 1.30621,
+        "lazurite": 0.11957,
+        "hauyne": 0.11957,
+        "sodalite": 0.54425,
+        "nosean": 0.02721,
+        "nepheline": 0.02721,
+        "cancrinite": 1.30621,
         "meionite": 0.07086,
-        "wollastonite": 0.06046,
+        "wollastonite": 0.02721,
         "forsterite": 0.07086,
-        "spinel": 0.17264,
-        "lapis-lazuli": 0.08571,
-        "hackmanite": 0.08571,
-        "pietersite": 0.17264,
-        "tugtupite": 0.08571,
+        "spinel": 0.11957,
+        "lapis-lazuli": 0.06696,
+        "hackmanite": 0.06696,
+        "pietersite": 0.11957,
+        "tugtupite": 0.06696,
         "eudialyte": 0.07086,
-        "vivianite": 0.06046,
+        "vivianite": 0.54425,
         "metavivianite": 0.07086,
         "santabarbaraite": 0.07086,
-        "ankerite": 0.06046,
-        "strengite": 0.17264,
-        "phosphosiderite": 0.08571,
-        "rockbridgeite": 0.06046,
-        "dufrenite": 0.17264,
+        "ankerite": 0.54425,
+        "strengite": 0.11957,
+        "phosphosiderite": 0.06696,
+        "rockbridgeite": 0.02721,
+        "dufrenite": 0.11957,
         "wavellite": 0.07086,
         "variscite": 0.07086,
-        "fluorapatite": 0.06046,
-        "hydroxylapatite": 0.06046,
-        "brushite": 0.06046,
+        "fluorapatite": 0.54425,
+        "hydroxylapatite": 0.02721,
+        "brushite": 0.02721,
         "monetite": 0.07086,
-        "crandallite": 0.06046,
-        "goyazite": 0.17264,
-        "wardite": 0.17264,
-        "svanbergite": 0.17264,
-        "rhodochrosite": 0.08571,
-        "kutnohorite": 0.06046,
-        "ammolite": 0.02,
+        "crandallite": 0.02721,
+        "goyazite": 0.11957,
+        "wardite": 0.11957,
+        "svanbergite": 0.11957,
+        "rhodochrosite": 0.06696,
+        "kutnohorite": 0.02721,
+        "ammolite": 0.01291,
         "carnelian": 0.07086,
-        "amber": 0.08571,
-        "gold": 0.17264,
-        "platinum": 0.04778,
-        "osmium": 0.042,
-        "laurite": 0.17264,
+        "amber": 0.06696,
+        "gold": 0.11957,
+        "platinum": 0.05375,
+        "osmium": 0.04075,
+        "laurite": 0.11957,
         "zircon": 0.07086,
-        "chromite": 0.06046,
-        "sulphur": 0.06046,
-        "cristobalite": 0.06046,
-        "tridymite": 0.17264,
-        "sanidine": 0.06046,
-        "anorthite": 0.06046,
-        "augite": 0.06046,
-        "leucite": 0.06046,
-        "enstatite": 0.06046,
-        "pseudobrookite": 0.17264,
-        "hercynite": 0.17264,
+        "chromite": 1.30621,
+        "sulphur": 0.54425,
+        "cristobalite": 0.54425,
+        "tridymite": 0.11957,
+        "sanidine": 0.54425,
+        "anorthite": 0.02721,
+        "augite": 0.02721,
+        "leucite": 0.54425,
+        "enstatite": 0.02721,
+        "pseudobrookite": 0.11957,
+        "hercynite": 0.11957,
         "opal": 0.07086,
-        "black-opal": 0.04777,
-        "fire-opal": 0.17264,
-        "boulder-opal": 0.17264,
-        "labradorite": 0.17264,
+        "black-opal": 0.05375,
+        "fire-opal": 0.11957,
+        "boulder-opal": 0.11957,
+        "labradorite": 0.11957,
         "sunstone": 0.07086,
-        "fire-agate": 0.08571,
+        "fire-agate": 0.06696,
         "moss-agate": 0.07086,
-        "rainbow-obsidian": 0.08571,
+        "rainbow-obsidian": 0.06696,
         "onyx": 0.07086,
-        "laguna-agate": 0.17264,
-        "smithsonite": 0.06046,
-        "hemimorphite": 0.06046,
-        "hydrozincite": 0.06046,
-        "aurichalcite": 0.17264,
+        "laguna-agate": 0.11957,
+        "smithsonite": 0.54425,
+        "hemimorphite": 0.02721,
+        "hydrozincite": 0.02721,
+        "aurichalcite": 0.11957,
         "rosasite": 0.07086,
-        "willemite": 0.17264,
-        "franklinite": 0.06046,
-        "zincite": 0.04777,
+        "willemite": 0.11957,
+        "franklinite": 1.30621,
+        "zincite": 0.05375,
         "anglesite": 0.07086,
         "cerussite": 0.07086,
-        "crocoite": 0.08571,
-        "wulfenite": 0.08571,
-        "vanadinite": 0.17264
+        "crocoite": 0.06696,
+        "wulfenite": 0.06696,
+        "vanadinite": 0.11957
+      },
+      "quarry": {
+        "malachite": 3.1943,
+        "chrysocolla": 0.8189,
+        "azurite": 1.02363,
+        "cuprite": 0.53239,
+        "covellite": 0.13774,
+        "chalcanthite": 0.13774,
+        "dolomite": 6.0,
+        "calcite": 0.53239,
+        "hematite": 10.0,
+        "lepidocrocite": 0.61418,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.61418,
+        "manganite": 0.53239,
+        "ferrihydrite": 0.61418,
+        "spodumene": 0.02662,
+        "kunzite": 0.0626,
+        "elbaite": 0.8189,
+        "fluor-liddicoatite": 0.01445,
+        "rutile": 1.27772,
+        "ilmenite": 3.1943,
+        "sperrylite": 0.07858,
+        "diamond": 0.02134,
+        "iridium": 0.04734,
+        "aragonite": 0.06825,
+        "gypsum": 0.53239,
+        "anhydrite": 0.06825,
+        "kaolinite": 0.02662,
+        "dickite": 0.06825,
+        "halloysite": 0.06825,
+        "talc": 0.53239,
+        "brucite": 0.06825,
+        "maghemite": 0.06825,
+        "romanechite": 0.13774,
+        "birnessite": 0.13774,
+        "tiger-s-eye": 0.13774,
+        "copper": 0.06824,
+        "chalcopyrite": 0.02662,
+        "bornite": 0.06824,
+        "chalcocite": 3.1943,
+        "tenorite": 0.06824,
+        "turquoise": 0.07858,
+        "dioptase": 0.07858,
+        "brochantite": 0.02662,
+        "atacamite": 0.53239,
+        "clinoatacamite": 0.06824,
+        "shattuckite": 0.07858,
+        "plancheite": 0.02662,
+        "ajoite": 0.07858,
+        "papagoite": 0.0626,
+        "cornetite": 0.06824,
+        "halite": 0.02662,
+        "sylvite": 0.53239,
+        "carnallite": 0.53239,
+        "kieserite": 0.02662,
+        "epsomite": 0.06824,
+        "thenardite": 0.06824,
+        "mirabilite": 0.13774,
+        "glauberite": 0.06824,
+        "celestine": 0.06824,
+        "baryte": 0.53239,
+        "selenite": 0.06824,
+        "pearl": 0.07857,
+        "borax": 0.53239,
+        "ulexite": 0.06824,
+        "colemanite": 1.27772,
+        "kernite": 0.06824,
+        "hydroboracite": 0.13774,
+        "searlesite": 0.13774,
+        "trona": 0.53239,
+        "nahcolite": 0.02662,
+        "gaylussite": 0.06824,
+        "hanksite": 0.13774,
+        "quartz": 0.02662,
+        "albite": 0.53239,
+        "microcline": 0.53239,
+        "orthoclase": 1.27772,
+        "muscovite": 0.02662,
+        "annite": 0.06824,
+        "phlogopite": 0.06824,
+        "schorl": 1.27772,
+        "beryl": 0.13774,
+        "columbite-fe": 0.13774,
+        "amethyst": 0.06824,
+        "ametrine": 0.07857,
+        "citrine": 0.06824,
+        "rose-quartz": 0.06824,
+        "smoky-quartz": 1.27772,
+        "emerald": 0.06259,
+        "aquamarine": 0.07857,
+        "amazonite": 0.06824,
+        "moonstone": 0.07857,
+        "bloodstone": 0.13774,
+        "red-beryl": 0.01444,
+        "rutilated-quartz": 0.07857,
+        "petalite": 0.02662,
+        "eucryptite": 0.13774,
+        "amblygonite": 0.06824,
+        "montebrasite": 1.27772,
+        "triphylite": 0.53239,
+        "lithiophilite": 0.53239,
+        "polylithionite": 0.06824,
+        "danburite": 0.06824,
+        "pezzottaite-cs": 0.04734,
+        "morganite": 0.07857,
+        "heliodor": 0.13774,
+        "watermelon-tourmaline": 0.07857,
+        "paraiba-tourmaline": 0.02134,
+        "rainbow-fluorite": 0.07857,
+        "cassiterite": 0.02662,
+        "ferberite": 0.53239,
+        "hubnerite": 0.13774,
+        "scheelite": 0.06824,
+        "topaz": 0.13774,
+        "fluorite": 0.53239,
+        "bismuth": 0.07857,
+        "bismuthinite": 0.06824,
+        "molybdenite": 0.53238,
+        "sanmartinite": 0.13774,
+        "imperial-topaz": 0.07857,
+        "acanthite": 0.06824,
+        "pyrargyrite": 0.07857,
+        "proustite": 0.06259,
+        "stephanite": 0.13774,
+        "polybasite": 0.13774,
+        "galena": 0.53238,
+        "sphalerite": 0.53238,
+        "siderite": 0.53238,
+        "marcasite": 0.53238,
+        "pyrite": 0.06824,
+        "almandine": 0.53238,
+        "pyrope": 0.13774,
+        "spessartine": 0.13774,
+        "grossular": 1.27772,
+        "andradite": 0.13774,
+        "uvarovite": 0.07857,
+        "kyanite": 3.1943,
+        "sillimanite": 0.53238,
+        "andalusite": 0.53238,
+        "staurolite": 0.06824,
+        "corundum": 0.02662,
+        "chrysoberyl": 0.07857,
+        "cordierite": 0.06824,
+        "ruby": 0.07857,
+        "sapphire": 0.07857,
+        "alexandrite": 0.02133,
+        "painite": 0.02133,
+        "serendibite": 0.04733,
+        "jadeite": 0.13774,
+        "omphacite": 0.53238,
+        "diopside": 0.02662,
+        "aegirine": 0.06824,
+        "epidote": 0.53238,
+        "clinozoisite": 0.53238,
+        "vesuvianite": 0.13774,
+        "zoisite": 0.53238,
+        "rhodonite": 0.13774,
+        "piemontite": 0.06824,
+        "benitoite": 0.07857,
+        "sugilite": 0.13774,
+        "titanite": 0.06824,
+        "charoite": 0.07857,
+        "grandidierite": 0.02133,
+        "clinochlore": 0.02662,
+        "tanzanite": 0.06259,
+        "nephrite": 0.06824,
+        "jeremejevite": 0.04733,
+        "celadonite": 0.02662,
+        "saponite": 0.53238,
+        "analcime": 0.02662,
+        "chabazite-ca": 0.53238,
+        "heulandite-ca": 1.27772,
+        "stilbite-ca": 0.06824,
+        "natrolite": 0.53238,
+        "mesolite": 0.06824,
+        "okenite": 0.13774,
+        "fluorapophyllite-k": 0.13774,
+        "pectolite": 0.06824,
+        "cavansite": 0.06259,
+        "pentagonite": 0.07857,
+        "larimar": 0.07857,
+        "peridot": 0.13774,
+        "blue-lace-agate": 0.06824,
+        "erythrite": 0.13774,
+        "annabergite": 0.06824,
+        "cobaltite": 0.53238,
+        "skutterudite": 0.06824,
+        "nickeline": 0.53238,
+        "gersdorffite": 0.13774,
+        "millerite": 0.07857,
+        "carrollite": 0.13773,
+        "heterogenite": 0.53238,
+        "asbolane": 1.27772,
+        "lazurite": 0.13773,
+        "hauyne": 0.13773,
+        "sodalite": 0.53238,
+        "nosean": 0.02662,
+        "nepheline": 0.02662,
+        "cancrinite": 1.27772,
+        "meionite": 0.06824,
+        "wollastonite": 0.02662,
+        "forsterite": 0.06824,
+        "spinel": 0.13773,
+        "lapis-lazuli": 0.07857,
+        "hackmanite": 0.07857,
+        "pietersite": 0.13773,
+        "tugtupite": 0.07857,
+        "eudialyte": 0.06824,
+        "vivianite": 0.53238,
+        "metavivianite": 0.06824,
+        "santabarbaraite": 0.06824,
+        "ankerite": 0.53238,
+        "strengite": 0.13773,
+        "phosphosiderite": 0.07857,
+        "rockbridgeite": 0.02662,
+        "dufrenite": 0.13773,
+        "wavellite": 0.06824,
+        "variscite": 0.06824,
+        "fluorapatite": 0.53238,
+        "hydroxylapatite": 0.02662,
+        "brushite": 0.02662,
+        "monetite": 0.06824,
+        "crandallite": 0.02662,
+        "goyazite": 0.13773,
+        "wardite": 0.13773,
+        "svanbergite": 0.13773,
+        "rhodochrosite": 0.07857,
+        "kutnohorite": 0.02662,
+        "ammolite": 0.01444,
+        "carnelian": 0.06824,
+        "amber": 0.07857,
+        "gold": 0.13773,
+        "platinum": 0.06259,
+        "osmium": 0.04733,
+        "laurite": 0.13773,
+        "zircon": 0.06824,
+        "chromite": 1.27772,
+        "sulphur": 0.53238,
+        "cristobalite": 0.53238,
+        "tridymite": 0.13773,
+        "sanidine": 0.53238,
+        "anorthite": 0.02662,
+        "augite": 0.02662,
+        "leucite": 0.53238,
+        "enstatite": 0.02662,
+        "pseudobrookite": 0.13773,
+        "hercynite": 0.13773,
+        "opal": 0.06824,
+        "black-opal": 0.06259,
+        "fire-opal": 0.13773,
+        "boulder-opal": 0.13773,
+        "labradorite": 0.13773,
+        "sunstone": 0.06824,
+        "fire-agate": 0.07857,
+        "moss-agate": 0.06824,
+        "rainbow-obsidian": 0.07857,
+        "onyx": 0.06824,
+        "laguna-agate": 0.13773,
+        "smithsonite": 0.53238,
+        "hemimorphite": 0.02662,
+        "hydrozincite": 0.02662,
+        "aurichalcite": 0.13773,
+        "rosasite": 0.06824,
+        "willemite": 0.13773,
+        "franklinite": 1.27772,
+        "zincite": 0.06259,
+        "anglesite": 0.06824,
+        "cerussite": 0.06824,
+        "crocoite": 0.07857,
+        "wulfenite": 0.07857,
+        "vanadinite": 0.13773
+      },
+      "survey": {
+        "malachite": 3.12309,
+        "chrysocolla": 0.7874,
+        "azurite": 0.98425,
+        "cuprite": 0.52052,
+        "covellite": 0.1559,
+        "chalcanthite": 0.1559,
+        "dolomite": 6.0,
+        "calcite": 0.52052,
+        "hematite": 10.0,
+        "lepidocrocite": 0.59055,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.59055,
+        "manganite": 0.52052,
+        "ferrihydrite": 0.59055,
+        "spodumene": 0.02603,
+        "kunzite": 0.07144,
+        "elbaite": 0.7874,
+        "fluor-liddicoatite": 0.01598,
+        "rutile": 1.24924,
+        "ilmenite": 3.12309,
+        "sperrylite": 0.09018,
+        "diamond": 0.02417,
+        "iridium": 0.05392,
+        "aragonite": 0.06562,
+        "gypsum": 0.52052,
+        "anhydrite": 0.06562,
+        "kaolinite": 0.02603,
+        "dickite": 0.06562,
+        "halloysite": 0.06562,
+        "talc": 0.52052,
+        "brucite": 0.06562,
+        "maghemite": 0.06562,
+        "romanechite": 0.1559,
+        "birnessite": 0.1559,
+        "tiger-s-eye": 0.1559,
+        "copper": 0.06562,
+        "chalcopyrite": 0.02603,
+        "bornite": 0.06562,
+        "chalcocite": 3.12309,
+        "tenorite": 0.06562,
+        "turquoise": 0.09018,
+        "dioptase": 0.09018,
+        "brochantite": 0.02603,
+        "atacamite": 0.52052,
+        "clinoatacamite": 0.06562,
+        "shattuckite": 0.09018,
+        "plancheite": 0.02603,
+        "ajoite": 0.09018,
+        "papagoite": 0.07144,
+        "cornetite": 0.06562,
+        "halite": 0.02603,
+        "sylvite": 0.52052,
+        "carnallite": 0.52052,
+        "kieserite": 0.02603,
+        "epsomite": 0.06562,
+        "thenardite": 0.06562,
+        "mirabilite": 0.1559,
+        "glauberite": 0.06562,
+        "celestine": 0.06562,
+        "baryte": 0.52052,
+        "selenite": 0.06562,
+        "pearl": 0.09018,
+        "borax": 0.52051,
+        "ulexite": 0.06562,
+        "colemanite": 1.24924,
+        "kernite": 0.06562,
+        "hydroboracite": 0.1559,
+        "searlesite": 0.1559,
+        "trona": 0.52051,
+        "nahcolite": 0.02603,
+        "gaylussite": 0.06562,
+        "hanksite": 0.1559,
+        "quartz": 0.02603,
+        "albite": 0.52051,
+        "microcline": 0.52051,
+        "orthoclase": 1.24924,
+        "muscovite": 0.02603,
+        "annite": 0.06562,
+        "phlogopite": 0.06562,
+        "schorl": 1.24924,
+        "beryl": 0.1559,
+        "columbite-fe": 0.1559,
+        "amethyst": 0.06562,
+        "ametrine": 0.09018,
+        "citrine": 0.06562,
+        "rose-quartz": 0.06562,
+        "smoky-quartz": 1.24924,
+        "emerald": 0.07144,
+        "aquamarine": 0.09018,
+        "amazonite": 0.06562,
+        "moonstone": 0.09018,
+        "bloodstone": 0.1559,
+        "red-beryl": 0.01597,
+        "rutilated-quartz": 0.09018,
+        "petalite": 0.02603,
+        "eucryptite": 0.1559,
+        "amblygonite": 0.06562,
+        "montebrasite": 1.24924,
+        "triphylite": 0.52051,
+        "lithiophilite": 0.52051,
+        "polylithionite": 0.06562,
+        "danburite": 0.06562,
+        "pezzottaite-cs": 0.05392,
+        "morganite": 0.09018,
+        "heliodor": 0.1559,
+        "watermelon-tourmaline": 0.09018,
+        "paraiba-tourmaline": 0.02417,
+        "rainbow-fluorite": 0.09018,
+        "cassiterite": 0.02603,
+        "ferberite": 0.52051,
+        "hubnerite": 0.1559,
+        "scheelite": 0.06562,
+        "topaz": 0.1559,
+        "fluorite": 0.52051,
+        "bismuth": 0.09018,
+        "bismuthinite": 0.06562,
+        "molybdenite": 0.52051,
+        "sanmartinite": 0.1559,
+        "imperial-topaz": 0.09018,
+        "acanthite": 0.06562,
+        "pyrargyrite": 0.09018,
+        "proustite": 0.07144,
+        "stephanite": 0.1559,
+        "polybasite": 0.1559,
+        "galena": 0.52051,
+        "sphalerite": 0.52051,
+        "siderite": 0.52051,
+        "marcasite": 0.52051,
+        "pyrite": 0.06562,
+        "almandine": 0.52051,
+        "pyrope": 0.1559,
+        "spessartine": 0.1559,
+        "grossular": 1.24924,
+        "andradite": 0.1559,
+        "uvarovite": 0.09018,
+        "kyanite": 3.12309,
+        "sillimanite": 0.52051,
+        "andalusite": 0.52051,
+        "staurolite": 0.06562,
+        "corundum": 0.02603,
+        "chrysoberyl": 0.09018,
+        "cordierite": 0.06562,
+        "ruby": 0.09018,
+        "sapphire": 0.09018,
+        "alexandrite": 0.02417,
+        "painite": 0.02416,
+        "serendibite": 0.05392,
+        "jadeite": 0.1559,
+        "omphacite": 0.52051,
+        "diopside": 0.02603,
+        "aegirine": 0.06562,
+        "epidote": 0.52051,
+        "clinozoisite": 0.52051,
+        "vesuvianite": 0.1559,
+        "zoisite": 0.52051,
+        "rhodonite": 0.1559,
+        "piemontite": 0.06562,
+        "benitoite": 0.09018,
+        "sugilite": 0.1559,
+        "titanite": 0.06562,
+        "charoite": 0.09018,
+        "grandidierite": 0.02416,
+        "clinochlore": 0.02603,
+        "tanzanite": 0.07144,
+        "nephrite": 0.06562,
+        "jeremejevite": 0.05391,
+        "celadonite": 0.02603,
+        "saponite": 0.52051,
+        "analcime": 0.02603,
+        "chabazite-ca": 0.52051,
+        "heulandite-ca": 1.24924,
+        "stilbite-ca": 0.06562,
+        "natrolite": 0.52051,
+        "mesolite": 0.06562,
+        "okenite": 0.1559,
+        "fluorapophyllite-k": 0.1559,
+        "pectolite": 0.06562,
+        "cavansite": 0.07143,
+        "pentagonite": 0.09018,
+        "larimar": 0.09018,
+        "peridot": 0.1559,
+        "blue-lace-agate": 0.06562,
+        "erythrite": 0.1559,
+        "annabergite": 0.06561,
+        "cobaltite": 0.52051,
+        "skutterudite": 0.06561,
+        "nickeline": 0.52051,
+        "gersdorffite": 0.1559,
+        "millerite": 0.09018,
+        "carrollite": 0.1559,
+        "heterogenite": 0.52051,
+        "asbolane": 1.24924,
+        "lazurite": 0.1559,
+        "hauyne": 0.15589,
+        "sodalite": 0.52051,
+        "nosean": 0.02603,
+        "nepheline": 0.02603,
+        "cancrinite": 1.24924,
+        "meionite": 0.06561,
+        "wollastonite": 0.02603,
+        "forsterite": 0.06561,
+        "spinel": 0.15589,
+        "lapis-lazuli": 0.09018,
+        "hackmanite": 0.09018,
+        "pietersite": 0.15589,
+        "tugtupite": 0.09018,
+        "eudialyte": 0.06561,
+        "vivianite": 0.52051,
+        "metavivianite": 0.06561,
+        "santabarbaraite": 0.06561,
+        "ankerite": 0.52051,
+        "strengite": 0.15589,
+        "phosphosiderite": 0.09018,
+        "rockbridgeite": 0.02603,
+        "dufrenite": 0.15589,
+        "wavellite": 0.06561,
+        "variscite": 0.06561,
+        "fluorapatite": 0.52051,
+        "hydroxylapatite": 0.02603,
+        "brushite": 0.02603,
+        "monetite": 0.06561,
+        "crandallite": 0.02603,
+        "goyazite": 0.15589,
+        "wardite": 0.15589,
+        "svanbergite": 0.15589,
+        "rhodochrosite": 0.09018,
+        "kutnohorite": 0.02603,
+        "ammolite": 0.01597,
+        "carnelian": 0.06561,
+        "amber": 0.09017,
+        "gold": 0.15589,
+        "platinum": 0.07143,
+        "osmium": 0.05391,
+        "laurite": 0.15589,
+        "zircon": 0.06561,
+        "chromite": 1.24924,
+        "sulphur": 0.52051,
+        "cristobalite": 0.52051,
+        "tridymite": 0.15589,
+        "sanidine": 0.52051,
+        "anorthite": 0.02603,
+        "augite": 0.02603,
+        "leucite": 0.52051,
+        "enstatite": 0.02603,
+        "pseudobrookite": 0.15589,
+        "hercynite": 0.15589,
+        "opal": 0.06561,
+        "black-opal": 0.07143,
+        "fire-opal": 0.15589,
+        "boulder-opal": 0.15589,
+        "labradorite": 0.15589,
+        "sunstone": 0.06561,
+        "fire-agate": 0.09017,
+        "moss-agate": 0.06561,
+        "rainbow-obsidian": 0.09017,
+        "onyx": 0.06561,
+        "laguna-agate": 0.15589,
+        "smithsonite": 0.52051,
+        "hemimorphite": 0.02603,
+        "hydrozincite": 0.02603,
+        "aurichalcite": 0.15589,
+        "rosasite": 0.06561,
+        "willemite": 0.15589,
+        "franklinite": 1.24924,
+        "zincite": 0.07143,
+        "anglesite": 0.06561,
+        "cerussite": 0.06561,
+        "crocoite": 0.09017,
+        "wulfenite": 0.09017,
+        "vanadinite": 0.15589
+      },
+      "deep-vein": {
+        "malachite": 3.05188,
+        "chrysocolla": 0.75591,
+        "azurite": 0.94488,
+        "cuprite": 0.50865,
+        "covellite": 0.17406,
+        "chalcanthite": 0.17406,
+        "dolomite": 6.0,
+        "calcite": 0.50865,
+        "hematite": 10.0,
+        "lepidocrocite": 0.56693,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.56693,
+        "manganite": 0.50865,
+        "ferrihydrite": 0.56693,
+        "spodumene": 0.02543,
+        "kunzite": 0.08028,
+        "elbaite": 0.75591,
+        "fluor-liddicoatite": 0.0175,
+        "rutile": 1.22075,
+        "ilmenite": 3.05188,
+        "sperrylite": 0.10179,
+        "diamond": 0.027,
+        "iridium": 0.0605,
+        "aragonite": 0.063,
+        "gypsum": 0.50865,
+        "anhydrite": 0.063,
+        "kaolinite": 0.02543,
+        "dickite": 0.063,
+        "halloysite": 0.063,
+        "talc": 0.50865,
+        "brucite": 0.063,
+        "maghemite": 0.063,
+        "romanechite": 0.17406,
+        "birnessite": 0.17406,
+        "tiger-s-eye": 0.17406,
+        "copper": 0.063,
+        "chalcopyrite": 0.02543,
+        "bornite": 0.063,
+        "chalcocite": 3.05188,
+        "tenorite": 0.063,
+        "turquoise": 0.10179,
+        "dioptase": 0.10179,
+        "brochantite": 0.02543,
+        "atacamite": 0.50865,
+        "clinoatacamite": 0.063,
+        "shattuckite": 0.10179,
+        "plancheite": 0.02543,
+        "ajoite": 0.10179,
+        "papagoite": 0.08028,
+        "cornetite": 0.063,
+        "halite": 0.02543,
+        "sylvite": 0.50865,
+        "carnallite": 0.50865,
+        "kieserite": 0.02543,
+        "epsomite": 0.063,
+        "thenardite": 0.06299,
+        "mirabilite": 0.17406,
+        "glauberite": 0.06299,
+        "celestine": 0.06299,
+        "baryte": 0.50865,
+        "selenite": 0.06299,
+        "pearl": 0.10179,
+        "borax": 0.50865,
+        "ulexite": 0.06299,
+        "colemanite": 1.22075,
+        "kernite": 0.06299,
+        "hydroboracite": 0.17406,
+        "searlesite": 0.17406,
+        "trona": 0.50865,
+        "nahcolite": 0.02543,
+        "gaylussite": 0.06299,
+        "hanksite": 0.17406,
+        "quartz": 0.02543,
+        "albite": 0.50865,
+        "microcline": 0.50865,
+        "orthoclase": 1.22075,
+        "muscovite": 0.02543,
+        "annite": 0.06299,
+        "phlogopite": 0.06299,
+        "schorl": 1.22075,
+        "beryl": 0.17406,
+        "columbite-fe": 0.17406,
+        "amethyst": 0.06299,
+        "ametrine": 0.10179,
+        "citrine": 0.06299,
+        "rose-quartz": 0.06299,
+        "smoky-quartz": 1.22075,
+        "emerald": 0.08028,
+        "aquamarine": 0.10179,
+        "amazonite": 0.06299,
+        "moonstone": 0.10179,
+        "bloodstone": 0.17406,
+        "red-beryl": 0.0175,
+        "rutilated-quartz": 0.10179,
+        "petalite": 0.02543,
+        "eucryptite": 0.17406,
+        "amblygonite": 0.06299,
+        "montebrasite": 1.22075,
+        "triphylite": 0.50865,
+        "lithiophilite": 0.50865,
+        "polylithionite": 0.06299,
+        "danburite": 0.06299,
+        "pezzottaite-cs": 0.0605,
+        "morganite": 0.10179,
+        "heliodor": 0.17406,
+        "watermelon-tourmaline": 0.10179,
+        "paraiba-tourmaline": 0.027,
+        "rainbow-fluorite": 0.10179,
+        "cassiterite": 0.02543,
+        "ferberite": 0.50865,
+        "hubnerite": 0.17406,
+        "scheelite": 0.06299,
+        "topaz": 0.17406,
+        "fluorite": 0.50865,
+        "bismuth": 0.10179,
+        "bismuthinite": 0.06299,
+        "molybdenite": 0.50865,
+        "sanmartinite": 0.17406,
+        "imperial-topaz": 0.10179,
+        "acanthite": 0.06299,
+        "pyrargyrite": 0.10179,
+        "proustite": 0.08028,
+        "stephanite": 0.17406,
+        "polybasite": 0.17406,
+        "galena": 0.50865,
+        "sphalerite": 0.50865,
+        "siderite": 0.50865,
+        "marcasite": 0.50865,
+        "pyrite": 0.06299,
+        "almandine": 0.50865,
+        "pyrope": 0.17406,
+        "spessartine": 0.17406,
+        "grossular": 1.22075,
+        "andradite": 0.17406,
+        "uvarovite": 0.10179,
+        "kyanite": 3.05188,
+        "sillimanite": 0.50865,
+        "andalusite": 0.50865,
+        "staurolite": 0.06299,
+        "corundum": 0.02543,
+        "chrysoberyl": 0.10179,
+        "cordierite": 0.06299,
+        "ruby": 0.10179,
+        "sapphire": 0.10179,
+        "alexandrite": 0.027,
+        "painite": 0.027,
+        "serendibite": 0.0605,
+        "jadeite": 0.17406,
+        "omphacite": 0.50865,
+        "diopside": 0.02543,
+        "aegirine": 0.06299,
+        "epidote": 0.50865,
+        "clinozoisite": 0.50865,
+        "vesuvianite": 0.17406,
+        "zoisite": 0.50865,
+        "rhodonite": 0.17406,
+        "piemontite": 0.06299,
+        "benitoite": 0.10178,
+        "sugilite": 0.17406,
+        "titanite": 0.06299,
+        "charoite": 0.10178,
+        "grandidierite": 0.027,
+        "clinochlore": 0.02543,
+        "tanzanite": 0.08028,
+        "nephrite": 0.06299,
+        "jeremejevite": 0.0605,
+        "celadonite": 0.02543,
+        "saponite": 0.50865,
+        "analcime": 0.02543,
+        "chabazite-ca": 0.50865,
+        "heulandite-ca": 1.22075,
+        "stilbite-ca": 0.06299,
+        "natrolite": 0.50865,
+        "mesolite": 0.06299,
+        "okenite": 0.17406,
+        "fluorapophyllite-k": 0.17406,
+        "pectolite": 0.06299,
+        "cavansite": 0.08028,
+        "pentagonite": 0.10178,
+        "larimar": 0.10178,
+        "peridot": 0.17406,
+        "blue-lace-agate": 0.06299,
+        "erythrite": 0.17406,
+        "annabergite": 0.06299,
+        "cobaltite": 0.50865,
+        "skutterudite": 0.06299,
+        "nickeline": 0.50865,
+        "gersdorffite": 0.17406,
+        "millerite": 0.10178,
+        "carrollite": 0.17406,
+        "heterogenite": 0.50865,
+        "asbolane": 1.22075,
+        "lazurite": 0.17406,
+        "hauyne": 0.17406,
+        "sodalite": 0.50865,
+        "nosean": 0.02543,
+        "nepheline": 0.02543,
+        "cancrinite": 1.22075,
+        "meionite": 0.06299,
+        "wollastonite": 0.02543,
+        "forsterite": 0.06299,
+        "spinel": 0.17406,
+        "lapis-lazuli": 0.10178,
+        "hackmanite": 0.10178,
+        "pietersite": 0.17405,
+        "tugtupite": 0.10178,
+        "eudialyte": 0.06299,
+        "vivianite": 0.50865,
+        "metavivianite": 0.06299,
+        "santabarbaraite": 0.06299,
+        "ankerite": 0.50865,
+        "strengite": 0.17405,
+        "phosphosiderite": 0.10178,
+        "rockbridgeite": 0.02543,
+        "dufrenite": 0.17405,
+        "wavellite": 0.06299,
+        "variscite": 0.06299,
+        "fluorapatite": 0.50865,
+        "hydroxylapatite": 0.02543,
+        "brushite": 0.02543,
+        "monetite": 0.06299,
+        "crandallite": 0.02543,
+        "goyazite": 0.17405,
+        "wardite": 0.17405,
+        "svanbergite": 0.17405,
+        "rhodochrosite": 0.10178,
+        "kutnohorite": 0.02543,
+        "ammolite": 0.0175,
+        "carnelian": 0.06299,
+        "amber": 0.10178,
+        "gold": 0.17405,
+        "platinum": 0.08028,
+        "osmium": 0.0605,
+        "laurite": 0.17405,
+        "zircon": 0.06299,
+        "chromite": 1.22075,
+        "sulphur": 0.50865,
+        "cristobalite": 0.50865,
+        "tridymite": 0.17405,
+        "sanidine": 0.50865,
+        "anorthite": 0.02543,
+        "augite": 0.02543,
+        "leucite": 0.50864,
+        "enstatite": 0.02543,
+        "pseudobrookite": 0.17405,
+        "hercynite": 0.17405,
+        "opal": 0.06299,
+        "black-opal": 0.08027,
+        "fire-opal": 0.17405,
+        "boulder-opal": 0.17405,
+        "labradorite": 0.17405,
+        "sunstone": 0.06299,
+        "fire-agate": 0.10178,
+        "moss-agate": 0.06299,
+        "rainbow-obsidian": 0.10178,
+        "onyx": 0.06299,
+        "laguna-agate": 0.17405,
+        "smithsonite": 0.50864,
+        "hemimorphite": 0.02543,
+        "hydrozincite": 0.02543,
+        "aurichalcite": 0.17405,
+        "rosasite": 0.06299,
+        "willemite": 0.17405,
+        "franklinite": 1.22075,
+        "zincite": 0.08027,
+        "anglesite": 0.06299,
+        "cerussite": 0.06299,
+        "crocoite": 0.10178,
+        "wulfenite": 0.10178,
+        "vanadinite": 0.17405
+      },
+      "crystal": {
+        "malachite": 2.98067,
+        "chrysocolla": 0.72441,
+        "azurite": 0.90551,
+        "cuprite": 0.49678,
+        "covellite": 0.19222,
+        "chalcanthite": 0.19222,
+        "dolomite": 6.0,
+        "calcite": 0.49678,
+        "hematite": 10.0,
+        "lepidocrocite": 0.5433,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.5433,
+        "manganite": 0.49678,
+        "ferrihydrite": 0.5433,
+        "spodumene": 0.02484,
+        "kunzite": 0.08912,
+        "elbaite": 0.72441,
+        "fluor-liddicoatite": 0.01903,
+        "rutile": 1.19227,
+        "ilmenite": 2.98067,
+        "sperrylite": 0.1134,
+        "diamond": 0.02984,
+        "iridium": 0.06709,
+        "aragonite": 0.06037,
+        "gypsum": 0.49678,
+        "anhydrite": 0.06037,
+        "kaolinite": 0.02484,
+        "dickite": 0.06037,
+        "halloysite": 0.06037,
+        "talc": 0.49678,
+        "brucite": 0.06037,
+        "maghemite": 0.06037,
+        "romanechite": 0.19222,
+        "birnessite": 0.19222,
+        "tiger-s-eye": 0.19222,
+        "copper": 0.06037,
+        "chalcopyrite": 0.02484,
+        "bornite": 0.06037,
+        "chalcocite": 2.98067,
+        "tenorite": 0.06037,
+        "turquoise": 0.1134,
+        "dioptase": 0.1134,
+        "brochantite": 0.02484,
+        "atacamite": 0.49678,
+        "clinoatacamite": 0.06037,
+        "shattuckite": 0.1134,
+        "plancheite": 0.02484,
+        "ajoite": 0.1134,
+        "papagoite": 0.08912,
+        "cornetite": 0.06037,
+        "halite": 0.02484,
+        "sylvite": 0.49678,
+        "carnallite": 0.49678,
+        "kieserite": 0.02484,
+        "epsomite": 0.06037,
+        "thenardite": 0.06037,
+        "mirabilite": 0.19222,
+        "glauberite": 0.06037,
+        "celestine": 0.06037,
+        "baryte": 0.49678,
+        "selenite": 0.06037,
+        "pearl": 0.1134,
+        "borax": 0.49678,
+        "ulexite": 0.06037,
+        "colemanite": 1.19226,
+        "kernite": 0.06037,
+        "hydroboracite": 0.19222,
+        "searlesite": 0.19222,
+        "trona": 0.49678,
+        "nahcolite": 0.02484,
+        "gaylussite": 0.06037,
+        "hanksite": 0.19222,
+        "quartz": 0.02484,
+        "albite": 0.49678,
+        "microcline": 0.49678,
+        "orthoclase": 1.19226,
+        "muscovite": 0.02484,
+        "annite": 0.06037,
+        "phlogopite": 0.06037,
+        "schorl": 1.19226,
+        "beryl": 0.19222,
+        "columbite-fe": 0.19222,
+        "amethyst": 0.06037,
+        "ametrine": 0.1134,
+        "citrine": 0.06037,
+        "rose-quartz": 0.06037,
+        "smoky-quartz": 1.19226,
+        "emerald": 0.08912,
+        "aquamarine": 0.1134,
+        "amazonite": 0.06037,
+        "moonstone": 0.1134,
+        "bloodstone": 0.19222,
+        "red-beryl": 0.01903,
+        "rutilated-quartz": 0.1134,
+        "petalite": 0.02484,
+        "eucryptite": 0.19222,
+        "amblygonite": 0.06037,
+        "montebrasite": 1.19226,
+        "triphylite": 0.49678,
+        "lithiophilite": 0.49678,
+        "polylithionite": 0.06037,
+        "danburite": 0.06037,
+        "pezzottaite-cs": 0.06709,
+        "morganite": 0.11339,
+        "heliodor": 0.19222,
+        "watermelon-tourmaline": 0.11339,
+        "paraiba-tourmaline": 0.02984,
+        "rainbow-fluorite": 0.11339,
+        "cassiterite": 0.02484,
+        "ferberite": 0.49678,
+        "hubnerite": 0.19222,
+        "scheelite": 0.06037,
+        "topaz": 0.19222,
+        "fluorite": 0.49678,
+        "bismuth": 0.11339,
+        "bismuthinite": 0.06037,
+        "molybdenite": 0.49678,
+        "sanmartinite": 0.19222,
+        "imperial-topaz": 0.11339,
+        "acanthite": 0.06037,
+        "pyrargyrite": 0.11339,
+        "proustite": 0.08912,
+        "stephanite": 0.19222,
+        "polybasite": 0.19222,
+        "galena": 0.49678,
+        "sphalerite": 0.49678,
+        "siderite": 0.49678,
+        "marcasite": 0.49678,
+        "pyrite": 0.06037,
+        "almandine": 0.49678,
+        "pyrope": 0.19222,
+        "spessartine": 0.19222,
+        "grossular": 1.19226,
+        "andradite": 0.19222,
+        "uvarovite": 0.11339,
+        "kyanite": 2.98067,
+        "sillimanite": 0.49678,
+        "andalusite": 0.49678,
+        "staurolite": 0.06037,
+        "corundum": 0.02484,
+        "chrysoberyl": 0.11339,
+        "cordierite": 0.06037,
+        "ruby": 0.11339,
+        "sapphire": 0.11339,
+        "alexandrite": 0.02983,
+        "painite": 0.02983,
+        "serendibite": 0.06708,
+        "jadeite": 0.19222,
+        "omphacite": 0.49678,
+        "diopside": 0.02484,
+        "aegirine": 0.06037,
+        "epidote": 0.49678,
+        "clinozoisite": 0.49678,
+        "vesuvianite": 0.19222,
+        "zoisite": 0.49678,
+        "rhodonite": 0.19222,
+        "piemontite": 0.06037,
+        "benitoite": 0.11339,
+        "sugilite": 0.19222,
+        "titanite": 0.06037,
+        "charoite": 0.11339,
+        "grandidierite": 0.02983,
+        "clinochlore": 0.02484,
+        "tanzanite": 0.08912,
+        "nephrite": 0.06037,
+        "jeremejevite": 0.06708,
+        "celadonite": 0.02484,
+        "saponite": 0.49678,
+        "analcime": 0.02484,
+        "chabazite-ca": 0.49678,
+        "heulandite-ca": 1.19226,
+        "stilbite-ca": 0.06037,
+        "natrolite": 0.49678,
+        "mesolite": 0.06037,
+        "okenite": 0.19222,
+        "fluorapophyllite-k": 0.19222,
+        "pectolite": 0.06037,
+        "cavansite": 0.08912,
+        "pentagonite": 0.11339,
+        "larimar": 0.11339,
+        "peridot": 0.19222,
+        "blue-lace-agate": 0.06037,
+        "erythrite": 0.19222,
+        "annabergite": 0.06037,
+        "cobaltite": 0.49678,
+        "skutterudite": 0.06037,
+        "nickeline": 0.49678,
+        "gersdorffite": 0.19222,
+        "millerite": 0.11339,
+        "carrollite": 0.19222,
+        "heterogenite": 0.49678,
+        "asbolane": 1.19226,
+        "lazurite": 0.19222,
+        "hauyne": 0.19222,
+        "sodalite": 0.49678,
+        "nosean": 0.02484,
+        "nepheline": 0.02484,
+        "cancrinite": 1.19226,
+        "meionite": 0.06037,
+        "wollastonite": 0.02484,
+        "forsterite": 0.06037,
+        "spinel": 0.19222,
+        "lapis-lazuli": 0.11339,
+        "hackmanite": 0.11339,
+        "pietersite": 0.19222,
+        "tugtupite": 0.11339,
+        "eudialyte": 0.06037,
+        "vivianite": 0.49678,
+        "metavivianite": 0.06037,
+        "santabarbaraite": 0.06036,
+        "ankerite": 0.49678,
+        "strengite": 0.19222,
+        "phosphosiderite": 0.11339,
+        "rockbridgeite": 0.02484,
+        "dufrenite": 0.19221,
+        "wavellite": 0.06036,
+        "variscite": 0.06036,
+        "fluorapatite": 0.49678,
+        "hydroxylapatite": 0.02484,
+        "brushite": 0.02484,
+        "monetite": 0.06036,
+        "crandallite": 0.02484,
+        "goyazite": 0.19221,
+        "wardite": 0.19221,
+        "svanbergite": 0.19221,
+        "rhodochrosite": 0.11339,
+        "kutnohorite": 0.02484,
+        "ammolite": 0.01902,
+        "carnelian": 0.06036,
+        "amber": 0.11339,
+        "gold": 0.19221,
+        "platinum": 0.08912,
+        "osmium": 0.06708,
+        "laurite": 0.19221,
+        "zircon": 0.06036,
+        "chromite": 1.19226,
+        "sulphur": 0.49678,
+        "cristobalite": 0.49678,
+        "tridymite": 0.19221,
+        "sanidine": 0.49678,
+        "anorthite": 0.02484,
+        "augite": 0.02484,
+        "leucite": 0.49678,
+        "enstatite": 0.02484,
+        "pseudobrookite": 0.19221,
+        "hercynite": 0.19221,
+        "opal": 0.06036,
+        "black-opal": 0.08912,
+        "fire-opal": 0.19221,
+        "boulder-opal": 0.19221,
+        "labradorite": 0.19221,
+        "sunstone": 0.06036,
+        "fire-agate": 0.11339,
+        "moss-agate": 0.06036,
+        "rainbow-obsidian": 0.11339,
+        "onyx": 0.06036,
+        "laguna-agate": 0.19221,
+        "smithsonite": 0.49678,
+        "hemimorphite": 0.02484,
+        "hydrozincite": 0.02484,
+        "aurichalcite": 0.19221,
+        "rosasite": 0.06036,
+        "willemite": 0.19221,
+        "franklinite": 1.19226,
+        "zincite": 0.08912,
+        "anglesite": 0.06036,
+        "cerussite": 0.06036,
+        "crocoite": 0.11339,
+        "wulfenite": 0.11339,
+        "vanadinite": 0.19221
+      },
+      "counterweight": {
+        "malachite": 2.90946,
+        "chrysocolla": 0.69292,
+        "azurite": 0.86614,
+        "cuprite": 0.48491,
+        "covellite": 0.21038,
+        "chalcanthite": 0.21038,
+        "dolomite": 6.0,
+        "calcite": 0.48491,
+        "hematite": 10.0,
+        "lepidocrocite": 0.51969,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.51969,
+        "manganite": 0.48491,
+        "ferrihydrite": 0.51969,
+        "spodumene": 0.02425,
+        "kunzite": 0.09797,
+        "elbaite": 0.69292,
+        "fluor-liddicoatite": 0.02056,
+        "rutile": 1.16378,
+        "ilmenite": 2.90946,
+        "sperrylite": 0.125,
+        "diamond": 0.03267,
+        "iridium": 0.07367,
+        "aragonite": 0.05775,
+        "gypsum": 0.48491,
+        "anhydrite": 0.05775,
+        "kaolinite": 0.02425,
+        "dickite": 0.05775,
+        "halloysite": 0.05775,
+        "talc": 0.48491,
+        "brucite": 0.05775,
+        "maghemite": 0.05775,
+        "romanechite": 0.21038,
+        "birnessite": 0.21038,
+        "tiger-s-eye": 0.21038,
+        "copper": 0.05775,
+        "chalcopyrite": 0.02425,
+        "bornite": 0.05775,
+        "chalcocite": 2.90946,
+        "tenorite": 0.05775,
+        "turquoise": 0.125,
+        "dioptase": 0.125,
+        "brochantite": 0.02425,
+        "atacamite": 0.48491,
+        "clinoatacamite": 0.05775,
+        "shattuckite": 0.125,
+        "plancheite": 0.02425,
+        "ajoite": 0.125,
+        "papagoite": 0.09797,
+        "cornetite": 0.05775,
+        "halite": 0.02425,
+        "sylvite": 0.48491,
+        "carnallite": 0.48491,
+        "kieserite": 0.02425,
+        "epsomite": 0.05775,
+        "thenardite": 0.05775,
+        "mirabilite": 0.21038,
+        "glauberite": 0.05775,
+        "celestine": 0.05774,
+        "baryte": 0.48491,
+        "selenite": 0.05774,
+        "pearl": 0.125,
+        "borax": 0.48491,
+        "ulexite": 0.05774,
+        "colemanite": 1.16378,
+        "kernite": 0.05774,
+        "hydroboracite": 0.21038,
+        "searlesite": 0.21038,
+        "trona": 0.48491,
+        "nahcolite": 0.02425,
+        "gaylussite": 0.05774,
+        "hanksite": 0.21038,
+        "quartz": 0.02425,
+        "albite": 0.48491,
+        "microcline": 0.48491,
+        "orthoclase": 1.16378,
+        "muscovite": 0.02425,
+        "annite": 0.05774,
+        "phlogopite": 0.05774,
+        "schorl": 1.16378,
+        "beryl": 0.21038,
+        "columbite-fe": 0.21038,
+        "amethyst": 0.05774,
+        "ametrine": 0.125,
+        "citrine": 0.05774,
+        "rose-quartz": 0.05774,
+        "smoky-quartz": 1.16378,
+        "emerald": 0.09797,
+        "aquamarine": 0.125,
+        "amazonite": 0.05774,
+        "moonstone": 0.125,
+        "bloodstone": 0.21038,
+        "red-beryl": 0.02056,
+        "rutilated-quartz": 0.125,
+        "petalite": 0.02425,
+        "eucryptite": 0.21038,
+        "amblygonite": 0.05774,
+        "montebrasite": 1.16378,
+        "triphylite": 0.48491,
+        "lithiophilite": 0.48491,
+        "polylithionite": 0.05774,
+        "danburite": 0.05774,
+        "pezzottaite-cs": 0.07367,
+        "morganite": 0.125,
+        "heliodor": 0.21038,
+        "watermelon-tourmaline": 0.125,
+        "paraiba-tourmaline": 0.03267,
+        "rainbow-fluorite": 0.125,
+        "cassiterite": 0.02425,
+        "ferberite": 0.48491,
+        "hubnerite": 0.21038,
+        "scheelite": 0.05774,
+        "topaz": 0.21038,
+        "fluorite": 0.48491,
+        "bismuth": 0.125,
+        "bismuthinite": 0.05774,
+        "molybdenite": 0.48491,
+        "sanmartinite": 0.21038,
+        "imperial-topaz": 0.125,
+        "acanthite": 0.05774,
+        "pyrargyrite": 0.125,
+        "proustite": 0.09796,
+        "stephanite": 0.21038,
+        "polybasite": 0.21038,
+        "galena": 0.48491,
+        "sphalerite": 0.48491,
+        "siderite": 0.48491,
+        "marcasite": 0.48491,
+        "pyrite": 0.05774,
+        "almandine": 0.48491,
+        "pyrope": 0.21038,
+        "spessartine": 0.21038,
+        "grossular": 1.16378,
+        "andradite": 0.21038,
+        "uvarovite": 0.125,
+        "kyanite": 2.90946,
+        "sillimanite": 0.48491,
+        "andalusite": 0.48491,
+        "staurolite": 0.05774,
+        "corundum": 0.02425,
+        "chrysoberyl": 0.125,
+        "cordierite": 0.05774,
+        "ruby": 0.125,
+        "sapphire": 0.125,
+        "alexandrite": 0.03267,
+        "painite": 0.03266,
+        "serendibite": 0.07367,
+        "jadeite": 0.21038,
+        "omphacite": 0.48491,
+        "diopside": 0.02425,
+        "aegirine": 0.05774,
+        "epidote": 0.48491,
+        "clinozoisite": 0.48491,
+        "vesuvianite": 0.21038,
+        "zoisite": 0.48491,
+        "rhodonite": 0.21038,
+        "piemontite": 0.05774,
+        "benitoite": 0.125,
+        "sugilite": 0.21038,
+        "titanite": 0.05774,
+        "charoite": 0.125,
+        "grandidierite": 0.03266,
+        "clinochlore": 0.02425,
+        "tanzanite": 0.09796,
+        "nephrite": 0.05774,
+        "jeremejevite": 0.07366,
+        "celadonite": 0.02425,
+        "saponite": 0.48491,
+        "analcime": 0.02425,
+        "chabazite-ca": 0.48491,
+        "heulandite-ca": 1.16378,
+        "stilbite-ca": 0.05774,
+        "natrolite": 0.48491,
+        "mesolite": 0.05774,
+        "okenite": 0.21038,
+        "fluorapophyllite-k": 0.21038,
+        "pectolite": 0.05774,
+        "cavansite": 0.09796,
+        "pentagonite": 0.125,
+        "larimar": 0.125,
+        "peridot": 0.21038,
+        "blue-lace-agate": 0.05774,
+        "erythrite": 0.21038,
+        "annabergite": 0.05774,
+        "cobaltite": 0.48491,
+        "skutterudite": 0.05774,
+        "nickeline": 0.48491,
+        "gersdorffite": 0.21038,
+        "millerite": 0.125,
+        "carrollite": 0.21038,
+        "heterogenite": 0.48491,
+        "asbolane": 1.16378,
+        "lazurite": 0.21038,
+        "hauyne": 0.21038,
+        "sodalite": 0.48491,
+        "nosean": 0.02425,
+        "nepheline": 0.02425,
+        "cancrinite": 1.16378,
+        "meionite": 0.05774,
+        "wollastonite": 0.02425,
+        "forsterite": 0.05774,
+        "spinel": 0.21038,
+        "lapis-lazuli": 0.125,
+        "hackmanite": 0.125,
+        "pietersite": 0.21038,
+        "tugtupite": 0.125,
+        "eudialyte": 0.05774,
+        "vivianite": 0.48491,
+        "metavivianite": 0.05774,
+        "santabarbaraite": 0.05774,
+        "ankerite": 0.48491,
+        "strengite": 0.21038,
+        "phosphosiderite": 0.125,
+        "rockbridgeite": 0.02425,
+        "dufrenite": 0.21038,
+        "wavellite": 0.05774,
+        "variscite": 0.05774,
+        "fluorapatite": 0.48491,
+        "hydroxylapatite": 0.02425,
+        "brushite": 0.02425,
+        "monetite": 0.05774,
+        "crandallite": 0.02424,
+        "goyazite": 0.21038,
+        "wardite": 0.21037,
+        "svanbergite": 0.21037,
+        "rhodochrosite": 0.125,
+        "kutnohorite": 0.02424,
+        "ammolite": 0.02055,
+        "carnelian": 0.05774,
+        "amber": 0.125,
+        "gold": 0.21037,
+        "platinum": 0.09796,
+        "osmium": 0.07366,
+        "laurite": 0.21037,
+        "zircon": 0.05774,
+        "chromite": 1.16378,
+        "sulphur": 0.48491,
+        "cristobalite": 0.48491,
+        "tridymite": 0.21037,
+        "sanidine": 0.48491,
+        "anorthite": 0.02424,
+        "augite": 0.02424,
+        "leucite": 0.48491,
+        "enstatite": 0.02424,
+        "pseudobrookite": 0.21037,
+        "hercynite": 0.21037,
+        "opal": 0.05774,
+        "black-opal": 0.09796,
+        "fire-opal": 0.21037,
+        "boulder-opal": 0.21037,
+        "labradorite": 0.21037,
+        "sunstone": 0.05774,
+        "fire-agate": 0.125,
+        "moss-agate": 0.05774,
+        "rainbow-obsidian": 0.125,
+        "onyx": 0.05774,
+        "laguna-agate": 0.21037,
+        "smithsonite": 0.48491,
+        "hemimorphite": 0.02424,
+        "hydrozincite": 0.02424,
+        "aurichalcite": 0.21037,
+        "rosasite": 0.05774,
+        "willemite": 0.21037,
+        "franklinite": 1.16378,
+        "zincite": 0.09796,
+        "anglesite": 0.05774,
+        "cerussite": 0.05774,
+        "crocoite": 0.125,
+        "wulfenite": 0.125,
+        "vanadinite": 0.21037
+      },
+      "faultbreaker": {
+        "malachite": 2.83825,
+        "chrysocolla": 0.66141,
+        "azurite": 0.82677,
+        "cuprite": 0.47304,
+        "covellite": 0.22854,
+        "chalcanthite": 0.22854,
+        "dolomite": 6.0,
+        "calcite": 0.47304,
+        "hematite": 10.0,
+        "lepidocrocite": 0.49606,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.49606,
+        "manganite": 0.47304,
+        "ferrihydrite": 0.49606,
+        "spodumene": 0.02366,
+        "kunzite": 0.10681,
+        "elbaite": 0.66141,
+        "fluor-liddicoatite": 0.02209,
+        "rutile": 1.1353,
+        "ilmenite": 2.83825,
+        "sperrylite": 0.13661,
+        "diamond": 0.0355,
+        "iridium": 0.08025,
+        "aragonite": 0.05512,
+        "gypsum": 0.47304,
+        "anhydrite": 0.05512,
+        "kaolinite": 0.02366,
+        "dickite": 0.05512,
+        "halloysite": 0.05512,
+        "talc": 0.47304,
+        "brucite": 0.05512,
+        "maghemite": 0.05512,
+        "romanechite": 0.22854,
+        "birnessite": 0.22854,
+        "tiger-s-eye": 0.22854,
+        "copper": 0.05512,
+        "chalcopyrite": 0.02366,
+        "bornite": 0.05512,
+        "chalcocite": 2.83825,
+        "tenorite": 0.05512,
+        "turquoise": 0.13661,
+        "dioptase": 0.13661,
+        "brochantite": 0.02366,
+        "atacamite": 0.47304,
+        "clinoatacamite": 0.05512,
+        "shattuckite": 0.13661,
+        "plancheite": 0.02366,
+        "ajoite": 0.13661,
+        "papagoite": 0.10681,
+        "cornetite": 0.05512,
+        "halite": 0.02366,
+        "sylvite": 0.47304,
+        "carnallite": 0.47304,
+        "kieserite": 0.02366,
+        "epsomite": 0.05512,
+        "thenardite": 0.05512,
+        "mirabilite": 0.22854,
+        "glauberite": 0.05512,
+        "celestine": 0.05512,
+        "baryte": 0.47304,
+        "selenite": 0.05512,
+        "pearl": 0.13661,
+        "borax": 0.47304,
+        "ulexite": 0.05512,
+        "colemanite": 1.1353,
+        "kernite": 0.05512,
+        "hydroboracite": 0.22854,
+        "searlesite": 0.22854,
+        "trona": 0.47304,
+        "nahcolite": 0.02366,
+        "gaylussite": 0.05512,
+        "hanksite": 0.22854,
+        "quartz": 0.02366,
+        "albite": 0.47304,
+        "microcline": 0.47304,
+        "orthoclase": 1.1353,
+        "muscovite": 0.02366,
+        "annite": 0.05512,
+        "phlogopite": 0.05512,
+        "schorl": 1.1353,
+        "beryl": 0.22854,
+        "columbite-fe": 0.22854,
+        "amethyst": 0.05512,
+        "ametrine": 0.13661,
+        "citrine": 0.05512,
+        "rose-quartz": 0.05512,
+        "smoky-quartz": 1.1353,
+        "emerald": 0.10681,
+        "aquamarine": 0.13661,
+        "amazonite": 0.05512,
+        "moonstone": 0.13661,
+        "bloodstone": 0.22854,
+        "red-beryl": 0.02208,
+        "rutilated-quartz": 0.13661,
+        "petalite": 0.02366,
+        "eucryptite": 0.22854,
+        "amblygonite": 0.05512,
+        "montebrasite": 1.1353,
+        "triphylite": 0.47304,
+        "lithiophilite": 0.47304,
+        "polylithionite": 0.05512,
+        "danburite": 0.05512,
+        "pezzottaite-cs": 0.08025,
+        "morganite": 0.13661,
+        "heliodor": 0.22854,
+        "watermelon-tourmaline": 0.13661,
+        "paraiba-tourmaline": 0.0355,
+        "rainbow-fluorite": 0.13661,
+        "cassiterite": 0.02366,
+        "ferberite": 0.47304,
+        "hubnerite": 0.22854,
+        "scheelite": 0.05512,
+        "topaz": 0.22854,
+        "fluorite": 0.47304,
+        "bismuth": 0.13661,
+        "bismuthinite": 0.05512,
+        "molybdenite": 0.47304,
+        "sanmartinite": 0.22854,
+        "imperial-topaz": 0.13661,
+        "acanthite": 0.05512,
+        "pyrargyrite": 0.13661,
+        "proustite": 0.10681,
+        "stephanite": 0.22854,
+        "polybasite": 0.22854,
+        "galena": 0.47304,
+        "sphalerite": 0.47304,
+        "siderite": 0.47304,
+        "marcasite": 0.47304,
+        "pyrite": 0.05512,
+        "almandine": 0.47304,
+        "pyrope": 0.22854,
+        "spessartine": 0.22854,
+        "grossular": 1.1353,
+        "andradite": 0.22854,
+        "uvarovite": 0.13661,
+        "kyanite": 2.83825,
+        "sillimanite": 0.47304,
+        "andalusite": 0.47304,
+        "staurolite": 0.05512,
+        "corundum": 0.02366,
+        "chrysoberyl": 0.13661,
+        "cordierite": 0.05512,
+        "ruby": 0.13661,
+        "sapphire": 0.13661,
+        "alexandrite": 0.0355,
+        "painite": 0.0355,
+        "serendibite": 0.08025,
+        "jadeite": 0.22854,
+        "omphacite": 0.47304,
+        "diopside": 0.02366,
+        "aegirine": 0.05512,
+        "epidote": 0.47304,
+        "clinozoisite": 0.47304,
+        "vesuvianite": 0.22854,
+        "zoisite": 0.47304,
+        "rhodonite": 0.22854,
+        "piemontite": 0.05512,
+        "benitoite": 0.13661,
+        "sugilite": 0.22854,
+        "titanite": 0.05512,
+        "charoite": 0.13661,
+        "grandidierite": 0.0355,
+        "clinochlore": 0.02365,
+        "tanzanite": 0.10681,
+        "nephrite": 0.05512,
+        "jeremejevite": 0.08025,
+        "celadonite": 0.02365,
+        "saponite": 0.47304,
+        "analcime": 0.02365,
+        "chabazite-ca": 0.47304,
+        "heulandite-ca": 1.1353,
+        "stilbite-ca": 0.05512,
+        "natrolite": 0.47304,
+        "mesolite": 0.05512,
+        "okenite": 0.22854,
+        "fluorapophyllite-k": 0.22854,
+        "pectolite": 0.05512,
+        "cavansite": 0.1068,
+        "pentagonite": 0.13661,
+        "larimar": 0.13661,
+        "peridot": 0.22854,
+        "blue-lace-agate": 0.05512,
+        "erythrite": 0.22854,
+        "annabergite": 0.05512,
+        "cobaltite": 0.47304,
+        "skutterudite": 0.05512,
+        "nickeline": 0.47304,
+        "gersdorffite": 0.22854,
+        "millerite": 0.13661,
+        "carrollite": 0.22854,
+        "heterogenite": 0.47304,
+        "asbolane": 1.1353,
+        "lazurite": 0.22854,
+        "hauyne": 0.22854,
+        "sodalite": 0.47304,
+        "nosean": 0.02365,
+        "nepheline": 0.02365,
+        "cancrinite": 1.1353,
+        "meionite": 0.05512,
+        "wollastonite": 0.02365,
+        "forsterite": 0.05512,
+        "spinel": 0.22854,
+        "lapis-lazuli": 0.1366,
+        "hackmanite": 0.1366,
+        "pietersite": 0.22854,
+        "tugtupite": 0.1366,
+        "eudialyte": 0.05512,
+        "vivianite": 0.47304,
+        "metavivianite": 0.05512,
+        "santabarbaraite": 0.05512,
+        "ankerite": 0.47304,
+        "strengite": 0.22854,
+        "phosphosiderite": 0.1366,
+        "rockbridgeite": 0.02365,
+        "dufrenite": 0.22854,
+        "wavellite": 0.05512,
+        "variscite": 0.05512,
+        "fluorapatite": 0.47304,
+        "hydroxylapatite": 0.02365,
+        "brushite": 0.02365,
+        "monetite": 0.05512,
+        "crandallite": 0.02365,
+        "goyazite": 0.22854,
+        "wardite": 0.22854,
+        "svanbergite": 0.22854,
+        "rhodochrosite": 0.1366,
+        "kutnohorite": 0.02365,
+        "ammolite": 0.02208,
+        "carnelian": 0.05511,
+        "amber": 0.1366,
+        "gold": 0.22853,
+        "platinum": 0.1068,
+        "osmium": 0.08025,
+        "laurite": 0.22853,
+        "zircon": 0.05511,
+        "chromite": 1.1353,
+        "sulphur": 0.47304,
+        "cristobalite": 0.47304,
+        "tridymite": 0.22853,
+        "sanidine": 0.47304,
+        "anorthite": 0.02365,
+        "augite": 0.02365,
+        "leucite": 0.47304,
+        "enstatite": 0.02365,
+        "pseudobrookite": 0.22853,
+        "hercynite": 0.22853,
+        "opal": 0.05511,
+        "black-opal": 0.1068,
+        "fire-opal": 0.22853,
+        "boulder-opal": 0.22853,
+        "labradorite": 0.22853,
+        "sunstone": 0.05511,
+        "fire-agate": 0.1366,
+        "moss-agate": 0.05511,
+        "rainbow-obsidian": 0.1366,
+        "onyx": 0.05511,
+        "laguna-agate": 0.22853,
+        "smithsonite": 0.47304,
+        "hemimorphite": 0.02365,
+        "hydrozincite": 0.02365,
+        "aurichalcite": 0.22853,
+        "rosasite": 0.05511,
+        "willemite": 0.22853,
+        "franklinite": 1.1353,
+        "zincite": 0.1068,
+        "anglesite": 0.05511,
+        "cerussite": 0.05511,
+        "crocoite": 0.1366,
+        "wulfenite": 0.1366,
+        "vanadinite": 0.22853
+      },
+      "seamfinder": {
+        "malachite": 2.76704,
+        "chrysocolla": 0.62992,
+        "azurite": 0.7874,
+        "cuprite": 0.46118,
+        "covellite": 0.2467,
+        "chalcanthite": 0.2467,
+        "dolomite": 6.0,
+        "calcite": 0.46118,
+        "hematite": 10.0,
+        "lepidocrocite": 0.47244,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.47244,
+        "manganite": 0.46118,
+        "ferrihydrite": 0.47244,
+        "spodumene": 0.02306,
+        "kunzite": 0.11565,
+        "elbaite": 0.62992,
+        "fluor-liddicoatite": 0.02361,
+        "rutile": 1.10682,
+        "ilmenite": 2.76704,
+        "sperrylite": 0.14822,
+        "diamond": 0.03834,
+        "iridium": 0.08684,
+        "aragonite": 0.0525,
+        "gypsum": 0.46118,
+        "anhydrite": 0.0525,
+        "kaolinite": 0.02306,
+        "dickite": 0.0525,
+        "halloysite": 0.0525,
+        "talc": 0.46118,
+        "brucite": 0.0525,
+        "maghemite": 0.0525,
+        "romanechite": 0.2467,
+        "birnessite": 0.2467,
+        "tiger-s-eye": 0.2467,
+        "copper": 0.0525,
+        "chalcopyrite": 0.02306,
+        "bornite": 0.0525,
+        "chalcocite": 2.76704,
+        "tenorite": 0.0525,
+        "turquoise": 0.14822,
+        "dioptase": 0.14822,
+        "brochantite": 0.02306,
+        "atacamite": 0.46117,
+        "clinoatacamite": 0.0525,
+        "shattuckite": 0.14822,
+        "plancheite": 0.02306,
+        "ajoite": 0.14822,
+        "papagoite": 0.11565,
+        "cornetite": 0.0525,
+        "halite": 0.02306,
+        "sylvite": 0.46117,
+        "carnallite": 0.46117,
+        "kieserite": 0.02306,
+        "epsomite": 0.0525,
+        "thenardite": 0.0525,
+        "mirabilite": 0.2467,
+        "glauberite": 0.0525,
+        "celestine": 0.0525,
+        "baryte": 0.46117,
+        "selenite": 0.0525,
+        "pearl": 0.14822,
+        "borax": 0.46117,
+        "ulexite": 0.0525,
+        "colemanite": 1.10682,
+        "kernite": 0.0525,
+        "hydroboracite": 0.2467,
+        "searlesite": 0.2467,
+        "trona": 0.46117,
+        "nahcolite": 0.02306,
+        "gaylussite": 0.0525,
+        "hanksite": 0.2467,
+        "quartz": 0.02306,
+        "albite": 0.46117,
+        "microcline": 0.46117,
+        "orthoclase": 1.10682,
+        "muscovite": 0.02306,
+        "annite": 0.0525,
+        "phlogopite": 0.0525,
+        "schorl": 1.10682,
+        "beryl": 0.2467,
+        "columbite-fe": 0.2467,
+        "amethyst": 0.0525,
+        "ametrine": 0.14822,
+        "citrine": 0.05249,
+        "rose-quartz": 0.05249,
+        "smoky-quartz": 1.10682,
+        "emerald": 0.11565,
+        "aquamarine": 0.14822,
+        "amazonite": 0.05249,
+        "moonstone": 0.14822,
+        "bloodstone": 0.2467,
+        "red-beryl": 0.02361,
+        "rutilated-quartz": 0.14822,
+        "petalite": 0.02306,
+        "eucryptite": 0.2467,
+        "amblygonite": 0.05249,
+        "montebrasite": 1.10682,
+        "triphylite": 0.46117,
+        "lithiophilite": 0.46117,
+        "polylithionite": 0.05249,
+        "danburite": 0.05249,
+        "pezzottaite-cs": 0.08684,
+        "morganite": 0.14822,
+        "heliodor": 0.2467,
+        "watermelon-tourmaline": 0.14822,
+        "paraiba-tourmaline": 0.03834,
+        "rainbow-fluorite": 0.14822,
+        "cassiterite": 0.02306,
+        "ferberite": 0.46117,
+        "hubnerite": 0.2467,
+        "scheelite": 0.05249,
+        "topaz": 0.2467,
+        "fluorite": 0.46117,
+        "bismuth": 0.14822,
+        "bismuthinite": 0.05249,
+        "molybdenite": 0.46117,
+        "sanmartinite": 0.2467,
+        "imperial-topaz": 0.14822,
+        "acanthite": 0.05249,
+        "pyrargyrite": 0.14821,
+        "proustite": 0.11565,
+        "stephanite": 0.2467,
+        "polybasite": 0.2467,
+        "galena": 0.46117,
+        "sphalerite": 0.46117,
+        "siderite": 0.46117,
+        "marcasite": 0.46117,
+        "pyrite": 0.05249,
+        "almandine": 0.46117,
+        "pyrope": 0.2467,
+        "spessartine": 0.2467,
+        "grossular": 1.10682,
+        "andradite": 0.2467,
+        "uvarovite": 0.14821,
+        "kyanite": 2.76704,
+        "sillimanite": 0.46117,
+        "andalusite": 0.46117,
+        "staurolite": 0.05249,
+        "corundum": 0.02306,
+        "chrysoberyl": 0.14821,
+        "cordierite": 0.05249,
+        "ruby": 0.14821,
+        "sapphire": 0.14821,
+        "alexandrite": 0.03833,
+        "painite": 0.03833,
+        "serendibite": 0.08683,
+        "jadeite": 0.2467,
+        "omphacite": 0.46117,
+        "diopside": 0.02306,
+        "aegirine": 0.05249,
+        "epidote": 0.46117,
+        "clinozoisite": 0.46117,
+        "vesuvianite": 0.2467,
+        "zoisite": 0.46117,
+        "rhodonite": 0.2467,
+        "piemontite": 0.05249,
+        "benitoite": 0.14821,
+        "sugilite": 0.2467,
+        "titanite": 0.05249,
+        "charoite": 0.14821,
+        "grandidierite": 0.03833,
+        "clinochlore": 0.02306,
+        "tanzanite": 0.11565,
+        "nephrite": 0.05249,
+        "jeremejevite": 0.08683,
+        "celadonite": 0.02306,
+        "saponite": 0.46117,
+        "analcime": 0.02306,
+        "chabazite-ca": 0.46117,
+        "heulandite-ca": 1.10682,
+        "stilbite-ca": 0.05249,
+        "natrolite": 0.46117,
+        "mesolite": 0.05249,
+        "okenite": 0.2467,
+        "fluorapophyllite-k": 0.2467,
+        "pectolite": 0.05249,
+        "cavansite": 0.11565,
+        "pentagonite": 0.14821,
+        "larimar": 0.14821,
+        "peridot": 0.2467,
+        "blue-lace-agate": 0.05249,
+        "erythrite": 0.2467,
+        "annabergite": 0.05249,
+        "cobaltite": 0.46117,
+        "skutterudite": 0.05249,
+        "nickeline": 0.46117,
+        "gersdorffite": 0.2467,
+        "millerite": 0.14821,
+        "carrollite": 0.2467,
+        "heterogenite": 0.46117,
+        "asbolane": 1.10682,
+        "lazurite": 0.2467,
+        "hauyne": 0.2467,
+        "sodalite": 0.46117,
+        "nosean": 0.02306,
+        "nepheline": 0.02306,
+        "cancrinite": 1.10682,
+        "meionite": 0.05249,
+        "wollastonite": 0.02306,
+        "forsterite": 0.05249,
+        "spinel": 0.2467,
+        "lapis-lazuli": 0.14821,
+        "hackmanite": 0.14821,
+        "pietersite": 0.2467,
+        "tugtupite": 0.14821,
+        "eudialyte": 0.05249,
+        "vivianite": 0.46117,
+        "metavivianite": 0.05249,
+        "santabarbaraite": 0.05249,
+        "ankerite": 0.46117,
+        "strengite": 0.2467,
+        "phosphosiderite": 0.14821,
+        "rockbridgeite": 0.02306,
+        "dufrenite": 0.2467,
+        "wavellite": 0.05249,
+        "variscite": 0.05249,
+        "fluorapatite": 0.46117,
+        "hydroxylapatite": 0.02306,
+        "brushite": 0.02306,
+        "monetite": 0.05249,
+        "crandallite": 0.02306,
+        "goyazite": 0.2467,
+        "wardite": 0.2467,
+        "svanbergite": 0.2467,
+        "rhodochrosite": 0.14821,
+        "kutnohorite": 0.02306,
+        "ammolite": 0.02361,
+        "carnelian": 0.05249,
+        "amber": 0.14821,
+        "gold": 0.2467,
+        "platinum": 0.11565,
+        "osmium": 0.08683,
+        "laurite": 0.2467,
+        "zircon": 0.05249,
+        "chromite": 1.10682,
+        "sulphur": 0.46117,
+        "cristobalite": 0.46117,
+        "tridymite": 0.24669,
+        "sanidine": 0.46117,
+        "anorthite": 0.02306,
+        "augite": 0.02306,
+        "leucite": 0.46117,
+        "enstatite": 0.02306,
+        "pseudobrookite": 0.24669,
+        "hercynite": 0.24669,
+        "opal": 0.05249,
+        "black-opal": 0.11564,
+        "fire-opal": 0.24669,
+        "boulder-opal": 0.24669,
+        "labradorite": 0.24669,
+        "sunstone": 0.05249,
+        "fire-agate": 0.14821,
+        "moss-agate": 0.05249,
+        "rainbow-obsidian": 0.14821,
+        "onyx": 0.05249,
+        "laguna-agate": 0.24669,
+        "smithsonite": 0.46117,
+        "hemimorphite": 0.02306,
+        "hydrozincite": 0.02306,
+        "aurichalcite": 0.24669,
+        "rosasite": 0.05249,
+        "willemite": 0.24669,
+        "franklinite": 1.10682,
+        "zincite": 0.11564,
+        "anglesite": 0.05249,
+        "cerussite": 0.05249,
+        "crocoite": 0.14821,
+        "wulfenite": 0.14821,
+        "vanadinite": 0.24669
+      },
+      "rift": {
+        "malachite": 2.69583,
+        "chrysocolla": 0.59842,
+        "azurite": 0.74803,
+        "cuprite": 0.44931,
+        "covellite": 0.26486,
+        "chalcanthite": 0.26486,
+        "dolomite": 6.0,
+        "calcite": 0.44931,
+        "hematite": 10.0,
+        "lepidocrocite": 0.44881,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.44881,
+        "manganite": 0.44931,
+        "ferrihydrite": 0.44881,
+        "spodumene": 0.02247,
+        "kunzite": 0.1245,
+        "elbaite": 0.59842,
+        "fluor-liddicoatite": 0.02514,
+        "rutile": 1.07833,
+        "ilmenite": 2.69583,
+        "sperrylite": 0.15983,
+        "diamond": 0.04117,
+        "iridium": 0.09342,
+        "aragonite": 0.04987,
+        "gypsum": 0.44931,
+        "anhydrite": 0.04987,
+        "kaolinite": 0.02247,
+        "dickite": 0.04987,
+        "halloysite": 0.04987,
+        "talc": 0.44931,
+        "brucite": 0.04987,
+        "maghemite": 0.04987,
+        "romanechite": 0.26486,
+        "birnessite": 0.26486,
+        "tiger-s-eye": 0.26486,
+        "copper": 0.04987,
+        "chalcopyrite": 0.02247,
+        "bornite": 0.04987,
+        "chalcocite": 2.69583,
+        "tenorite": 0.04987,
+        "turquoise": 0.15983,
+        "dioptase": 0.15983,
+        "brochantite": 0.02247,
+        "atacamite": 0.44931,
+        "clinoatacamite": 0.04987,
+        "shattuckite": 0.15983,
+        "plancheite": 0.02247,
+        "ajoite": 0.15983,
+        "papagoite": 0.12449,
+        "cornetite": 0.04987,
+        "halite": 0.02247,
+        "sylvite": 0.44931,
+        "carnallite": 0.44931,
+        "kieserite": 0.02247,
+        "epsomite": 0.04987,
+        "thenardite": 0.04987,
+        "mirabilite": 0.26486,
+        "glauberite": 0.04987,
+        "celestine": 0.04987,
+        "baryte": 0.44931,
+        "selenite": 0.04987,
+        "pearl": 0.15982,
+        "borax": 0.4493,
+        "ulexite": 0.04987,
+        "colemanite": 1.07833,
+        "kernite": 0.04987,
+        "hydroboracite": 0.26486,
+        "searlesite": 0.26486,
+        "trona": 0.4493,
+        "nahcolite": 0.02247,
+        "gaylussite": 0.04987,
+        "hanksite": 0.26486,
+        "quartz": 0.02247,
+        "albite": 0.4493,
+        "microcline": 0.4493,
+        "orthoclase": 1.07833,
+        "muscovite": 0.02247,
+        "annite": 0.04987,
+        "phlogopite": 0.04987,
+        "schorl": 1.07833,
+        "beryl": 0.26486,
+        "columbite-fe": 0.26486,
+        "amethyst": 0.04987,
+        "ametrine": 0.15982,
+        "citrine": 0.04987,
+        "rose-quartz": 0.04987,
+        "smoky-quartz": 1.07833,
+        "emerald": 0.12449,
+        "aquamarine": 0.15982,
+        "amazonite": 0.04987,
+        "moonstone": 0.15982,
+        "bloodstone": 0.26486,
+        "red-beryl": 0.02514,
+        "rutilated-quartz": 0.15982,
+        "petalite": 0.02247,
+        "eucryptite": 0.26486,
+        "amblygonite": 0.04987,
+        "montebrasite": 1.07833,
+        "triphylite": 0.4493,
+        "lithiophilite": 0.4493,
+        "polylithionite": 0.04987,
+        "danburite": 0.04987,
+        "pezzottaite-cs": 0.09342,
+        "morganite": 0.15982,
+        "heliodor": 0.26486,
+        "watermelon-tourmaline": 0.15982,
+        "paraiba-tourmaline": 0.04117,
+        "rainbow-fluorite": 0.15982,
+        "cassiterite": 0.02247,
+        "ferberite": 0.4493,
+        "hubnerite": 0.26486,
+        "scheelite": 0.04987,
+        "topaz": 0.26486,
+        "fluorite": 0.4493,
+        "bismuth": 0.15982,
+        "bismuthinite": 0.04987,
+        "molybdenite": 0.4493,
+        "sanmartinite": 0.26486,
+        "imperial-topaz": 0.15982,
+        "acanthite": 0.04987,
+        "pyrargyrite": 0.15982,
+        "proustite": 0.12449,
+        "stephanite": 0.26486,
+        "polybasite": 0.26486,
+        "galena": 0.4493,
+        "sphalerite": 0.4493,
+        "siderite": 0.4493,
+        "marcasite": 0.4493,
+        "pyrite": 0.04987,
+        "almandine": 0.4493,
+        "pyrope": 0.26486,
+        "spessartine": 0.26486,
+        "grossular": 1.07833,
+        "andradite": 0.26486,
+        "uvarovite": 0.15982,
+        "kyanite": 2.69583,
+        "sillimanite": 0.4493,
+        "andalusite": 0.4493,
+        "staurolite": 0.04987,
+        "corundum": 0.02247,
+        "chrysoberyl": 0.15982,
+        "cordierite": 0.04987,
+        "ruby": 0.15982,
+        "sapphire": 0.15982,
+        "alexandrite": 0.04117,
+        "painite": 0.04116,
+        "serendibite": 0.09342,
+        "jadeite": 0.26486,
+        "omphacite": 0.4493,
+        "diopside": 0.02247,
+        "aegirine": 0.04987,
+        "epidote": 0.4493,
+        "clinozoisite": 0.4493,
+        "vesuvianite": 0.26486,
+        "zoisite": 0.4493,
+        "rhodonite": 0.26486,
+        "piemontite": 0.04987,
+        "benitoite": 0.15982,
+        "sugilite": 0.26486,
+        "titanite": 0.04987,
+        "charoite": 0.15982,
+        "grandidierite": 0.04116,
+        "clinochlore": 0.02247,
+        "tanzanite": 0.12449,
+        "nephrite": 0.04987,
+        "jeremejevite": 0.09341,
+        "celadonite": 0.02247,
+        "saponite": 0.4493,
+        "analcime": 0.02247,
+        "chabazite-ca": 0.4493,
+        "heulandite-ca": 1.07833,
+        "stilbite-ca": 0.04987,
+        "natrolite": 0.4493,
+        "mesolite": 0.04987,
+        "okenite": 0.26486,
+        "fluorapophyllite-k": 0.26486,
+        "pectolite": 0.04987,
+        "cavansite": 0.12449,
+        "pentagonite": 0.15982,
+        "larimar": 0.15982,
+        "peridot": 0.26486,
+        "blue-lace-agate": 0.04987,
+        "erythrite": 0.26486,
+        "annabergite": 0.04987,
+        "cobaltite": 0.4493,
+        "skutterudite": 0.04987,
+        "nickeline": 0.4493,
+        "gersdorffite": 0.26486,
+        "millerite": 0.15982,
+        "carrollite": 0.26486,
+        "heterogenite": 0.4493,
+        "asbolane": 1.07833,
+        "lazurite": 0.26486,
+        "hauyne": 0.26486,
+        "sodalite": 0.4493,
+        "nosean": 0.02247,
+        "nepheline": 0.02247,
+        "cancrinite": 1.07833,
+        "meionite": 0.04987,
+        "wollastonite": 0.02247,
+        "forsterite": 0.04987,
+        "spinel": 0.26486,
+        "lapis-lazuli": 0.15982,
+        "hackmanite": 0.15982,
+        "pietersite": 0.26486,
+        "tugtupite": 0.15982,
+        "eudialyte": 0.04987,
+        "vivianite": 0.4493,
+        "metavivianite": 0.04987,
+        "santabarbaraite": 0.04987,
+        "ankerite": 0.4493,
+        "strengite": 0.26486,
+        "phosphosiderite": 0.15982,
+        "rockbridgeite": 0.02247,
+        "dufrenite": 0.26486,
+        "wavellite": 0.04987,
+        "variscite": 0.04987,
+        "fluorapatite": 0.4493,
+        "hydroxylapatite": 0.02247,
+        "brushite": 0.02247,
+        "monetite": 0.04987,
+        "crandallite": 0.02247,
+        "goyazite": 0.26486,
+        "wardite": 0.26486,
+        "svanbergite": 0.26486,
+        "rhodochrosite": 0.15982,
+        "kutnohorite": 0.02247,
+        "ammolite": 0.02514,
+        "carnelian": 0.04987,
+        "amber": 0.15982,
+        "gold": 0.26486,
+        "platinum": 0.12449,
+        "osmium": 0.09341,
+        "laurite": 0.26486,
+        "zircon": 0.04987,
+        "chromite": 1.07833,
+        "sulphur": 0.4493,
+        "cristobalite": 0.4493,
+        "tridymite": 0.26486,
+        "sanidine": 0.4493,
+        "anorthite": 0.02247,
+        "augite": 0.02247,
+        "leucite": 0.4493,
+        "enstatite": 0.02247,
+        "pseudobrookite": 0.26486,
+        "hercynite": 0.26485,
+        "opal": 0.04987,
+        "black-opal": 0.12449,
+        "fire-opal": 0.26485,
+        "boulder-opal": 0.26485,
+        "labradorite": 0.26485,
+        "sunstone": 0.04987,
+        "fire-agate": 0.15982,
+        "moss-agate": 0.04987,
+        "rainbow-obsidian": 0.15982,
+        "onyx": 0.04986,
+        "laguna-agate": 0.26485,
+        "smithsonite": 0.4493,
+        "hemimorphite": 0.02247,
+        "hydrozincite": 0.02247,
+        "aurichalcite": 0.26485,
+        "rosasite": 0.04986,
+        "willemite": 0.26485,
+        "franklinite": 1.07833,
+        "zincite": 0.12449,
+        "anglesite": 0.04986,
+        "cerussite": 0.04986,
+        "crocoite": 0.15982,
+        "wulfenite": 0.15982,
+        "vanadinite": 0.26485
+      },
+      "masterwork": {
+        "malachite": 2.62462,
+        "chrysocolla": 0.56693,
+        "azurite": 0.70866,
+        "cuprite": 0.43744,
+        "covellite": 0.28302,
+        "chalcanthite": 0.28302,
+        "dolomite": 6.0,
+        "calcite": 0.43744,
+        "hematite": 10.0,
+        "lepidocrocite": 0.4252,
+        "goethite": 6.0,
+        "magnetite": 6.0,
+        "pyrolusite": 0.4252,
+        "manganite": 0.43744,
+        "ferrihydrite": 0.4252,
+        "spodumene": 0.02187,
+        "kunzite": 0.13334,
+        "elbaite": 0.56693,
+        "fluor-liddicoatite": 0.02667,
+        "rutile": 1.04985,
+        "ilmenite": 2.62462,
+        "sperrylite": 0.17143,
+        "diamond": 0.044,
+        "iridium": 0.1,
+        "aragonite": 0.04725,
+        "gypsum": 0.43744,
+        "anhydrite": 0.04725,
+        "kaolinite": 0.02187,
+        "dickite": 0.04725,
+        "halloysite": 0.04725,
+        "talc": 0.43744,
+        "brucite": 0.04725,
+        "maghemite": 0.04725,
+        "romanechite": 0.28302,
+        "birnessite": 0.28302,
+        "tiger-s-eye": 0.28302,
+        "copper": 0.04725,
+        "chalcopyrite": 0.02187,
+        "bornite": 0.04725,
+        "chalcocite": 2.62462,
+        "tenorite": 0.04725,
+        "turquoise": 0.17143,
+        "dioptase": 0.17143,
+        "brochantite": 0.02187,
+        "atacamite": 0.43744,
+        "clinoatacamite": 0.04725,
+        "shattuckite": 0.17143,
+        "plancheite": 0.02187,
+        "ajoite": 0.17143,
+        "papagoite": 0.13334,
+        "cornetite": 0.04725,
+        "halite": 0.02187,
+        "sylvite": 0.43744,
+        "carnallite": 0.43744,
+        "kieserite": 0.02187,
+        "epsomite": 0.04725,
+        "thenardite": 0.04725,
+        "mirabilite": 0.28302,
+        "glauberite": 0.04725,
+        "celestine": 0.04725,
+        "baryte": 0.43744,
+        "selenite": 0.04725,
+        "pearl": 0.17143,
+        "borax": 0.43744,
+        "ulexite": 0.04725,
+        "colemanite": 1.04985,
+        "kernite": 0.04725,
+        "hydroboracite": 0.28302,
+        "searlesite": 0.28302,
+        "trona": 0.43744,
+        "nahcolite": 0.02187,
+        "gaylussite": 0.04725,
+        "hanksite": 0.28302,
+        "quartz": 0.02187,
+        "albite": 0.43744,
+        "microcline": 0.43744,
+        "orthoclase": 1.04985,
+        "muscovite": 0.02187,
+        "annite": 0.04725,
+        "phlogopite": 0.04725,
+        "schorl": 1.04985,
+        "beryl": 0.28302,
+        "columbite-fe": 0.28302,
+        "amethyst": 0.04725,
+        "ametrine": 0.17143,
+        "citrine": 0.04725,
+        "rose-quartz": 0.04725,
+        "smoky-quartz": 1.04985,
+        "emerald": 0.13334,
+        "aquamarine": 0.17143,
+        "amazonite": 0.04724,
+        "moonstone": 0.17143,
+        "bloodstone": 0.28302,
+        "red-beryl": 0.02667,
+        "rutilated-quartz": 0.17143,
+        "petalite": 0.02187,
+        "eucryptite": 0.28302,
+        "amblygonite": 0.04724,
+        "montebrasite": 1.04985,
+        "triphylite": 0.43744,
+        "lithiophilite": 0.43744,
+        "polylithionite": 0.04724,
+        "danburite": 0.04724,
+        "pezzottaite-cs": 0.1,
+        "morganite": 0.17143,
+        "heliodor": 0.28302,
+        "watermelon-tourmaline": 0.17143,
+        "paraiba-tourmaline": 0.044,
+        "rainbow-fluorite": 0.17143,
+        "cassiterite": 0.02187,
+        "ferberite": 0.43744,
+        "hubnerite": 0.28302,
+        "scheelite": 0.04724,
+        "topaz": 0.28302,
+        "fluorite": 0.43744,
+        "bismuth": 0.17143,
+        "bismuthinite": 0.04724,
+        "molybdenite": 0.43744,
+        "sanmartinite": 0.28302,
+        "imperial-topaz": 0.17143,
+        "acanthite": 0.04724,
+        "pyrargyrite": 0.17143,
+        "proustite": 0.13333,
+        "stephanite": 0.28302,
+        "polybasite": 0.28302,
+        "galena": 0.43744,
+        "sphalerite": 0.43744,
+        "siderite": 0.43744,
+        "marcasite": 0.43744,
+        "pyrite": 0.04724,
+        "almandine": 0.43744,
+        "pyrope": 0.28302,
+        "spessartine": 0.28302,
+        "grossular": 1.04985,
+        "andradite": 0.28302,
+        "uvarovite": 0.17143,
+        "kyanite": 2.62462,
+        "sillimanite": 0.43744,
+        "andalusite": 0.43744,
+        "staurolite": 0.04724,
+        "corundum": 0.02187,
+        "chrysoberyl": 0.17143,
+        "cordierite": 0.04724,
+        "ruby": 0.17143,
+        "sapphire": 0.17143,
+        "alexandrite": 0.044,
+        "painite": 0.044,
+        "serendibite": 0.1,
+        "jadeite": 0.28302,
+        "omphacite": 0.43744,
+        "diopside": 0.02187,
+        "aegirine": 0.04724,
+        "epidote": 0.43744,
+        "clinozoisite": 0.43744,
+        "vesuvianite": 0.28302,
+        "zoisite": 0.43744,
+        "rhodonite": 0.28302,
+        "piemontite": 0.04724,
+        "benitoite": 0.17143,
+        "sugilite": 0.28302,
+        "titanite": 0.04724,
+        "charoite": 0.17143,
+        "grandidierite": 0.044,
+        "clinochlore": 0.02187,
+        "tanzanite": 0.13333,
+        "nephrite": 0.04724,
+        "jeremejevite": 0.1,
+        "celadonite": 0.02187,
+        "saponite": 0.43744,
+        "analcime": 0.02187,
+        "chabazite-ca": 0.43743,
+        "heulandite-ca": 1.04985,
+        "stilbite-ca": 0.04724,
+        "natrolite": 0.43743,
+        "mesolite": 0.04724,
+        "okenite": 0.28302,
+        "fluorapophyllite-k": 0.28302,
+        "pectolite": 0.04724,
+        "cavansite": 0.13333,
+        "pentagonite": 0.17143,
+        "larimar": 0.17143,
+        "peridot": 0.28302,
+        "blue-lace-agate": 0.04724,
+        "erythrite": 0.28302,
+        "annabergite": 0.04724,
+        "cobaltite": 0.43743,
+        "skutterudite": 0.04724,
+        "nickeline": 0.43743,
+        "gersdorffite": 0.28302,
+        "millerite": 0.17143,
+        "carrollite": 0.28302,
+        "heterogenite": 0.43743,
+        "asbolane": 1.04985,
+        "lazurite": 0.28302,
+        "hauyne": 0.28302,
+        "sodalite": 0.43743,
+        "nosean": 0.02187,
+        "nepheline": 0.02187,
+        "cancrinite": 1.04985,
+        "meionite": 0.04724,
+        "wollastonite": 0.02187,
+        "forsterite": 0.04724,
+        "spinel": 0.28302,
+        "lapis-lazuli": 0.17143,
+        "hackmanite": 0.17143,
+        "pietersite": 0.28302,
+        "tugtupite": 0.17143,
+        "eudialyte": 0.04724,
+        "vivianite": 0.43743,
+        "metavivianite": 0.04724,
+        "santabarbaraite": 0.04724,
+        "ankerite": 0.43743,
+        "strengite": 0.28302,
+        "phosphosiderite": 0.17143,
+        "rockbridgeite": 0.02187,
+        "dufrenite": 0.28302,
+        "wavellite": 0.04724,
+        "variscite": 0.04724,
+        "fluorapatite": 0.43743,
+        "hydroxylapatite": 0.02187,
+        "brushite": 0.02187,
+        "monetite": 0.04724,
+        "crandallite": 0.02187,
+        "goyazite": 0.28302,
+        "wardite": 0.28302,
+        "svanbergite": 0.28302,
+        "rhodochrosite": 0.17143,
+        "kutnohorite": 0.02187,
+        "ammolite": 0.02666,
+        "carnelian": 0.04724,
+        "amber": 0.17142,
+        "gold": 0.28302,
+        "platinum": 0.13333,
+        "osmium": 0.1,
+        "laurite": 0.28302,
+        "zircon": 0.04724,
+        "chromite": 1.04985,
+        "sulphur": 0.43743,
+        "cristobalite": 0.43743,
+        "tridymite": 0.28302,
+        "sanidine": 0.43743,
+        "anorthite": 0.02187,
+        "augite": 0.02187,
+        "leucite": 0.43743,
+        "enstatite": 0.02187,
+        "pseudobrookite": 0.28302,
+        "hercynite": 0.28302,
+        "opal": 0.04724,
+        "black-opal": 0.13333,
+        "fire-opal": 0.28302,
+        "boulder-opal": 0.28301,
+        "labradorite": 0.28301,
+        "sunstone": 0.04724,
+        "fire-agate": 0.17142,
+        "moss-agate": 0.04724,
+        "rainbow-obsidian": 0.17142,
+        "onyx": 0.04724,
+        "laguna-agate": 0.28301,
+        "smithsonite": 0.43743,
+        "hemimorphite": 0.02187,
+        "hydrozincite": 0.02187,
+        "aurichalcite": 0.28301,
+        "rosasite": 0.04724,
+        "willemite": 0.28301,
+        "franklinite": 1.04985,
+        "zincite": 0.13333,
+        "anglesite": 0.04724,
+        "cerussite": 0.04724,
+        "crocoite": 0.17142,
+        "wulfenite": 0.17142,
+        "vanadinite": 0.28301
       }
     }
   },
@@ -3615,17 +3615,14 @@ globalThis.StrideData = {
       "minerals": [
         "calcite",
         "pyrolusite",
-        "gypsum",
         "anhydrite",
         "kaolinite",
         "birnessite",
         "halite",
         "mirabilite",
-        "baryte",
         "borax",
         "hydroboracite",
         "quartz",
-        "muscovite",
         "annite",
         "amblygonite",
         "triphylite",
@@ -3633,7 +3630,6 @@ globalThis.StrideData = {
         "stephanite",
         "galena",
         "andalusite",
-        "omphacite",
         "clinochlore",
         "celadonite",
         "saponite",
@@ -3642,6 +3638,7 @@ globalThis.StrideData = {
         "nickeline",
         "carrollite",
         "wollastonite",
+        "vivianite",
         "onyx",
         "franklinite",
         "cerussite"
@@ -3657,7 +3654,6 @@ globalThis.StrideData = {
       "art": "world-concepts/tips-pixel/earth-tip.png",
       "minerals": [
         "lepidocrocite",
-        "rutile",
         "aragonite",
         "tiger-s-eye",
         "chalcopyrite",
@@ -3666,35 +3662,31 @@ globalThis.StrideData = {
         "kieserite",
         "glauberite",
         "colemanite",
-        "trona",
         "hanksite",
-        "albite",
         "orthoclase",
         "phlogopite",
         "citrine",
-        "smoky-quartz",
         "eucryptite",
-        "montebrasite",
         "danburite",
         "heliodor",
         "cassiterite",
         "scheelite",
         "sanmartinite",
         "sphalerite",
-        "siderite",
+        "marcasite",
         "pyrite",
         "spessartine",
         "grossular",
         "andradite",
         "staurolite",
         "epidote",
+        "clinozoisite",
         "vesuvianite",
         "heulandite-ca",
         "stilbite-ca",
         "cancrinite",
         "meionite",
         "santabarbaraite",
-        "ankerite",
         "dufrenite",
         "hydroxylapatite",
         "crandallite",
@@ -3703,7 +3695,6 @@ globalThis.StrideData = {
         "zircon",
         "chromite",
         "sulphur",
-        "cristobalite",
         "enstatite",
         "fire-opal",
         "hydrozincite"
@@ -3722,17 +3713,23 @@ globalThis.StrideData = {
         "manganite",
         "ferrihydrite",
         "elbaite",
+        "rutile",
         "dickite",
         "maghemite",
         "copper",
         "sylvite",
         "carnallite",
+        "trona",
+        "albite",
         "microcline",
         "columbite-fe",
         "rose-quartz",
+        "smoky-quartz",
         "bloodstone",
+        "montebrasite",
         "lithiophilite",
         "hubnerite",
+        "siderite",
         "almandine",
         "pyrope",
         "sillimanite",
@@ -3744,6 +3741,7 @@ globalThis.StrideData = {
         "nepheline",
         "spinel",
         "eudialyte",
+        "ankerite",
         "strengite",
         "goyazite",
         "carnelian",
@@ -3763,19 +3761,17 @@ globalThis.StrideData = {
       "art": "world-concepts/tips-pixel/moss-tip.png",
       "minerals": [
         "malachite",
-        "talc",
+        "gypsum",
         "brucite",
         "brochantite",
-        "atacamite",
         "thenardite",
         "selenite",
         "nahcolite",
         "gaylussite",
-        "marcasite",
         "jadeite",
+        "omphacite",
         "diopside",
         "aegirine",
-        "clinozoisite",
         "zoisite",
         "titanite",
         "nephrite",
@@ -3790,9 +3786,9 @@ globalThis.StrideData = {
         "variscite",
         "fluorapatite",
         "monetite",
+        "cristobalite",
         "tridymite",
         "augite",
-        "leucite",
         "moss-agate",
         "rosasite",
         "willemite"
@@ -3812,13 +3808,17 @@ globalThis.StrideData = {
         "covellite",
         "chalcanthite",
         "ilmenite",
+        "talc",
         "chalcocite",
+        "atacamite",
         "plancheite",
         "cornetite",
         "epsomite",
         "celestine",
+        "baryte",
         "ulexite",
         "kernite",
+        "muscovite",
         "beryl",
         "amazonite",
         "petalite",
@@ -3835,16 +3835,15 @@ globalThis.StrideData = {
         "gersdorffite",
         "lazurite",
         "hauyne",
-        "sodalite",
         "nosean",
         "pietersite",
-        "vivianite",
         "metavivianite",
         "brushite",
         "wardite",
         "laurite",
         "sanidine",
         "anorthite",
+        "leucite",
         "hercynite",
         "boulder-opal",
         "labradorite",
@@ -3876,6 +3875,7 @@ globalThis.StrideData = {
         "sugilite",
         "cobaltite",
         "heterogenite",
+        "sodalite",
         "kutnohorite",
         "opal"
       ]
@@ -3916,14 +3916,14 @@ globalThis.StrideData = {
     "copper": {
       "name": "Copper-Bound Pick",
       "tier": 2,
-      "cost": 45,
+      "cost": 150,
       "art": "world-concepts/pickaxes-pixel/copper.png",
       "detail": "Improves your chances of Rare and higher finds."
     },
     "fine-tip": {
       "name": "Fine-Tip Pick",
       "tier": 3,
-      "cost": 85,
+      "cost": 400,
       "requires": "copper",
       "art": "world-concepts/pickaxes-pixel/fine-tip.png",
       "detail": "Improves the odds of Rare and higher finds beyond the Copper-Bound Pick."
@@ -3931,7 +3931,7 @@ globalThis.StrideData = {
     "iron": {
       "name": "Forged-Iron Pick",
       "tier": 4,
-      "cost": 145,
+      "cost": 900,
       "requires": "fine-tip",
       "art": "world-concepts/pickaxes-pixel/iron.png",
       "detail": "Improves your chances of Rare and higher finds."
@@ -3939,7 +3939,7 @@ globalThis.StrideData = {
     "quarry": {
       "name": "Quarry Pick",
       "tier": 5,
-      "cost": 235,
+      "cost": 1800,
       "requires": "iron",
       "art": "world-concepts/pickaxes-pixel/quarry.png",
       "carry": "iron",
@@ -3948,7 +3948,7 @@ globalThis.StrideData = {
     "survey": {
       "name": "Survey Pick",
       "tier": 6,
-      "cost": 360,
+      "cost": 3000,
       "requires": "quarry",
       "art": "world-concepts/pickaxes-pixel/survey.png",
       "carry": "fine-tip",
@@ -3957,7 +3957,8 @@ globalThis.StrideData = {
     "deep-vein": {
       "name": "Deep Vein Pick",
       "tier": 7,
-      "cost": 530,
+      "cost": 4800,
+      "seconds": 540,
       "requires": "survey",
       "art": "world-concepts/pickaxes-pixel/deep-vein.png",
       "carry": "fine-tip",
@@ -3966,7 +3967,8 @@ globalThis.StrideData = {
     "crystal": {
       "name": "Crystal Pick",
       "tier": 8,
-      "cost": 750,
+      "cost": 7200,
+      "seconds": 480,
       "requires": "deep-vein",
       "art": "world-concepts/pickaxes-pixel/crystal.png",
       "carry": "fine-tip",
@@ -3975,7 +3977,8 @@ globalThis.StrideData = {
     "counterweight": {
       "name": "Counterweight Pick",
       "tier": 9,
-      "cost": 1000,
+      "cost": 10000,
+      "seconds": 420,
       "requires": "crystal",
       "art": "world-concepts/pickaxes-pixel/counterweight.png",
       "carry": "copper",
@@ -3984,7 +3987,8 @@ globalThis.StrideData = {
     "faultbreaker": {
       "name": "Faultbreaker",
       "tier": 10,
-      "cost": 1300,
+      "cost": 14000,
+      "seconds": 360,
       "requires": "counterweight",
       "art": "world-concepts/pickaxes-pixel/faultbreaker.png",
       "carry": "iron",
@@ -3993,7 +3997,8 @@ globalThis.StrideData = {
     "seamfinder": {
       "name": "Seamfinder Pick",
       "tier": 11,
-      "cost": 1650,
+      "cost": 19000,
+      "seconds": 300,
       "requires": "faultbreaker",
       "art": "world-concepts/pickaxes-pixel/seamfinder.png",
       "carry": "copper",
@@ -4002,7 +4007,8 @@ globalThis.StrideData = {
     "rift": {
       "name": "Rift Pick",
       "tier": 12,
-      "cost": 2050,
+      "cost": 25000,
+      "seconds": 240,
       "requires": "seamfinder",
       "art": "world-concepts/pickaxes-pixel/rift.png",
       "carry": "iron",
@@ -4011,7 +4017,8 @@ globalThis.StrideData = {
     "masterwork": {
       "name": "Masterwork Pick",
       "tier": 13,
-      "cost": 2500,
+      "cost": 32000,
+      "seconds": 180,
       "requires": "rift",
       "art": "world-concepts/pickaxes-pixel/masterwork.png",
       "carry": "copper",
@@ -4022,1528 +4029,98 @@ globalThis.StrideData = {
     "id": "sleeping-fox",
     "name": "Sleeping Fox",
     "gridSize": 32,
-    "backing": "#252830",
+    "backing": "#3E3546",
     "needs": {
-      "iron-red": [
-        [
-          21,
-          10
-        ],
-        [
-          21,
-          11
-        ],
-        [
-          22,
-          11
-        ],
-        [
-          23,
-          11
-        ],
-        [
-          24,
-          11
-        ],
-        [
-          8,
-          12
-        ],
-        [
-          9,
-          12
-        ],
-        [
-          10,
-          12
-        ],
-        [
-          11,
-          12
-        ],
-        [
-          12,
-          12
-        ],
-        [
-          13,
-          12
-        ],
-        [
-          19,
-          12
-        ],
-        [
-          21,
-          12
-        ],
-        [
-          22,
-          12
-        ],
-        [
-          23,
-          12
-        ],
-        [
-          24,
-          12
-        ],
+      "yellow-ochre": [
         [
           25,
-          12
+          2
         ],
         [
           26,
-          12
-        ],
-        [
-          6,
-          13
-        ],
-        [
-          7,
-          13
-        ],
-        [
-          8,
-          13
-        ],
-        [
-          9,
-          13
-        ],
-        [
-          10,
-          13
-        ],
-        [
-          11,
-          13
-        ],
-        [
-          12,
-          13
-        ],
-        [
-          13,
-          13
-        ],
-        [
-          14,
-          13
-        ],
-        [
-          15,
-          13
-        ],
-        [
-          16,
-          13
-        ],
-        [
-          17,
-          13
-        ],
-        [
-          18,
-          13
-        ],
-        [
-          19,
-          13
-        ],
-        [
-          20,
-          13
-        ],
-        [
-          21,
-          13
-        ],
-        [
-          22,
-          13
-        ],
-        [
-          23,
-          13
-        ],
-        [
-          24,
-          13
-        ],
-        [
-          25,
-          13
-        ],
-        [
-          26,
-          13
-        ],
-        [
-          5,
-          14
-        ],
-        [
-          6,
-          14
-        ],
-        [
-          7,
-          14
-        ],
-        [
-          8,
-          14
-        ],
-        [
-          9,
-          14
-        ],
-        [
-          10,
-          14
-        ],
-        [
-          12,
-          14
-        ],
-        [
-          13,
-          14
-        ],
-        [
-          14,
-          14
-        ],
-        [
-          15,
-          14
-        ],
-        [
-          16,
-          14
-        ],
-        [
-          18,
-          14
-        ],
-        [
-          19,
-          14
-        ],
-        [
-          20,
-          14
-        ],
-        [
-          21,
-          14
-        ],
-        [
-          22,
-          14
-        ],
-        [
-          23,
-          14
-        ],
-        [
-          24,
-          14
-        ],
-        [
-          25,
-          14
-        ],
-        [
-          26,
-          14
+          2
         ],
         [
           27,
-          14
+          3
         ],
         [
-          4,
-          15
-        ],
-        [
-          5,
-          15
-        ],
-        [
-          6,
-          15
-        ],
-        [
-          7,
-          15
-        ],
-        [
-          8,
-          15
-        ],
-        [
-          9,
-          15
-        ],
-        [
-          10,
-          15
-        ],
-        [
-          11,
-          15
-        ],
-        [
-          13,
-          15
-        ],
-        [
-          14,
-          15
-        ],
-        [
-          15,
-          15
-        ],
-        [
-          18,
-          15
-        ],
-        [
-          19,
-          15
-        ],
-        [
-          20,
-          15
-        ],
-        [
-          21,
-          15
-        ],
-        [
-          22,
-          15
-        ],
-        [
-          23,
-          15
-        ],
-        [
-          24,
-          15
-        ],
-        [
-          25,
-          15
-        ],
-        [
-          26,
-          15
+          28,
+          3
         ],
         [
           27,
-          15
+          4
         ],
         [
           28,
-          15
-        ],
-        [
-          3,
-          16
-        ],
-        [
-          4,
-          16
-        ],
-        [
-          5,
-          16
-        ],
-        [
-          6,
-          16
-        ],
-        [
-          7,
-          16
-        ],
-        [
-          8,
-          16
-        ],
-        [
-          9,
-          16
-        ],
-        [
-          10,
-          16
-        ],
-        [
-          11,
-          16
-        ],
-        [
-          12,
-          16
-        ],
-        [
-          14,
-          16
-        ],
-        [
-          15,
-          16
-        ],
-        [
-          17,
-          16
-        ],
-        [
-          18,
-          16
-        ],
-        [
-          19,
-          16
-        ],
-        [
-          22,
-          16
-        ],
-        [
-          23,
-          16
-        ],
-        [
-          24,
-          16
-        ],
-        [
-          25,
-          16
+          4
         ],
         [
           26,
-          16
+          5
         ],
         [
           27,
-          16
+          5
         ],
         [
           28,
-          16
-        ],
-        [
-          2,
-          17
-        ],
-        [
-          3,
-          17
-        ],
-        [
-          4,
-          17
-        ],
-        [
-          5,
-          17
-        ],
-        [
-          6,
-          17
-        ],
-        [
-          7,
-          17
-        ],
-        [
-          8,
-          17
-        ],
-        [
-          9,
-          17
-        ],
-        [
-          10,
-          17
-        ],
-        [
-          11,
-          17
-        ],
-        [
-          12,
-          17
-        ],
-        [
-          13,
-          17
-        ],
-        [
-          15,
-          17
-        ],
-        [
-          20,
-          17
-        ],
-        [
-          21,
-          17
-        ],
-        [
-          22,
-          17
-        ],
-        [
-          23,
-          17
-        ],
-        [
-          26,
-          17
-        ],
-        [
-          27,
-          17
-        ],
-        [
-          28,
-          17
-        ],
-        [
-          2,
-          18
-        ],
-        [
-          3,
-          18
-        ],
-        [
-          4,
-          18
-        ],
-        [
-          5,
-          18
-        ],
-        [
-          6,
-          18
-        ],
-        [
-          7,
-          18
-        ],
-        [
-          8,
-          18
-        ],
-        [
-          9,
-          18
-        ],
-        [
-          10,
-          18
-        ],
-        [
-          11,
-          18
-        ],
-        [
-          12,
-          18
-        ],
-        [
-          13,
-          18
-        ],
-        [
-          16,
-          18
-        ],
-        [
-          17,
-          18
-        ],
-        [
-          20,
-          18
-        ],
-        [
-          21,
-          18
-        ],
-        [
-          22,
-          18
-        ],
-        [
-          23,
-          18
-        ],
-        [
-          24,
-          18
+          5
         ],
         [
           25,
-          18
+          6
         ],
         [
-          28,
-          18
+          26,
+          6
         ],
         [
-          2,
-          19
-        ],
-        [
-          3,
-          19
-        ],
-        [
-          4,
-          19
-        ],
-        [
-          20,
-          19
-        ],
-        [
-          22,
-          19
-        ],
-        [
-          23,
-          19
-        ],
-        [
-          2,
-          20
-        ],
-        [
-          3,
-          20
-        ],
-        [
-          4,
-          20
-        ],
-        [
-          5,
-          20
-        ],
-        [
-          6,
-          20
-        ],
-        [
-          7,
-          20
-        ],
-        [
-          8,
-          20
-        ],
-        [
-          9,
-          20
-        ],
-        [
-          10,
-          20
-        ],
-        [
-          11,
-          20
-        ],
-        [
-          12,
-          20
-        ],
-        [
-          13,
-          20
-        ],
-        [
-          14,
-          20
-        ],
-        [
-          15,
-          20
-        ],
-        [
-          16,
-          20
-        ],
-        [
-          17,
-          20
-        ],
-        [
-          18,
-          20
-        ],
-        [
-          2,
-          21
-        ],
-        [
-          3,
-          21
-        ],
-        [
-          4,
-          21
-        ],
-        [
-          5,
-          21
-        ],
-        [
-          6,
-          21
-        ],
-        [
-          7,
-          21
-        ],
-        [
-          8,
-          21
-        ],
-        [
-          9,
-          21
-        ],
-        [
-          10,
-          21
-        ],
-        [
-          11,
-          21
-        ],
-        [
-          12,
-          21
-        ],
-        [
-          13,
-          21
-        ],
-        [
-          14,
-          21
-        ],
-        [
-          15,
-          21
-        ],
-        [
-          16,
-          21
-        ],
-        [
-          17,
-          21
-        ],
-        [
-          18,
-          21
-        ],
-        [
-          19,
-          21
-        ],
-        [
-          2,
-          22
-        ],
-        [
-          3,
-          22
-        ],
-        [
-          4,
-          22
-        ],
-        [
-          5,
-          22
-        ],
-        [
-          6,
-          22
-        ],
-        [
-          7,
-          22
-        ],
-        [
-          8,
-          22
-        ],
-        [
-          9,
-          22
-        ],
-        [
-          10,
-          22
-        ],
-        [
-          11,
-          22
-        ],
-        [
-          12,
-          22
-        ],
-        [
-          13,
-          22
-        ],
-        [
-          14,
-          22
-        ],
-        [
-          15,
-          22
-        ],
-        [
-          16,
-          22
-        ],
-        [
-          17,
-          22
-        ],
-        [
-          18,
-          22
-        ],
-        [
-          19,
-          22
-        ],
-        [
-          20,
-          22
-        ],
-        [
-          2,
-          23
-        ],
-        [
-          3,
-          23
-        ],
-        [
-          4,
-          23
-        ],
-        [
-          5,
-          23
-        ],
-        [
-          6,
-          23
-        ],
-        [
-          7,
-          23
-        ],
-        [
-          8,
-          23
-        ],
-        [
-          9,
-          23
-        ],
-        [
-          10,
-          23
-        ],
-        [
-          11,
-          23
-        ],
-        [
-          12,
-          23
-        ],
-        [
-          13,
-          23
-        ],
-        [
-          14,
-          23
-        ],
-        [
-          15,
-          23
-        ],
-        [
-          16,
-          23
-        ],
-        [
-          17,
-          23
-        ],
-        [
-          18,
-          23
-        ],
-        [
-          19,
-          23
-        ],
-        [
-          20,
-          23
-        ],
-        [
-          3,
-          24
-        ],
-        [
-          4,
-          24
-        ],
-        [
-          5,
-          24
-        ],
-        [
-          6,
-          24
-        ],
-        [
-          7,
-          24
-        ],
-        [
-          8,
-          24
-        ],
-        [
-          9,
-          24
-        ],
-        [
-          10,
-          24
-        ],
-        [
-          11,
-          24
-        ],
-        [
-          12,
-          24
-        ],
-        [
-          13,
-          24
-        ],
-        [
-          14,
-          24
-        ],
-        [
-          15,
-          24
-        ],
-        [
-          16,
-          24
-        ],
-        [
-          17,
-          24
-        ],
-        [
-          18,
-          24
-        ],
-        [
-          19,
-          24
-        ],
-        [
-          4,
-          25
-        ],
-        [
-          5,
-          25
-        ],
-        [
-          6,
-          25
-        ],
-        [
-          7,
-          25
-        ],
-        [
-          8,
-          25
-        ],
-        [
-          9,
-          25
-        ],
-        [
-          11,
-          25
-        ],
-        [
-          12,
-          25
-        ],
-        [
-          13,
-          25
-        ],
-        [
-          14,
-          25
-        ],
-        [
-          15,
-          25
-        ],
-        [
-          16,
-          25
-        ],
-        [
-          17,
-          25
-        ],
-        [
-          18,
-          25
-        ],
-        [
-          19,
-          25
-        ],
-        [
-          20,
-          25
-        ],
-        [
-          21,
-          25
-        ],
-        [
-          5,
-          26
-        ],
-        [
-          6,
-          26
-        ],
-        [
-          7,
-          26
-        ],
-        [
-          8,
-          26
-        ],
-        [
-          9,
-          26
-        ],
-        [
-          10,
-          26
-        ],
-        [
-          11,
-          26
-        ],
-        [
-          12,
-          26
-        ],
-        [
-          13,
-          26
-        ],
-        [
-          14,
-          26
-        ],
-        [
-          15,
-          26
-        ],
-        [
-          16,
-          26
-        ],
-        [
-          17,
-          26
-        ],
-        [
-          18,
-          26
-        ],
-        [
-          19,
-          26
-        ],
-        [
-          20,
-          26
-        ],
-        [
-          7,
-          27
-        ],
-        [
-          8,
-          27
-        ],
-        [
-          9,
-          27
-        ],
-        [
-          10,
-          27
-        ],
-        [
-          11,
-          27
-        ],
-        [
-          12,
-          27
-        ],
-        [
-          13,
-          27
-        ],
-        [
-          14,
-          27
-        ],
-        [
-          15,
-          27
-        ],
-        [
-          16,
-          27
-        ],
-        [
-          17,
-          27
-        ],
-        [
-          18,
-          27
-        ],
-        [
-          19,
-          27
-        ],
-        [
-          20,
-          27
-        ],
-        [
-          12,
-          28
-        ],
-        [
-          13,
-          28
-        ],
-        [
-          14,
-          28
-        ],
-        [
-          15,
-          28
-        ],
-        [
-          16,
-          28
-        ],
-        [
-          17,
-          28
+          27,
+          6
         ]
       ],
       "limestone-cream": [
         [
-          18,
-          8
+          27,
+          2
         ],
         [
-          18,
-          9
+          26,
+          3
         ],
         [
-          19,
-          9
+          26,
+          4
         ],
         [
-          18,
-          10
-        ],
-        [
-          19,
-          10
-        ],
-        [
-          20,
-          10
-        ],
-        [
-          30,
-          10
-        ],
-        [
-          18,
-          11
-        ],
-        [
-          20,
-          11
-        ],
-        [
-          28,
-          11
-        ],
-        [
-          29,
-          11
-        ],
-        [
-          30,
-          11
-        ],
-        [
-          18,
-          12
-        ],
-        [
-          28,
-          12
-        ],
-        [
-          29,
-          12
-        ],
-        [
-          30,
-          12
-        ],
-        [
-          29,
+          5,
           13
         ],
         [
-          28,
-          14
-        ],
-        [
-          18,
-          17
-        ],
-        [
-          19,
-          17
-        ],
-        [
-          19,
-          18
-        ],
-        [
-          26,
-          18
-        ],
-        [
-          27,
-          18
-        ],
-        [
-          24,
-          19
-        ],
-        [
-          25,
-          19
-        ],
-        [
-          26,
-          19
-        ],
-        [
-          27,
-          19
-        ],
-        [
-          22,
-          20
-        ],
-        [
-          23,
-          20
-        ],
-        [
-          23,
-          21
-        ],
-        [
-          24,
-          21
-        ],
-        [
-          21,
-          22
-        ],
-        [
-          22,
-          22
-        ],
-        [
-          23,
-          22
-        ],
-        [
-          24,
-          22
-        ],
-        [
-          25,
-          22
-        ],
-        [
-          26,
-          22
-        ],
-        [
-          21,
-          23
-        ],
-        [
-          22,
-          23
-        ],
-        [
-          23,
-          23
-        ],
-        [
-          24,
-          23
-        ],
-        [
-          25,
-          23
-        ],
-        [
-          26,
-          23
-        ],
-        [
-          27,
-          23
-        ],
-        [
-          20,
-          24
-        ],
-        [
-          21,
-          24
-        ],
-        [
-          22,
-          24
-        ],
-        [
-          23,
-          24
-        ],
-        [
-          24,
-          24
-        ],
-        [
-          25,
-          24
-        ],
-        [
-          26,
-          24
-        ],
-        [
-          27,
-          24
-        ],
-        [
-          28,
-          24
-        ],
-        [
-          22,
-          25
-        ],
-        [
-          23,
-          25
-        ],
-        [
-          24,
-          25
-        ],
-        [
-          25,
-          25
-        ],
-        [
-          26,
-          25
-        ],
-        [
-          27,
-          25
-        ],
-        [
-          28,
-          25
-        ],
-        [
-          21,
-          26
-        ],
-        [
-          22,
-          26
-        ],
-        [
-          23,
-          26
-        ],
-        [
-          24,
-          26
-        ],
-        [
-          25,
-          26
-        ],
-        [
-          21,
-          27
-        ],
-        [
-          22,
-          27
-        ]
-      ],
-      "iron-black": [
-        [
-          20,
-          12
-        ],
-        [
-          27,
-          12
-        ],
-        [
-          27,
+          6,
           13
         ],
         [
-          28,
-          13
-        ],
-        [
-          11,
+          6,
           14
         ],
         [
-          17,
+          7,
           14
         ],
         [
-          12,
+          7,
           15
         ],
         [
-          16,
-          15
-        ],
-        [
-          17,
-          15
-        ],
-        [
-          13,
-          16
-        ],
-        [
-          16,
-          16
-        ],
-        [
-          20,
-          16
-        ],
-        [
-          21,
-          16
-        ],
-        [
-          14,
+          5,
           17
         ],
         [
-          16,
-          17
-        ],
-        [
-          17,
-          17
-        ],
-        [
-          24,
-          17
-        ],
-        [
-          25,
-          17
+          5,
+          18
         ],
         [
           14,
@@ -5554,7 +4131,11 @@ globalThis.StrideData = {
           18
         ],
         [
-          18,
+          16,
+          18
+        ],
+        [
+          17,
           18
         ],
         [
@@ -5586,11 +4167,349 @@ globalThis.StrideData = {
           19
         ],
         [
+          6,
+          20
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          11,
+          20
+        ],
+        [
           12,
-          19
+          20
+        ],
+        [
+          6,
+          21
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          7,
+          22
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          9,
+          22
+        ],
+        [
+          10,
+          22
+        ],
+        [
+          11,
+          22
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          10,
+          24
+        ],
+        [
+          9,
+          25
+        ]
+      ],
+      "iron-black": [
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          12,
+          9
         ],
         [
           13,
+          9
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          21,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          24,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          25,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          26,
+          14
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          27,
+          15
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          19,
+          16
+        ],
+        [
+          20,
+          16
+        ],
+        [
+          27,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          19,
+          17
+        ],
+        [
+          28,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          4,
           19
         ],
         [
@@ -5602,14 +4521,6 @@ globalThis.StrideData = {
           19
         ],
         [
-          16,
-          19
-        ],
-        [
-          17,
-          19
-        ],
-        [
           18,
           19
         ],
@@ -5618,7 +4529,1265 @@ globalThis.StrideData = {
           19
         ],
         [
+          28,
+          19
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          16,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          18,
+          21
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          28,
+          21
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          19,
+          22
+        ],
+        [
+          20,
+          22
+        ],
+        [
           21,
+          22
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          28,
+          22
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          5,
+          24
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          6,
+          25
+        ],
+        [
+          27,
+          25
+        ],
+        [
+          7,
+          26
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          8,
+          27
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          11,
+          28
+        ],
+        [
+          12,
+          28
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          23,
+          28
+        ],
+        [
+          13,
+          29
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          15,
+          29
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          17,
+          29
+        ],
+        [
+          18,
+          29
+        ],
+        [
+          19,
+          29
+        ],
+        [
+          20,
+          29
+        ],
+        [
+          21,
+          29
+        ]
+      ],
+      "black-truffle": [
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          20,
+          14
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          21,
+          15
+        ],
+        [
+          22,
+          15
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          25,
+          20
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          26,
+          25
+        ],
+        [
+          10,
+          26
+        ],
+        [
+          11,
+          26
+        ],
+        [
+          12,
+          26
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          10,
+          27
+        ],
+        [
+          11,
+          27
+        ],
+        [
+          12,
+          27
+        ],
+        [
+          13,
+          27
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          15,
+          27
+        ],
+        [
+          16,
+          27
+        ],
+        [
+          17,
+          27
+        ],
+        [
+          18,
+          27
+        ],
+        [
+          19,
+          27
+        ],
+        [
+          20,
+          27
+        ],
+        [
+          21,
+          27
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          23,
+          27
+        ],
+        [
+          13,
+          28
+        ],
+        [
+          14,
+          28
+        ],
+        [
+          15,
+          28
+        ],
+        [
+          16,
+          28
+        ],
+        [
+          17,
+          28
+        ],
+        [
+          18,
+          28
+        ],
+        [
+          19,
+          28
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          21,
+          28
+        ]
+      ],
+      "iron-red": [
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          20,
+          11
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          12
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          23,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          23,
+          13
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          21,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          23,
+          14
+        ],
+        [
+          24,
+          14
+        ],
+        [
+          25,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          24,
+          15
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          21,
+          16
+        ],
+        [
+          22,
+          16
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          26,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          21,
+          17
+        ],
+        [
+          22,
+          17
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          25,
+          17
+        ],
+        [
+          26,
+          17
+        ],
+        [
+          27,
+          17
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          18
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          26,
+          18
+        ],
+        [
+          27,
+          18
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          21,
+          19
+        ],
+        [
+          22,
+          19
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          24,
+          19
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          24,
+          20
+        ],
+        [
+          26,
+          20
+        ],
+        [
+          27,
+          20
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          12,
+          21
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          26,
+          21
+        ],
+        [
+          27,
+          21
+        ],
+        [
+          12,
+          22
+        ],
+        [
+          13,
+          22
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          23,
+          22
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          26,
+          22
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          12,
+          24
+        ],
+        [
+          13,
+          24
+        ],
+        [
+          14,
+          24
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          10,
+          25
+        ],
+        [
+          11,
+          25
+        ],
+        [
+          12,
+          25
+        ],
+        [
+          13,
+          25
+        ],
+        [
+          14,
+          25
+        ],
+        [
+          15,
+          25
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          13,
+          26
+        ],
+        [
+          14,
+          26
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          16,
+          26
+        ],
+        [
+          17,
+          26
+        ],
+        [
+          18,
+          26
+        ],
+        [
+          19,
+          26
+        ],
+        [
+          20,
+          26
+        ],
+        [
+          21,
+          26
+        ]
+      ],
+      "smoked-tea": [
+        [
+          7,
+          12
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
           19
         ],
         [
@@ -5626,69 +5795,57 @@ globalThis.StrideData = {
           20
         ],
         [
-          20,
-          20
+          8,
+          26
         ],
         [
-          21,
-          20
-        ],
-        [
-          24,
-          20
-        ],
-        [
-          20,
-          21
-        ],
-        [
-          21,
-          21
-        ],
-        [
-          22,
-          21
+          9,
+          26
         ]
       ],
-      "yellow-ochre": [
-        [
-          23,
-          2
-        ],
-        [
-          23,
-          3
-        ],
-        [
-          24,
-          3
-        ],
-        [
-          23,
-          4
-        ],
-        [
-          21,
-          5
-        ],
-        [
-          22,
-          5
-        ],
-        [
-          23,
-          5
-        ],
+      "sandstone": [
         [
           19,
-          11
-        ],
-        [
-          29,
           14
         ],
         [
-          10,
+          19,
+          15
+        ],
+        [
+          5,
+          20
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          22
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          6,
+          24
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          7,
+          25
+        ],
+        [
+          8,
           25
         ]
       ]
@@ -5697,7 +5854,7 @@ globalThis.StrideData = {
   "muralBudget": {
     "people": 20,
     "strikesADayEach": 18,
-    "days": 31
+    "days": 90
   },
   "murals": {
     "fly-agaric": {
@@ -5706,10 +5863,6 @@ globalThis.StrideData = {
       "needs": {
         "iron-black": [
           [
-            11,
-            3
-          ],
-          [
             12,
             3
           ],
@@ -5730,51 +5883,47 @@ globalThis.StrideData = {
             3
           ],
           [
-            17,
-            3
+            11,
+            4
           ],
           [
-            9,
+            17,
             4
           ],
           [
             10,
-            4
+            5
           ],
           [
             18,
-            4
+            5
           ],
           [
             19,
-            4
+            5
           ],
           [
-            8,
-            5
+            9,
+            6
           ],
           [
             20,
-            5
+            6
           ],
           [
             7,
-            6
+            7
+          ],
+          [
+            8,
+            7
           ],
           [
             21,
-            6
+            7
           ],
           [
             6,
-            7
-          ],
-          [
-            22,
-            7
-          ],
-          [
-            5,
             8
           ],
           [
@@ -5790,79 +5939,107 @@ globalThis.StrideData = {
             9
           ],
           [
-            4,
+            5,
+            10
+          ],
+          [
+            22,
             10
           ],
           [
             23,
             10
-          ],
-          [
-            4,
-            11
-          ],
-          [
-            23,
-            11
-          ],
-          [
-            4,
-            12
-          ],
-          [
-            23,
-            12
-          ],
-          [
-            4,
-            13
           ],
           [
             5,
-            13
+            11
           ],
           [
-            22,
-            13
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
           ],
           [
             6,
-            14
-          ],
-          [
-            20,
-            14
-          ],
-          [
-            21,
-            14
+            13
           ],
           [
             7,
-            15
+            13
           ],
           [
             8,
-            15
+            13
           ],
           [
             9,
-            15
+            13
           ],
           [
-            10,
-            15
-          ],
-          [
-            11,
-            15
-          ],
-          [
-            12,
-            15
+            13,
+            13
           ],
           [
             17,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            13,
             15
           ],
           [
@@ -5870,119 +6047,103 @@ globalThis.StrideData = {
             15
           ],
           [
-            19,
-            15
-          ],
-          [
-            12,
+            13,
             16
           ],
           [
-            17,
+            18,
             16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            20,
+            17
           ],
           [
             21,
-            16
+            17
           ],
           [
             22,
-            16
+            17
           ],
           [
             23,
-            16
+            17
           ],
           [
             24,
-            16
+            17
           ],
           [
-            11,
-            17
+            13,
+            18
           ],
           [
             18,
-            17
+            18
           ],
           [
             19,
-            17
-          ],
-          [
-            20,
-            17
+            18
           ],
           [
             25,
-            17
+            18
           ],
           [
-            11,
-            18
+            13,
+            19
           ],
           [
             18,
-            18
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            17,
+            21
           ],
           [
             26,
-            18
-          ],
-          [
-            11,
-            19
+            21
           ],
           [
             12,
-            19
+            22
           ],
           [
             17,
-            19
+            22
           ],
           [
             26,
-            19
-          ],
-          [
-            12,
-            20
-          ],
-          [
-            17,
-            20
-          ],
-          [
-            27,
-            20
-          ],
-          [
-            12,
-            21
-          ],
-          [
-            17,
-            21
-          ],
-          [
-            27,
-            21
-          ],
-          [
-            12,
-            22
-          ],
-          [
-            18,
-            22
-          ],
-          [
-            19,
-            22
-          ],
-          [
-            27,
             22
           ],
           [
@@ -5999,6 +6160,14 @@ globalThis.StrideData = {
           ],
           [
             20,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            22,
             23
           ],
           [
@@ -6014,10 +6183,6 @@ globalThis.StrideData = {
             23
           ],
           [
-            26,
-            23
-          ],
-          [
             11,
             24
           ],
@@ -6038,8 +6203,8 @@ globalThis.StrideData = {
             24
           ],
           [
-            24,
-            24
+            11,
+            25
           ],
           [
             18,
@@ -6054,18 +6219,6 @@ globalThis.StrideData = {
             25
           ],
           [
-            9,
-            26
-          ],
-          [
-            10,
-            26
-          ],
-          [
-            17,
-            26
-          ],
-          [
             18,
             26
           ],
@@ -6074,329 +6227,21 @@ globalThis.StrideData = {
             26
           ],
           [
-            22,
-            26
-          ],
-          [
             23,
             26
-          ],
-          [
-            10,
-            27
-          ],
-          [
-            11,
-            27
-          ],
-          [
-            16,
-            27
-          ],
-          [
-            17,
-            27
-          ],
-          [
-            18,
-            27
-          ],
-          [
-            22,
-            27
-          ],
-          [
-            23,
-            27
-          ],
-          [
-            24,
-            27
-          ],
-          [
-            8,
-            28
-          ],
-          [
-            9,
-            28
-          ],
-          [
-            10,
-            28
-          ],
-          [
-            11,
-            28
-          ],
-          [
-            16,
-            28
-          ],
-          [
-            17,
-            28
-          ],
-          [
-            18,
-            28
-          ],
-          [
-            22,
-            28
-          ],
-          [
-            23,
-            28
-          ],
-          [
-            9,
-            29
-          ],
-          [
-            10,
-            29
-          ],
-          [
-            11,
-            29
-          ],
-          [
-            12,
-            29
-          ],
-          [
-            15,
-            29
-          ],
-          [
-            16,
-            29
-          ],
-          [
-            17,
-            29
-          ],
-          [
-            18,
-            29
-          ],
-          [
-            21,
-            29
-          ],
-          [
-            22,
-            29
           ]
         ],
-        "iron-red": [
-          [
-            11,
-            4
-          ],
+        "smoked-tea": [
           [
             12,
             4
           ],
           [
-            13,
-            4
-          ],
-          [
-            14,
-            4
-          ],
-          [
-            17,
-            4
-          ],
-          [
-            9,
-            5
-          ],
-          [
-            10,
-            5
-          ],
-          [
             11,
             5
-          ],
-          [
-            12,
-            5
-          ],
-          [
-            13,
-            5
-          ],
-          [
-            14,
-            5
-          ],
-          [
-            18,
-            5
-          ],
-          [
-            19,
-            5
-          ],
-          [
-            8,
-            6
-          ],
-          [
-            9,
-            6
-          ],
-          [
-            10,
-            6
-          ],
-          [
-            11,
-            6
-          ],
-          [
-            12,
-            6
-          ],
-          [
-            13,
-            6
-          ],
-          [
-            14,
-            6
-          ],
-          [
-            15,
-            6
-          ],
-          [
-            18,
-            6
-          ],
-          [
-            19,
-            6
-          ],
-          [
-            20,
-            6
           ],
           [
             7,
-            7
-          ],
-          [
-            8,
-            7
-          ],
-          [
-            9,
-            7
-          ],
-          [
-            10,
-            7
-          ],
-          [
-            11,
-            7
-          ],
-          [
-            12,
-            7
-          ],
-          [
-            13,
-            7
-          ],
-          [
-            14,
-            7
-          ],
-          [
-            15,
-            7
-          ],
-          [
-            16,
-            7
-          ],
-          [
-            17,
-            7
-          ],
-          [
-            18,
-            7
-          ],
-          [
-            19,
-            7
-          ],
-          [
-            20,
-            7
-          ],
-          [
-            21,
-            7
-          ],
-          [
-            6,
-            8
-          ],
-          [
-            7,
-            8
-          ],
-          [
-            10,
-            8
-          ],
-          [
-            11,
-            8
-          ],
-          [
-            12,
-            8
-          ],
-          [
-            13,
-            8
-          ],
-          [
-            14,
-            8
-          ],
-          [
-            15,
-            8
-          ],
-          [
-            16,
-            8
-          ],
-          [
-            17,
-            8
-          ],
-          [
-            18,
-            8
-          ],
-          [
-            19,
-            8
-          ],
-          [
-            20,
             8
           ],
           [
@@ -6405,38 +6250,6 @@ globalThis.StrideData = {
           ],
           [
             6,
-            9
-          ],
-          [
-            10,
-            9
-          ],
-          [
-            11,
-            9
-          ],
-          [
-            12,
-            9
-          ],
-          [
-            15,
-            9
-          ],
-          [
-            16,
-            9
-          ],
-          [
-            17,
-            9
-          ],
-          [
-            18,
-            9
-          ],
-          [
-            21,
             9
           ],
           [
@@ -6444,27 +6257,15 @@ globalThis.StrideData = {
             9
           ],
           [
-            5,
-            10
-          ],
-          [
             6,
             10
           ],
           [
-            7,
+            14,
             10
           ],
           [
-            9,
-            10
-          ],
-          [
-            10,
-            10
-          ],
-          [
-            11,
+            15,
             10
           ],
           [
@@ -6480,12 +6281,16 @@ globalThis.StrideData = {
             10
           ],
           [
-            22,
+            19,
             10
           ],
           [
-            5,
-            11
+            20,
+            10
+          ],
+          [
+            21,
+            10
           ],
           [
             6,
@@ -6516,36 +6321,12 @@ globalThis.StrideData = {
             11
           ],
           [
-            15,
+            13,
             11
           ],
           [
-            16,
+            14,
             11
-          ],
-          [
-            17,
-            11
-          ],
-          [
-            18,
-            11
-          ],
-          [
-            19,
-            11
-          ],
-          [
-            21,
-            11
-          ],
-          [
-            22,
-            11
-          ],
-          [
-            5,
-            12
           ],
           [
             6,
@@ -6564,235 +6345,7 @@ globalThis.StrideData = {
             12
           ],
           [
-            10,
-            12
-          ],
-          [
-            11,
-            12
-          ],
-          [
-            12,
-            12
-          ],
-          [
-            13,
-            12
-          ],
-          [
-            14,
-            12
-          ],
-          [
-            15,
-            12
-          ],
-          [
-            16,
-            12
-          ],
-          [
-            17,
-            12
-          ],
-          [
-            18,
-            12
-          ],
-          [
             19,
-            12
-          ],
-          [
-            20,
-            12
-          ],
-          [
-            21,
-            12
-          ],
-          [
-            22,
-            12
-          ],
-          [
-            6,
-            13
-          ],
-          [
-            7,
-            13
-          ],
-          [
-            8,
-            13
-          ],
-          [
-            9,
-            13
-          ],
-          [
-            10,
-            13
-          ],
-          [
-            11,
-            13
-          ],
-          [
-            12,
-            13
-          ],
-          [
-            13,
-            13
-          ],
-          [
-            14,
-            13
-          ],
-          [
-            15,
-            13
-          ],
-          [
-            16,
-            13
-          ],
-          [
-            17,
-            13
-          ],
-          [
-            18,
-            13
-          ],
-          [
-            19,
-            13
-          ],
-          [
-            20,
-            13
-          ],
-          [
-            21,
-            13
-          ],
-          [
-            7,
-            14
-          ],
-          [
-            8,
-            14
-          ],
-          [
-            9,
-            14
-          ],
-          [
-            10,
-            14
-          ],
-          [
-            11,
-            14
-          ],
-          [
-            12,
-            14
-          ],
-          [
-            13,
-            14
-          ],
-          [
-            14,
-            14
-          ],
-          [
-            15,
-            14
-          ],
-          [
-            16,
-            14
-          ],
-          [
-            17,
-            14
-          ],
-          [
-            18,
-            14
-          ],
-          [
-            19,
-            14
-          ],
-          [
-            21,
-            17
-          ],
-          [
-            22,
-            17
-          ],
-          [
-            23,
-            17
-          ],
-          [
-            24,
-            17
-          ],
-          [
-            19,
-            18
-          ],
-          [
-            20,
-            18
-          ],
-          [
-            22,
-            18
-          ],
-          [
-            23,
-            18
-          ],
-          [
-            25,
-            18
-          ],
-          [
-            18,
-            19
-          ],
-          [
-            19,
-            19
-          ],
-          [
-            21,
-            19
-          ],
-          [
-            22,
-            19
-          ],
-          [
-            23,
-            19
-          ],
-          [
-            24,
-            19
-          ],
-          [
-            25,
             19
           ],
           [
@@ -6800,99 +6353,27 @@ globalThis.StrideData = {
             20
           ],
           [
-            19,
-            20
-          ],
-          [
-            20,
-            20
-          ],
-          [
-            21,
-            20
-          ],
-          [
-            22,
-            20
-          ],
-          [
-            23,
-            20
-          ],
-          [
-            24,
-            20
-          ],
-          [
-            26,
-            20
-          ],
-          [
             18,
             21
           ],
           [
+            18,
+            22
+          ],
+          [
             19,
-            21
-          ],
-          [
-            20,
-            21
-          ],
-          [
-            21,
-            21
-          ],
-          [
-            22,
-            21
-          ],
-          [
-            23,
-            21
-          ],
-          [
-            24,
-            21
-          ],
-          [
-            25,
-            21
-          ],
-          [
-            26,
-            21
-          ],
-          [
-            20,
-            22
-          ],
-          [
-            21,
-            22
-          ],
-          [
-            22,
-            22
-          ],
-          [
-            23,
-            22
-          ],
-          [
-            24,
-            22
-          ],
-          [
-            25,
-            22
-          ],
-          [
-            26,
             22
           ]
         ],
-        "chalk-white": [
+        "rutile-russet": [
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
           [
             15,
             4
@@ -6900,6 +6381,10 @@ globalThis.StrideData = {
           [
             16,
             4
+          ],
+          [
+            14,
+            5
           ],
           [
             15,
@@ -6914,12 +6399,80 @@ globalThis.StrideData = {
             5
           ],
           [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
             16,
             6
           ],
           [
             17,
             6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
           ],
           [
             8,
@@ -6927,6 +6480,42 @@ globalThis.StrideData = {
           ],
           [
             9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
             8
           ],
           [
@@ -6938,7 +6527,15 @@ globalThis.StrideData = {
             9
           ],
           [
-            9,
+            10,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
             9
           ],
           [
@@ -6950,6 +6547,22 @@ globalThis.StrideData = {
             9
           ],
           [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
             19,
             9
           ],
@@ -6958,7 +6571,27 @@ globalThis.StrideData = {
             9
           ],
           [
+            21,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
             8,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
             10
           ],
           [
@@ -6970,39 +6603,19 @@ globalThis.StrideData = {
             10
           ],
           [
-            14,
-            10
-          ],
-          [
-            15,
-            10
-          ],
-          [
-            19,
-            10
-          ],
-          [
             20,
-            10
+            18
           ],
           [
             21,
-            10
+            18
           ],
           [
-            13,
-            11
+            22,
+            18
           ],
           [
-            14,
-            11
-          ],
-          [
-            20,
-            11
-          ],
-          [
-            21,
+            23,
             18
           ],
           [
@@ -7010,57 +6623,137 @@ globalThis.StrideData = {
             18
           ],
           [
-            20,
+            21,
             19
           ],
           [
-            25,
+            22,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            19,
             20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            25,
+            22
           ]
         ],
         "limestone-cream": [
           [
-            13,
-            15
-          ],
-          [
-            14,
-            15
-          ],
-          [
-            15,
-            15
-          ],
-          [
-            16,
-            15
+            12,
+            5
           ],
           [
             13,
-            16
-          ],
-          [
-            14,
-            16
-          ],
-          [
-            15,
-            16
-          ],
-          [
-            16,
-            16
+            5
           ],
           [
             12,
-            17
+            6
           ],
           [
             13,
-            17
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            15,
+            16
           ],
           [
             14,
+            17
+          ],
+          [
+            15,
             17
           ],
           [
@@ -7072,11 +6765,15 @@ globalThis.StrideData = {
             17
           ],
           [
-            12,
+            14,
             18
           ],
           [
-            13,
+            15,
+            18
+          ],
+          [
+            16,
             18
           ],
           [
@@ -7096,115 +6793,127 @@ globalThis.StrideData = {
             19
           ],
           [
-            13,
-            20
-          ],
-          [
-            14,
-            20
-          ],
-          [
-            15,
-            20
-          ],
-          [
-            16,
-            20
-          ],
-          [
-            13,
-            21
-          ],
-          [
-            14,
-            21
-          ],
-          [
-            15,
-            21
-          ],
-          [
-            16,
-            21
-          ],
-          [
-            13,
-            22
-          ],
-          [
-            14,
-            22
-          ],
-          [
-            15,
-            22
-          ],
-          [
-            16,
-            22
-          ],
-          [
             17,
-            22
-          ],
-          [
-            12,
-            23
-          ],
-          [
-            13,
-            23
-          ],
-          [
-            14,
-            23
-          ],
-          [
-            15,
-            23
-          ],
-          [
-            16,
-            23
-          ],
-          [
-            12,
-            24
-          ],
-          [
-            13,
-            24
-          ],
-          [
-            14,
-            24
-          ],
-          [
-            15,
-            24
-          ],
-          [
-            16,
-            24
-          ],
-          [
-            21,
-            24
-          ],
-          [
-            22,
-            24
-          ],
-          [
-            13,
-            25
-          ],
-          [
-            14,
-            25
+            19
           ],
           [
             20,
+            19
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
             25
           ],
           [
@@ -7220,70 +6929,106 @@ globalThis.StrideData = {
             26
           ],
           [
-            14,
+            16,
+            26
+          ],
+          [
+            17,
             26
           ],
           [
             21,
             26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            17,
+            27
           ],
           [
             21,
             27
           ]
         ],
-        "yellow-ochre": [
+        "sandstone": [
           [
             15,
-            17
+            11
           ],
           [
             14,
-            18
+            12
           ],
           [
             15,
-            18
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
           ],
           [
             16,
-            18
+            13
           ],
           [
-            13,
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            24,
             19
           ],
           [
-            17,
+            12,
             23
-          ],
-          [
-            21,
-            23
-          ],
-          [
-            22,
-            23
-          ],
-          [
-            17,
-            24
-          ],
-          [
-            15,
-            25
-          ],
-          [
-            16,
-            25
-          ],
-          [
-            17,
-            25
-          ],
-          [
-            16,
-            26
           ]
         ],
         "malachite-green": [
@@ -7300,10 +7045,6 @@ globalThis.StrideData = {
             23
           ],
           [
-            8,
-            24
-          ],
-          [
             9,
             24
           ],
@@ -7317,14 +7058,14 @@ globalThis.StrideData = {
           ],
           [
             10,
-            25
-          ],
-          [
-            11,
             25
           ],
           [
             12,
+            25
+          ],
+          [
+            20,
             25
           ],
           [
@@ -7336,11 +7077,19 @@ globalThis.StrideData = {
             26
           ],
           [
-            11,
+            9,
+            26
+          ],
+          [
+            10,
             26
           ],
           [
             12,
+            26
+          ],
+          [
+            14,
             26
           ],
           [
@@ -7356,10 +7105,6 @@ globalThis.StrideData = {
             26
           ],
           [
-            25,
-            26
-          ],
-          [
             7,
             27
           ],
@@ -7372,11 +7117,15 @@ globalThis.StrideData = {
             27
           ],
           [
-            12,
+            10,
             27
           ],
           [
-            13,
+            11,
+            27
+          ],
+          [
+            12,
             27
           ],
           [
@@ -7385,6 +7134,10 @@ globalThis.StrideData = {
           ],
           [
             15,
+            27
+          ],
+          [
+            16,
             27
           ],
           [
@@ -7396,6 +7149,34 @@ globalThis.StrideData = {
             27
           ],
           [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
             12,
             28
           ],
@@ -7409,6 +7190,18 @@ globalThis.StrideData = {
           ],
           [
             15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            18,
             28
           ],
           [
@@ -7424,8 +7217,28 @@ globalThis.StrideData = {
             28
           ],
           [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
             24,
             28
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
           ],
           [
             13,
@@ -7433,6 +7246,22 @@ globalThis.StrideData = {
           ],
           [
             14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
             29
           ],
           [
@@ -7444,13 +7273,3987 @@ globalThis.StrideData = {
             29
           ],
           [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
             23,
             29
           ]
+        ],
+        "coal-velvet": [
+          [
+            11,
+            26
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            22,
+            27
+          ]
         ]
       },
-      "cells": 433,
-      "days": 5
+      "cells": 356,
+      "days": 23
+    },
+    "miner-emblem": {
+      "name": "Miner's Emblem",
+      "gridSize": 32,
+      "needs": {
+        "iron-black": [
+          [
+            9,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            30,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ]
+        ],
+        "coal-velvet": [
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            10,
+            22
+          ]
+        ],
+        "lead-gray": [
+          [
+            12,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            29,
+            14
+          ]
+        ],
+        "chalk-white": [
+          [
+            7,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            5
+          ]
+        ],
+        "cocoa-ore": [
+          [
+            21,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            25,
+            26
+          ]
+        ],
+        "rutile-russet": [
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            7,
+            17
+          ]
+        ],
+        "black-truffle": [
+          [
+            13,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            8,
+            17
+          ]
+        ],
+        "limestone-cream": [
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "rose-bronze": [
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            26,
+            26
+          ]
+        ],
+        "honey-gold": [
+          [
+            15,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ]
+        ]
+      },
+      "cells": 490,
+      "days": 36
+    },
+    "red-dragon": {
+      "name": "Red Dragon",
+      "gridSize": 32,
+      "needs": {
+        "iron-black": [
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            26,
+            29
+          ]
+        ],
+        "honey-gold": [
+          [
+            12,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ]
+        ],
+        "limestone-cream": [
+          [
+            16,
+            5
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ]
+        ],
+        "peat-sand": [
+          [
+            12,
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ]
+        ],
+        "black-truffle": [
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ]
+        ],
+        "tourmaline-night": [
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            25,
+            17
+          ]
+        ],
+        "soot-violet": [
+          [
+            22,
+            9
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            20,
+            17
+          ]
+        ],
+        "soda-tan": [
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      "cells": 485,
+      "days": 33
     },
     "rooster": {
       "name": "Rooster",
@@ -7458,15 +11261,1775 @@ globalThis.StrideData = {
       "needs": {
         "iron-black": [
           [
-            18,
+            10,
             3
           ],
           [
-            19,
+            11,
             3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
           ],
           [
             21,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ]
+        ],
+        "smoked-tea": [
+          [
+            10,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "honey-gold": [
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ]
+        ],
+        "malachite-green": [
+          [
+            23,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            25,
+            21
+          ]
+        ],
+        "coal-velvet": [
+          [
+            25,
+            8
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            26,
+            19
+          ]
+        ],
+        "soda-tan": [
+          [
+            9,
+            9
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ]
+        ],
+        "saffron-sand": [
+          [
+            14,
+            13
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            13,
+            26
+          ]
+        ],
+        "sandstone": [
+          [
+            18,
+            17
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            14,
+            22
+          ]
+        ],
+        "chalk-white": [
+          [
+            19,
+            17
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "plaster-white": [
+          [
+            21,
+            21
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
+          ]
+        ]
+      },
+      "cells": 429,
+      "days": 21
+    },
+    "owl": {
+      "name": "Owl",
+      "gridSize": 32,
+      "needs": {
+        "iron-black": [
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
             3
           ],
           [
@@ -7474,15 +13037,43 @@ globalThis.StrideData = {
             3
           ],
           [
+            24,
+            3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
             18,
             4
           ],
           [
-            20,
-            4
-          ],
-          [
-            23,
+            21,
             4
           ],
           [
@@ -7490,7 +13081,23 @@ globalThis.StrideData = {
             4
           ],
           [
-            18,
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            19,
             5
           ],
           [
@@ -7502,26 +13109,10 @@ globalThis.StrideData = {
             5
           ],
           [
-            25,
+            24,
             5
           ],
           [
-            4,
-            6
-          ],
-          [
-            5,
-            6
-          ],
-          [
-            6,
-            6
-          ],
-          [
-            7,
-            6
-          ],
-          [
             8,
             6
           ],
@@ -7530,36 +13121,12 @@ globalThis.StrideData = {
             6
           ],
           [
-            18,
+            22,
             6
           ],
           [
-            26,
+            23,
             6
-          ],
-          [
-            3,
-            7
-          ],
-          [
-            4,
-            7
-          ],
-          [
-            5,
-            7
-          ],
-          [
-            6,
-            7
-          ],
-          [
-            7,
-            7
-          ],
-          [
-            8,
-            7
           ],
           [
             9,
@@ -7570,39 +13137,39 @@ globalThis.StrideData = {
             7
           ],
           [
-            18,
+            11,
             7
           ],
           [
-            26,
+            20,
             7
           ],
           [
-            5,
-            8
+            21,
+            7
           ],
           [
-            6,
-            8
-          ],
-          [
-            7,
-            8
-          ],
-          [
-            8,
-            8
+            22,
+            7
           ],
           [
             9,
-            8
-          ],
-          [
-            10,
             8
           ],
           [
             11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            18,
             8
           ],
           [
@@ -7610,39 +13177,19 @@ globalThis.StrideData = {
             8
           ],
           [
-            25,
+            22,
             8
-          ],
-          [
-            6,
-            9
-          ],
-          [
-            7,
-            9
           ],
           [
             8,
             9
           ],
           [
-            9,
+            13,
             9
           ],
           [
-            10,
-            9
-          ],
-          [
-            11,
-            9
-          ],
-          [
-            12,
-            9
-          ],
-          [
-            20,
+            18,
             9
           ],
           [
@@ -7650,560 +13197,136 @@ globalThis.StrideData = {
             9
           ],
           [
-            25,
-            9
-          ],
-          [
-            26,
-            9
-          ],
-          [
-            5,
-            10
-          ],
-          [
-            6,
-            10
-          ],
-          [
-            7,
-            10
-          ],
-          [
             8,
             10
-          ],
-          [
-            9,
-            10
-          ],
-          [
-            10,
-            10
-          ],
-          [
-            11,
-            10
-          ],
-          [
-            12,
-            10
-          ],
-          [
-            19,
-            10
-          ],
-          [
-            27,
-            10
-          ],
-          [
-            4,
-            11
-          ],
-          [
-            5,
-            11
-          ],
-          [
-            6,
-            11
-          ],
-          [
-            7,
-            11
-          ],
-          [
-            8,
-            11
-          ],
-          [
-            9,
-            11
-          ],
-          [
-            10,
-            11
-          ],
-          [
-            11,
-            11
-          ],
-          [
-            12,
-            11
-          ],
-          [
-            13,
-            11
-          ],
-          [
-            19,
-            11
-          ],
-          [
-            25,
-            11
-          ],
-          [
-            26,
-            11
-          ],
-          [
-            27,
-            11
-          ],
-          [
-            3,
-            12
-          ],
-          [
-            4,
-            12
-          ],
-          [
-            5,
-            12
-          ],
-          [
-            6,
-            12
-          ],
-          [
-            7,
-            12
-          ],
-          [
-            8,
-            12
-          ],
-          [
-            9,
-            12
-          ],
-          [
-            10,
-            12
-          ],
-          [
-            11,
-            12
-          ],
-          [
-            12,
-            12
-          ],
-          [
-            13,
-            12
-          ],
-          [
-            19,
-            12
-          ],
-          [
-            25,
-            12
-          ],
-          [
-            3,
-            13
-          ],
-          [
-            4,
-            13
-          ],
-          [
-            5,
-            13
-          ],
-          [
-            6,
-            13
-          ],
-          [
-            7,
-            13
-          ],
-          [
-            8,
-            13
-          ],
-          [
-            9,
-            13
-          ],
-          [
-            10,
-            13
-          ],
-          [
-            11,
-            13
-          ],
-          [
-            12,
-            13
-          ],
-          [
-            13,
-            13
-          ],
-          [
-            19,
-            13
-          ],
-          [
-            26,
-            13
-          ],
-          [
-            27,
-            13
-          ],
-          [
-            3,
-            14
-          ],
-          [
-            4,
-            14
-          ],
-          [
-            5,
-            14
-          ],
-          [
-            6,
-            14
-          ],
-          [
-            7,
-            14
-          ],
-          [
-            8,
-            14
-          ],
-          [
-            9,
-            14
-          ],
-          [
-            10,
-            14
-          ],
-          [
-            11,
-            14
-          ],
-          [
-            12,
-            14
-          ],
-          [
-            13,
-            14
           ],
           [
             14,
-            14
-          ],
-          [
-            18,
-            14
-          ],
-          [
-            27,
-            14
-          ],
-          [
-            2,
-            15
-          ],
-          [
-            3,
-            15
-          ],
-          [
-            4,
-            15
-          ],
-          [
-            5,
-            15
-          ],
-          [
-            6,
-            15
-          ],
-          [
-            7,
-            15
-          ],
-          [
-            8,
-            15
-          ],
-          [
-            9,
-            15
-          ],
-          [
-            10,
-            15
-          ],
-          [
-            11,
-            15
-          ],
-          [
-            12,
-            15
-          ],
-          [
-            13,
-            15
-          ],
-          [
-            14,
-            15
-          ],
-          [
-            16,
-            15
-          ],
-          [
-            17,
-            15
-          ],
-          [
-            25,
-            15
-          ],
-          [
-            26,
-            15
-          ],
-          [
-            2,
-            16
-          ],
-          [
-            3,
-            16
-          ],
-          [
-            4,
-            16
-          ],
-          [
-            5,
-            16
-          ],
-          [
-            6,
-            16
-          ],
-          [
-            7,
-            16
-          ],
-          [
-            8,
-            16
-          ],
-          [
-            9,
-            16
-          ],
-          [
-            10,
-            16
-          ],
-          [
-            11,
-            16
-          ],
-          [
-            12,
-            16
-          ],
-          [
-            13,
-            16
-          ],
-          [
-            14,
-            16
+            10
           ],
           [
             15,
-            16
+            10
           ],
           [
-            26,
-            16
+            16,
+            10
           ],
           [
-            2,
-            17
-          ],
-          [
-            3,
-            17
-          ],
-          [
-            4,
-            17
-          ],
-          [
-            5,
-            17
-          ],
-          [
-            6,
-            17
-          ],
-          [
-            7,
-            17
-          ],
-          [
-            8,
-            17
-          ],
-          [
-            9,
-            17
-          ],
-          [
-            10,
-            17
-          ],
-          [
-            11,
-            17
-          ],
-          [
-            12,
-            17
-          ],
-          [
-            13,
-            17
-          ],
-          [
-            26,
-            17
-          ],
-          [
-            2,
-            18
-          ],
-          [
-            3,
-            18
-          ],
-          [
-            5,
-            18
-          ],
-          [
-            6,
-            18
-          ],
-          [
-            7,
-            18
-          ],
-          [
-            8,
-            18
-          ],
-          [
-            9,
-            18
-          ],
-          [
-            10,
-            18
-          ],
-          [
-            11,
-            18
-          ],
-          [
-            12,
-            18
-          ],
-          [
-            22,
-            18
-          ],
-          [
-            26,
-            18
-          ],
-          [
-            2,
-            19
-          ],
-          [
-            3,
-            19
-          ],
-          [
-            5,
-            19
-          ],
-          [
-            6,
-            19
-          ],
-          [
-            7,
-            19
-          ],
-          [
-            8,
-            19
-          ],
-          [
-            9,
-            19
-          ],
-          [
-            10,
-            19
-          ],
-          [
-            21,
-            19
-          ],
-          [
-            22,
-            19
+            17,
+            10
           ],
           [
             23,
-            19
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            7,
+            14
           ],
           [
             24,
+            14
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            6,
             19
           ],
           [
-            26,
+            8,
             19
           ],
           [
-            2,
-            20
+            23,
+            19
           ],
           [
-            5,
-            20
+            25,
+            19
           ],
           [
             6,
@@ -8214,31 +13337,11 @@ globalThis.StrideData = {
             20
           ],
           [
-            8,
-            20
-          ],
-          [
             9,
             20
           ],
           [
-            10,
-            20
-          ],
-          [
-            20,
-            20
-          ],
-          [
-            21,
-            20
-          ],
-          [
             22,
-            20
-          ],
-          [
-            23,
             20
           ],
           [
@@ -8250,255 +13353,593 @@ globalThis.StrideData = {
             20
           ],
           [
-            26,
-            20
+            7,
+            21
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
           ],
           [
             5,
-            21
+            25
           ],
           [
             6,
-            21
-          ],
-          [
-            7,
-            21
-          ],
-          [
-            8,
-            21
-          ],
-          [
-            9,
-            21
-          ],
-          [
-            10,
-            21
+            25
           ],
           [
             11,
-            21
+            25
           ],
           [
-            19,
-            21
+            14,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
           ],
           [
             20,
-            21
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            20,
+            26
           ],
           [
             21,
-            21
+            26
           ],
           [
             22,
-            21
+            26
           ],
           [
             23,
-            21
+            26
           ],
           [
             24,
-            21
+            26
           ],
           [
             25,
-            21
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            27
           ],
           [
             6,
-            22
+            27
           ],
           [
             7,
-            22
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ]
+        ],
+        "black-truffle": [
+          [
+            23,
+            3
           ],
           [
             8,
-            22
+            4
           ],
           [
             9,
-            22
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            9,
+            5
           ],
           [
             10,
-            22
-          ],
-          [
-            11,
-            22
-          ],
-          [
-            12,
-            22
-          ],
-          [
-            17,
-            22
-          ],
-          [
-            18,
-            22
-          ],
-          [
-            19,
-            22
-          ],
-          [
-            20,
-            22
-          ],
-          [
-            21,
-            22
-          ],
-          [
-            22,
-            22
-          ],
-          [
-            23,
-            22
-          ],
-          [
-            24,
-            22
-          ],
-          [
-            6,
-            23
-          ],
-          [
-            8,
-            23
-          ],
-          [
-            9,
-            23
-          ],
-          [
-            11,
-            23
-          ],
-          [
-            12,
-            23
+            5
           ],
           [
             13,
-            23
+            5
           ],
           [
             14,
-            23
+            5
           ],
           [
             15,
-            23
+            5
           ],
           [
             16,
-            23
+            5
           ],
           [
             17,
-            23
+            5
           ],
           [
             18,
-            23
-          ],
-          [
-            19,
-            23
-          ],
-          [
-            20,
-            23
+            5
           ],
           [
             21,
-            23
+            5
           ],
           [
             22,
-            23
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            22,
+            14
           ],
           [
             23,
-            23
+            14
           ],
           [
             7,
-            24
+            15
           ],
           [
             8,
-            24
+            15
           ],
           [
-            9,
-            24
+            23,
+            15
           ],
           [
-            12,
-            24
+            24,
+            15
           ],
           [
-            13,
-            24
+            7,
+            16
           ],
           [
-            14,
-            24
+            23,
+            16
           ],
           [
-            15,
-            24
+            24,
+            16
           ],
           [
-            16,
-            24
-          ],
-          [
-            17,
-            24
-          ],
-          [
-            18,
-            24
-          ],
-          [
-            19,
-            24
-          ],
-          [
-            20,
-            24
-          ],
-          [
-            21,
-            24
+            7,
+            17
           ],
           [
             22,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            15,
             24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
           ],
           [
             9,
             25
           ],
           [
-            13,
-            25
-          ],
-          [
-            14,
+            10,
             25
           ],
           [
@@ -8506,48 +13947,60 @@ globalThis.StrideData = {
             25
           ],
           [
-            16,
+            22,
             25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
           ],
           [
             17,
-            25
-          ],
-          [
-            18,
-            25
-          ],
-          [
-            19,
-            25
-          ],
-          [
-            20,
-            25
-          ],
-          [
-            21,
-            25
-          ],
-          [
-            14,
-            26
-          ],
-          [
-            15,
-            26
-          ],
-          [
-            16,
-            26
-          ],
-          [
-            18,
-            26
-          ],
-          [
-            19,
-            26
+            27
           ],
           [
             18,
@@ -8558,195 +14011,151 @@ globalThis.StrideData = {
             28
           ],
           [
-            14,
-            29
+            15,
+            28
           ],
           [
             16,
-            29
+            28
+          ],
+          [
+            17,
+            28
           ]
         ],
-        "iron-red": [
+        "smoked-tea": [
           [
-            19,
-            4
-          ],
-          [
-            21,
-            4
-          ],
-          [
-            22,
-            4
-          ],
-          [
-            19,
-            5
-          ],
-          [
-            21,
-            5
-          ],
-          [
-            22,
-            5
-          ],
-          [
-            24,
-            5
-          ],
-          [
-            19,
-            6
-          ],
-          [
-            20,
-            6
-          ],
-          [
-            21,
-            6
-          ],
-          [
-            22,
-            6
-          ],
-          [
-            23,
-            6
-          ],
-          [
-            24,
-            6
-          ],
-          [
-            25,
-            6
-          ],
-          [
-            19,
+            13,
             7
           ],
           [
-            20,
+            18,
             7
           ],
           [
-            21,
-            7
-          ],
-          [
-            22,
-            7
-          ],
-          [
-            23,
-            7
-          ],
-          [
-            24,
-            7
-          ],
-          [
-            25,
-            7
-          ],
-          [
-            20,
+            14,
             8
           ],
           [
-            21,
+            17,
             8
           ],
           [
-            22,
-            10
-          ],
-          [
-            23,
-            10
-          ],
-          [
-            24,
-            10
-          ],
-          [
-            22,
-            11
-          ],
-          [
-            23,
-            11
-          ],
-          [
-            24,
-            11
-          ],
-          [
-            23,
-            12
-          ],
-          [
-            24,
-            12
-          ],
-          [
-            23,
+            14,
             13
           ],
           [
-            24,
+            16,
             13
           ],
           [
-            25,
-            13
-          ],
-          [
-            24,
+            10,
             14
           ],
           [
-            25,
+            21,
             14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            21,
+            25
           ]
         ],
         "limestone-cream": [
           [
-            22,
+            10,
             8
           ],
           [
-            23,
+            21,
             8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
           ],
           [
             21,
             9
           ],
           [
-            20,
+            22,
+            9
+          ],
+          [
+            9,
             10
           ],
           [
-            21,
+            22,
             10
           ],
           [
-            20,
+            9,
             11
           ],
           [
-            21,
+            22,
             11
           ],
           [
-            20,
-            12
-          ],
-          [
-            21,
+            9,
             12
           ],
           [
@@ -8754,7 +14163,7 @@ globalThis.StrideData = {
             12
           ],
           [
-            20,
+            10,
             13
           ],
           [
@@ -8762,8 +14171,24 @@ globalThis.StrideData = {
             13
           ],
           [
-            22,
-            13
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
           ],
           [
             19,
@@ -8774,124 +14199,558 @@ globalThis.StrideData = {
             14
           ],
           [
-            21,
-            14
-          ],
-          [
-            22,
-            14
-          ],
-          [
-            23,
-            14
-          ],
-          [
-            20,
-            15
-          ],
-          [
-            21,
-            15
-          ],
-          [
-            22,
-            15
-          ],
-          [
-            23,
-            15
-          ],
-          [
-            24,
-            15
-          ],
-          [
-            21,
+            12,
             16
           ],
           [
-            22,
+            19,
             16
-          ],
-          [
-            23,
-            16
-          ],
-          [
-            24,
-            16
-          ],
-          [
-            25,
-            16
-          ],
-          [
-            21,
-            17
-          ],
-          [
-            22,
-            17
-          ],
-          [
-            23,
-            17
-          ],
-          [
-            24,
-            17
-          ],
-          [
-            25,
-            17
           ],
           [
             13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            10,
             18
           ],
           [
-            23,
+            12,
             18
           ],
           [
-            24,
+            19,
             18
           ],
           [
-            25,
-            18
+            10,
+            19
           ],
           [
             12,
             19
           ],
           [
-            13,
-            19
-          ],
-          [
             14,
             19
           ],
           [
-            13,
-            20
+            17,
+            19
           ],
           [
-            14,
-            20
+            19,
+            19
           ],
           [
             15,
             20
           ],
           [
+            16,
+            20
+          ],
+          [
+            11,
+            21
+          ],
+          [
             12,
             21
           ],
           [
             13,
             21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ]
+        ],
+        "sandstone": [
+          [
+            11,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            21,
+            17
+          ]
+        ],
+        "honey-gold": [
+          [
+            12,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            18,
+            25
+          ]
+        ],
+        "yellow-ochre": [
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            13
+          ]
+        ],
+        "saffron-sand": [
+          [
+            14,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            25
+          ]
+        ],
+        "chalk-white": [
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            20
           ],
           [
             14,
@@ -8908,17 +14767,1533 @@ globalThis.StrideData = {
           [
             17,
             21
-          ],
+          ]
+        ],
+        "pine-green": [
           [
-            18,
+            27,
             21
           ],
           [
-            13,
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            26,
             22
           ],
           [
+            29,
+            22
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            30
+          ]
+        ],
+        "malachite-green": [
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            23,
+            29
+          ]
+        ]
+      },
+      "cells": 463,
+      "days": 26
+    },
+    "sunset-castle": {
+      "name": "Sunset Castle",
+      "gridSize": 32,
+      "needs": {
+        "iron-red": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
             14,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            30,
+            2
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            31,
+            8
+          ]
+        ],
+        "soda-tan": [
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            31,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ]
+        ],
+        "black-truffle": [
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            21,
+            16
+          ]
+        ],
+        "iron-black": [
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            10,
             22
           ],
           [
@@ -8928,98 +16303,1530 @@ globalThis.StrideData = {
           [
             16,
             22
-          ]
-        ],
-        "terracotta": [
+          ],
           [
-            24,
-            8
+            21,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            28
           ],
           [
             22,
-            9
+            28
+          ],
+          [
+            23,
+            28
           ],
           [
             24,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ]
+        ],
+        "rutile-russet": [
+          [
+            17,
+            3
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            14,
             9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            25,
+            16
+          ]
+        ],
+        "chamois": [
+          [
+            14,
+            5
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            30,
+            9
+          ],
+          [
+            31,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            30,
+            10
+          ],
+          [
+            31,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            30,
+            11
+          ],
+          [
+            31,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
           ],
           [
             26,
             14
           ],
           [
-            16,
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
             16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            31,
+            21
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            22
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            30,
+            22
+          ],
+          [
+            31,
+            22
+          ]
+        ],
+        "cocoa-ore": [
+          [
+            16,
+            5
+          ],
+          [
+            14,
+            7
           ],
           [
             17,
-            16
+            7
           ],
           [
             18,
-            16
+            9
           ],
           [
-            19,
+            12,
+            14
+          ],
+          [
+            12,
             16
           ],
           [
             14,
-            17
-          ],
-          [
-            15,
-            17
-          ],
-          [
-            16,
-            17
-          ],
-          [
-            17,
-            17
-          ],
-          [
-            18,
-            17
-          ],
-          [
-            19,
-            17
+            23
           ],
           [
             14,
-            18
-          ],
-          [
-            15,
-            18
-          ],
-          [
-            16,
-            18
+            24
           ],
           [
             17,
-            18
+            24
           ],
           [
             18,
-            18
+            24
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            17,
+            28
+          ]
+        ],
+        "yellow-ochre": [
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
           ],
           [
             19,
-            18
+            5
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
           ],
           [
             20,
-            18
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            19,
+            17
+          ]
+        ],
+        "sandstone": [
+          [
+            13,
+            8
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            20,
+            17
           ],
           [
             11,
             19
           ],
           [
+            12,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
             15,
             19
           ],
@@ -9041,6 +17848,10 @@ globalThis.StrideData = {
           ],
           [
             20,
+            19
+          ],
+          [
+            24,
             19
           ],
           [
@@ -9052,6 +17863,18 @@ globalThis.StrideData = {
             20
           ],
           [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
             16,
             20
           ],
@@ -9068,8 +17891,810 @@ globalThis.StrideData = {
             20
           ],
           [
+            20,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            13,
+            21
+          ],
+          [
             14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            11,
             27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ]
+        ],
+        "olive-green": [
+          [
+            19,
+            11
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            30,
+            26
+          ],
+          [
+            31,
+            26
+          ]
+        ],
+        "volcanic-ash": [
+          [
+            8,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ]
+        ],
+        "malachite-green": [
+          [
+            4,
+            24
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            31,
+            27
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
           ],
           [
             19,
@@ -9081,11 +18706,12941 @@ globalThis.StrideData = {
           ],
           [
             21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
+          ]
+        ]
+      },
+      "cells": 1024,
+      "days": 59
+    },
+    "night-koi": {
+      "name": "Twin Koi",
+      "gridSize": 32,
+      "needs": {
+        "gunmetal-violet": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            30,
+            2
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            31,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            30,
+            9
+          ],
+          [
+            31,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            30,
+            10
+          ],
+          [
+            31,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            30,
+            11
+          ],
+          [
+            31,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            31,
+            21
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            22
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            30,
+            22
+          ],
+          [
+            31,
+            22
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            31,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            30,
+            26
+          ],
+          [
+            31,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            31,
+            27
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
+          ]
+        ],
+        "ilmenite-steel": [
+          [
+            25,
+            2
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            15,
+            26
+          ]
+        ],
+        "iron-black": [
+          [
+            26,
+            2
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "steel-horizon": [
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            28
+          ]
+        ],
+        "woven-flax": [
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ]
+        ],
+        "saffron-sand": [
+          [
+            25,
+            4
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "soda-tan": [
+          [
+            26,
+            4
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            22,
+            17
+          ]
+        ],
+        "limestone-cream": [
+          [
+            11,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "cocoa-ore": [
+          [
+            7,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            17,
+            22
+          ]
+        ],
+        "sandstone": [
+          [
+            15,
+            8
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            15,
+            24
+          ]
+        ],
+        "chalk-white": [
+          [
+            22,
+            10
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            17,
+            25
+          ]
+        ],
+        "plaster-white": [
+          [
+            21,
+            23
+          ]
+        ]
+      },
+      "cells": 1024,
+      "days": 79
+    },
+    "sunflower": {
+      "name": "Sunflower",
+      "gridSize": 32,
+      "needs": {
+        "iron-black": [
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            14,
+            31
+          ]
+        ],
+        "yellow-ochre": [
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ]
+        ],
+        "cocoa-ore": [
+          [
+            14,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            16,
+            26
+          ]
+        ],
+        "soda-tan": [
+          [
+            11,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            20,
+            21
+          ]
+        ],
+        "smoked-tea": [
+          [
+            13,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            21,
+            12
+          ]
+        ],
+        "resin-bronze": [
+          [
+            9,
+            11
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "coal-velvet": [
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            17,
+            31
+          ]
+        ],
+        "malachite-green": [
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ]
+        ]
+      },
+      "cells": 464,
+      "days": 28
+    },
+    "desert-caravan": {
+      "name": "Desert Caravan",
+      "gridSize": 32,
+      "needs": {
+        "lake-blue": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            30,
+            2
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            31,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            30,
+            9
+          ],
+          [
+            31,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            30,
+            10
+          ],
+          [
+            31,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            30,
+            11
+          ],
+          [
+            31,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            31,
+            21
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            22
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            30,
+            22
+          ],
+          [
+            31,
+            22
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ]
+        ],
+        "ilmenite-steel": [
+          [
+            12,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            9,
+            26
+          ]
+        ],
+        "plaster-white": [
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "buttercream": [
+          [
+            12,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            21,
+            14
+          ]
+        ],
+        "sandstone": [
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            31,
+            23
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            18,
+            26
+          ]
+        ],
+        "iron-black": [
+          [
+            22,
+            9
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            26,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ]
+        ],
+        "smoked-tea": [
+          [
+            24,
+            10
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            16,
+            28
+          ]
+        ],
+        "black-truffle": [
+          [
+            25,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            21,
+            28
+          ]
+        ],
+        "olive-green": [
+          [
+            17,
+            11
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ]
+        ],
+        "rutile-russet": [
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ]
+        ],
+        "saffron-sand": [
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ]
+        ],
+        "reed-olive": [
+          [
+            26,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
             29
           ]
         ],
         "yellow-ochre": [
           [
+            27,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            30,
+            26
+          ],
+          [
+            31,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            31,
+            27
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
+          ]
+        ]
+      },
+      "cells": 1024,
+      "days": 48
+    },
+    "volcano": {
+      "name": "Volcano",
+      "gridSize": 32,
+      "needs": {
+        "crosswood": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            30,
+            2
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            22,
+            15
+          ]
+        ],
+        "tungsten-charcoal": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            10,
+            18
+          ]
+        ],
+        "iron-black": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            30,
+            26
+          ],
+          [
+            31,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            22,
+            28
+          ]
+        ],
+        "ilmenite-steel": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            31,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            30,
+            9
+          ],
+          [
+            31,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            30,
+            11
+          ],
+          [
+            31,
+            11
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            4,
+            23
+          ]
+        ],
+        "smoked-tea": [
+          [
+            11,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            22,
+            27
+          ]
+        ],
+        "black-truffle": [
+          [
+            13,
+            9
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            14,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            15,
+            24
+          ]
+        ],
+        "rutile-russet": [
+          [
+            16,
+            9
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            13,
+            27
+          ]
+        ],
+        "cocoa-ore": [
+          [
+            17,
+            9
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            14,
+            29
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ]
+        ],
+        "lake-blue": [
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
             25,
             10
           ],
@@ -9094,6 +31649,3856 @@ globalThis.StrideData = {
             10
           ],
           [
+            27,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            30,
+            10
+          ],
+          [
+            31,
+            10
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            31,
+            21
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            2,
+            22
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            30,
+            22
+          ],
+          [
+            31,
+            22
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            31,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ]
+        ],
+        "iron-red": [
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            19,
+            22
+          ]
+        ],
+        "saffron-sand": [
+          [
+            15,
+            14
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            15,
+            23
+          ]
+        ],
+        "sandstone": [
+          [
+            21,
+            14
+          ]
+        ],
+        "yellow-ochre": [
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ]
+        ],
+        "coal-velvet": [
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            31,
+            27
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
+          ]
+        ]
+      },
+      "cells": 1024,
+      "days": 82
+    },
+    "campfire": {
+      "name": "Campfire",
+      "gridSize": 32,
+      "needs": {
+        "ilmenite-steel": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            17,
+            0
+          ],
+          [
+            18,
+            0
+          ],
+          [
+            19,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            27,
+            0
+          ],
+          [
+            28,
+            0
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            26,
+            1
+          ],
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            30,
+            1
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            25,
+            2
+          ],
+          [
+            26,
+            2
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            30,
+            2
+          ],
+          [
+            31,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            18,
+            3
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            18,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            25,
+            6
+          ],
+          [
+            26,
+            6
+          ],
+          [
+            27,
+            6
+          ],
+          [
+            28,
+            6
+          ],
+          [
+            29,
+            6
+          ],
+          [
+            30,
+            6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            25,
+            7
+          ],
+          [
+            26,
+            7
+          ],
+          [
+            27,
+            7
+          ],
+          [
+            28,
+            7
+          ],
+          [
+            29,
+            7
+          ],
+          [
+            30,
+            7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            26,
+            8
+          ],
+          [
+            28,
+            8
+          ],
+          [
+            31,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            25,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            6,
+            17
+          ],
+          [
+            25,
+            17
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            29,
+            23
+          ]
+        ],
+        "lake-blue": [
+          [
+            3,
+            2
+          ],
+          [
+            8,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            27,
+            8
+          ],
+          [
+            29,
+            8
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            27,
+            9
+          ],
+          [
+            28,
+            9
+          ],
+          [
+            29,
+            9
+          ],
+          [
+            30,
+            9
+          ],
+          [
+            31,
+            9
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            27,
+            10
+          ],
+          [
+            28,
+            10
+          ],
+          [
+            29,
+            10
+          ],
+          [
+            30,
+            10
+          ],
+          [
+            31,
+            10
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            28,
+            11
+          ],
+          [
+            29,
+            11
+          ],
+          [
+            31,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            27,
+            12
+          ],
+          [
+            28,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            1,
+            22
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            28,
+            23
+          ],
+          [
+            31,
+            23
+          ]
+        ],
+        "chalk-white": [
+          [
+            3,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            3,
+            10
+          ]
+        ],
+        "tourmaline-night": [
+          [
+            13,
+            3
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            25,
+            18
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            25,
+            20
+          ],
+          [
+            24,
+            21
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            21,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            16,
+            26
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            22,
+            26
+          ],
+          [
+            24,
+            26
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            14,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            18,
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            24,
+            29
+          ]
+        ],
+        "smoked-tea": [
+          [
+            13,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            19,
+            26
+          ],
+          [
+            20,
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            21,
+            28
+          ]
+        ],
+        "iron-red": [
+          [
+            14,
+            4
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            18,
+            13
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            18,
+            14
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            15
+          ],
+          [
             18,
             15
           ],
@@ -9102,8 +35507,538 @@ globalThis.StrideData = {
             15
           ],
           [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            8,
+            18
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            23,
+            20
+          ],
+          [
+            24,
+            20
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            23,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            22,
+            23
+          ]
+        ],
+        "soda-tan": [
+          [
+            22,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            23,
+            26
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            23,
+            29
+          ]
+        ],
+        "honey-gold": [
+          [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            18,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            19
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            14,
+            23
+          ]
+        ],
+        "chamois": [
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            19,
+            16
+          ],
+          [
             20,
             16
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            17
           ],
           [
             20,
@@ -9111,50 +36046,1380 @@ globalThis.StrideData = {
           ],
           [
             21,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            9,
             18
           ],
           [
+            10,
+            18
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            22,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            22,
+            20
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            10,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            10,
+            22
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            21,
+            22
+          ]
+        ],
+        "linen-green": [
+          [
+            26,
+            10
+          ],
+          [
+            30,
+            11
+          ]
+        ],
+        "gunmetal-violet": [
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            26,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            29,
+            20
+          ],
+          [
+            30,
+            20
+          ],
+          [
+            31,
+            20
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            21
+          ],
+          [
             25,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            29,
+            21
+          ],
+          [
+            30,
+            21
+          ],
+          [
+            31,
+            21
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            2,
+            22
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            28,
+            22
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            31,
+            22
+          ]
+        ],
+        "buttercream": [
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            14,
             19
           ],
           [
             15,
-            27
+            19
           ],
           [
-            19,
-            27
+            16,
+            19
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            20
           ],
           [
             15,
-            28
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
           ],
           [
             18,
-            28
+            20
           ],
           [
             19,
+            20
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            16,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            15,
+            23
+          ]
+        ],
+        "pine-green": [
+          [
+            30,
+            22
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            26,
+            23
+          ],
+          [
+            27,
+            23
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            2,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            3,
+            27
+          ],
+          [
+            0,
             28
           ],
           [
-            20,
+            31,
             28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            13,
+            29
+          ],
+          [
+            14,
+            29
           ],
           [
             15,
             29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
+          ],
+          [
+            25,
+            29
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
+          ]
+        ],
+        "malachite-green": [
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            25,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            6,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            30,
+            26
+          ],
+          [
+            31,
+            26
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            27
+          ],
+          [
+            30,
+            27
+          ],
+          [
+            31,
+            27
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            27,
+            28
+          ],
+          [
+            28,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ]
+        ],
+        "coal-velvet": [
+          [
+            3,
+            23
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            16,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            14,
+            28
+          ],
+          [
+            15,
+            28
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            19,
+            29
+          ],
+          [
+            20,
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ]
+        ],
+        "olive-green": [
+          [
+            13,
+            23
+          ],
+          [
+            16,
+            23
+          ],
+          [
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            12,
+            27
           ]
         ]
       },
-      "cells": 420,
-      "days": 11
+      "cells": 1024,
+      "days": 40
     },
     "sunset-ship": {
       "name": "Sunset Ship",
       "gridSize": 32,
       "needs": {
-        "iron-red": [
+        "coral-shale": [
           [
             0,
             0
@@ -9280,6 +37545,10 @@ globalThis.StrideData = {
             0
           ],
           [
+            31,
+            0
+          ],
+          [
             0,
             1
           ],
@@ -9404,6 +37673,10 @@ globalThis.StrideData = {
             1
           ],
           [
+            31,
+            1
+          ],
+          [
             0,
             2
           ],
@@ -9528,6 +37801,10 @@ globalThis.StrideData = {
             2
           ],
           [
+            31,
+            2
+          ],
+          [
             0,
             3
           ],
@@ -9592,18 +37869,6 @@ globalThis.StrideData = {
             3
           ],
           [
-            16,
-            3
-          ],
-          [
-            17,
-            3
-          ],
-          [
-            18,
-            3
-          ],
-          [
             19,
             3
           ],
@@ -9629,6 +37894,30 @@ globalThis.StrideData = {
           ],
           [
             25,
+            3
+          ],
+          [
+            26,
+            3
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            28,
+            3
+          ],
+          [
+            29,
+            3
+          ],
+          [
+            30,
+            3
+          ],
+          [
+            31,
             3
           ],
           [
@@ -9692,19 +37981,7 @@ globalThis.StrideData = {
             4
           ],
           [
-            17,
-            4
-          ],
-          [
-            18,
-            4
-          ],
-          [
-            19,
-            4
-          ],
-          [
-            20,
+            15,
             4
           ],
           [
@@ -9713,6 +37990,42 @@ globalThis.StrideData = {
           ],
           [
             22,
+            4
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            4
+          ],
+          [
+            28,
+            4
+          ],
+          [
+            29,
+            4
+          ],
+          [
+            30,
+            4
+          ],
+          [
+            31,
             4
           ],
           [
@@ -9776,11 +38089,7 @@ globalThis.StrideData = {
             5
           ],
           [
-            18,
-            5
-          ],
-          [
-            19,
+            15,
             5
           ],
           [
@@ -9788,6 +38097,54 @@ globalThis.StrideData = {
             5
           ],
           [
+            21,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            25,
+            5
+          ],
+          [
+            26,
+            5
+          ],
+          [
+            27,
+            5
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            29,
+            5
+          ],
+          [
+            30,
+            5
+          ],
+          [
+            31,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
             1,
             6
           ],
@@ -9832,34 +38189,6 @@ globalThis.StrideData = {
             6
           ],
           [
-            12,
-            6
-          ],
-          [
-            13,
-            6
-          ],
-          [
-            14,
-            6
-          ],
-          [
-            16,
-            6
-          ],
-          [
-            17,
-            6
-          ],
-          [
-            18,
-            6
-          ],
-          [
-            19,
-            6
-          ],
-          [
             20,
             6
           ],
@@ -9902,6 +38231,22 @@ globalThis.StrideData = {
           [
             30,
             6
+          ],
+          [
+            31,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            7
           ],
           [
             3,
@@ -9932,50 +38277,6 @@ globalThis.StrideData = {
             7
           ],
           [
-            10,
-            7
-          ],
-          [
-            11,
-            7
-          ],
-          [
-            12,
-            7
-          ],
-          [
-            13,
-            7
-          ],
-          [
-            14,
-            7
-          ],
-          [
-            16,
-            7
-          ],
-          [
-            17,
-            7
-          ],
-          [
-            18,
-            7
-          ],
-          [
-            19,
-            7
-          ],
-          [
-            20,
-            7
-          ],
-          [
-            21,
-            7
-          ],
-          [
             22,
             7
           ],
@@ -10010,6 +38311,30 @@ globalThis.StrideData = {
           [
             30,
             7
+          ],
+          [
+            31,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            8
           ],
           [
             5,
@@ -10024,50 +38349,6 @@ globalThis.StrideData = {
             8
           ],
           [
-            8,
-            8
-          ],
-          [
-            9,
-            8
-          ],
-          [
-            10,
-            8
-          ],
-          [
-            11,
-            8
-          ],
-          [
-            17,
-            8
-          ],
-          [
-            18,
-            8
-          ],
-          [
-            19,
-            8
-          ],
-          [
-            20,
-            8
-          ],
-          [
-            21,
-            8
-          ],
-          [
-            22,
-            8
-          ],
-          [
-            23,
-            8
-          ],
-          [
             24,
             8
           ],
@@ -10093,6 +38374,10 @@ globalThis.StrideData = {
           ],
           [
             30,
+            8
+          ],
+          [
+            31,
             8
           ],
           [
@@ -10124,50 +38409,6 @@ globalThis.StrideData = {
             9
           ],
           [
-            7,
-            9
-          ],
-          [
-            8,
-            9
-          ],
-          [
-            9,
-            9
-          ],
-          [
-            10,
-            9
-          ],
-          [
-            18,
-            9
-          ],
-          [
-            19,
-            9
-          ],
-          [
-            20,
-            9
-          ],
-          [
-            21,
-            9
-          ],
-          [
-            22,
-            9
-          ],
-          [
-            23,
-            9
-          ],
-          [
-            24,
-            9
-          ],
-          [
             25,
             9
           ],
@@ -10189,6 +38430,10 @@ globalThis.StrideData = {
           ],
           [
             30,
+            9
+          ],
+          [
+            31,
             9
           ],
           [
@@ -10216,58 +38461,6 @@ globalThis.StrideData = {
             10
           ],
           [
-            6,
-            10
-          ],
-          [
-            7,
-            10
-          ],
-          [
-            8,
-            10
-          ],
-          [
-            9,
-            10
-          ],
-          [
-            10,
-            10
-          ],
-          [
-            12,
-            10
-          ],
-          [
-            19,
-            10
-          ],
-          [
-            20,
-            10
-          ],
-          [
-            21,
-            10
-          ],
-          [
-            22,
-            10
-          ],
-          [
-            23,
-            10
-          ],
-          [
-            24,
-            10
-          ],
-          [
-            25,
-            10
-          ],
-          [
             26,
             10
           ],
@@ -10285,6 +38478,10 @@ globalThis.StrideData = {
           ],
           [
             30,
+            10
+          ],
+          [
+            31,
             10
           ],
           [
@@ -10308,58 +38505,6 @@ globalThis.StrideData = {
             11
           ],
           [
-            5,
-            11
-          ],
-          [
-            6,
-            11
-          ],
-          [
-            8,
-            11
-          ],
-          [
-            9,
-            11
-          ],
-          [
-            11,
-            11
-          ],
-          [
-            12,
-            11
-          ],
-          [
-            20,
-            11
-          ],
-          [
-            21,
-            11
-          ],
-          [
-            22,
-            11
-          ],
-          [
-            23,
-            11
-          ],
-          [
-            24,
-            11
-          ],
-          [
-            25,
-            11
-          ],
-          [
-            26,
-            11
-          ],
-          [
             27,
             11
           ],
@@ -10376,1925 +38521,43 @@ globalThis.StrideData = {
             11
           ],
           [
-            0,
-            12
-          ],
-          [
-            1,
-            12
-          ],
-          [
-            2,
-            12
-          ],
-          [
-            3,
-            12
-          ],
-          [
-            4,
-            12
-          ],
-          [
-            5,
-            12
-          ],
-          [
-            6,
-            12
-          ],
-          [
-            11,
-            12
-          ],
-          [
-            12,
-            12
-          ],
-          [
-            20,
-            12
-          ],
-          [
-            21,
-            12
-          ],
-          [
-            22,
-            12
-          ],
-          [
-            23,
-            12
-          ],
-          [
-            24,
-            12
-          ],
-          [
-            25,
-            12
-          ],
-          [
-            26,
-            12
-          ],
-          [
-            27,
-            12
-          ],
-          [
-            28,
-            12
-          ],
-          [
-            29,
-            12
-          ],
-          [
-            30,
-            12
+            31,
+            11
           ]
         ],
-        "iron-black": [
+        "rutile-russet": [
           [
-            31,
-            0
-          ],
-          [
-            31,
-            1
-          ],
-          [
-            31,
-            2
-          ],
-          [
-            31,
+            16,
             3
           ],
           [
-            15,
+            17,
+            3
+          ],
+          [
+            17,
             4
           ],
           [
-            31,
+            18,
             4
-          ],
-          [
-            15,
-            5
-          ],
-          [
-            31,
-            5
-          ],
-          [
-            31,
-            6
-          ],
-          [
-            15,
-            7
-          ],
-          [
-            31,
-            7
-          ],
-          [
-            12,
-            8
-          ],
-          [
-            13,
-            8
-          ],
-          [
-            14,
-            8
-          ],
-          [
-            15,
-            8
-          ],
-          [
-            16,
-            8
-          ],
-          [
-            31,
-            8
-          ],
-          [
-            13,
-            9
-          ],
-          [
-            14,
-            9
-          ],
-          [
-            15,
-            9
-          ],
-          [
-            16,
-            9
-          ],
-          [
-            17,
-            9
-          ],
-          [
-            31,
-            9
-          ],
-          [
-            11,
-            10
-          ],
-          [
-            14,
-            10
-          ],
-          [
-            15,
-            10
-          ],
-          [
-            16,
-            10
-          ],
-          [
-            17,
-            10
-          ],
-          [
-            31,
-            10
-          ],
-          [
-            7,
-            11
-          ],
-          [
-            10,
-            11
-          ],
-          [
-            14,
-            11
-          ],
-          [
-            15,
-            11
-          ],
-          [
-            16,
-            11
-          ],
-          [
-            17,
-            11
-          ],
-          [
-            18,
-            11
-          ],
-          [
-            31,
-            11
-          ],
-          [
-            8,
-            12
-          ],
-          [
-            10,
-            12
-          ],
-          [
-            13,
-            12
-          ],
-          [
-            14,
-            12
-          ],
-          [
-            15,
-            12
-          ],
-          [
-            16,
-            12
-          ],
-          [
-            17,
-            12
-          ],
-          [
-            18,
-            12
-          ],
-          [
-            19,
-            12
-          ],
-          [
-            31,
-            12
-          ],
-          [
-            8,
-            13
-          ],
-          [
-            9,
-            13
-          ],
-          [
-            10,
-            13
-          ],
-          [
-            12,
-            13
-          ],
-          [
-            15,
-            13
-          ],
-          [
-            18,
-            13
-          ],
-          [
-            19,
-            13
-          ],
-          [
-            31,
-            13
-          ],
-          [
-            8,
-            14
-          ],
-          [
-            9,
-            14
-          ],
-          [
-            10,
-            14
-          ],
-          [
-            12,
-            14
-          ],
-          [
-            13,
-            14
-          ],
-          [
-            14,
-            14
-          ],
-          [
-            15,
-            14
-          ],
-          [
-            16,
-            14
-          ],
-          [
-            17,
-            14
-          ],
-          [
-            18,
-            14
-          ],
-          [
-            19,
-            14
-          ],
-          [
-            20,
-            14
-          ],
-          [
-            21,
-            14
-          ],
-          [
-            31,
-            14
-          ],
-          [
-            8,
-            15
-          ],
-          [
-            9,
-            15
-          ],
-          [
-            10,
-            15
-          ],
-          [
-            13,
-            15
-          ],
-          [
-            14,
-            15
-          ],
-          [
-            15,
-            15
-          ],
-          [
-            16,
-            15
-          ],
-          [
-            17,
-            15
-          ],
-          [
-            18,
-            15
-          ],
-          [
-            19,
-            15
-          ],
-          [
-            20,
-            15
-          ],
-          [
-            21,
-            15
-          ],
-          [
-            31,
-            15
-          ],
-          [
-            8,
-            16
-          ],
-          [
-            9,
-            16
-          ],
-          [
-            10,
-            16
-          ],
-          [
-            11,
-            16
-          ],
-          [
-            13,
-            16
-          ],
-          [
-            14,
-            16
-          ],
-          [
-            15,
-            16
-          ],
-          [
-            16,
-            16
-          ],
-          [
-            17,
-            16
-          ],
-          [
-            18,
-            16
-          ],
-          [
-            20,
-            16
-          ],
-          [
-            21,
-            16
-          ],
-          [
-            22,
-            16
-          ],
-          [
-            31,
-            16
-          ],
-          [
-            7,
-            17
-          ],
-          [
-            8,
-            17
-          ],
-          [
-            9,
-            17
-          ],
-          [
-            10,
-            17
-          ],
-          [
-            11,
-            17
-          ],
-          [
-            13,
-            17
-          ],
-          [
-            14,
-            17
-          ],
-          [
-            15,
-            17
-          ],
-          [
-            16,
-            17
-          ],
-          [
-            17,
-            17
-          ],
-          [
-            18,
-            17
-          ],
-          [
-            20,
-            17
-          ],
-          [
-            21,
-            17
-          ],
-          [
-            22,
-            17
-          ],
-          [
-            23,
-            17
-          ],
-          [
-            24,
-            17
-          ],
-          [
-            31,
-            17
-          ],
-          [
-            9,
-            18
-          ],
-          [
-            11,
-            18
-          ],
-          [
-            13,
-            18
-          ],
-          [
-            14,
-            18
-          ],
-          [
-            15,
-            18
-          ],
-          [
-            16,
-            18
-          ],
-          [
-            17,
-            18
-          ],
-          [
-            20,
-            18
-          ],
-          [
-            21,
-            18
-          ],
-          [
-            22,
-            18
-          ],
-          [
-            31,
-            18
-          ],
-          [
-            6,
-            19
-          ],
-          [
-            7,
-            19
-          ],
-          [
-            8,
-            19
-          ],
-          [
-            9,
-            19
-          ],
-          [
-            13,
-            19
-          ],
-          [
-            14,
-            19
-          ],
-          [
-            15,
-            19
-          ],
-          [
-            16,
-            19
-          ],
-          [
-            17,
-            19
-          ],
-          [
-            20,
-            19
-          ],
-          [
-            31,
-            19
-          ],
-          [
-            6,
-            20
-          ],
-          [
-            7,
-            20
-          ],
-          [
-            8,
-            20
-          ],
-          [
-            9,
-            20
-          ],
-          [
-            10,
-            20
-          ],
-          [
-            11,
-            20
-          ],
-          [
-            12,
-            20
-          ],
-          [
-            13,
-            20
-          ],
-          [
-            19,
-            20
-          ],
-          [
-            20,
-            20
-          ],
-          [
-            21,
-            20
-          ],
-          [
-            22,
-            20
-          ],
-          [
-            31,
-            20
-          ],
-          [
-            7,
-            21
-          ],
-          [
-            8,
-            21
-          ],
-          [
-            9,
-            21
-          ],
-          [
-            10,
-            21
-          ],
-          [
-            11,
-            21
-          ],
-          [
-            12,
-            21
-          ],
-          [
-            13,
-            21
-          ],
-          [
-            14,
-            21
-          ],
-          [
-            15,
-            21
-          ],
-          [
-            16,
-            21
-          ],
-          [
-            17,
-            21
-          ],
-          [
-            18,
-            21
-          ],
-          [
-            19,
-            21
-          ],
-          [
-            20,
-            21
-          ],
-          [
-            21,
-            21
-          ],
-          [
-            31,
-            21
-          ],
-          [
-            8,
-            22
-          ],
-          [
-            9,
-            22
-          ],
-          [
-            10,
-            22
-          ],
-          [
-            11,
-            22
-          ],
-          [
-            12,
-            22
-          ],
-          [
-            13,
-            22
-          ],
-          [
-            14,
-            22
-          ],
-          [
-            15,
-            22
-          ],
-          [
-            16,
-            22
-          ],
-          [
-            17,
-            22
-          ],
-          [
-            18,
-            22
-          ],
-          [
-            19,
-            22
-          ],
-          [
-            20,
-            22
-          ],
-          [
-            21,
-            22
-          ],
-          [
-            31,
-            22
-          ],
-          [
-            8,
-            23
-          ],
-          [
-            9,
-            23
-          ],
-          [
-            10,
-            23
-          ],
-          [
-            11,
-            23
-          ],
-          [
-            12,
-            23
-          ],
-          [
-            13,
-            23
-          ],
-          [
-            14,
-            23
-          ],
-          [
-            15,
-            23
-          ],
-          [
-            16,
-            23
-          ],
-          [
-            17,
-            23
-          ],
-          [
-            18,
-            23
-          ],
-          [
-            19,
-            23
-          ],
-          [
-            20,
-            23
-          ],
-          [
-            31,
-            23
-          ],
-          [
-            0,
-            24
-          ],
-          [
-            1,
-            24
-          ],
-          [
-            2,
-            24
-          ],
-          [
-            3,
-            24
-          ],
-          [
-            4,
-            24
-          ],
-          [
-            8,
-            24
-          ],
-          [
-            9,
-            24
-          ],
-          [
-            10,
-            24
-          ],
-          [
-            11,
-            24
-          ],
-          [
-            12,
-            24
-          ],
-          [
-            13,
-            24
-          ],
-          [
-            14,
-            24
-          ],
-          [
-            15,
-            24
-          ],
-          [
-            16,
-            24
-          ],
-          [
-            17,
-            24
-          ],
-          [
-            18,
-            24
-          ],
-          [
-            19,
-            24
-          ],
-          [
-            20,
-            24
-          ],
-          [
-            21,
-            24
-          ],
-          [
-            22,
-            24
-          ],
-          [
-            28,
-            24
-          ],
-          [
-            29,
-            24
-          ],
-          [
-            30,
-            24
-          ],
-          [
-            31,
-            24
-          ],
-          [
-            0,
-            25
-          ],
-          [
-            1,
-            25
-          ],
-          [
-            2,
-            25
-          ],
-          [
-            3,
-            25
-          ],
-          [
-            4,
-            25
-          ],
-          [
-            5,
-            25
-          ],
-          [
-            6,
-            25
-          ],
-          [
-            7,
-            25
-          ],
-          [
-            8,
-            25
-          ],
-          [
-            9,
-            25
-          ],
-          [
-            10,
-            25
-          ],
-          [
-            11,
-            25
-          ],
-          [
-            12,
-            25
-          ],
-          [
-            13,
-            25
-          ],
-          [
-            14,
-            25
-          ],
-          [
-            15,
-            25
-          ],
-          [
-            16,
-            25
-          ],
-          [
-            17,
-            25
-          ],
-          [
-            18,
-            25
-          ],
-          [
-            19,
-            25
-          ],
-          [
-            20,
-            25
-          ],
-          [
-            21,
-            25
-          ],
-          [
-            26,
-            25
-          ],
-          [
-            27,
-            25
-          ],
-          [
-            28,
-            25
-          ],
-          [
-            29,
-            25
-          ],
-          [
-            30,
-            25
-          ],
-          [
-            31,
-            25
-          ],
-          [
-            0,
-            26
-          ],
-          [
-            1,
-            26
-          ],
-          [
-            2,
-            26
-          ],
-          [
-            3,
-            26
-          ],
-          [
-            7,
-            26
-          ],
-          [
-            8,
-            26
-          ],
-          [
-            9,
-            26
-          ],
-          [
-            10,
-            26
-          ],
-          [
-            11,
-            26
-          ],
-          [
-            12,
-            26
-          ],
-          [
-            13,
-            26
-          ],
-          [
-            14,
-            26
-          ],
-          [
-            15,
-            26
-          ],
-          [
-            16,
-            26
-          ],
-          [
-            17,
-            26
-          ],
-          [
-            18,
-            26
-          ],
-          [
-            19,
-            26
-          ],
-          [
-            20,
-            26
-          ],
-          [
-            21,
-            26
-          ],
-          [
-            22,
-            26
-          ],
-          [
-            23,
-            26
-          ],
-          [
-            24,
-            26
-          ],
-          [
-            25,
-            26
-          ],
-          [
-            26,
-            26
-          ],
-          [
-            27,
-            26
-          ],
-          [
-            28,
-            26
-          ],
-          [
-            29,
-            26
-          ],
-          [
-            30,
-            26
-          ],
-          [
-            31,
-            26
-          ],
-          [
-            0,
-            27
-          ],
-          [
-            1,
-            27
-          ],
-          [
-            2,
-            27
-          ],
-          [
-            3,
-            27
-          ],
-          [
-            4,
-            27
-          ],
-          [
-            5,
-            27
-          ],
-          [
-            6,
-            27
-          ],
-          [
-            7,
-            27
-          ],
-          [
-            8,
-            27
-          ],
-          [
-            9,
-            27
-          ],
-          [
-            10,
-            27
-          ],
-          [
-            11,
-            27
-          ],
-          [
-            12,
-            27
-          ],
-          [
-            13,
-            27
-          ],
-          [
-            14,
-            27
-          ],
-          [
-            15,
-            27
-          ],
-          [
-            16,
-            27
-          ],
-          [
-            17,
-            27
-          ],
-          [
-            18,
-            27
-          ],
-          [
-            19,
-            27
-          ],
-          [
-            20,
-            27
-          ],
-          [
-            21,
-            27
-          ],
-          [
-            22,
-            27
-          ],
-          [
-            23,
-            27
-          ],
-          [
-            24,
-            27
-          ],
-          [
-            25,
-            27
-          ],
-          [
-            26,
-            27
-          ],
-          [
-            27,
-            27
-          ],
-          [
-            28,
-            27
-          ],
-          [
-            29,
-            27
-          ],
-          [
-            30,
-            27
-          ],
-          [
-            31,
-            27
-          ],
-          [
-            0,
-            28
-          ],
-          [
-            1,
-            28
-          ],
-          [
-            2,
-            28
-          ],
-          [
-            3,
-            28
-          ],
-          [
-            4,
-            28
-          ],
-          [
-            5,
-            28
-          ],
-          [
-            6,
-            28
-          ],
-          [
-            7,
-            28
-          ],
-          [
-            8,
-            28
-          ],
-          [
-            9,
-            28
-          ],
-          [
-            10,
-            28
-          ],
-          [
-            11,
-            28
-          ],
-          [
-            12,
-            28
-          ],
-          [
-            13,
-            28
-          ],
-          [
-            14,
-            28
-          ],
-          [
-            15,
-            28
-          ],
-          [
-            16,
-            28
-          ],
-          [
-            17,
-            28
-          ],
-          [
-            18,
-            28
-          ],
-          [
-            24,
-            28
-          ],
-          [
-            25,
-            28
-          ],
-          [
-            26,
-            28
-          ],
-          [
-            27,
-            28
-          ],
-          [
-            28,
-            28
-          ],
-          [
-            29,
-            28
-          ],
-          [
-            30,
-            28
-          ],
-          [
-            31,
-            28
-          ],
-          [
-            4,
-            29
-          ],
-          [
-            5,
-            29
-          ],
-          [
-            6,
-            29
-          ],
-          [
-            7,
-            29
-          ],
-          [
-            8,
-            29
-          ],
-          [
-            9,
-            29
-          ],
-          [
-            10,
-            29
-          ],
-          [
-            11,
-            29
-          ],
-          [
-            12,
-            29
-          ],
-          [
-            13,
-            29
-          ],
-          [
-            14,
-            29
-          ],
-          [
-            15,
-            29
-          ],
-          [
-            16,
-            29
-          ],
-          [
-            17,
-            29
-          ],
-          [
-            18,
-            29
-          ],
-          [
-            19,
-            29
-          ],
-          [
-            20,
-            29
-          ],
-          [
-            21,
-            29
-          ],
-          [
-            22,
-            29
-          ],
-          [
-            23,
-            29
-          ],
-          [
-            24,
-            29
-          ],
-          [
-            25,
-            29
-          ],
-          [
-            28,
-            29
-          ],
-          [
-            29,
-            29
-          ],
-          [
-            30,
-            29
-          ],
-          [
-            31,
-            29
-          ],
-          [
-            0,
-            30
-          ],
-          [
-            1,
-            30
-          ],
-          [
-            2,
-            30
-          ],
-          [
-            3,
-            30
-          ],
-          [
-            4,
-            30
-          ],
-          [
-            5,
-            30
-          ],
-          [
-            6,
-            30
-          ],
-          [
-            7,
-            30
-          ],
-          [
-            8,
-            30
-          ],
-          [
-            9,
-            30
-          ],
-          [
-            10,
-            30
-          ],
-          [
-            11,
-            30
-          ],
-          [
-            12,
-            30
-          ],
-          [
-            13,
-            30
-          ],
-          [
-            14,
-            30
-          ],
-          [
-            15,
-            30
-          ],
-          [
-            16,
-            30
-          ],
-          [
-            17,
-            30
-          ],
-          [
-            18,
-            30
-          ],
-          [
-            19,
-            30
-          ],
-          [
-            20,
-            30
-          ],
-          [
-            21,
-            30
-          ],
-          [
-            22,
-            30
-          ],
-          [
-            23,
-            30
-          ],
-          [
-            24,
-            30
-          ],
-          [
-            25,
-            30
-          ],
-          [
-            26,
-            30
-          ],
-          [
-            27,
-            30
-          ],
-          [
-            28,
-            30
-          ],
-          [
-            29,
-            30
-          ],
-          [
-            30,
-            30
-          ],
-          [
-            31,
-            30
-          ],
-          [
-            0,
-            31
-          ],
-          [
-            1,
-            31
-          ],
-          [
-            2,
-            31
-          ],
-          [
-            3,
-            31
-          ],
-          [
-            4,
-            31
-          ],
-          [
-            5,
-            31
-          ],
-          [
-            6,
-            31
-          ],
-          [
-            7,
-            31
-          ],
-          [
-            8,
-            31
-          ],
-          [
-            9,
-            31
-          ],
-          [
-            10,
-            31
-          ],
-          [
-            11,
-            31
-          ],
-          [
-            12,
-            31
-          ],
-          [
-            13,
-            31
-          ],
-          [
-            14,
-            31
-          ],
-          [
-            15,
-            31
-          ],
-          [
-            16,
-            31
-          ],
-          [
-            17,
-            31
-          ],
-          [
-            18,
-            31
-          ],
-          [
-            19,
-            31
-          ],
-          [
-            20,
-            31
-          ],
-          [
-            21,
-            31
-          ],
-          [
-            22,
-            31
-          ],
-          [
-            23,
-            31
-          ],
-          [
-            24,
-            31
-          ],
-          [
-            25,
-            31
-          ],
-          [
-            26,
-            31
-          ],
-          [
-            27,
-            31
-          ],
-          [
-            28,
-            31
-          ],
-          [
-            29,
-            31
-          ],
-          [
-            30,
-            31
-          ],
-          [
-            31,
-            31
           ]
         ],
-        "terracotta": [
+        "black-truffle": [
           [
-            26,
+            18,
             3
           ],
-          [
-            27,
-            3
-          ],
-          [
-            28,
-            3
-          ],
-          [
-            29,
-            3
-          ],
-          [
-            30,
-            3
-          ],
-          [
-            23,
-            4
-          ],
-          [
-            24,
-            4
-          ],
-          [
-            25,
-            4
-          ],
-          [
-            26,
-            4
-          ],
-          [
-            27,
-            4
-          ],
-          [
-            28,
-            4
-          ],
-          [
-            29,
-            4
-          ],
-          [
-            30,
-            4
-          ],
-          [
-            21,
-            5
-          ],
-          [
-            22,
-            5
-          ],
-          [
-            23,
-            5
-          ],
-          [
-            24,
-            5
-          ],
-          [
-            25,
-            5
-          ],
-          [
-            26,
-            5
-          ],
-          [
-            27,
-            5
-          ],
-          [
-            28,
-            5
-          ],
-          [
-            29,
-            5
-          ],
-          [
-            30,
-            5
-          ],
-          [
-            0,
-            6
-          ],
-          [
-            0,
-            7
-          ],
-          [
-            1,
-            7
-          ],
-          [
-            2,
-            7
-          ],
-          [
-            0,
-            8
-          ],
-          [
-            1,
-            8
-          ],
-          [
-            2,
-            8
-          ],
-          [
-            3,
-            8
-          ],
-          [
-            4,
-            8
-          ],
-          [
-            11,
-            13
-          ],
-          [
-            12,
-            15
-          ],
-          [
-            7,
-            22
-          ]
-        ],
-        "umber": [
           [
             16,
+            4
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            20,
             4
           ],
           [
@@ -12306,661 +38569,787 @@ globalThis.StrideData = {
             5
           ],
           [
-            15,
+            18,
+            5
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            16,
             6
           ],
           [
-            11,
-            9
-          ],
-          [
-            12,
-            9
+            17,
+            6
           ],
           [
             13,
-            10
+            8
           ],
           [
-            18,
-            10
+            5,
+            19
           ],
           [
-            13,
-            11
+            8,
+            20
           ],
           [
-            19,
-            11
+            22,
+            20
           ],
           [
-            7,
-            12
+            8,
+            21
           ],
           [
             9,
-            12
-          ],
-          [
-            20,
-            13
-          ],
-          [
-            22,
-            15
+            21
           ],
           [
             23,
-            16
-          ],
-          [
-            18,
-            18
-          ],
-          [
-            19,
-            18
+            21
           ],
           [
             24,
-            18
+            21
+          ],
+          [
+            9,
+            22
           ],
           [
             10,
-            19
+            22
           ],
           [
-            18,
-            19
+            11,
+            22
           ],
           [
-            19,
-            19
+            12,
+            22
           ],
           [
-            14,
-            20
-          ],
-          [
-            15,
-            20
-          ],
-          [
-            18,
-            20
-          ],
-          [
-            23,
-            20
-          ],
-          [
-            0,
-            23
-          ],
-          [
-            1,
-            23
-          ],
-          [
-            2,
-            23
-          ],
-          [
-            3,
-            23
-          ],
-          [
-            4,
-            23
-          ],
-          [
-            5,
-            23
-          ],
-          [
-            6,
-            23
-          ],
-          [
-            7,
-            23
-          ],
-          [
-            21,
-            23
-          ],
-          [
-            22,
-            23
-          ],
-          [
-            23,
-            23
-          ],
-          [
-            24,
-            23
-          ],
-          [
-            25,
-            23
-          ],
-          [
-            26,
-            23
-          ],
-          [
-            27,
-            23
-          ],
-          [
-            28,
-            23
-          ],
-          [
-            29,
-            23
-          ],
-          [
-            30,
-            23
-          ],
-          [
-            5,
-            24
-          ],
-          [
-            6,
-            24
-          ],
-          [
-            7,
-            24
-          ],
-          [
-            23,
-            24
-          ],
-          [
-            24,
-            24
-          ],
-          [
-            25,
-            24
-          ],
-          [
-            26,
-            24
-          ],
-          [
-            27,
-            24
-          ],
-          [
-            22,
-            25
-          ],
-          [
-            23,
-            25
-          ],
-          [
-            24,
-            25
-          ],
-          [
-            25,
-            25
-          ],
-          [
-            4,
-            26
-          ],
-          [
-            5,
-            26
-          ],
-          [
-            6,
-            26
-          ],
-          [
-            19,
-            28
+            13,
+            22
           ],
           [
             20,
-            28
+            22
           ],
           [
             21,
-            28
+            22
           ],
           [
-            22,
-            28
+            9,
+            23
           ],
           [
-            23,
-            28
+            13,
+            23
           ],
           [
-            0,
-            29
+            14,
+            23
           ],
           [
-            1,
-            29
+            15,
+            23
           ],
           [
-            2,
-            29
+            16,
+            23
           ],
           [
-            3,
-            29
+            17,
+            23
           ],
           [
-            26,
-            29
+            18,
+            23
           ],
           [
-            27,
-            29
+            19,
+            23
+          ],
+          [
+            20,
+            23
+          ],
+          [
+            12,
+            24
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            14,
+            25
+          ],
+          [
+            15,
+            25
           ]
         ],
         "yellow-ochre": [
           [
-            0,
-            13
-          ],
-          [
-            1,
-            13
-          ],
-          [
-            2,
-            13
-          ],
-          [
-            3,
-            13
-          ],
-          [
-            4,
-            13
-          ],
-          [
-            5,
-            13
-          ],
-          [
-            6,
-            13
-          ],
-          [
-            7,
-            13
+            12,
+            6
           ],
           [
             13,
-            13
+            6
           ],
           [
             14,
-            13
+            6
           ],
           [
-            16,
-            13
+            15,
+            6
           ],
           [
-            17,
-            13
+            10,
+            7
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            20,
+            7
           ],
           [
             21,
-            13
-          ],
-          [
-            22,
-            13
-          ],
-          [
-            23,
-            13
-          ],
-          [
-            24,
-            13
-          ],
-          [
-            25,
-            13
-          ],
-          [
-            26,
-            13
-          ],
-          [
-            27,
-            13
-          ],
-          [
-            28,
-            13
-          ],
-          [
-            29,
-            13
-          ],
-          [
-            30,
-            13
-          ],
-          [
-            0,
-            14
-          ],
-          [
-            1,
-            14
-          ],
-          [
-            2,
-            14
-          ],
-          [
-            3,
-            14
-          ],
-          [
-            4,
-            14
-          ],
-          [
-            5,
-            14
-          ],
-          [
-            6,
-            14
-          ],
-          [
-            7,
-            14
-          ],
-          [
-            11,
-            14
-          ],
-          [
-            22,
-            14
-          ],
-          [
-            23,
-            14
-          ],
-          [
-            24,
-            14
-          ],
-          [
-            25,
-            14
-          ],
-          [
-            26,
-            14
-          ],
-          [
-            27,
-            14
-          ],
-          [
-            28,
-            14
-          ],
-          [
-            29,
-            14
-          ],
-          [
-            30,
-            14
-          ],
-          [
-            0,
-            15
-          ],
-          [
-            1,
-            15
-          ],
-          [
-            2,
-            15
-          ],
-          [
-            3,
-            15
-          ],
-          [
-            4,
-            15
-          ],
-          [
-            5,
-            15
-          ],
-          [
-            6,
-            15
-          ],
-          [
-            7,
-            15
-          ],
-          [
-            11,
-            15
-          ],
-          [
-            23,
-            15
-          ],
-          [
-            24,
-            15
-          ],
-          [
-            25,
-            15
-          ],
-          [
-            26,
-            15
-          ],
-          [
-            27,
-            15
-          ],
-          [
-            28,
-            15
-          ],
-          [
-            29,
-            15
-          ],
-          [
-            30,
-            15
-          ],
-          [
-            0,
-            16
-          ],
-          [
-            1,
-            16
-          ],
-          [
-            2,
-            16
-          ],
-          [
-            3,
-            16
-          ],
-          [
-            4,
-            16
-          ],
-          [
-            5,
-            16
-          ],
-          [
-            6,
-            16
-          ],
-          [
-            7,
-            16
-          ],
-          [
-            12,
-            16
-          ],
-          [
-            19,
-            16
-          ],
-          [
-            24,
-            16
-          ],
-          [
-            25,
-            16
-          ],
-          [
-            26,
-            16
-          ],
-          [
-            27,
-            16
-          ],
-          [
-            28,
-            16
-          ],
-          [
-            29,
-            16
-          ],
-          [
-            30,
-            16
-          ],
-          [
-            0,
-            17
-          ],
-          [
-            1,
-            17
-          ],
-          [
-            2,
-            17
-          ],
-          [
-            3,
-            17
-          ],
-          [
-            4,
-            17
-          ],
-          [
-            5,
-            17
-          ],
-          [
-            6,
-            17
-          ],
-          [
-            12,
-            17
-          ],
-          [
-            19,
-            17
-          ],
-          [
-            25,
-            17
-          ],
-          [
-            26,
-            17
-          ],
-          [
-            27,
-            17
-          ],
-          [
-            28,
-            17
-          ],
-          [
-            29,
-            17
-          ],
-          [
-            30,
-            17
-          ],
-          [
-            0,
-            18
-          ],
-          [
-            1,
-            18
-          ],
-          [
-            2,
-            18
-          ],
-          [
-            3,
-            18
-          ],
-          [
-            4,
-            18
-          ],
-          [
-            5,
-            18
-          ],
-          [
-            6,
-            18
-          ],
-          [
-            7,
-            18
+            7
           ],
           [
             8,
+            8
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            25,
+            11
+          ],
+          [
+            26,
+            11
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            25,
+            12
+          ],
+          [
+            26,
+            12
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            26,
+            13
+          ],
+          [
+            27,
+            13
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            5,
+            14
+          ],
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            25,
+            14
+          ],
+          [
+            26,
+            14
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            25,
+            15
+          ],
+          [
+            26,
+            15
+          ],
+          [
+            27,
+            15
+          ],
+          [
+            28,
+            15
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            4,
+            16
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            25,
+            16
+          ],
+          [
+            26,
+            16
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            28,
+            16
+          ],
+          [
+            3,
+            17
+          ],
+          [
+            4,
+            17
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            26,
+            17
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            28,
+            17
+          ],
+          [
+            3,
+            18
+          ],
+          [
+            4,
+            18
+          ],
+          [
+            27,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            7,
+            19
+          ],
+          [
+            8,
+            19
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            23,
+            19
+          ],
+          [
+            24,
+            19
+          ],
+          [
+            25,
+            19
+          ],
+          [
+            26,
+            19
+          ],
+          [
+            27,
+            19
+          ],
+          [
+            28,
+            19
+          ],
+          [
+            3,
+            20
+          ],
+          [
+            4,
+            20
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            26,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            28,
+            20
+          ],
+          [
+            3,
+            21
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            21
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            17,
+            21
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            27,
+            21
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            7,
+            22
+          ],
+          [
+            25,
+            22
+          ],
+          [
+            26,
+            22
+          ],
+          [
+            27,
+            22
+          ],
+          [
+            25,
+            23
+          ]
+        ],
+        "saffron-sand": [
+          [
+            18,
+            6
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            18
+          ],
+          [
+            9,
             18
           ],
           [
@@ -12968,159 +39357,285 @@ globalThis.StrideData = {
             18
           ],
           [
-            12,
-            18
-          ],
-          [
-            23,
-            18
-          ],
-          [
-            25,
-            18
-          ],
-          [
-            26,
-            18
-          ],
-          [
-            27,
-            18
-          ],
-          [
-            28,
-            18
-          ],
-          [
-            29,
-            18
-          ],
-          [
-            30,
-            18
-          ],
-          [
-            0,
-            19
-          ],
-          [
-            1,
-            19
-          ],
-          [
-            2,
-            19
-          ],
-          [
-            3,
-            19
-          ],
-          [
-            4,
-            19
-          ],
-          [
-            5,
-            19
-          ],
-          [
             11,
-            19
+            18
           ],
           [
             12,
-            19
+            18
           ],
           [
-            21,
-            19
+            20,
+            18
           ],
           [
             22,
-            19
-          ],
-          [
-            23,
-            19
-          ],
-          [
-            24,
-            19
-          ],
-          [
-            25,
-            19
-          ],
-          [
-            26,
-            19
-          ],
-          [
-            27,
-            19
-          ],
-          [
-            28,
-            19
-          ],
-          [
-            29,
-            19
-          ],
-          [
-            30,
-            19
-          ],
-          [
-            0,
-            20
-          ],
-          [
-            1,
-            20
-          ],
-          [
-            2,
-            20
-          ],
-          [
-            3,
-            20
-          ],
-          [
-            4,
-            20
-          ],
-          [
-            5,
-            20
+            18
           ],
           [
             16,
-            20
+            19
           ],
           [
             17,
+            19
+          ],
+          [
+            18,
+            19
+          ],
+          [
+            19,
+            19
+          ],
+          [
+            19,
             20
           ],
           [
-            24,
-            20
+            7,
+            21
+          ]
+        ],
+        "resin-bronze": [
+          [
+            19,
+            6
           ],
           [
-            25,
-            20
+            0,
+            12
           ],
           [
-            26,
-            20
+            1,
+            12
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
           ],
           [
             27,
-            20
+            12
           ],
           [
             28,
+            12
+          ],
+          [
+            29,
+            12
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            31,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            28,
+            13
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            30,
+            13
+          ],
+          [
+            31,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            28,
+            14
+          ],
+          [
+            29,
+            14
+          ],
+          [
+            30,
+            14
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            29,
+            15
+          ],
+          [
+            30,
+            15
+          ],
+          [
+            31,
+            15
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            1,
+            16
+          ],
+          [
+            2,
+            16
+          ],
+          [
+            29,
+            16
+          ],
+          [
+            30,
+            16
+          ],
+          [
+            31,
+            16
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            2,
+            17
+          ],
+          [
+            29,
+            17
+          ],
+          [
+            30,
+            17
+          ],
+          [
+            31,
+            17
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            29,
+            18
+          ],
+          [
+            30,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            29,
+            19
+          ],
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            19
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            1,
+            20
+          ],
+          [
+            2,
             20
           ],
           [
@@ -13129,6 +39644,10 @@ globalThis.StrideData = {
           ],
           [
             30,
+            20
+          ],
+          [
+            31,
             20
           ],
           [
@@ -13144,55 +39663,15 @@ globalThis.StrideData = {
             21
           ],
           [
-            3,
-            21
-          ],
-          [
-            4,
-            21
-          ],
-          [
-            5,
-            21
-          ],
-          [
-            6,
-            21
-          ],
-          [
-            22,
-            21
-          ],
-          [
-            23,
-            21
-          ],
-          [
-            24,
-            21
-          ],
-          [
-            25,
-            21
-          ],
-          [
-            26,
-            21
-          ],
-          [
-            27,
-            21
-          ],
-          [
-            28,
-            21
-          ],
-          [
             29,
             21
           ],
           [
             30,
+            21
+          ],
+          [
+            31,
             21
           ],
           [
@@ -13212,42 +39691,6 @@ globalThis.StrideData = {
             22
           ],
           [
-            4,
-            22
-          ],
-          [
-            5,
-            22
-          ],
-          [
-            6,
-            22
-          ],
-          [
-            22,
-            22
-          ],
-          [
-            23,
-            22
-          ],
-          [
-            24,
-            22
-          ],
-          [
-            25,
-            22
-          ],
-          [
-            26,
-            22
-          ],
-          [
-            27,
-            22
-          ],
-          [
             28,
             22
           ],
@@ -13257,4128 +39700,1852 @@ globalThis.StrideData = {
           ],
           [
             30,
+            22
+          ],
+          [
+            31,
             22
           ]
-        ]
-      },
-      "cells": 1024,
-      "days": 23
-    },
-    "night-koi": {
-      "name": "Night Koi",
-      "gridSize": 32,
-      "needs": {
-        "iron-black": [
-          [
-            0,
-            0
-          ],
-          [
-            1,
-            0
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            3,
-            0
-          ],
-          [
-            4,
-            0
-          ],
-          [
-            5,
-            0
-          ],
-          [
-            6,
-            0
-          ],
-          [
-            7,
-            0
-          ],
-          [
-            8,
-            0
-          ],
-          [
-            9,
-            0
-          ],
-          [
-            10,
-            0
-          ],
-          [
-            11,
-            0
-          ],
-          [
-            12,
-            0
-          ],
+        ],
+        "tourmaline-night": [
           [
             13,
-            0
+            7
           ],
           [
             14,
-            0
+            7
           ],
           [
             15,
-            0
+            7
           ],
           [
             16,
-            0
+            7
           ],
           [
             17,
-            0
+            7
           ],
           [
             18,
-            0
+            7
           ],
           [
-            19,
-            0
+            12,
+            8
           ],
           [
-            20,
-            0
+            11,
+            9
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            18,
+            9
           ],
           [
             21,
-            0
-          ],
-          [
-            22,
-            0
-          ],
-          [
-            23,
-            0
-          ],
-          [
-            24,
-            0
-          ],
-          [
-            25,
-            0
-          ],
-          [
-            26,
-            0
-          ],
-          [
-            27,
-            0
-          ],
-          [
-            28,
-            0
-          ],
-          [
-            29,
-            0
-          ],
-          [
-            30,
-            0
-          ],
-          [
-            31,
-            0
-          ],
-          [
-            0,
-            1
-          ],
-          [
-            1,
-            1
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            3,
-            1
-          ],
-          [
-            4,
-            1
-          ],
-          [
-            5,
-            1
-          ],
-          [
-            6,
-            1
-          ],
-          [
-            7,
-            1
-          ],
-          [
-            8,
-            1
-          ],
-          [
-            9,
-            1
+            9
           ],
           [
             10,
-            1
-          ],
-          [
-            11,
-            1
-          ],
-          [
-            12,
-            1
+            10
           ],
           [
             13,
-            1
-          ],
-          [
-            14,
-            1
-          ],
-          [
-            15,
-            1
-          ],
-          [
-            16,
-            1
-          ],
-          [
-            17,
-            1
+            10
           ],
           [
             18,
-            1
-          ],
-          [
-            19,
-            1
-          ],
-          [
-            20,
-            1
+            10
           ],
           [
             21,
-            1
-          ],
-          [
-            22,
-            1
-          ],
-          [
-            23,
-            1
-          ],
-          [
-            24,
-            1
-          ],
-          [
-            25,
-            1
-          ],
-          [
-            26,
-            1
-          ],
-          [
-            27,
-            1
-          ],
-          [
-            28,
-            1
-          ],
-          [
-            29,
-            1
-          ],
-          [
-            30,
-            1
-          ],
-          [
-            31,
-            1
-          ],
-          [
-            0,
-            2
-          ],
-          [
-            1,
-            2
-          ],
-          [
-            2,
-            2
-          ],
-          [
-            3,
-            2
-          ],
-          [
-            4,
-            2
-          ],
-          [
-            5,
-            2
-          ],
-          [
-            6,
-            2
-          ],
-          [
-            7,
-            2
-          ],
-          [
-            8,
-            2
-          ],
-          [
-            9,
-            2
+            10
           ],
           [
             10,
-            2
-          ],
-          [
-            11,
-            2
+            11
           ],
           [
             12,
-            2
+            11
           ],
           [
             13,
-            2
-          ],
-          [
-            14,
-            2
-          ],
-          [
-            15,
-            2
-          ],
-          [
-            16,
-            2
-          ],
-          [
-            17,
-            2
-          ],
-          [
-            18,
-            2
+            11
           ],
           [
             19,
-            2
-          ],
-          [
-            20,
-            2
+            11
           ],
           [
             21,
-            2
+            11
           ],
           [
             22,
-            2
+            11
           ],
           [
             23,
-            2
+            11
           ],
           [
             24,
-            2
-          ],
-          [
-            25,
-            2
-          ],
-          [
-            26,
-            2
-          ],
-          [
-            27,
-            2
-          ],
-          [
-            28,
-            2
-          ],
-          [
-            29,
-            2
-          ],
-          [
-            30,
-            2
-          ],
-          [
-            31,
-            2
-          ],
-          [
-            0,
-            3
-          ],
-          [
-            1,
-            3
-          ],
-          [
-            2,
-            3
-          ],
-          [
-            3,
-            3
-          ],
-          [
-            4,
-            3
-          ],
-          [
-            5,
-            3
-          ],
-          [
-            6,
-            3
-          ],
-          [
-            7,
-            3
-          ],
-          [
-            8,
-            3
-          ],
-          [
-            9,
-            3
-          ],
-          [
-            10,
-            3
+            11
           ],
           [
             11,
-            3
-          ],
-          [
-            12,
-            3
+            12
           ],
           [
             13,
-            3
-          ],
-          [
-            14,
-            3
-          ],
-          [
-            15,
-            3
+            12
           ],
           [
             16,
-            3
-          ],
-          [
-            17,
-            3
-          ],
-          [
-            18,
-            3
+            12
           ],
           [
             19,
-            3
-          ],
-          [
-            20,
-            3
+            12
           ],
           [
             21,
-            3
-          ],
-          [
-            22,
-            3
-          ],
-          [
-            23,
-            3
+            12
           ],
           [
             24,
-            3
-          ],
-          [
-            25,
-            3
-          ],
-          [
-            26,
-            3
-          ],
-          [
-            27,
-            3
-          ],
-          [
-            28,
-            3
-          ],
-          [
-            29,
-            3
-          ],
-          [
-            30,
-            3
-          ],
-          [
-            31,
-            3
-          ],
-          [
-            0,
-            4
-          ],
-          [
-            1,
-            4
-          ],
-          [
-            2,
-            4
-          ],
-          [
-            3,
-            4
-          ],
-          [
-            4,
-            4
-          ],
-          [
-            5,
-            4
-          ],
-          [
-            6,
-            4
-          ],
-          [
-            7,
-            4
-          ],
-          [
-            8,
-            4
-          ],
-          [
-            9,
-            4
+            12
           ],
           [
             10,
-            4
+            13
           ],
           [
-            11,
-            4
-          ],
-          [
-            12,
-            4
+            13,
+            13
           ],
           [
             15,
-            4
+            13
           ],
           [
             16,
-            4
+            13
           ],
           [
             17,
-            4
+            13
           ],
           [
             18,
-            4
+            13
           ],
           [
             19,
-            4
+            13
           ],
           [
             20,
-            4
+            13
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            20,
+            14
           ],
           [
             21,
-            4
-          ],
-          [
-            22,
-            4
-          ],
-          [
-            23,
-            4
+            14
           ],
           [
             24,
-            4
-          ],
-          [
-            25,
-            4
-          ],
-          [
-            26,
-            4
-          ],
-          [
-            27,
-            4
-          ],
-          [
-            28,
-            4
-          ],
-          [
-            29,
-            4
-          ],
-          [
-            30,
-            4
-          ],
-          [
-            31,
-            4
-          ],
-          [
-            0,
-            5
-          ],
-          [
-            1,
-            5
-          ],
-          [
-            2,
-            5
-          ],
-          [
-            3,
-            5
-          ],
-          [
-            4,
-            5
-          ],
-          [
-            5,
-            5
-          ],
-          [
-            6,
-            5
-          ],
-          [
-            7,
-            5
+            14
           ],
           [
             8,
-            5
+            15
           ],
           [
-            9,
-            5
+            13,
+            15
           ],
           [
-            10,
-            5
-          ],
-          [
-            11,
-            5
-          ],
-          [
-            18,
-            5
+            15,
+            15
           ],
           [
             19,
-            5
-          ],
-          [
-            20,
-            5
+            15
           ],
           [
             21,
-            5
-          ],
-          [
-            22,
-            5
-          ],
-          [
-            23,
-            5
+            15
           ],
           [
             24,
-            5
-          ],
-          [
-            25,
-            5
-          ],
-          [
-            26,
-            5
-          ],
-          [
-            27,
-            5
-          ],
-          [
-            28,
-            5
-          ],
-          [
-            29,
-            5
-          ],
-          [
-            30,
-            5
-          ],
-          [
-            31,
-            5
-          ],
-          [
-            0,
-            6
-          ],
-          [
-            1,
-            6
-          ],
-          [
-            2,
-            6
-          ],
-          [
-            3,
-            6
-          ],
-          [
-            4,
-            6
-          ],
-          [
-            5,
-            6
-          ],
-          [
-            6,
-            6
+            15
           ],
           [
             7,
-            6
+            16
           ],
           [
-            8,
-            6
+            13,
+            16
           ],
           [
-            9,
-            6
+            15,
+            16
           ],
           [
-            10,
-            6
-          ],
-          [
-            20,
-            6
+            19,
+            16
           ],
           [
             21,
-            6
-          ],
-          [
-            22,
-            6
-          ],
-          [
-            23,
-            6
-          ],
-          [
-            24,
-            6
-          ],
-          [
-            25,
-            6
-          ],
-          [
-            26,
-            6
-          ],
-          [
-            27,
-            6
-          ],
-          [
-            28,
-            6
-          ],
-          [
-            29,
-            6
-          ],
-          [
-            30,
-            6
-          ],
-          [
-            31,
-            6
-          ],
-          [
-            0,
-            7
-          ],
-          [
-            1,
-            7
-          ],
-          [
-            2,
-            7
-          ],
-          [
-            3,
-            7
-          ],
-          [
-            4,
-            7
-          ],
-          [
-            5,
-            7
+            16
           ],
           [
             6,
-            7
-          ],
-          [
-            7,
-            7
-          ],
-          [
-            8,
-            7
-          ],
-          [
-            9,
-            7
-          ],
-          [
-            10,
-            7
-          ],
-          [
-            23,
-            7
-          ],
-          [
-            24,
-            7
-          ],
-          [
-            25,
-            7
-          ],
-          [
-            26,
-            7
-          ],
-          [
-            27,
-            7
-          ],
-          [
-            28,
-            7
-          ],
-          [
-            29,
-            7
-          ],
-          [
-            30,
-            7
-          ],
-          [
-            31,
-            7
-          ],
-          [
-            0,
-            8
-          ],
-          [
-            1,
-            8
-          ],
-          [
-            2,
-            8
-          ],
-          [
-            3,
-            8
-          ],
-          [
-            4,
-            8
-          ],
-          [
-            5,
-            8
-          ],
-          [
-            6,
-            8
-          ],
-          [
-            7,
-            8
-          ],
-          [
-            8,
-            8
-          ],
-          [
-            9,
-            8
-          ],
-          [
-            10,
-            8
-          ],
-          [
-            11,
-            8
-          ],
-          [
-            24,
-            8
-          ],
-          [
-            25,
-            8
-          ],
-          [
-            26,
-            8
-          ],
-          [
-            27,
-            8
-          ],
-          [
-            28,
-            8
-          ],
-          [
-            29,
-            8
-          ],
-          [
-            30,
-            8
-          ],
-          [
-            31,
-            8
-          ],
-          [
-            0,
-            9
-          ],
-          [
-            1,
-            9
-          ],
-          [
-            2,
-            9
-          ],
-          [
-            3,
-            9
-          ],
-          [
-            4,
-            9
-          ],
-          [
-            5,
-            9
-          ],
-          [
-            6,
-            9
-          ],
-          [
-            7,
-            9
-          ],
-          [
-            8,
-            9
-          ],
-          [
-            9,
-            9
-          ],
-          [
-            10,
-            9
-          ],
-          [
-            11,
-            9
-          ],
-          [
-            25,
-            9
-          ],
-          [
-            26,
-            9
-          ],
-          [
-            27,
-            9
-          ],
-          [
-            28,
-            9
-          ],
-          [
-            29,
-            9
-          ],
-          [
-            30,
-            9
-          ],
-          [
-            31,
-            9
-          ],
-          [
-            0,
-            10
-          ],
-          [
-            1,
-            10
-          ],
-          [
-            2,
-            10
-          ],
-          [
-            3,
-            10
-          ],
-          [
-            4,
-            10
-          ],
-          [
-            5,
-            10
-          ],
-          [
-            6,
-            10
-          ],
-          [
-            7,
-            10
-          ],
-          [
-            8,
-            10
-          ],
-          [
-            9,
-            10
-          ],
-          [
-            10,
-            10
-          ],
-          [
-            11,
-            10
-          ],
-          [
-            12,
-            10
-          ],
-          [
-            23,
-            10
-          ],
-          [
-            24,
-            10
-          ],
-          [
-            25,
-            10
-          ],
-          [
-            26,
-            10
-          ],
-          [
-            27,
-            10
-          ],
-          [
-            28,
-            10
-          ],
-          [
-            29,
-            10
-          ],
-          [
-            30,
-            10
-          ],
-          [
-            31,
-            10
-          ],
-          [
-            0,
-            11
-          ],
-          [
-            1,
-            11
-          ],
-          [
-            2,
-            11
-          ],
-          [
-            3,
-            11
-          ],
-          [
-            4,
-            11
-          ],
-          [
-            5,
-            11
-          ],
-          [
-            6,
-            11
-          ],
-          [
-            7,
-            11
-          ],
-          [
-            8,
-            11
-          ],
-          [
-            9,
-            11
-          ],
-          [
-            10,
-            11
-          ],
-          [
-            11,
-            11
-          ],
-          [
-            12,
-            11
-          ],
-          [
-            13,
-            11
-          ],
-          [
-            23,
-            11
-          ],
-          [
-            24,
-            11
-          ],
-          [
-            25,
-            11
-          ],
-          [
-            26,
-            11
-          ],
-          [
-            27,
-            11
-          ],
-          [
-            28,
-            11
-          ],
-          [
-            29,
-            11
-          ],
-          [
-            30,
-            11
-          ],
-          [
-            31,
-            11
-          ],
-          [
-            0,
-            12
-          ],
-          [
-            1,
-            12
-          ],
-          [
-            2,
-            12
-          ],
-          [
-            3,
-            12
-          ],
-          [
-            4,
-            12
-          ],
-          [
-            5,
-            12
-          ],
-          [
-            6,
-            12
-          ],
-          [
-            7,
-            12
-          ],
-          [
-            8,
-            12
-          ],
-          [
-            9,
-            12
-          ],
-          [
-            10,
-            12
-          ],
-          [
-            11,
-            12
-          ],
-          [
-            12,
-            12
-          ],
-          [
-            13,
-            12
-          ],
-          [
-            14,
-            12
-          ],
-          [
-            24,
-            12
-          ],
-          [
-            25,
-            12
-          ],
-          [
-            26,
-            12
-          ],
-          [
-            27,
-            12
-          ],
-          [
-            28,
-            12
-          ],
-          [
-            29,
-            12
-          ],
-          [
-            30,
-            12
-          ],
-          [
-            31,
-            12
-          ],
-          [
-            0,
-            13
-          ],
-          [
-            1,
-            13
-          ],
-          [
-            2,
-            13
-          ],
-          [
-            3,
-            13
-          ],
-          [
-            4,
-            13
-          ],
-          [
-            5,
-            13
-          ],
-          [
-            6,
-            13
-          ],
-          [
-            7,
-            13
-          ],
-          [
-            8,
-            13
-          ],
-          [
-            9,
-            13
-          ],
-          [
-            10,
-            13
-          ],
-          [
-            11,
-            13
-          ],
-          [
-            12,
-            13
-          ],
-          [
-            13,
-            13
-          ],
-          [
-            14,
-            13
-          ],
-          [
-            24,
-            13
-          ],
-          [
-            25,
-            13
-          ],
-          [
-            26,
-            13
-          ],
-          [
-            27,
-            13
-          ],
-          [
-            28,
-            13
-          ],
-          [
-            29,
-            13
-          ],
-          [
-            30,
-            13
-          ],
-          [
-            31,
-            13
-          ],
-          [
-            0,
-            14
-          ],
-          [
-            1,
-            14
-          ],
-          [
-            2,
-            14
-          ],
-          [
-            3,
-            14
-          ],
-          [
-            4,
-            14
-          ],
-          [
-            5,
-            14
-          ],
-          [
-            6,
-            14
-          ],
-          [
-            7,
-            14
-          ],
-          [
-            8,
-            14
-          ],
-          [
-            9,
-            14
-          ],
-          [
-            10,
-            14
-          ],
-          [
-            11,
-            14
-          ],
-          [
-            12,
-            14
-          ],
-          [
-            13,
-            14
-          ],
-          [
-            14,
-            14
-          ],
-          [
-            17,
-            14
-          ],
-          [
-            25,
-            14
-          ],
-          [
-            26,
-            14
-          ],
-          [
-            27,
-            14
-          ],
-          [
-            28,
-            14
-          ],
-          [
-            29,
-            14
-          ],
-          [
-            30,
-            14
-          ],
-          [
-            31,
-            14
-          ],
-          [
-            0,
-            15
-          ],
-          [
-            1,
-            15
-          ],
-          [
-            2,
-            15
-          ],
-          [
-            3,
-            15
-          ],
-          [
-            4,
-            15
-          ],
-          [
-            5,
-            15
-          ],
-          [
-            6,
-            15
-          ],
-          [
-            7,
-            15
-          ],
-          [
-            8,
-            15
-          ],
-          [
-            9,
-            15
-          ],
-          [
-            10,
-            15
-          ],
-          [
-            11,
-            15
-          ],
-          [
-            12,
-            15
-          ],
-          [
-            13,
-            15
-          ],
-          [
-            14,
-            15
-          ],
-          [
-            17,
-            15
-          ],
-          [
-            25,
-            15
-          ],
-          [
-            26,
-            15
-          ],
-          [
-            27,
-            15
-          ],
-          [
-            28,
-            15
-          ],
-          [
-            29,
-            15
-          ],
-          [
-            30,
-            15
-          ],
-          [
-            31,
-            15
-          ],
-          [
-            0,
-            16
-          ],
-          [
-            1,
-            16
-          ],
-          [
-            2,
-            16
-          ],
-          [
-            3,
-            16
-          ],
-          [
-            4,
-            16
-          ],
-          [
-            5,
-            16
-          ],
-          [
-            12,
-            16
-          ],
-          [
-            13,
-            16
-          ],
-          [
-            14,
-            16
-          ],
-          [
-            15,
-            16
-          ],
-          [
-            16,
-            16
-          ],
-          [
-            17,
-            16
-          ],
-          [
-            18,
-            16
-          ],
-          [
-            25,
-            16
-          ],
-          [
-            26,
-            16
-          ],
-          [
-            27,
-            16
-          ],
-          [
-            28,
-            16
-          ],
-          [
-            29,
-            16
-          ],
-          [
-            30,
-            16
-          ],
-          [
-            31,
-            16
-          ],
-          [
-            0,
-            17
-          ],
-          [
-            1,
-            17
-          ],
-          [
-            2,
-            17
-          ],
-          [
-            3,
-            17
-          ],
-          [
-            4,
             17
           ],
           [
             13,
-            17
-          ],
-          [
-            14,
             17
           ],
           [
             15,
             17
-          ],
-          [
-            16,
-            17
-          ],
-          [
-            17,
-            17
-          ],
-          [
-            18,
-            17
-          ],
-          [
-            25,
-            17
-          ],
-          [
-            26,
-            17
-          ],
-          [
-            27,
-            17
-          ],
-          [
-            28,
-            17
-          ],
-          [
-            29,
-            17
-          ],
-          [
-            30,
-            17
-          ],
-          [
-            31,
-            17
-          ],
-          [
-            0,
-            18
-          ],
-          [
-            1,
-            18
-          ],
-          [
-            2,
-            18
-          ],
-          [
-            14,
-            18
-          ],
-          [
-            15,
-            18
-          ],
-          [
-            16,
-            18
-          ],
-          [
-            17,
-            18
-          ],
-          [
-            18,
-            18
           ],
           [
             19,
-            18
-          ],
-          [
-            25,
-            18
-          ],
-          [
-            26,
-            18
-          ],
-          [
-            27,
-            18
-          ],
-          [
-            28,
-            18
-          ],
-          [
-            29,
-            18
-          ],
-          [
-            30,
-            18
-          ],
-          [
-            31,
-            18
-          ],
-          [
-            0,
-            19
-          ],
-          [
-            1,
-            19
-          ],
-          [
-            2,
-            19
-          ],
-          [
-            12,
-            19
-          ],
-          [
-            13,
-            19
-          ],
-          [
-            14,
-            19
-          ],
-          [
-            15,
-            19
-          ],
-          [
-            16,
-            19
-          ],
-          [
-            17,
-            19
-          ],
-          [
-            18,
-            19
-          ],
-          [
-            19,
-            19
-          ],
-          [
-            20,
-            19
-          ],
-          [
-            25,
-            19
-          ],
-          [
-            26,
-            19
-          ],
-          [
-            27,
-            19
-          ],
-          [
-            28,
-            19
-          ],
-          [
-            29,
-            19
-          ],
-          [
-            30,
-            19
-          ],
-          [
-            31,
-            19
-          ],
-          [
-            0,
-            20
-          ],
-          [
-            1,
-            20
-          ],
-          [
-            11,
-            20
-          ],
-          [
-            12,
-            20
-          ],
-          [
-            13,
-            20
-          ],
-          [
-            14,
-            20
-          ],
-          [
-            15,
-            20
-          ],
-          [
-            16,
-            20
-          ],
-          [
-            17,
-            20
-          ],
-          [
-            18,
-            20
-          ],
-          [
-            19,
-            20
-          ],
-          [
-            20,
-            20
-          ],
-          [
-            25,
-            20
-          ],
-          [
-            26,
-            20
-          ],
-          [
-            27,
-            20
-          ],
-          [
-            28,
-            20
-          ],
-          [
-            29,
-            20
-          ],
-          [
-            30,
-            20
-          ],
-          [
-            31,
-            20
-          ],
-          [
-            0,
-            21
-          ],
-          [
-            1,
-            21
-          ],
-          [
-            10,
-            21
-          ],
-          [
-            11,
-            21
-          ],
-          [
-            12,
-            21
-          ],
-          [
-            13,
-            21
-          ],
-          [
-            14,
-            21
-          ],
-          [
-            15,
-            21
-          ],
-          [
-            16,
-            21
-          ],
-          [
-            17,
-            21
-          ],
-          [
-            18,
-            21
-          ],
-          [
-            19,
-            21
-          ],
-          [
-            20,
-            21
-          ],
-          [
-            23,
-            21
-          ],
-          [
-            24,
-            21
-          ],
-          [
-            25,
-            21
-          ],
-          [
-            26,
-            21
-          ],
-          [
-            27,
-            21
-          ],
-          [
-            28,
-            21
-          ],
-          [
-            29,
-            21
-          ],
-          [
-            30,
-            21
-          ],
-          [
-            31,
-            21
-          ],
-          [
-            0,
-            22
-          ],
-          [
-            1,
-            22
-          ],
-          [
-            15,
-            22
-          ],
-          [
-            16,
-            22
-          ],
-          [
-            17,
-            22
-          ],
-          [
-            18,
-            22
-          ],
-          [
-            19,
-            22
-          ],
-          [
-            20,
-            22
-          ],
-          [
-            23,
-            22
-          ],
-          [
-            24,
-            22
-          ],
-          [
-            25,
-            22
-          ],
-          [
-            26,
-            22
-          ],
-          [
-            27,
-            22
-          ],
-          [
-            28,
-            22
-          ],
-          [
-            29,
-            22
-          ],
-          [
-            30,
-            22
-          ],
-          [
-            31,
-            22
-          ],
-          [
-            0,
-            23
-          ],
-          [
-            1,
-            23
-          ],
-          [
-            15,
-            23
-          ],
-          [
-            16,
-            23
-          ],
-          [
-            17,
-            23
-          ],
-          [
-            18,
-            23
-          ],
-          [
-            23,
-            23
-          ],
-          [
-            24,
-            23
-          ],
-          [
-            25,
-            23
-          ],
-          [
-            26,
-            23
-          ],
-          [
-            27,
-            23
-          ],
-          [
-            28,
-            23
-          ],
-          [
-            29,
-            23
-          ],
-          [
-            30,
-            23
-          ],
-          [
-            31,
-            23
-          ],
-          [
-            0,
-            24
-          ],
-          [
-            1,
-            24
-          ],
-          [
-            15,
-            24
-          ],
-          [
-            16,
-            24
-          ],
-          [
-            17,
-            24
-          ],
-          [
-            18,
-            24
-          ],
-          [
-            23,
-            24
-          ],
-          [
-            24,
-            24
-          ],
-          [
-            25,
-            24
-          ],
-          [
-            26,
-            24
-          ],
-          [
-            27,
-            24
-          ],
-          [
-            28,
-            24
-          ],
-          [
-            29,
-            24
-          ],
-          [
-            30,
-            24
-          ],
-          [
-            31,
-            24
-          ],
-          [
-            0,
-            25
-          ],
-          [
-            1,
-            25
-          ],
-          [
-            2,
-            25
-          ],
-          [
-            15,
-            25
-          ],
-          [
-            16,
-            25
-          ],
-          [
-            17,
-            25
-          ],
-          [
-            18,
-            25
-          ],
-          [
-            23,
-            25
-          ],
-          [
-            24,
-            25
-          ],
-          [
-            25,
-            25
-          ],
-          [
-            26,
-            25
-          ],
-          [
-            27,
-            25
-          ],
-          [
-            28,
-            25
-          ],
-          [
-            29,
-            25
-          ],
-          [
-            30,
-            25
-          ],
-          [
-            31,
-            25
-          ],
-          [
-            0,
-            26
-          ],
-          [
-            1,
-            26
-          ],
-          [
-            2,
-            26
-          ],
-          [
-            14,
-            26
-          ],
-          [
-            15,
-            26
-          ],
-          [
-            16,
-            26
-          ],
-          [
-            17,
-            26
-          ],
-          [
-            18,
-            26
-          ],
-          [
-            22,
-            26
-          ],
-          [
-            23,
-            26
-          ],
-          [
-            24,
-            26
-          ],
-          [
-            25,
-            26
-          ],
-          [
-            26,
-            26
-          ],
-          [
-            27,
-            26
-          ],
-          [
-            28,
-            26
-          ],
-          [
-            29,
-            26
-          ],
-          [
-            30,
-            26
-          ],
-          [
-            31,
-            26
-          ],
-          [
-            0,
-            27
-          ],
-          [
-            1,
-            27
-          ],
-          [
-            2,
-            27
-          ],
-          [
-            3,
-            27
-          ],
-          [
-            13,
-            27
-          ],
-          [
-            14,
-            27
-          ],
-          [
-            15,
-            27
-          ],
-          [
-            16,
-            27
-          ],
-          [
-            17,
-            27
-          ],
-          [
-            18,
-            27
+            17
           ],
           [
             21,
-            27
-          ],
-          [
-            22,
-            27
-          ],
-          [
-            23,
-            27
-          ],
-          [
-            24,
-            27
+            17
           ],
           [
             25,
-            27
-          ],
-          [
-            26,
-            27
-          ],
-          [
-            27,
-            27
-          ],
-          [
-            28,
-            27
-          ],
-          [
-            29,
-            27
-          ],
-          [
-            30,
-            27
-          ],
-          [
-            31,
-            27
-          ],
-          [
-            0,
-            28
-          ],
-          [
-            1,
-            28
-          ],
-          [
-            2,
-            28
-          ],
-          [
-            3,
-            28
-          ],
-          [
-            4,
-            28
-          ],
-          [
-            12,
-            28
-          ],
-          [
-            13,
-            28
-          ],
-          [
-            14,
-            28
-          ],
-          [
-            15,
-            28
-          ],
-          [
-            16,
-            28
-          ],
-          [
-            17,
-            28
-          ],
-          [
-            18,
-            28
-          ],
-          [
-            21,
-            28
-          ],
-          [
-            22,
-            28
-          ],
-          [
-            23,
-            28
-          ],
-          [
-            24,
-            28
-          ],
-          [
-            25,
-            28
-          ],
-          [
-            26,
-            28
-          ],
-          [
-            27,
-            28
-          ],
-          [
-            28,
-            28
-          ],
-          [
-            29,
-            28
-          ],
-          [
-            30,
-            28
-          ],
-          [
-            31,
-            28
-          ],
-          [
-            0,
-            29
-          ],
-          [
-            1,
-            29
-          ],
-          [
-            2,
-            29
-          ],
-          [
-            3,
-            29
-          ],
-          [
-            4,
-            29
+            17
           ],
           [
             5,
-            29
-          ],
-          [
-            11,
-            29
-          ],
-          [
-            12,
-            29
-          ],
-          [
-            13,
-            29
-          ],
-          [
-            14,
-            29
-          ],
-          [
-            15,
-            29
-          ],
-          [
-            16,
-            29
-          ],
-          [
-            17,
-            29
-          ],
-          [
-            18,
-            29
-          ],
-          [
-            20,
-            29
-          ],
-          [
-            21,
-            29
-          ],
-          [
-            22,
-            29
-          ],
-          [
-            23,
-            29
-          ],
-          [
-            24,
-            29
-          ],
-          [
-            25,
-            29
-          ],
-          [
-            26,
-            29
-          ],
-          [
-            27,
-            29
-          ],
-          [
-            28,
-            29
-          ],
-          [
-            29,
-            29
-          ],
-          [
-            30,
-            29
-          ],
-          [
-            31,
-            29
-          ],
-          [
-            0,
-            30
-          ],
-          [
-            1,
-            30
-          ],
-          [
-            2,
-            30
-          ],
-          [
-            3,
-            30
-          ],
-          [
-            4,
-            30
-          ],
-          [
-            5,
-            30
-          ],
-          [
-            6,
-            30
-          ],
-          [
-            7,
-            30
+            18
           ],
           [
             8,
-            30
-          ],
-          [
-            9,
-            30
-          ],
-          [
-            10,
-            30
-          ],
-          [
-            11,
-            30
-          ],
-          [
-            12,
-            30
+            18
           ],
           [
             13,
-            30
-          ],
-          [
-            14,
-            30
+            18
           ],
           [
             15,
-            30
-          ],
-          [
-            16,
-            30
-          ],
-          [
-            17,
-            30
-          ],
-          [
-            18,
-            30
+            18
           ],
           [
             19,
-            30
-          ],
-          [
-            20,
-            30
+            18
           ],
           [
             21,
-            30
-          ],
-          [
-            22,
-            30
+            18
           ],
           [
             23,
-            30
+            18
           ],
           [
             24,
-            30
+            18
           ],
           [
             25,
-            30
+            18
           ],
           [
             26,
-            30
-          ],
-          [
-            27,
-            30
-          ],
-          [
-            28,
-            30
-          ],
-          [
-            29,
-            30
-          ],
-          [
-            30,
-            30
-          ],
-          [
-            31,
-            30
-          ],
-          [
-            0,
-            31
-          ],
-          [
-            1,
-            31
-          ],
-          [
-            2,
-            31
-          ],
-          [
-            3,
-            31
-          ],
-          [
-            4,
-            31
-          ],
-          [
-            5,
-            31
+            18
           ],
           [
             6,
-            31
-          ],
-          [
-            7,
-            31
-          ],
-          [
-            8,
-            31
-          ],
-          [
-            9,
-            31
+            19
           ],
           [
             10,
-            31
+            19
           ],
           [
             11,
-            31
+            19
           ],
           [
             12,
-            31
+            19
           ],
           [
             13,
-            31
+            19
           ],
           [
             14,
-            31
+            19
           ],
           [
             15,
-            31
-          ],
-          [
-            16,
-            31
-          ],
-          [
-            17,
-            31
-          ],
-          [
-            18,
-            31
-          ],
-          [
-            19,
-            31
+            19
           ],
           [
             20,
-            31
+            19
           ],
           [
             21,
-            31
+            19
           ],
           [
             22,
-            31
+            19
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            7,
+            20
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            18,
+            20
+          ],
+          [
+            21,
+            20
           ],
           [
             23,
-            31
+            20
           ],
           [
             24,
-            31
+            20
           ],
           [
             25,
-            31
+            20
           ],
           [
-            26,
-            31
+            10,
+            21
           ],
           [
-            27,
-            31
+            11,
+            21
           ],
           [
-            28,
-            31
+            12,
+            21
           ],
           [
-            29,
-            31
+            13,
+            21
           ],
           [
-            30,
-            31
+            14,
+            21
           ],
           [
-            31,
-            31
+            16,
+            21
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            18,
+            22
+          ],
+          [
+            19,
+            22
+          ],
+          [
+            22,
+            22
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            21,
+            23
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            24
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            14,
+            24
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            16,
+            24
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            18,
+            24
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            20,
+            24
+          ],
+          [
+            21,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            24,
+            24
+          ],
+          [
+            11,
+            25
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            18,
+            25
+          ],
+          [
+            19,
+            25
+          ],
+          [
+            20,
+            25
+          ],
+          [
+            21,
+            25
           ]
         ],
         "limestone-cream": [
           [
-            13,
-            4
-          ],
-          [
             14,
-            4
-          ],
-          [
-            12,
-            5
-          ],
-          [
-            13,
-            5
-          ],
-          [
-            14,
-            5
+            8
           ],
           [
             15,
-            5
+            8
           ],
           [
             16,
-            5
+            8
           ],
           [
             17,
-            5
+            8
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            9
           ],
           [
             11,
-            6
+            10
           ],
           [
             12,
-            6
-          ],
-          [
-            13,
-            6
+            10
           ],
           [
             14,
-            6
+            10
           ],
           [
-            18,
-            6
+            15,
+            10
           ],
           [
-            19,
-            6
+            16,
+            10
+          ],
+          [
+            17,
+            10
           ],
           [
             11,
-            7
+            11
+          ],
+          [
+            15,
+            11
           ],
           [
             12,
-            7
-          ],
-          [
-            13,
-            7
-          ],
-          [
-            19,
-            7
-          ],
-          [
-            20,
-            7
-          ],
-          [
-            21,
-            7
-          ],
-          [
-            22,
-            7
-          ],
-          [
-            12,
-            8
-          ],
-          [
-            13,
-            8
-          ],
-          [
-            18,
-            8
-          ],
-          [
-            19,
-            8
-          ],
-          [
-            20,
-            8
-          ],
-          [
-            21,
-            8
-          ],
-          [
-            22,
-            8
+            12
           ],
           [
             23,
-            8
+            12
+          ],
+          [
+            11,
+            13
           ],
           [
             12,
-            9
+            13
           ],
           [
-            13,
-            9
+            23,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            16,
+            14
           ],
           [
             17,
-            9
+            14
+          ],
+          [
+            18,
+            14
           ],
           [
             19,
-            9
+            14
           ],
           [
-            20,
-            9
+            9,
+            15
           ],
           [
-            21,
-            9
+            10,
+            15
           ],
           [
-            22,
-            9
+            11,
+            15
           ],
           [
-            23,
-            9
-          ],
-          [
-            24,
-            9
-          ],
-          [
-            13,
-            10
+            12,
+            15
           ],
           [
             14,
-            10
+            15
           ],
           [
             16,
-            10
+            15
           ],
           [
             17,
-            10
+            15
           ],
           [
-            21,
-            10
+            18,
+            15
           ],
           [
-            22,
-            10
+            8,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            11,
+            16
           ],
           [
             14,
-            11
-          ],
-          [
-            15,
-            11
+            16
           ],
           [
             16,
-            11
+            16
           ],
           [
             17,
-            11
+            16
           ],
           [
-            21,
-            11
+            18,
+            16
           ],
           [
-            22,
-            11
+            7,
+            17
           ],
           [
-            15,
-            12
+            8,
+            17
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            14,
+            17
           ],
           [
             16,
-            12
+            17
           ],
           [
             17,
-            12
-          ],
-          [
-            18,
-            12
-          ],
-          [
-            22,
-            12
-          ],
-          [
-            23,
-            12
-          ],
-          [
-            15,
-            13
-          ],
-          [
-            16,
-            13
-          ],
-          [
-            17,
-            13
-          ],
-          [
-            18,
-            13
-          ],
-          [
-            19,
-            13
-          ],
-          [
-            22,
-            13
-          ],
-          [
-            23,
-            13
-          ],
-          [
-            15,
-            14
-          ],
-          [
-            16,
-            14
-          ],
-          [
-            18,
-            14
-          ],
-          [
-            19,
-            14
-          ],
-          [
-            23,
-            14
-          ],
-          [
-            24,
-            14
-          ],
-          [
-            15,
-            15
-          ],
-          [
-            16,
-            15
-          ],
-          [
-            19,
-            15
-          ],
-          [
-            23,
-            15
-          ],
-          [
-            24,
-            15
-          ],
-          [
-            19,
-            16
-          ],
-          [
-            20,
-            16
-          ],
-          [
-            23,
-            16
-          ],
-          [
-            24,
-            16
-          ],
-          [
-            20,
             17
           ],
           [
-            21,
+            18,
             17
           ],
           [
-            24,
-            17
-          ],
-          [
-            20,
+            14,
             18
           ],
           [
-            21,
+            16,
             18
           ],
           [
-            21,
-            19
+            17,
+            18
           ],
           [
-            23,
+            18,
+            18
+          ],
+          [
+            13,
             20
           ],
           [
-            21,
+            20,
+            20
+          ],
+          [
+            15,
             21
           ],
           [
-            22,
+            18,
             21
+          ]
+        ],
+        "sandstone": [
+          [
+            22,
+            12
+          ],
+          [
+            14,
+            13
           ],
           [
             21,
-            22
+            13
           ],
           [
-            22,
-            22
-          ],
-          [
-            20,
+            26,
             23
           ],
           [
-            21,
+            27,
+            23
+          ]
+        ],
+        "feldspar-fog": [
+          [
+            0,
             23
           ],
           [
-            22,
+            1,
             23
           ],
           [
-            19,
+            2,
+            23
+          ],
+          [
+            3,
+            23
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            7,
             24
           ],
           [
-            20,
-            24
-          ],
-          [
-            21,
-            24
-          ],
-          [
-            22,
-            24
-          ],
-          [
-            19,
+            6,
             25
           ],
           [
-            20,
+            24,
             25
           ],
           [
-            21,
-            25
-          ],
-          [
-            22,
-            25
-          ],
-          [
-            20,
-            26
-          ],
-          [
-            21,
-            26
-          ],
-          [
-            19,
+            29,
             27
           ],
           [
-            20,
+            30,
             27
           ],
           [
-            19,
+            31,
+            27
+          ],
+          [
+            28,
             28
           ],
           [
-            19,
+            25,
             29
           ]
         ],
-        "iron-red": [
+        "linen-green": [
           [
-            15,
-            6
+            28,
+            23
+          ],
+          [
+            29,
+            23
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            31,
+            23
+          ]
+        ],
+        "gunmetal-violet": [
+          [
+            0,
+            24
+          ],
+          [
+            1,
+            24
+          ],
+          [
+            30,
+            24
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            1,
+            25
+          ],
+          [
+            2,
+            25
+          ],
+          [
+            3,
+            25
+          ],
+          [
+            4,
+            25
+          ],
+          [
+            5,
+            25
+          ],
+          [
+            7,
+            25
+          ],
+          [
+            8,
+            25
+          ],
+          [
+            9,
+            25
+          ],
+          [
+            25,
+            25
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            25
+          ],
+          [
+            30,
+            25
+          ],
+          [
+            31,
+            25
+          ],
+          [
+            3,
+            26
+          ],
+          [
+            6,
+            26
+          ],
+          [
+            7,
+            26
+          ],
+          [
+            8,
+            26
+          ],
+          [
+            9,
+            26
+          ],
+          [
+            26,
+            26
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            26
+          ],
+          [
+            29,
+            26
+          ],
+          [
+            0,
+            27
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            2,
+            27
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            14,
+            27
           ],
           [
             16,
-            6
+            27
           ],
           [
             17,
-            6
+            27
+          ],
+          [
+            18,
+            27
+          ],
+          [
+            21,
+            27
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            23,
+            27
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            27,
+            27
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            7,
+            28
+          ],
+          [
+            8,
+            28
+          ],
+          [
+            9,
+            28
+          ],
+          [
+            10,
+            28
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            28
+          ],
+          [
+            13,
+            28
           ],
           [
             14,
-            7
+            28
           ],
           [
             15,
-            7
+            28
           ],
           [
             16,
-            7
+            28
           ],
           [
             17,
-            7
+            28
           ],
           [
             18,
-            7
+            28
+          ],
+          [
+            19,
+            28
+          ],
+          [
+            20,
+            28
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            23,
+            28
+          ],
+          [
+            24,
+            28
+          ],
+          [
+            25,
+            28
+          ],
+          [
+            26,
+            28
+          ],
+          [
+            7,
+            29
+          ],
+          [
+            8,
+            29
+          ],
+          [
+            12,
+            29
+          ],
+          [
+            13,
+            29
           ],
           [
             14,
-            8
+            29
           ],
           [
             15,
-            8
+            29
+          ],
+          [
+            23,
+            29
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            26,
+            29
+          ],
+          [
+            27,
+            29
+          ]
+        ],
+        "needle-frost": [
+          [
+            2,
+            24
+          ],
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            8,
+            24
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            24
+          ],
+          [
+            27,
+            24
+          ],
+          [
+            28,
+            24
+          ],
+          [
+            29,
+            24
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            27,
+            25
+          ],
+          [
+            4,
+            26
+          ],
+          [
+            5,
+            26
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            13,
+            26
           ],
           [
             16,
-            8
+            26
           ],
-          [
-            14,
-            9
-          ],
-          [
-            15,
-            9
-          ],
-          [
-            15,
-            10
-          ],
-          [
-            18,
-            10
-          ],
-          [
-            19,
-            10
-          ],
-          [
-            20,
-            10
-          ],
-          [
-            18,
-            11
-          ],
-          [
-            19,
-            11
-          ],
-          [
-            20,
-            11
-          ],
-          [
-            19,
-            12
-          ],
-          [
-            20,
-            12
-          ],
-          [
-            21,
-            12
-          ],
-          [
-            20,
-            13
-          ],
-          [
-            21,
-            13
-          ],
-          [
-            20,
-            14
-          ],
-          [
-            21,
-            14
-          ],
-          [
-            22,
-            14
-          ],
-          [
-            18,
-            15
-          ],
-          [
-            21,
-            15
-          ],
-          [
-            22,
-            15
-          ],
-          [
-            21,
-            16
-          ],
-          [
-            22,
-            16
-          ],
-          [
-            22,
-            17
-          ],
-          [
-            22,
-            18
-          ],
-          [
-            22,
-            19
-          ],
-          [
-            21,
-            20
-          ],
-          [
-            22,
-            20
-          ]
-        ],
-        "yellow-ochre": [
           [
             17,
-            8
+            26
           ],
           [
-            16,
-            9
+            24,
+            26
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            11,
+            27
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            19,
+            27
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            27,
+            28
+          ]
+        ],
+        "ilmenite-steel": [
+          [
+            9,
+            24
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            1,
+            26
+          ],
+          [
+            2,
+            26
+          ],
+          [
+            10,
+            26
+          ],
+          [
+            11,
+            26
+          ],
+          [
+            14,
+            26
+          ],
+          [
+            15,
+            26
           ],
           [
             18,
-            9
+            26
+          ],
+          [
+            19,
+            26
           ],
           [
             20,
-            15
+            26
+          ],
+          [
+            21,
+            26
+          ],
+          [
+            22,
+            26
           ],
           [
             23,
-            17
+            26
           ],
           [
-            23,
-            18
+            30,
+            26
           ],
           [
-            24,
-            18
+            31,
+            26
           ],
           [
-            23,
-            19
+            3,
+            27
           ],
           [
-            24,
-            19
+            4,
+            27
+          ],
+          [
+            5,
+            27
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            7,
+            27
+          ],
+          [
+            8,
+            27
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            28
+          ],
+          [
+            3,
+            28
+          ],
+          [
+            4,
+            28
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            28
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            0,
+            29
+          ],
+          [
+            1,
+            29
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            29
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            5,
+            29
+          ],
+          [
+            6,
+            29
+          ],
+          [
+            9,
+            29
+          ],
+          [
+            10,
+            29
+          ],
+          [
+            11,
+            29
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            18,
+            29
           ],
           [
             19,
-            26
-          ]
-        ],
-        "malachite-green": [
-          [
-            6,
-            16
-          ],
-          [
-            7,
-            16
-          ],
-          [
-            8,
-            16
-          ],
-          [
-            9,
-            16
-          ],
-          [
-            10,
-            16
-          ],
-          [
-            11,
-            16
-          ],
-          [
-            5,
-            17
-          ],
-          [
-            6,
-            17
-          ],
-          [
-            7,
-            17
-          ],
-          [
-            8,
-            17
-          ],
-          [
-            9,
-            17
-          ],
-          [
-            10,
-            17
-          ],
-          [
-            11,
-            17
-          ],
-          [
-            12,
-            17
-          ],
-          [
-            3,
-            18
-          ],
-          [
-            4,
-            18
-          ],
-          [
-            5,
-            18
-          ],
-          [
-            6,
-            18
-          ],
-          [
-            7,
-            18
-          ],
-          [
-            8,
-            18
-          ],
-          [
-            9,
-            18
-          ],
-          [
-            10,
-            18
-          ],
-          [
-            11,
-            18
-          ],
-          [
-            12,
-            18
-          ],
-          [
-            13,
-            18
-          ],
-          [
-            3,
-            19
-          ],
-          [
-            4,
-            19
-          ],
-          [
-            5,
-            19
-          ],
-          [
-            6,
-            19
-          ],
-          [
-            7,
-            19
-          ],
-          [
-            8,
-            19
-          ],
-          [
-            9,
-            19
-          ],
-          [
-            10,
-            19
-          ],
-          [
-            11,
-            19
-          ],
-          [
-            2,
-            20
-          ],
-          [
-            3,
-            20
-          ],
-          [
-            4,
-            20
-          ],
-          [
-            5,
-            20
-          ],
-          [
-            6,
-            20
-          ],
-          [
-            7,
-            20
-          ],
-          [
-            8,
-            20
-          ],
-          [
-            9,
-            20
-          ],
-          [
-            10,
-            20
-          ],
-          [
-            2,
-            21
-          ],
-          [
-            3,
-            21
-          ],
-          [
-            4,
-            21
-          ],
-          [
-            5,
-            21
-          ],
-          [
-            6,
-            21
-          ],
-          [
-            7,
-            21
-          ],
-          [
-            8,
-            21
-          ],
-          [
-            9,
-            21
-          ],
-          [
-            2,
-            22
-          ],
-          [
-            3,
-            22
-          ],
-          [
-            4,
-            22
-          ],
-          [
-            5,
-            22
-          ],
-          [
-            6,
-            22
-          ],
-          [
-            7,
-            22
-          ],
-          [
-            8,
-            22
-          ],
-          [
-            9,
-            22
-          ],
-          [
-            10,
-            22
-          ],
-          [
-            11,
-            22
-          ],
-          [
-            12,
-            22
-          ],
-          [
-            13,
-            22
-          ],
-          [
-            14,
-            22
-          ],
-          [
-            2,
-            23
-          ],
-          [
-            3,
-            23
-          ],
-          [
-            4,
-            23
-          ],
-          [
-            5,
-            23
-          ],
-          [
-            6,
-            23
-          ],
-          [
-            7,
-            23
-          ],
-          [
-            8,
-            23
-          ],
-          [
-            9,
-            23
-          ],
-          [
-            10,
-            23
-          ],
-          [
-            11,
-            23
-          ],
-          [
-            12,
-            23
-          ],
-          [
-            13,
-            23
-          ],
-          [
-            14,
-            23
-          ],
-          [
-            2,
-            24
-          ],
-          [
-            3,
-            24
-          ],
-          [
-            4,
-            24
-          ],
-          [
-            5,
-            24
-          ],
-          [
-            6,
-            24
-          ],
-          [
-            7,
-            24
-          ],
-          [
-            8,
-            24
-          ],
-          [
-            9,
-            24
-          ],
-          [
-            10,
-            24
-          ],
-          [
-            11,
-            24
-          ],
-          [
-            12,
-            24
-          ],
-          [
-            13,
-            24
-          ],
-          [
-            14,
-            24
-          ],
-          [
-            3,
-            25
-          ],
-          [
-            4,
-            25
-          ],
-          [
-            5,
-            25
-          ],
-          [
-            6,
-            25
-          ],
-          [
-            7,
-            25
-          ],
-          [
-            8,
-            25
-          ],
-          [
-            9,
-            25
-          ],
-          [
-            10,
-            25
-          ],
-          [
-            11,
-            25
-          ],
-          [
-            12,
-            25
-          ],
-          [
-            13,
-            25
-          ],
-          [
-            14,
-            25
-          ],
-          [
-            3,
-            26
-          ],
-          [
-            4,
-            26
-          ],
-          [
-            5,
-            26
-          ],
-          [
-            6,
-            26
-          ],
-          [
-            7,
-            26
-          ],
-          [
-            8,
-            26
-          ],
-          [
-            9,
-            26
-          ],
-          [
-            10,
-            26
-          ],
-          [
-            11,
-            26
-          ],
-          [
-            12,
-            26
-          ],
-          [
-            13,
-            26
-          ],
-          [
-            4,
-            27
-          ],
-          [
-            5,
-            27
-          ],
-          [
-            6,
-            27
-          ],
-          [
-            7,
-            27
-          ],
-          [
-            8,
-            27
-          ],
-          [
-            9,
-            27
-          ],
-          [
-            10,
-            27
-          ],
-          [
-            11,
-            27
-          ],
-          [
-            12,
-            27
-          ],
-          [
-            5,
-            28
-          ],
-          [
-            6,
-            28
-          ],
-          [
-            7,
-            28
-          ],
-          [
-            8,
-            28
-          ],
-          [
-            9,
-            28
-          ],
-          [
-            10,
-            28
-          ],
-          [
-            11,
-            28
-          ],
-          [
-            6,
             29
-          ],
-          [
-            7,
-            29
-          ],
-          [
-            8,
-            29
-          ],
-          [
-            9,
-            29
-          ],
-          [
-            10,
-            29
-          ]
-        ],
-        "terracotta": [
-          [
-            19,
-            17
-          ],
-          [
-            24,
-            20
-          ],
-          [
-            19,
-            23
           ],
           [
             20,
-            28
+            29
+          ],
+          [
+            21,
+            29
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            29,
+            29
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            29
+          ],
+          [
+            0,
+            30
+          ],
+          [
+            1,
+            30
+          ],
+          [
+            2,
+            30
+          ],
+          [
+            3,
+            30
+          ],
+          [
+            4,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            6,
+            30
+          ],
+          [
+            7,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            9,
+            30
+          ],
+          [
+            10,
+            30
+          ],
+          [
+            11,
+            30
+          ],
+          [
+            12,
+            30
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            14,
+            30
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            18,
+            30
+          ],
+          [
+            19,
+            30
+          ],
+          [
+            20,
+            30
+          ],
+          [
+            21,
+            30
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            25,
+            30
+          ],
+          [
+            26,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            28,
+            30
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            30,
+            30
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            0,
+            31
+          ],
+          [
+            1,
+            31
+          ],
+          [
+            2,
+            31
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            4,
+            31
+          ],
+          [
+            5,
+            31
+          ],
+          [
+            6,
+            31
+          ],
+          [
+            7,
+            31
+          ],
+          [
+            8,
+            31
+          ],
+          [
+            9,
+            31
+          ],
+          [
+            10,
+            31
+          ],
+          [
+            11,
+            31
+          ],
+          [
+            12,
+            31
+          ],
+          [
+            13,
+            31
+          ],
+          [
+            14,
+            31
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            31
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            18,
+            31
+          ],
+          [
+            19,
+            31
+          ],
+          [
+            20,
+            31
+          ],
+          [
+            21,
+            31
+          ],
+          [
+            22,
+            31
+          ],
+          [
+            23,
+            31
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            26,
+            31
+          ],
+          [
+            27,
+            31
+          ],
+          [
+            28,
+            31
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            31,
+            31
           ]
         ]
       },
       "cells": 1024,
-      "days": 30
+      "days": 73
     }
   },
   "missions": {
@@ -17468,7 +41635,7 @@ globalThis.StrideData = {
       "text": "Fill every target pixel in Sleeping Fox.",
       "metric": "painted",
       "coins": 30,
-      "goal": 415
+      "goal": 451
     },
     "collection-25": {
       "level": 2,
@@ -18003,7 +42170,7 @@ globalThis.StrideData = {
       "name": "Carnallite",
       "rarity": "Common",
       "base": 2,
-      "pigment": "salt-salmon"
+      "pigment": "carnallite-red"
     },
     "kieserite": {
       "name": "Kieserite",
@@ -19311,7 +43478,7 @@ globalThis.StrideData = {
   "pigments": {
     "malachite-green": {
       "name": "Malachite Green",
-      "color": "#2A8B59"
+      "color": "#239063"
     },
     "copper-teal": {
       "name": "Copper Teal",
@@ -19323,7 +43490,7 @@ globalThis.StrideData = {
     },
     "copper-crimson": {
       "name": "Copper Crimson",
-      "color": "#9D263E"
+      "color": "#C32454"
     },
     "ink-indigo": {
       "name": "Ink Indigo",
@@ -19335,15 +43502,15 @@ globalThis.StrideData = {
     },
     "limestone-cream": {
       "name": "Limestone Cream",
-      "color": "#E7DCBC"
+      "color": "#FDCBB0"
     },
     "chalk-white": {
       "name": "Chalk White",
-      "color": "#F5F3E8"
+      "color": "#FFFFFF"
     },
     "iron-red": {
       "name": "Iron Red",
-      "color": "#A6362E"
+      "color": "#EA4F36"
     },
     "burnt-orange": {
       "name": "Burnt Orange",
@@ -19351,11 +43518,11 @@ globalThis.StrideData = {
     },
     "yellow-ochre": {
       "name": "Yellow Ochre",
-      "color": "#BF8A36"
+      "color": "#F9C22B"
     },
     "iron-black": {
       "name": "Iron Black",
-      "color": "#252830"
+      "color": "#2E222F"
     },
     "manganese-black": {
       "name": "Manganese Black",
@@ -19363,7 +43530,7 @@ globalThis.StrideData = {
     },
     "umber": {
       "name": "Umber",
-      "color": "#5C4037"
+      "color": "#7A3045"
     },
     "rust-brown": {
       "name": "Rust Brown",
@@ -19383,11 +43550,11 @@ globalThis.StrideData = {
     },
     "rutile-russet": {
       "name": "Rutile Russet",
-      "color": "#AF4D22"
+      "color": "#B33831"
     },
     "ilmenite-steel": {
       "name": "Ilmenite Steel",
-      "color": "#2B4474"
+      "color": "#323353"
     },
     "mint-silver": {
       "name": "Mint Silver",
@@ -19407,7 +43574,7 @@ globalThis.StrideData = {
     },
     "plaster-white": {
       "name": "Plaster White",
-      "color": "#EDEFF0"
+      "color": "#C7DCD0"
     },
     "pale-ash": {
       "name": "Pale Ash",
@@ -19427,7 +43594,7 @@ globalThis.StrideData = {
     },
     "silk-sage": {
       "name": "Silk Sage",
-      "color": "#60C7AA"
+      "color": "#0EAF9B"
     },
     "mist-green": {
       "name": "Mist Green",
@@ -19463,7 +43630,7 @@ globalThis.StrideData = {
     },
     "gunmetal-violet": {
       "name": "Gunmetal Violet",
-      "color": "#7B77BD"
+      "color": "#4D65B4"
     },
     "roasted-umber": {
       "name": "Roasted Umber",
@@ -19483,7 +43650,7 @@ globalThis.StrideData = {
     },
     "pine-green": {
       "name": "Pine Green",
-      "color": "#265C43"
+      "color": "#165A4C"
     },
     "cactus-lime": {
       "name": "Cactus Lime",
@@ -19495,7 +43662,7 @@ globalThis.StrideData = {
     },
     "powder-blue": {
       "name": "Powder Blue",
-      "color": "#80D7EC"
+      "color": "#2CE8F5"
     },
     "aqua-veil": {
       "name": "Aqua Veil",
@@ -19515,11 +43682,11 @@ globalThis.StrideData = {
     },
     "rose-salt": {
       "name": "Rose Salt",
-      "color": "#E4A7C5"
+      "color": "#831C5D"
     },
-    "salt-salmon": {
-      "name": "Salt Salmon",
-      "color": "#FF9285"
+    "carnallite-red": {
+      "name": "Carnallite Red",
+      "color": "#E83B3B"
     },
     "dune-cream": {
       "name": "Dune Cream",
@@ -19547,7 +43714,7 @@ globalThis.StrideData = {
     },
     "stone-gray": {
       "name": "Stone Gray",
-      "color": "#858886"
+      "color": "#0B5E65"
     },
     "glass-silver": {
       "name": "Glass Silver",
@@ -19559,7 +43726,7 @@ globalThis.StrideData = {
     },
     "linen-green": {
       "name": "Linen Green",
-      "color": "#A9BEBC"
+      "color": "#9BABB2"
     },
     "fiber-blue": {
       "name": "Fiber Blue",
@@ -19567,7 +43734,7 @@ globalThis.StrideData = {
     },
     "buttercream": {
       "name": "Buttercream",
-      "color": "#FFE189"
+      "color": "#FBFF86"
     },
     "bottle-mist": {
       "name": "Bottle Mist",
@@ -19583,7 +43750,7 @@ globalThis.StrideData = {
     },
     "soda-tan": {
       "name": "Soda Tan",
-      "color": "#D88D56"
+      "color": "#CD683D"
     },
     "wheat-milk": {
       "name": "Wheat Milk",
@@ -19603,19 +43770,19 @@ globalThis.StrideData = {
     },
     "feldspar-biscuit": {
       "name": "Feldspar Biscuit",
-      "color": "#FFCD99"
+      "color": "#FCA790"
     },
     "coral-pink": {
       "name": "Coral Pink",
-      "color": "#E29583"
+      "color": "#F04F78"
     },
     "sandstone": {
       "name": "Sandstone",
-      "color": "#C9AA80"
+      "color": "#AB947A"
     },
     "pearl-gray": {
       "name": "Pearl Gray",
-      "color": "#D2CBD9"
+      "color": "#C0CBDC"
     },
     "smoky-gray": {
       "name": "Smoky Gray",
@@ -19627,7 +43794,7 @@ globalThis.StrideData = {
     },
     "tourmaline-night": {
       "name": "Tourmaline Night",
-      "color": "#30182F"
+      "color": "#45293F"
     },
     "sea-beryl": {
       "name": "Sea Beryl",
@@ -19655,7 +43822,7 @@ globalThis.StrideData = {
     },
     "smoked-tea": {
       "name": "Smoked Tea",
-      "color": "#7B4820"
+      "color": "#9E4539"
     },
     "emerald-fire": {
       "name": "Emerald Fire",
@@ -19699,15 +43866,15 @@ globalThis.StrideData = {
     },
     "chamois": {
       "name": "Chamois",
-      "color": "#FAA172"
+      "color": "#F57D4A"
     },
     "river-silt": {
       "name": "River Silt",
-      "color": "#796E62"
+      "color": "#625565"
     },
     "salmon-clay": {
       "name": "Salmon Clay",
-      "color": "#AF646C"
+      "color": "#A24B6F"
     },
     "heather-mica": {
       "name": "Heather Mica",
@@ -19747,7 +43914,7 @@ globalThis.StrideData = {
     },
     "tungsten-charcoal": {
       "name": "Tungsten Charcoal",
-      "color": "#211B1E"
+      "color": "#3E3546"
     },
     "oxide-claret": {
       "name": "Oxide Claret",
@@ -19763,7 +43930,7 @@ globalThis.StrideData = {
     },
     "fluorite-violet": {
       "name": "Fluorite Violet",
-      "color": "#8862AF"
+      "color": "#905EA9"
     },
     "bismuth-prism": {
       "name": "Bismuth Prism",
@@ -19775,7 +43942,7 @@ globalThis.StrideData = {
     },
     "steel-horizon": {
       "name": "Steel Horizon",
-      "color": "#008099"
+      "color": "#4D9BE6"
     },
     "walnut-dust": {
       "name": "Walnut Dust",
@@ -19807,19 +43974,19 @@ globalThis.StrideData = {
     },
     "lead-gray": {
       "name": "Lead Gray",
-      "color": "#555D68"
+      "color": "#7F708A"
     },
     "resin-bronze": {
       "name": "Resin Bronze",
-      "color": "#B26E00"
+      "color": "#F79617"
     },
     "saddle-tan": {
       "name": "Saddle Tan",
-      "color": "#A68474"
+      "color": "#F68181"
     },
     "pale-brass": {
       "name": "Pale Brass",
-      "color": "#C3DD83"
+      "color": "#CDDF6C"
     },
     "pyrite-gold": {
       "name": "Pyrite Gold",
@@ -19827,7 +43994,7 @@ globalThis.StrideData = {
     },
     "wine-red": {
       "name": "Wine Red",
-      "color": "#632841"
+      "color": "#753C54"
     },
     "pomegranate-garnet": {
       "name": "Pomegranate Garnet",
@@ -19839,7 +44006,7 @@ globalThis.StrideData = {
     },
     "honey-gold": {
       "name": "Honey Gold",
-      "color": "#D4A54B"
+      "color": "#FBB954"
     },
     "olive-garnet": {
       "name": "Olive Garnet",
@@ -19851,15 +44018,15 @@ globalThis.StrideData = {
     },
     "lake-blue": {
       "name": "Lake Blue",
-      "color": "#4382B5"
+      "color": "#484A77"
     },
     "woven-flax": {
       "name": "Woven Flax",
-      "color": "#C78A8F"
+      "color": "#CF657F"
     },
     "crosswood": {
       "name": "Crosswood",
-      "color": "#7E5958"
+      "color": "#694F62"
     },
     "cinnamon-stone": {
       "name": "Cinnamon Stone",
@@ -19867,7 +44034,7 @@ globalThis.StrideData = {
     },
     "thistle-steel": {
       "name": "Thistle Steel",
-      "color": "#7790D3"
+      "color": "#8B9BB4"
     },
     "lemon-moss": {
       "name": "Lemon Moss",
@@ -19899,7 +44066,7 @@ globalThis.StrideData = {
     },
     "river-jade": {
       "name": "River Jade",
-      "color": "#507062"
+      "color": "#547E64"
     },
     "leaf-jasper": {
       "name": "Leaf Jasper",
@@ -19911,11 +44078,11 @@ globalThis.StrideData = {
     },
     "olive-green": {
       "name": "Olive Green",
-      "color": "#787D3F"
+      "color": "#676633"
     },
     "reed-olive": {
       "name": "Reed Olive",
-      "color": "#AAC174"
+      "color": "#A2A947"
     },
     "moss-bronze": {
       "name": "Moss Bronze",
@@ -19923,7 +44090,7 @@ globalThis.StrideData = {
     },
     "fern-dust": {
       "name": "Fern Dust",
-      "color": "#65BD6B"
+      "color": "#91DB69"
     },
     "rhodonite-rose": {
       "name": "Rhodonite Rose",
@@ -19975,7 +44142,7 @@ globalThis.StrideData = {
     },
     "sage-green": {
       "name": "Sage Green",
-      "color": "#9CA78A"
+      "color": "#92A984"
     },
     "pearl-sand": {
       "name": "Pearl Sand",
@@ -19983,11 +44150,11 @@ globalThis.StrideData = {
     },
     "basalt-peach": {
       "name": "Basalt Peach",
-      "color": "#F49CAA"
+      "color": "#ED8099"
     },
     "coral-shale": {
       "name": "Coral Shale",
-      "color": "#DE6F35"
+      "color": "#FB6B1D"
     },
     "warm-sheaf": {
       "name": "Warm Sheaf",
@@ -19995,7 +44162,7 @@ globalThis.StrideData = {
     },
     "needle-frost": {
       "name": "Needle Frost",
-      "color": "#BACFFF"
+      "color": "#8FD3FF"
     },
     "silver-mist": {
       "name": "Silver Mist",
@@ -20043,7 +44210,7 @@ globalThis.StrideData = {
     },
     "cobalt-silver": {
       "name": "Cobalt Silver",
-      "color": "#D8A4E4"
+      "color": "#EAADED"
     },
     "nickel-smoke": {
       "name": "Nickel Smoke",
@@ -20051,7 +44218,7 @@ globalThis.StrideData = {
     },
     "rose-bronze": {
       "name": "Rose Bronze",
-      "color": "#957072"
+      "color": "#966C6C"
     },
     "graphite-steel": {
       "name": "Graphite Steel",
@@ -20067,11 +44234,11 @@ globalThis.StrideData = {
     },
     "soot-violet": {
       "name": "Soot Violet",
-      "color": "#58265A"
+      "color": "#6B3E75"
     },
     "black-truffle": {
       "name": "Black Truffle",
-      "color": "#451819"
+      "color": "#6E2727"
     },
     "ultramarine": {
       "name": "Ultramarine",
@@ -20083,7 +44250,7 @@ globalThis.StrideData = {
     },
     "sodalite-dusk": {
       "name": "Sodalite Dusk",
-      "color": "#654DB1"
+      "color": "#A884F3"
     },
     "storm-cloud": {
       "name": "Storm Cloud",
@@ -20095,7 +44262,7 @@ globalThis.StrideData = {
     },
     "saffron-sand": {
       "name": "Saffron Sand",
-      "color": "#FFAB4D"
+      "color": "#E6904E"
     },
     "bisque-stone": {
       "name": "Bisque Stone",
@@ -20135,7 +44302,7 @@ globalThis.StrideData = {
     },
     "fen-blue": {
       "name": "Fen Blue",
-      "color": "#376877"
+      "color": "#374E4A"
     },
     "fen-slate": {
       "name": "Fen Slate",
@@ -20147,7 +44314,7 @@ globalThis.StrideData = {
     },
     "peat-sand": {
       "name": "Peat Sand",
-      "color": "#B17F4D"
+      "color": "#AE2334"
     },
     "orchid-dust": {
       "name": "Orchid Dust",
@@ -20175,7 +44342,7 @@ globalThis.StrideData = {
     },
     "meadow-sage": {
       "name": "Meadow Sage",
-      "color": "#729B57"
+      "color": "#1EBC73"
     },
     "bone-linen": {
       "name": "Bone Linen",
@@ -20247,15 +44414,15 @@ globalThis.StrideData = {
     },
     "cocoa-ore": {
       "name": "Cocoa Ore",
-      "color": "#4F400F"
+      "color": "#4C3E24"
     },
     "sulfur-yellow": {
       "name": "Sulfur Yellow",
-      "color": "#EEDD45"
+      "color": "#D5E04B"
     },
     "volcanic-ash": {
       "name": "Volcanic Ash",
-      "color": "#DDCDA0"
+      "color": "#B2BA90"
     },
     "sea-glass-smoke": {
       "name": "Sea Glass Smoke",
@@ -20263,7 +44430,7 @@ globalThis.StrideData = {
     },
     "feldspar-fog": {
       "name": "Feldspar Fog",
-      "color": "#568E94"
+      "color": "#0B8A8F"
     },
     "dusk-granite": {
       "name": "Dusk Granite",
@@ -20275,7 +44442,7 @@ globalThis.StrideData = {
     },
     "pumice-beige": {
       "name": "Pumice Beige",
-      "color": "#B2FCC8"
+      "color": "#30E1B9"
     },
     "bronze-olive": {
       "name": "Bronze Olive",
@@ -20335,7 +44502,7 @@ globalThis.StrideData = {
     },
     "mint-glaze": {
       "name": "Mint Glaze",
-      "color": "#91F2DD"
+      "color": "#8FF8E2"
     },
     "glacier-blue": {
       "name": "Glacier Blue",
@@ -20359,7 +44526,7 @@ globalThis.StrideData = {
     },
     "coal-velvet": {
       "name": "Coal Velvet",
-      "color": "#443C3F"
+      "color": "#313638"
     },
     "flame-coral": {
       "name": "Flame Coral",
@@ -20387,7 +44554,7 @@ globalThis.StrideData = {
     },
     "weathered-parchment": {
       "name": "Weathered Parchment",
-      "color": "#D5BA8E"
+      "color": "#ECC181"
     },
     "ashen-linen": {
       "name": "Ashen Linen",
@@ -20395,15 +44562,15 @@ globalThis.StrideData = {
     },
     "weathered-pewter": {
       "name": "Weathered Pewter",
-      "color": "#768296"
+      "color": "#798AAB"
     },
     "slate-shadow": {
       "name": "Slate Shadow",
-      "color": "#414659"
+      "color": "#393951"
     },
     "blue-charcoal": {
       "name": "Blue Charcoal",
-      "color": "#1C293E"
+      "color": "#141C36"
     },
     "aubergine-ash": {
       "name": "Aubergine Ash",
@@ -20411,15 +44578,15 @@ globalThis.StrideData = {
     },
     "pale-pearl": {
       "name": "Pale Pearl",
-      "color": "#E1D6C6"
+      "color": "#DAD2BE"
     },
     "quayside-gray": {
       "name": "Quayside Gray",
-      "color": "#8FA4A6"
+      "color": "#859593"
     },
     "apricot-light": {
       "name": "Apricot Light",
-      "color": "#F1BC83"
+      "color": "#F8C492"
     },
     "candle-gold": {
       "name": "Candle Gold",
@@ -20427,27 +44594,27 @@ globalThis.StrideData = {
     },
     "dark-bronze": {
       "name": "Dark Bronze",
-      "color": "#79602D"
+      "color": "#74592A"
     },
     "burnished-copper": {
       "name": "Burnished Copper",
-      "color": "#9E5848"
+      "color": "#A65749"
     },
     "terracotta": {
       "name": "Terracotta",
-      "color": "#BD6E51"
+      "color": "#BB614E"
     },
     "ember-red": {
       "name": "Ember Red",
-      "color": "#C54B24"
+      "color": "#C44626"
     },
     "tobacco": {
       "name": "Tobacco",
-      "color": "#82603B"
+      "color": "#A66B3C"
     },
     "peach-clay": {
       "name": "Peach Clay",
-      "color": "#D9A893"
+      "color": "#DEAE9E"
     },
     "spiced-mahogany": {
       "name": "Spiced Mahogany",
@@ -20459,7 +44626,7 @@ globalThis.StrideData = {
     },
     "dusty-mauve": {
       "name": "Dusty Mauve",
-      "color": "#A77B97"
+      "color": "#9E7B98"
     },
     "mulberry": {
       "name": "Mulberry",
@@ -20467,31 +44634,31 @@ globalThis.StrideData = {
     },
     "garnet-shadow": {
       "name": "Garnet Shadow",
-      "color": "#442238"
+      "color": "#3F1B35"
     },
     "pomegranate": {
       "name": "Pomegranate",
-      "color": "#B83451"
+      "color": "#F91B55"
     },
     "hibiscus": {
       "name": "Hibiscus",
-      "color": "#D96279"
+      "color": "#FF4075"
     },
     "shell-blush": {
       "name": "Shell Blush",
-      "color": "#E9A99E"
+      "color": "#F69498"
     },
     "brick-shadow": {
       "name": "Brick Shadow",
-      "color": "#753D3A"
+      "color": "#7A323E"
     },
     "mintwash": {
       "name": "Mintwash",
-      "color": "#A7D0B4"
+      "color": "#B4D7BE"
     },
     "fern": {
       "name": "Fern",
-      "color": "#608D4D"
+      "color": "#829841"
     },
     "golden-olive": {
       "name": "Golden Olive",
@@ -20499,23 +44666,23 @@ globalThis.StrideData = {
     },
     "spruce": {
       "name": "Spruce",
-      "color": "#20463E"
+      "color": "#1B3F3A"
     },
     "moss-shadow": {
       "name": "Moss Shadow",
-      "color": "#435435"
+      "color": "#4B5336"
     },
     "meadow": {
       "name": "Meadow",
-      "color": "#82AA50"
+      "color": "#8CA948"
     },
     "lichen": {
       "name": "Lichen",
-      "color": "#B6BE93"
+      "color": "#B7BB8D"
     },
     "bottle-green": {
       "name": "Bottle Green",
-      "color": "#175A48"
+      "color": "#125345"
     },
     "pale-surf": {
       "name": "Pale Surf",
@@ -20523,7 +44690,7 @@ globalThis.StrideData = {
     },
     "pool-blue": {
       "name": "Pool Blue",
-      "color": "#69B2BF"
+      "color": "#59A1B0"
     },
     "harbor-teal": {
       "name": "Harbor Teal",
@@ -20531,11 +44698,11 @@ globalThis.StrideData = {
     },
     "deep-lagoon": {
       "name": "Deep Lagoon",
-      "color": "#1B5265"
+      "color": "#07353F"
     },
     "storm-blue": {
       "name": "Storm Blue",
-      "color": "#536F8A"
+      "color": "#324C6D"
     },
     "slate-blue": {
       "name": "Slate Blue",
@@ -20547,15 +44714,15 @@ globalThis.StrideData = {
     },
     "midnight": {
       "name": "Midnight",
-      "color": "#171F42"
+      "color": "#11143C"
     },
     "plum": {
       "name": "Plum",
-      "color": "#533957"
+      "color": "#4B2C4F"
     },
     "wisteria-mist": {
       "name": "Wisteria Mist",
-      "color": "#D9C9EB"
+      "color": "#DCCDF3"
     },
     "orchid": {
       "name": "Orchid",
@@ -20563,11 +44730,11 @@ globalThis.StrideData = {
     },
     "royal-grape": {
       "name": "Royal Grape",
-      "color": "#684491"
+      "color": "#65408E"
     },
     "ink-violet": {
       "name": "Ink Violet",
-      "color": "#3D2C53"
+      "color": "#37234E"
     },
     "lavender-gray": {
       "name": "Lavender Gray",
@@ -20583,7 +44750,7 @@ globalThis.StrideData = {
     },
     "plum-silk": {
       "name": "Plum Silk",
-      "color": "#8E567E"
+      "color": "#894F7B"
     }
   },
   "materials": {

@@ -431,13 +431,6 @@ globalThis.StridePanoramaQuick = (() => {
   }
 
   function muralThumb(mural, pixels, reference) {
-    if (reference && mural.needs === data.mural.needs) {
-      const illustration = element("img","panq-board panq-fox");
-      illustration.src = "game/ui-art/sleeping-fox-illustration.webp";
-      illustration.alt = t(mural.name);
-      illustration.width = illustration.height = 224;
-      return tile("panq-form",illustration,element("small","",text("Illustration","Ilustração")));
-    }
     const label = text(reference ? "Design" : "Painted", reference ? "Modelo" : "Pintado");
     const canvas = element("canvas", "panq-board");
     canvas.width = canvas.height = Math.min(512, mural.gridSize * (reference ? 3 : 8));
@@ -446,7 +439,7 @@ globalThis.StridePanoramaQuick = (() => {
     if (reference) {
       const ctx = canvas.getContext("2d"),
         size = canvas.width / mural.gridSize;
-      ctx.fillStyle = mural.backing ?? "#151322";
+      ctx.fillStyle = mural.backing ?? "#3e3546";   // dusk, so the dark lineart of a mural shows on the bare canvas
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       for (const [id, cells] of Object.entries(mural.needs)) {
         ctx.fillStyle = data.pigments[id].color;

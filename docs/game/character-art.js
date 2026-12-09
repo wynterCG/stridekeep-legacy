@@ -82,24 +82,44 @@ globalThis.drawStrideCharacter = (() => {
     return max > 0 && (max - min) / max > .3 && max / 255 > .45 && r > g && g > b;
   }
 
-  function paint(figure, pixels) {
+  // `finishes` notes, for each pixel left showing, the finish of the paint on it (see `shine`).
+  function paint(figure, pixels, finishes) {
     for (let at = 0; at < W * H * 4; at += 4) {
       if (pixels[at + 3] < 128) continue;
       figure[at] = pixels[at]; figure[at + 1] = pixels[at + 1]; figure[at + 2] = pixels[at + 2]; figure[at + 3] = 255;
+      if (finishes) finishes[at / 4] = pixels.finish?.[at / 4] ?? 0;
     }
   }
+
+  // The finish of a rare pigment, as light added to a painted pixel at one moment (seconds):
+  // 1 sparkle, glints three pixels across, each at its own moment; 2 metallic, a band of light that crosses the piece;
+  // 3 radiant, the colour pulses.
+  const noise = (x, y) => { const v = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return v - Math.floor(v); };
+  function shine(finish, x, y, t) {
+    if (finish === 2) { const band = (((x + y) - t * 26) % 120 + 120) % 120; return band < 9 ? .55 * (1 - Math.abs(band - 4.5) / 4.5) : 0; }
+    if (finish === 3) return .16 + .3 * (.5 + .5 * Math.sin(t * 2.6 + (x + y) * .12));
+    const gx = Math.floor(x / 3), gy = Math.floor(y / 3), glint = Math.sin(t * 1.9 + noise(gx, gy) * 60);
+    return glint > .94 && noise(gy, gx) > .55 ? (glint - .94) * 14 : 0;
+  }
+  const still = globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 
   // Dye the grey cloth: its shading stays, its colour becomes the pigment.
   // Hair atlases carry a third tile marking the part that hangs behind the body: `behind` picks
   // that part (true) or the rest (false); leave it out for the whole piece.
-  function piece(atlas, colour, hidden, behind) {
+  // `painted` holds what the player painted on the cloth: for each pixel 0, or a colour as 0x1000000 + rgb,
+  // plus its finish (0 to 3) times 0x2000000. The result carries the finishes it used as `finish`.
+  function piece(atlas, colour, hidden, behind, painted) {
     const out = new Uint8ClampedArray(W * H * 4), mask = W * H * 4, back = W * H * 8;
     const dye = colour && rgb(colour);
     for (let at = 0; at < W * H * 4; at += 4) {
       if (atlas[at + 3] < 128 || hidden?.[at / 4]) continue;
       if (behind !== undefined && Boolean(atlas[back + at + 3]) !== behind) continue;
       out[at + 3] = 255;
-      if (dye && atlas[mask + at + 3]) {
+      const own = atlas[mask + at + 3] && painted?.[at / 4];
+      if (own) {
+        if (own >>> 25) (out.finish ??= new Uint8Array(W * H))[at / 4] = own >>> 25;
+        out.set(tint([own >> 16 & 255, own >> 8 & 255, own & 255], Math.min(1.35, light(atlas, at) / .62)), at);
+      } else if (dye && atlas[mask + at + 3]) {
         out.set(tint(dye, Math.min(1.35, light(atlas, at) / .62)), at);
       } else for (let channel = 0; channel < 3; channel++) out[at + channel] = atlas[at + channel];
     }
@@ -156,7 +176,7 @@ globalThis.drawStrideCharacter = (() => {
   }
 
   const draw = async function draw(canvas, look, scarf, equipped, portrait = false, garmentDye, mural = null,
-      hairColour, trouserColour) {
+      hairColour, trouserColour, painted = null) {
     const top = file(look.jacket || "Field jacket");
     const trousers = look.trousers || "work-pants";
     const boots = look.boots || "work-boots";
@@ -166,7 +186,7 @@ globalThis.drawStrideCharacter = (() => {
     const pair = hat && drawnWithHair.has(hat) ? "combos/" + hair + "+" + hat : null;
     const whiskers = !look.face || look.face === "Clean-shaven" || look.face === "Freckles" ? null : file(look.face);
     const key = [top, garmentDye, trousers, trouserColour, boots, face, hair, hat, hairColour,
-      look.face, look.skin, scarf, equipped, portrait].join("|");
+      look.face, look.skin, scarf, equipped, portrait, painted?.key].join("|");
     const previous = requests.get(canvas);
     if (previous?.key === key && previous.mural === mural) return;
     const request = { key, mural };
@@ -194,45 +214,65 @@ globalThis.drawStrideCharacter = (() => {
         if (!figure[at + 3] || !isSkin(figure[at], figure[at + 1], figure[at + 2])) continue;
         figure.set(tint(tone, Math.min(1.3, light(figure, at) / .66)), at);
       }
-      const stack = new Uint8ClampedArray(W * H * 4);
+      const stack = new Uint8ClampedArray(W * H * 4), finishes = new Uint8Array(W * H);
       paint(stack, parts.pick);                      // the pickaxe only shows around the body
       paint(stack, figure);
       // Long hair falls behind the body: under every garment.
       // The hair is never cut for a hat: the hat is simply drawn on top of it.
       const tucked = parts.hat && !drawn && !onHair.has(hat) ? underHatLine(parts.hat) : null;
-      if (parts.hair) paint(stack, piece(parts.hair, hairTint, tucked, true));
+      if (parts.hair) paint(stack, piece(parts.hair, hairTint, tucked, true), finishes);
       // Trouser legs are wider than a boot, so their hems would show beside it: tuck them in.
       let bootTop = 0;
       while (bootTop < H && !parts.boots.subarray(bootTop * W * 4, (bootTop + 1) * W * 4).some((value, at) => at % 4 === 3 && value >= 128)) bootTop++;
-      const legs = piece(parts.trousers, trousers === "work-pants" ? workBrown : trouserColour || linen);
+      const legs = piece(parts.trousers, trousers === "work-pants" ? workBrown : trouserColour || linen, null, undefined, painted?.trousers);
       legs.fill(0, Math.min(H, bootTop + 5) * W * 4);
-      paint(stack, legs);
-      paint(stack, piece(parts.boots));
-      paint(stack, piece(parts.top, garmentDye || linen));
-      if (parts.scarf) paint(stack, piece(parts.scarf, scarf));
-      if (parts.hair) paint(stack, piece(parts.hair, hairTint, tucked, false));
+      paint(stack, legs, finishes);
+      paint(stack, piece(parts.boots), finishes);
+      paint(stack, piece(parts.top, garmentDye || linen, null, undefined, painted?.jacket), finishes);
+      if (parts.scarf) paint(stack, piece(parts.scarf, scarf, null, undefined, painted?.scarf), finishes);
+      if (parts.hair) paint(stack, piece(parts.hair, hairTint, tucked, false), finishes);
       if (parts.hat) {
-        const worn = piece(parts.hat, hat === "cap" ? null : linen);
+        const worn = piece(parts.hat, hat === "cap" ? null : linen, null, undefined, painted?.hat);
         // A crown rests on top of the hair, a little higher than on a bare head.
         if (hat === "crown") worn.copyWithin(0, W * 4 * 2);
-        paint(stack, worn);
+        paint(stack, worn, finishes);
       }
       // A beard lies over everything: scarf, collar, hood and hat straps.
-      if (parts.beard) paint(stack, piece(parts.beard, hairTint));
+      if (parts.beard) paint(stack, piece(parts.beard, hairTint), finishes);
 
-      const small = surface(W, H);
-      small.getContext("2d").putImageData(new ImageData(stack, W, H), 0, 0);
-      const frame = surface(width, height);
-      const ctx = frame.getContext("2d");
-      ctx.imageSmoothingEnabled = false;
-      ctx.drawImage(small, (width - W * scale) / 2, 20, W * scale, H * scale);
-
-      const target = canvas.getContext("2d");
-      target.clearRect(0, 0, canvas.width, canvas.height);
-      target.imageSmoothingEnabled = false;
-      if (mural) drawExhibitedLook(target, frame, mural, portrait);
-      else if (portrait) target.drawImage(frame, (width - 320) / 2, 0, 320, 320, 0, 0, canvas.width, canvas.height);
-      else target.drawImage(frame, 0, 0, canvas.width, canvas.height);
+      const small = surface(W, H), frame = surface(width, height);
+      const show = pixels => {
+        small.getContext("2d").putImageData(new ImageData(pixels, W, H), 0, 0);
+        const ctx = frame.getContext("2d");
+        ctx.clearRect(0, 0, width, height);
+        ctx.imageSmoothingEnabled = false;
+        ctx.drawImage(small, (width - W * scale) / 2, 20, W * scale, H * scale);
+        const target = canvas.getContext("2d");
+        target.clearRect(0, 0, canvas.width, canvas.height);
+        target.imageSmoothingEnabled = false;
+        if (mural) drawExhibitedLook(target, frame, mural, portrait);
+        else if (portrait) target.drawImage(frame, (width - 320) / 2, 0, 320, 320, 0, 0, canvas.width, canvas.height);
+        else target.drawImage(frame, 0, 0, canvas.width, canvas.height);
+      };
+      show(stack);
+      // Paint with a finish moves: about ten pictures a second, for as long as this look stays on a canvas in the page.
+      const lit = [...finishes.keys()].filter(at => finishes[at]);
+      if (lit.length && !still) {
+        const moving = new Uint8ClampedArray(stack);
+        let last = 0;
+        const tick = now => {
+          if (requests.get(canvas) !== request || !canvas.isConnected) return;
+          requestAnimationFrame(tick);
+          if (now - last < 100 || !canvas.offsetParent) return;
+          last = now;
+          for (const at of lit) {
+            const lift = shine(finishes[at], at % W, Math.floor(at / W), now / 1000);
+            for (let c = 0; c < 3; c++) moving[at * 4 + c] = stack[at * 4 + c] + (255 - stack[at * 4 + c]) * lift;
+          }
+          show(moving);
+        };
+        requestAnimationFrame(tick);
+      }
       canvas.dataset.art = "ready";
       canvas.setAttribute("aria-busy", "false");
     } catch (error) {
@@ -244,5 +284,7 @@ globalThis.drawStrideCharacter = (() => {
     }
   };
   draw.tint = tint;      // for the tests
+  // For the paint editor: a piece's atlas, the piece drawn alone, and the file of a piece.
+  Object.assign(draw, { atlas: load, piece, file, W, H, linen, workBrown, shine });
   return draw;
 })();

@@ -104,7 +104,8 @@ globalThis.StridePanorama = (() => {
     if (!target || !container.contains(target)) return;
     const viewport = container.getBoundingClientRect();
     const item = target.getBoundingClientRect();
-    const start = item.top - viewport.top;
+    // Measured from the padding edge, so a revealed heading keeps the pane's own margin above it.
+    const start = item.top - viewport.top - parseFloat(getComputedStyle(container).paddingTop);
     const end = item.bottom - viewport.bottom;
     if (align === "start" || start < 0) container.scrollTop += start;
     else if (end > 0) container.scrollTop += Math.min(start, end);
@@ -137,7 +138,7 @@ globalThis.StridePanorama = (() => {
     // A page with no one-third summary shows its whole content in the one-third drawer instead of forcing it open.
     quick.hidden = height !== "third" || !summary;
     // The closed bar names the page when it has no summary of its own, instead of keeping the last one.
-    if (!summary) document.getElementById("panorama-summary").textContent = StrideLocale.t(chapterNames[view] ?? "");
+    if (!summary) document.getElementById("panorama-summary").textContent = StrideLocale.t(chapterNames[view] ?? "") + (height === "bar" ? " · " + StrideLocale.t("Open the panel to see this page") : "");
     full.hidden = height === "bar" || (height === "third" && summary);
     updateChapter();
     updateSide();

@@ -150,6 +150,7 @@
               <div><dt data-text>Pickaxe</dt><dd id="side-pick"></dd></div>
               <div><dt data-text>Next pickaxe</dt><dd id="side-next"></dd></div>
               <div><dt data-text>Species</dt><dd id="side-species"></dd></div>
+              <div id="side-outfit-row" hidden><dt data-text>Painted outfit</dt><dd id="side-outfit"></dd></div>
             </dl>
             <a href="#edit-character" data-text>Edit character</a>
           </div>
@@ -194,6 +195,7 @@
             <p id="piece-offer" hidden><span id="piece-offer-text"></span> <button type="button" id="buy-piece"></button></p>
             <div id="piece-gallery" role="group" aria-label="Wardrobe pieces"></div>
             <div id="wardrobe-colours" role="group" aria-label="Colour" hidden></div>
+            <button type="button" id="paint-piece" hidden data-text>Paint this piece</button>
             <!-- The drop-downs stay as the form's state; the tabs, tiles and swatches above drive them. -->
             <div class="wardrobe-source" hidden>
               <div id="look-options"></div>
@@ -388,14 +390,6 @@
       <section class="panel gear" id="gear" aria-labelledby="gear-title">
         <div class="panel-head"><h2 id="gear-title" data-text>Pickaxes</h2><span id="gear-coins">0 coins</span></div>
         <div class="work-list" id="tool-list"></div>
-        <div class="gear-comparison">
-          <label for="compare-pick" data-text>Compare find chances</label>
-          <select id="compare-pick"></select>
-          <table><caption data-text>Find chances by rarity</caption>
-            <thead><tr><th scope="col" data-text>Rarity</th><th scope="col" id="comparison-equipped"></th><th scope="col" id="comparison-preview"></th></tr></thead>
-            <tbody id="gear-odds"></tbody>
-          </table>
-        </div>
       </section>
 
       <section class="panel" id="shop" aria-labelledby="shop-title" hidden>
@@ -412,7 +406,6 @@
             <button type="button" class="primary" id="shop-buy"></button>
             <button type="button" id="shop-use" hidden></button>
             <a class="sk-btn" id="shop-edit" href="#edit-character" data-text>Edit character</a>
-            <a class="sk-btn" id="shop-compare" href="#gear" data-text hidden>Compare find chances</a>
           </aside>
         </div>
       </section>
@@ -527,6 +520,26 @@
     <div class="dialog-actions">
       <button type="button" id="action-cancel" data-text autofocus>Cancel</button>
       <button type="button" class="primary" id="action-confirm">Confirm</button>
+    </div>
+  </dialog>
+  <dialog id="paint-dialog" aria-labelledby="paint-title">
+    <h2 id="paint-title"></h2>
+    <div class="paint-layout">
+      <div class="paint-board"><canvas id="paint-canvas" tabindex="0" role="application" aria-label="Piece to paint" aria-describedby="paint-keys"></canvas></div>
+      <div class="paint-side">
+        <canvas id="paint-preview" width="640" height="880" role="img" aria-label="Outfit preview"></canvas>
+        <div id="paint-brushes" role="group" aria-label="Brush size"></div>
+        <p id="paint-colour" aria-live="polite"></p>
+        <div id="paint-palette" role="group" aria-label="Colours found"></div>
+        <p id="paint-bill" aria-live="polite"></p>
+        <p id="paint-keys" data-text>Keyboard: the arrows move the brush, Space paints.</p>
+        <p id="paint-rule" data-text>Base colours are free. Other colours cost 1 unit of pigment for every 16 pixels, when you save.</p>
+      </div>
+    </div>
+    <div class="dialog-actions">
+      <button type="button" id="paint-cancel" data-text>Cancel</button>
+      <button type="button" id="paint-clear" data-text>Clear painting</button>
+      <button type="button" class="primary" id="paint-save" data-text>Save painting</button>
     </div>
   </dialog>
   <dialog id="archived-mural" aria-labelledby="archived-mural-name">

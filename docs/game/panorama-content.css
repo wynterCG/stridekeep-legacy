@@ -247,7 +247,6 @@
   .panq-formula .panq-dish { width:clamp(65px,min(10.2cqw,76cqh),137px); height:clamp(40px,min(6.4cqw,45cqh),81px); }
   .panq-formula .panq-dish > .panq-powder { width:90%; height:111%; }
 }
-.panq-board.panq-fox { image-rendering:auto; }
 @container quick (min-width:626px) {
   .panq-paint { grid-template-columns:minmax(min-content,.85fr) minmax(0,1.75fr) minmax(min-content,.95fr); }
   .panq-paint-choice { width:100%; max-width:23rem; border:1px solid #ad866a; border-radius:5px; padding:1px 6px; background:#392838; }
