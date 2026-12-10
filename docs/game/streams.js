@@ -249,6 +249,7 @@
   function watch(login, name) {
     if (current?.login !== login && chat.hasAttribute("data-expanded")) setChatExpanded(false);
     current = login ? { login, name } : null;
+    document.documentElement.dataset.watching = login ?? "";          // the stream feed sends this channel's overlay the finds
     byId("video-title").textContent = current ? current.name : "Twitch";
     byId("stop-stream").hidden = !current;
     byId("choose-channel-label").textContent = t(current ? "Change channel" : "Choose a channel");

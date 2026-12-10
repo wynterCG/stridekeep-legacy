@@ -15,6 +15,20 @@ globalThis.StrideCommunity = (() => {
   // `event` is the mural of the guild's event: null until the streamer opens one, and it stays on the finished mural until the next opens.
   const group = name => ({ name, event: null, works: {}, catalogue: {}, fox: blank() });
   const listed = (data, id) => Object.hasOwn(data.murals ?? {}, id);
+  // A shared community is a Twitch channel: its name is the channel's login and its mural lives on the game's server.
+  const channelName = value => typeof value === "string" && /^[a-z0-9_]{1,25}$/.test(value);
+  // The picture of a guild mural, as the server keeps it: one pigment (or null) for each cell, row by row.
+  const picture = (data, key) => key === FOX ? data.mural : listed(data, key) ? data.murals[key] : null;
+  function target(data, key) {
+    const mural = picture(data, key);
+    if (!mural) return null;
+    const cells = Array(mural.gridSize ** 2).fill(null);
+    for (const [id, points] of Object.entries(mural.needs)) for (const [x, y] of points) cells[y * mural.gridSize + x] = id;
+    return { grid: mural.gridSize, cells };
+  }
+  // On a shared mural the others' pixels are not the player's: their own count is kept, never more than what is painted.
+  const ownCount = (saved, all) => Object.fromEntries(Object.entries(all).map(([id, pixels]) =>
+    [id, Math.min(pixels, Number.isInteger(saved?.[id]) && saved[id] > 0 ? saved[id] : 0)]).filter(([, pixels]) => pixels > 0));
   const initial = () => ({ active: HOME, groups: { home: group("") } });
   const directory = state => state.communities ?? initial();
   const groupTitle = entry => entry.name || text("Starter guild", "Comunidade inicial");
@@ -99,9 +113,11 @@ globalThis.StrideCommunity = (() => {
     for (const [id, entry] of Object.entries(saved.groups ?? {})) {
       if (!(id === HOME || /^guild-[1-7]$/.test(id)) || !entry || (id !== HOME && !cleanName(entry.name))) continue;
       const target = group(id === HOME ? "" : entry.name.trim());
+      const shared = id !== HOME && entry.shared === true && channelName(target.name);
+      if (shared) target.shared = true;
       if (id !== HOME) {
         const { painted, filledPixels } = restoreBoard(data.mural, entry.fox?.filledPixels);
-        target.fox = { painted, filledPixels };
+        target.fox = { painted: shared ? ownCount(entry.fox?.painted, painted) : painted, filledPixels };
       }
       for (const [key, value] of Object.entries(entry.works ?? {})) {
         if (!/^work-[1-6]$/.test(key) || !validArtwork(value?.mural, data)) continue;
@@ -111,7 +127,7 @@ globalThis.StrideCommunity = (() => {
       for (const [key, value] of Object.entries(entry.catalogue ?? {})) {
         if (!listed(data, key)) continue;
         const { painted, filledPixels } = restoreBoard(data.murals[key], value?.filledPixels);
-        target.catalogue[key] = { painted, filledPixels };
+        target.catalogue[key] = { painted: shared ? ownCount(value?.painted, painted) : painted, filledPixels };
       }
       // A save from before events: the mural the player had chosen becomes the event; the fox only if it was started.
       const legacy = !Object.hasOwn(entry, "event"), key = legacy ? entry.selected : entry.event;
@@ -124,8 +140,33 @@ globalThis.StrideCommunity = (() => {
     state.communities = restored;
   }
 
+  // What the server says about the murals of the channels this player follows: the channel becomes one of their
+  // communities, its event is the server's, and the pixels painted by everyone are filled in. Their own count stays.
+  function sync(dir, data, murals) {
+    for (const sent of Array.isArray(murals) ? murals.slice(0, 20) : []) {
+      const mural = picture(data, sent?.key);
+      if (!mural || !channelName(sent.channel)) continue;
+      let id = Object.keys(dir.groups).find(key => dir.groups[key].shared && dir.groups[key].name === sent.channel);
+      if (!id) {
+        id = Array.from({ length: maxGroups - 1 }, (_, i) => "guild-" + (i + 1)).find(key => !Object.hasOwn(dir.groups, key));
+        if (!id) continue;                                             // shortcut: seven channels at most in one save; lift with the hosted directory
+        dir.groups[id] = { ...group(sent.channel), shared: true };
+      }
+      const entry = dir.groups[id];
+      const board = sent.key === FOX ? entry.fox : (entry.catalogue[sent.key] ??= blank());
+      entry.event = sent.key;
+      for (const [pigment, points] of Object.entries(mural.needs)) {
+        for (const [x, y] of points) {
+          const index = y * mural.gridSize + x;
+          if (sent.pixels?.[index] === pigment) board.filledPixels[index] = pigment;
+        }
+      }
+    }
+  }
+
   function act(state, data, action) {
     const dir = state.communities ??= initial();
+    if (action.type === "community-sync") return sync(dir, data, action.murals);
     const current = dir.groups[dir.active];
     if (dir.active !== action.group) fail("The active community changed. Try again.", "A comunidade ativa mudou. Tenta novamente.");
     if (action.type === "community-select") {
@@ -180,5 +221,5 @@ globalThis.StrideCommunity = (() => {
     return needs;
   }
 
-  return { sizes, text, directory, groupTitle, board, allBoards, complete, credited, event, opened, restore, availableColors, act, mapImage, illustratedMuralCreation };
+  return { sizes, text, directory, groupTitle, board, allBoards, complete, credited, event, opened, restore, availableColors, act, mapImage, order, target, illustratedMuralCreation };
 })();

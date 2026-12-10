@@ -21,7 +21,11 @@ globalThis.StrideFeed = (() => {
   channel?.addEventListener("message", ({ data }) => { if (data?.hello && last) channel.postMessage({ snapshot: JSON.parse(last) }); });
 
   return {
-    event: card => send({ event: card }),
+    event(card) {
+      card = { ...card, id: crypto.randomUUID() };                    // one card can reach an overlay by more than one carrier
+      send({ event: card });
+      if (card.find?.item) globalThis.StrideCloud?.show(card.id, card.find.item);   // carrier 3: the overlay of the channel the player is watching
+    },
     snapshot(snapshot) {
       const text = JSON.stringify(snapshot);
       if (text === last) return;

@@ -1952,3 +1952,6 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest .panq-pills .panq-guild-name { color: #ffe9b0; align-self: center; font-size: var(--sk-size-2); white-space: nowrap; }
 .playtest .panq-pills [data-quick-key=guild-back] { margin-left: 10px; border-color: #6f5a80; }
 #panorama-quick .panq-row.panq-guild-list { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+
+/* The streamer's line under the list of community murals: present, never the main thing. */
+.guild-events .guild-streamer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 12px 0 0; padding-top: 10px; border-top: 2px solid #ffffff1f; }

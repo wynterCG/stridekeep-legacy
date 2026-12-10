@@ -812,6 +812,8 @@ globalThis.StrideLocale = (() => {
     "Inventory pigment": "Pigmento do inventário", "Try clothing dye": "Experimentar na roupa",
     "{0} · {1} in stock": "{0} · {1} em stock", "{0} in stock": "{0} em stock",
     "Small seal": "Selo pequeno", "Key mark": "Marca de chave", "Droplet": "Gota", "Twin echo": "Eco duplo", "Sash": "Faixa", "Chevron band": "Banda em divisa", "Pinwheel": "Cata-vento", "Four patch": "Quatro retalhos", "Bud": "Botão", "Four petals": "Quatro pétalas", "Hairpin": "Gancho", "Stairway": "Escadaria", "Shard": "Estilhaço", "Kite": "Papagaio de papel", "Small moon": "Lua pequena", "Tilted ring": "Anel inclinado", "Small brick": "Tijolo pequeno", "Flagstones": "Lajes", "Curl": "Caracol", "Two arms": "Dois braços", "Small weave": "Trama pequena", "Plaid": "Xadrez", "Fold": "Dobra", "Stack": "Pilha",
+    "Sign in with Twitch to paint here": "Entra com Twitch para pintar aqui",
+    "This mural is shared by the whole community. Open the ⋯ menu and sign in.": "Este mural é de toda a comunidade. Abre o menu ⋯ e entra com a tua conta.",
     "Clasp": "Fecho", "Forked key": "Chave bifurcada",
     "Split cradle": "Berço fendido", "Hourglass gate": "Portal de ampulheta",
     "Four hooks": "Quatro ganchos", "Notched comb": "Pente entalhado",

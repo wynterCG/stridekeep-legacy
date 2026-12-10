@@ -13,7 +13,7 @@
   };
   const colour = value => /^#[0-9a-f]{6}$/i.test(value) ? value : "#000000";
   const picture = value => typeof value === "string" && /^[\w./-]{1,200}\.(png|webp)$/.test(value) && !value.includes("..") && !value.startsWith("/");
-  const portuguese = (new URLSearchParams(location.search).get("lang") ?? navigator.language).toLowerCase().startsWith("pt");
+  const portuguese = StrideLocale.language === "pt-PT";
   let seen = false;
 
   function showSnapshot(snapshot) {
@@ -46,8 +46,49 @@
     }));
   }
 
+  // A find worth stopping for is a card in the middle of the picture, one at a time; the rest are the small notes on the right.
+  const rarities = ["Common", "Uncommon", "Rare", "Very Rare", "Exceptional", "Legendary", "Mythic", "Artifact"];
+  const waiting = [];
+  let showing = false;
+  function nextFind() {
+    const event = waiting.shift();
+    showing = Boolean(event);
+    if (!event) return;
+    const rarity = rarities.includes(event.rarity) ? event.rarity : "Common", pure = ["high", "perfect"].includes(event.find.pure) ? event.find.pure : "";
+    const card = make("article", "find-card"), stage = make("div", "find-art"), stats = make("dl");
+    card.dataset.rarity = rarity;
+    card.dataset.tier = String(Math.max(rarities.indexOf(rarity) >= 5 ? 3 : rarities.indexOf(rarity) >= 4 ? 2 : 1, pure === "perfect" ? 3 : pure ? 2 : 1));
+    if (pure) card.dataset.pure = pure;
+    if (picture(event.art)) {
+      const image = make("img");
+      image.src = event.art; image.alt = "";
+      stage.append(image);
+    }
+    for (const [label, value] of [[portuguese ? "Pureza" : "Purity", event.find.purity], [portuguese ? "Peso" : "Weight", event.find.weight]]) {
+      const cell = make("div");
+      cell.append(make("dt", "", label), make("dd", "", String(value ?? "").slice(0, 12)));
+      stats.append(cell);
+    }
+    card.append(make("header", "", event.tag), stage, make("strong", "", event.title));
+    if (pure) card.append(make("em", "", pure === "perfect" ? (portuguese ? "Pureza perfeita" : "Perfect purity") : (portuguese ? "Pureza excecional" : "Exceptional purity")));
+    card.append(stats, make("footer", "", (portuguese ? "Encontrado por " : "Found by ") + String(event.player ?? "").slice(0, 25)));
+    byId("overlay-find").replaceChildren(card);
+    setTimeout(() => card.setAttribute("data-leaving", ""), 6500);
+    setTimeout(() => { card.remove(); nextFind(); }, 7100);
+  }
+
+  const shown = new Set();
   function showEvent(event) {
     if (!event || typeof event.title !== "string") return;
+    if (typeof event.id === "string") {
+      if (shown.has(event.id)) return;
+      shown.add(event.id);
+    }
+    if (event.find && typeof event.find === "object") {
+      if (waiting.length < 5) waiting.push(event);                    // a burst does not hold the screen for a minute
+      if (!showing) nextFind();
+      return;
+    }
     const card = make("div", "overlay-card"), copy = make("div");
     if (typeof event.rarity === "string") card.dataset.rarity = event.rarity.slice(0, 20);
     if (picture(event.art)) {
@@ -92,6 +133,20 @@
     });
     channel.postMessage({ hello: true });
   }
+
+  // Carrier 3, the game's server: ?channel=<Twitch login> shows the finds of everyone playing beside that channel.
+  const watched = (new URLSearchParams(location.search).get("channel") ?? "").toLowerCase();
+  // The server sends the find itself, never words: the name, rarity and picture come from this page's own catalogue.
+  function showFind(sent) {
+    const mineral = Object.hasOwn(StrideData.minerals, sent?.mineral) ? StrideData.minerals[sent.mineral] : null;
+    const purity = Number(sent?.purity), weight = Number(sent?.weight);
+    if (!mineral || !(purity >= 0 && purity <= 10000) || !(weight > 0)) return;
+    const figure = (value, digits) => value.toLocaleString(StrideLocale.language, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+    showEvent({ id: sent.id, player: sent.player, title: StrideLocale.t(mineral.name), tag: StrideLocale.t(mineral.rarity), rarity: mineral.rarity,
+      art: `mineral-art/${sent.polished ? "polished/" : ""}${sent.mineral}.png`,
+      find: { purity: figure(purity / 100, 2) + "%", weight: figure(weight / 10, 1) + " g", pure: purity >= 10000 ? "perfect" : purity >= 9900 ? "high" : "" } });
+  }
+  if (watched && globalThis.StrideCloud?.listen(watched, showFind)) seen = true;
 
   // Outside OBS, say what this page is instead of showing an empty tab.
   setTimeout(() => {

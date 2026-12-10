@@ -216,8 +216,9 @@ function save() {
 // started the action (a button here, or later a chat command through the server), so a silent or
 // rate-limited chat bot never leaves anyone guessing. `notify` takes plain data for that reason.
 // `stream: true` also shows the card on the streamer's overlay. It never goes to chat.
-function notify({ title, tag = "", rarity = "", art = "", lines = [], purity, error = false, stream = false }) {
-  if (stream) StrideFeed.event({ player: state.character?.name ?? t("New miner"), title: t(title), tag, rarity, art, lines });
+function notify({ title, tag = "", rarity = "", art = "", lines = [], purity, error = false, stream = false, find = null }) {
+  // On stream a player goes by their Twitch name when signed in; the character's name otherwise.
+  if (stream) StrideFeed.event({ player: globalThis.StrideCloud?.name() ?? state.character?.name ?? t("New miner"), title: t(title), tag, rarity, art, lines, ...(find && { find }) });
   const card = element("div", "action-toast");
   if (error) card.dataset.kind = "error";
   if (rarity) card.dataset.rarity = rarity;
@@ -242,9 +243,12 @@ globalThis.StrideNotify = notify;
 
 function notifyFind(item) {
   const mineral = data.minerals[item.mineral];
-  // The stream sees the finds worth stopping for; common ones stay in the player's own game.
+  // The stream sees the finds worth stopping for, as a card: a Rare or better mineral, or any specimen of 99% purity and up
+  // (one strike in a hundred). Common ones stay in the player's own game.
+  const pure = item.purity >= 10000 ? "perfect" : item.purity >= 9900 ? "high" : "";
   notify({ title: t(mineral.name), tag: t(mineral.rarity), rarity: mineral.rarity, art: sprite(item), purity: item.purity,
-    stream: rarityOrder.indexOf(mineral.rarity) >= rarityOrder.indexOf("Rare"),
+    stream: Boolean(pure) || rarityOrder.indexOf(mineral.rarity) >= rarityOrder.indexOf("Rare"),
+    find: { purity: percent(item.purity), weight: grams(item.weight), pure, item: { mineral: item.mineral, purity: item.purity, weight: item.weight, polished: Boolean(item.polished) } },
     lines: [t("Purity") + " " + percent(item.purity) + " · " + grams(item.weight)] });
 }
 
@@ -276,6 +280,13 @@ function showWatchDiscovery(item) {
 }
 
 function run(action) {
+  const place = StrideCommunity.directory(state), here = place.groups[place.active];
+  if (action.type === "community-sync") action.group = place.active;
+  // A channel's mural is shared: a pixel only counts for everyone when the server knows who painted it.
+  if (action.type === "paint" && action.scope !== "personal" && here.shared && !globalThis.StrideCloud?.name()) {
+    notify({ title: t("Sign in with Twitch to paint here"), lines: [t("This mural is shared by the whole community. Open the ⋯ menu and sign in.")], error: true });
+    return false;
+  }
   if (action.type === "paint") action.muralId = rules.muralBoard(state, data, action.scope)?.mural.id;
   const applyAction = () => {
     let success = false;
@@ -314,6 +325,7 @@ function run(action) {
           selectedPixel = null;
           selectedPigment = action.pigment;
           muralScope = action.scope ?? "community";
+          if (muralScope === "community" && here.shared) globalThis.StrideCloud?.paint(here.name, here.event, landing, action.pigment);
           if (muralScope === "community") StrideCommunityUI.enter();    // a stroke from a mission or the quick panel lands on the painting, not the list
           if (action.pixel === undefined && gameGrid.dataset.homeMode !== "watch") location.hash = muralScope === "personal" ? "mural" : "guild-mural";
           muralSize = rules.muralBoard(state, data, muralScope).mural.gridSize;
@@ -339,7 +351,7 @@ function run(action) {
           selectedPigment = acquired;
           selectedPixel = null;
         }
-        if (action.type === "new-personal-mural" || action.type.startsWith("community-")) selectedPixel = null;
+        if (action.type === "new-personal-mural" || (action.type.startsWith("community-") && action.type !== "community-sync")) selectedPixel = null;
         if (result.mould) {
           const { piece, tier, coins } = result.mould;
           notify({ title: t(pieceNames[piece] ?? piece), tag: t(coins ? "Spare mould" : "Mould found"), rarity: tier, art: galleryIcon(piece) ?? "",

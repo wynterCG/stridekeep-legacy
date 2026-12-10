@@ -58,7 +58,10 @@ globalThis.StrideCommunityUI = (() => {
     };
 
     bar.id = "mural-chooser";
-    root.append(node("small", tr("Test panel: in this prototype you also play the streamer.", "Painel de teste: neste protótipo também fazes de streamer.")), bar, groups);
+    const note = node("small", tr("Test panel: local communities, for trying the game without a server.", "Painel de teste: comunidades locais, para experimentar o jogo sem servidor."));
+    root.append(note, bar, groups);
+    // The public game has no test panel: a community is a Twitch channel and its streamer opens the event. Add ?test to the address to see it.
+    note.hidden = bar.hidden = groups.hidden = !new URLSearchParams(location.search).has("test");
     // Every guild mural event that is open: a player can help in several, and the pigment goes where they paint.
     const events = node("div"), here = node("div"), back = button(tr("← Communities", "← Comunidades")), place = node("strong");
     events.className = "guild-events";
@@ -210,6 +213,24 @@ globalThis.StrideCommunityUI = (() => {
     ui.mural = mural;
     launch.disabled = !ui.title.value.trim();
   }
+  // A streamer opens the next mural on their own channel. Anyone signed in has a channel, so the line is small and last.
+  function streamer() {
+    const channel = globalThis.StrideCloud?.channel?.(), line = node("p"), open = button(tr("Open a mural event on my channel", "Abrir evento de mural no meu canal"));
+    line.className = "guild-streamer";
+    if (!channel) { line.append(node("small", tr("Streamer? Sign in with Twitch in the ⋯ menu to open a mural on your channel.", "És streamer? Entra com Twitch no menu ⋯ para abrires um mural no teu canal."))); return line; }
+    const answers = { opened: tr("The mural is open. Your viewers see it when they watch your channel here.", "O mural está aberto. Quem vir o teu canal aqui passa a vê-lo."),
+      running: tr("Your channel's mural is still being painted.", "O mural do teu canal ainda está a ser pintado."),
+      finished: tr("Your community has finished every mural.", "A tua comunidade já concluiu todos os murais."),
+      offline: tr("Could not reach the server. Try again.", "Não foi possível contactar o servidor. Tenta outra vez.") };
+    open.onclick = async () => {
+      open.disabled = true;
+      const answer = await globalThis.StrideCloud.openEvent();
+      globalThis.StrideNotify?.({ title: tr("Mural event", "Evento de mural"), tag: channel, lines: [answers[answer] ?? answers.offline], error: !["opened", "running", "finished"].includes(answer) });
+      open.disabled = false;
+    };
+    line.append(node("small", tr("Streamer", "Streamer") + " · " + channel), open);
+    return line;
+  }
   function render(state, data, scope, run, again) {
     const root = document.getElementById("community-studio");
     if (!ui) initialise(root);
@@ -268,7 +289,7 @@ globalThis.StrideCommunityUI = (() => {
         ...(open.length ? [list, node("small", tr("You can help in several. Pigment spent on a mural stays there.", "Podes ajudar em vários. O pigmento gasto num mural fica lá."))]
           : [node("p", tr("No community mural is open. One opens when a streamer starts an event; until then your personal mural is always open.",
               "Não há murais de comunidade abertos. Abrem quando um streamer começa um evento; até lá, o teu mural individual está sempre aberto."))]),
-        ...(quiet.length && open.length ? [node("small", tr("No open mural", "Sem mural aberto") + ": " + quiet.join(", "))] : []));
+        ...(quiet.length && open.length ? [node("small", tr("No open mural", "Sem mural aberto") + ": " + quiet.join(", "))] : []), streamer());
     }
     if (ui.studio) updatePalette();
   }

@@ -7,12 +7,17 @@
   <title>Stridekeep — Stream overlay</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="game/overlay.css">
+  <script defer src="game/data.js"></script>
+  <script defer src="game/locale.js"></script>
+  <script defer src="game/vendor/supabase.js"></script>
+  <script defer src="game/cloud.js"></script>
   <script defer src="game/overlay.js"></script>
 </head>
 <body>
   <!-- A page for an OBS browser source: transparent, it only listens to the game and never writes to chat. -->
   <p id="overlay-hint" hidden></p>
   <div id="overlay-events" aria-live="off"></div>
+  <div id="overlay-find" aria-live="off"></div>
   <section id="overlay-mural" hidden>
     <canvas id="overlay-canvas" width="192" height="192"></canvas>
     <div class="overlay-mural-copy">
