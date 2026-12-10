@@ -41765,6 +41765,3763 @@ globalThis.StrideData = {
       "weight": 84
     }
   },
+  "facts": {
+    "hematite": {
+      "formula": "Fe₂O₃",
+      "hardness": "5.5–6.5",
+      "system": "Trigonal",
+      "streakColor": "#8f3324",
+      "en": {
+        "streak": "Red to reddish brown",
+        "about": "One of the main ores of iron. Ground to powder it is red ochre, one of the oldest pigments people have used, found in cave paintings. Its name comes from the Greek word for blood."
+      },
+      "pt-PT": {
+        "streak": "Vermelho a castanho-avermelhado",
+        "about": "Um dos principais minérios de ferro. Moída em pó é o ocre vermelho, um dos pigmentos mais antigos usados pelo ser humano, presente em pinturas rupestres. O nome vem da palavra grega para sangue."
+      }
+    },
+    "dolomite": {
+      "formula": "CaMg(CO₃)₂",
+      "hardness": "3.5–4",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A carbonate of calcium and magnesium that builds whole mountains, among them the Dolomites in Italy. It is named after the French geologist Déodat de Dolomieu. Unlike calcite, it barely fizzes in cold dilute acid."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de cálcio e magnésio que forma montanhas inteiras, entre elas as Dolomitas, em Itália. Deve o nome ao geólogo francês Déodat de Dolomieu. Ao contrário da calcite, quase não faz efervescência em ácido diluído a frio."
+      }
+    },
+    "magnetite": {
+      "formula": "Fe₃O₄",
+      "hardness": "5.5–6.5",
+      "system": "Cubic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "The most magnetic of the common minerals and an important ore of iron. Naturally magnetised pieces, called lodestone, were used in the first compasses."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "O mais magnético dos minerais comuns e um minério de ferro importante. Os pedaços magnetizados naturalmente, a pedra-íman, serviram nas primeiras bússolas."
+      }
+    },
+    "goethite": {
+      "formula": "FeO(OH)",
+      "hardness": "5–5.5",
+      "system": "Orthorhombic",
+      "streakColor": "#a06f22",
+      "en": {
+        "streak": "Yellowish brown",
+        "about": "An iron oxide-hydroxide that forms where other iron minerals weather. It is the colouring matter of yellow ochre and a common part of rust and of bog iron ore. It is named after the German writer Johann Wolfgang von Goethe."
+      },
+      "pt-PT": {
+        "streak": "Castanho-amarelado",
+        "about": "Um óxido-hidróxido de ferro que se forma onde outros minerais de ferro se alteram. É o que dá cor ao ocre amarelo e é comum na ferrugem e no ferro dos pântanos. Deve o nome ao escritor alemão Johann Wolfgang von Goethe."
+      }
+    },
+    "chalcocite": {
+      "formula": "Cu₂S",
+      "hardness": "2.5–3",
+      "system": "Monoclinic",
+      "streakColor": "#34373c",
+      "en": {
+        "streak": "Blackish lead-grey",
+        "about": "A copper sulphide that is almost four fifths copper by weight, which makes it one of the richest copper ores. It is soft enough to cut with a knife. Fine crystals came from Cornwall, in England."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-chumbo escuro",
+        "about": "Um sulfureto de cobre com quase quatro quintos de cobre em peso, o que faz dele um dos minérios de cobre mais ricos. É macio ao ponto de se cortar com uma faca. Da Cornualha, em Inglaterra, vieram bons cristais."
+      }
+    },
+    "kyanite": {
+      "formula": "Al₂SiO₅",
+      "hardness": "4.5–7",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Its blades are much harder across than along their length: about 4.5 to 5.5 along and up to 7 across. It withstands great heat, so it goes into porcelain and other heat-resistant ceramics. The name comes from the Greek for dark blue."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "As suas lâminas são muito mais duras de través do que ao comprido: cerca de 4,5 a 5,5 ao comprido e até 7 de través. Aguenta muito calor, por isso é usada em porcelana e noutras cerâmicas resistentes ao calor. O nome vem do grego para azul-escuro."
+      }
+    },
+    "ilmenite": {
+      "formula": "FeTiO₃",
+      "hardness": "5–6",
+      "system": "Trigonal",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "The main ore of titanium. Most of it is turned into titanium dioxide, the white pigment of paints, paper and plastics. It is named after the Ilmen Mountains in Russia, and it is also found in rocks from the Moon."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "O principal minério de titânio. A maior parte é transformada em dióxido de titânio, o pigmento branco de tintas, papel e plásticos. Deve o nome aos montes Ilmen, na Rússia, e também existe em rochas da Lua."
+      }
+    },
+    "malachite": {
+      "formula": "Cu₂CO₃(OH)₂",
+      "hardness": "3.5–4",
+      "system": "Monoclinic",
+      "streakColor": "#8ecb9c",
+      "en": {
+        "streak": "Light green",
+        "about": "A green copper carbonate that forms where copper ores weather near the surface, often in banded masses. It was ground as a green pigment in ancient Egypt and was one of the first ores smelted for copper."
+      },
+      "pt-PT": {
+        "streak": "Verde-claro",
+        "about": "Um carbonato de cobre verde que se forma onde os minérios de cobre se alteram perto da superfície, muitas vezes em massas com bandas. Foi moída como pigmento verde no Antigo Egito e foi um dos primeiros minérios fundidos para obter cobre."
+      }
+    },
+    "asbolane": {
+      "formula": "(Ni,Co)₂₋ₓMn⁴⁺(O,OH)₄·nH₂O",
+      "system": "Hexagonal",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "A sooty black manganese oxide that carries cobalt and nickel. Its name comes from the Greek for soot. It forms where rocks weather deeply, as in the nickel deposits of New Caledonia."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "Um óxido de manganês negro como fuligem, com cobalto e níquel. O nome vem do grego para fuligem. Forma-se onde as rochas sofrem alteração profunda, como nos depósitos de níquel da Nova Caledónia."
+      }
+    },
+    "heulandite-ca": {
+      "formula": "(Ca,Na)₅(Si₂₇Al₉)O₇₂·26H₂O",
+      "hardness": "3–4",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zeolite: its crystal framework has channels that hold water and can exchange ions. It grows in cavities of old lava flows as crystals with a pearly face, often shaped like a coffin. It is named after the London mineral dealer Henry Heuland."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um zeólito: a sua estrutura cristalina tem canais que retêm água e trocam iões. Cresce em cavidades de lavas antigas, em cristais com uma face nacarada, muitas vezes em forma de caixão. Deve o nome a Henry Heuland, comerciante de minerais em Londres."
+      }
+    },
+    "chromite": {
+      "formula": "FeCr₂O₄",
+      "hardness": "5.5",
+      "system": "Cubic",
+      "streakColor": "#5c3f29",
+      "en": {
+        "streak": "Brown",
+        "about": "The only ore of chromium, the metal that makes steel stainless. South Africa mines more of it than any other country, from the Bushveld Complex."
+      },
+      "pt-PT": {
+        "streak": "Castanho",
+        "about": "O único minério de crómio, o metal que torna o aço inoxidável. A África do Sul é o país que mais a extrai, no Complexo de Bushveld."
+      }
+    },
+    "rutile": {
+      "formula": "TiO₂",
+      "hardness": "6–6.5",
+      "system": "Tetragonal",
+      "streakColor": "#b99a76",
+      "en": {
+        "streak": "Pale brown",
+        "about": "A titanium oxide that bends light more strongly than diamond. Its fine needles inside other gems make the star of star sapphires and the golden threads of rutilated quartz. The name comes from the Latin for red."
+      },
+      "pt-PT": {
+        "streak": "Castanho-claro",
+        "about": "Um óxido de titânio que desvia a luz com mais força do que o diamante. As suas agulhas finas dentro de outras gemas fazem a estrela das safiras-estrela e os fios dourados do quartzo rutilado. O nome vem do latim para vermelho."
+      }
+    },
+    "schorl": {
+      "formula": "NaFe²⁺₃Al₆(Si₆O₁₈)(BO₃)₃(OH)₃(OH)",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Black tourmaline, by far the most common member of the tourmaline group. Its crystals gain an electric charge when heated or squeezed. The name is old German, of uncertain origin."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A turmalina negra, de longe a mais comum do grupo das turmalinas. Os seus cristais ganham carga elétrica quando são aquecidos ou comprimidos. O nome é alemão antigo, de origem incerta."
+      }
+    },
+    "smoky-quartz": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A brown to nearly black variety of quartz. The colour comes from natural radiation in the rock acting on traces of aluminium in the crystal. In Scotland it is known as cairngorm, after the Cairngorm mountains."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de quartzo castanha a quase preta. A cor resulta da radiação natural da rocha a atuar sobre vestígios de alumínio no cristal. Na Escócia chamam-lhe cairngorm, por causa dos montes Cairngorm."
+      }
+    },
+    "montebrasite": {
+      "formula": "LiAl(PO₄)(OH)",
+      "hardness": "5.5–6",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium phosphate from granite pegmatites, sometimes mined as a source of lithium. It is named after Montebras, in France, where it was first described."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de lítio dos pegmatitos graníticos, por vezes explorado como fonte de lítio. Deve o nome a Montebras, em França, onde foi descrita pela primeira vez."
+      }
+    },
+    "franklinite": {
+      "formula": "ZnFe³⁺₂O₄",
+      "hardness": "5.5–6",
+      "system": "Cubic",
+      "streakColor": "#70352a",
+      "en": {
+        "streak": "Reddish brown",
+        "about": "A zinc and iron oxide named after Franklin, New Jersey. There and at nearby Sterling Hill it was one of the main ores mined for zinc, among minerals that glow under ultraviolet light."
+      },
+      "pt-PT": {
+        "streak": "Castanho-avermelhado",
+        "about": "Um óxido de zinco e ferro com o nome de Franklin, em Nova Jérsia. Aí e na vizinha Sterling Hill foi um dos principais minérios explorados para obter zinco, no meio de minerais que brilham sob luz ultravioleta."
+      }
+    },
+    "cancrinite": {
+      "formula": "Na₆Ca₂Al₆Si₆O₂₄(CO₃)₂·2H₂O",
+      "hardness": "5–6",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A silicate that also holds carbonate, so, unusually for a silicate, it fizzes in acid. It forms in igneous rocks that are poor in silica. It is named after Georg von Cancrin, a Russian minister of finance."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato que também contém carbonato e que, por isso, faz efervescência em ácido, o que é raro num silicato. Forma-se em rochas ígneas pobres em sílica. Deve o nome a Georg von Cancrin, ministro das finanças da Rússia."
+      }
+    },
+    "grossular": {
+      "formula": "Ca₃Al₂(SiO₄)₃",
+      "hardness": "6.5–7",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A garnet of calcium and aluminium. Its name comes from the botanical name of the gooseberry, for its pale green crystals. Green tsavorite and orange hessonite are gem varieties."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada de cálcio e alumínio. O nome vem do nome botânico da groselha-espinhosa, por causa dos seus cristais verde-claros. A tsavorite, verde, e a hessonite, laranja, são variedades usadas como gema."
+      }
+    },
+    "orthoclase": {
+      "formula": "KAlSi₃O₈",
+      "hardness": "6",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A potassium feldspar and a main part of granite. It is the reference for hardness 6 on the Mohs scale. It is used to make porcelain and glass."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um feldspato de potássio e um dos principais constituintes do granito. É a referência da dureza 6 na escala de Mohs. É usada no fabrico de porcelana e vidro."
+      }
+    },
+    "colemanite": {
+      "formula": "CaB₃O₄(OH)₃·H₂O",
+      "hardness": "4.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium borate found in the deposits of dried-out salt lakes. It was first found in Death Valley, California, and is named after William T. Coleman, a pioneer of the borax industry there. Boron from it goes into heat-resistant glass."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato de cálcio que se encontra nos depósitos de lagos salgados que secaram. Foi encontrada pela primeira vez no Vale da Morte, na Califórnia, e deve o nome a William T. Coleman, pioneiro da indústria do bórax na região. O boro que dela se extrai é usado em vidro resistente ao calor."
+      }
+    },
+    "petalite": {
+      "formula": "LiAlSi₄O₁₀",
+      "hardness": "6–6.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "Colourless",
+        "about": "A lithium and aluminium silicate from pegmatites, mined as an ore of lithium. The element lithium was first identified in petalite from Sweden, in 1817. The name comes from the Greek for leaf, because it splits into thin sheets."
+      },
+      "pt-PT": {
+        "streak": "Incolor",
+        "about": "Um silicato de lítio e alumínio dos pegmatitos, explorado como minério de lítio. O elemento lítio foi identificado pela primeira vez em petalite da Suécia, em 1817. O nome vem do grego para folha, porque se separa em lâminas finas."
+      }
+    },
+    "eucryptite": {
+      "formula": "LiAlSiO₄",
+      "hardness": "6.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium and aluminium silicate from lithium-rich pegmatites, where it often forms as spodumene alters. Its name is Greek for well concealed, because it is usually found embedded in albite. It was first described in 1880 from Branchville, Connecticut."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de lítio e alumínio dos pegmatitos ricos em lítio, onde se forma muitas vezes por alteração da espodumena. O nome é grego para bem escondido, porque costuma estar embutida em albite. Foi descrita pela primeira vez em 1880, em Branchville, no Connecticut."
+      }
+    },
+    "amblygonite": {
+      "formula": "(Li,Na)AlPO₄(F,OH)",
+      "hardness": "5.5–6",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium and aluminium phosphate with fluorine, found in granite pegmatites, where it is easily mistaken for feldspar. It has been used as a source of lithium. The name comes from the Greek for blunt angle, after the angle between its cleavages."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de lítio e alumínio com flúor, dos pegmatitos graníticos, onde se confunde facilmente com feldspato. Já foi usada como fonte de lítio. O nome vem do grego para ângulo obtuso, por causa do ângulo entre as suas clivagens."
+      }
+    },
+    "triphylite": {
+      "formula": "LiFePO₄",
+      "hardness": "4–5",
+      "system": "Orthorhombic",
+      "streakColor": "#ebe8e1",
+      "en": {
+        "streak": "White to greyish white",
+        "about": "A lithium and iron phosphate from pegmatites, bluish to greenish grey when fresh and brown to black once altered. Its man-made counterpart, lithium iron phosphate, is used in lithium-ion batteries. The name is Greek for three families, after the three metals in it: lithium, iron and manganese."
+      },
+      "pt-PT": {
+        "streak": "Branco a branco-acinzentado",
+        "about": "Um fosfato de lítio e ferro dos pegmatitos, cinzento-azulado a esverdeado quando fresco e castanho a preto depois de alterado. O seu equivalente sintético, o fosfato de ferro e lítio, é usado em baterias de iões de lítio. O nome é grego para três famílias, pelos três metais que contém: lítio, ferro e manganês."
+      }
+    },
+    "lithiophilite": {
+      "formula": "LiMnPO₄",
+      "hardness": "4–5",
+      "system": "Orthorhombic",
+      "streakColor": "#ebe8e1",
+      "en": {
+        "streak": "White to greyish white",
+        "about": "A lithium and manganese phosphate from granite pegmatites, the manganese counterpart of triphylite. Its name means friend of lithium in Greek. A single crystal found in New Hampshire weighed about 20 tonnes."
+      },
+      "pt-PT": {
+        "streak": "Branco a branco-acinzentado",
+        "about": "Um fosfato de lítio e manganês dos pegmatitos graníticos, o equivalente em manganês da trifilite. O nome significa amigo do lítio, em grego. Um único cristal encontrado no New Hampshire pesava cerca de 20 toneladas."
+      }
+    },
+    "polylithionite": {
+      "formula": "KLi₂AlSi₄O₁₀(F,OH)₂",
+      "hardness": "2–3",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium mica, the lithium-rich end of the series of micas commonly called lepidolite. Its name joins the Greek for many with lithium, for its high lithium content. It was first described from the Ilímaussaq intrusion in southern Greenland."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma mica de lítio, o extremo mais rico em lítio da série de micas a que se costuma chamar lepidolite. O nome junta o grego para muito com lítio, pelo seu alto teor de lítio. Foi descrita pela primeira vez na intrusão de Ilímaussaq, no sul da Gronelândia."
+      }
+    },
+    "danburite": {
+      "formula": "CaB₂(SiO₄)₂",
+      "hardness": "7–7.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A silicate of calcium and boron, usually colourless like quartz, with crystals shaped much like those of topaz. Clear crystals are cut as gems. It is named after Danbury, Connecticut, where it was first found in 1839."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio e boro, geralmente incolor como o quartzo, com cristais de forma parecida com os do topázio. Os cristais límpidos são lapidados como gema. Deve o nome a Danbury, no Connecticut, onde foi encontrada pela primeira vez em 1839."
+      }
+    },
+    "pezzottaite-cs": {
+      "formula": "Cs(Be₂Li)Al₂Si₆O₁₈",
+      "hardness": "8",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A raspberry-red to pink silicate of caesium, beryllium, lithium and aluminium, a close relative of beryl. It was first taken for red beryl and was recognised as a species of its own in 2003. It comes from a pegmatite in Madagascar and is named after the Italian mineralogist Federico Pezzotta."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de césio, berílio, lítio e alumínio, vermelho-framboesa a rosa, parente próximo do berilo. Foi tomada de início por berilo vermelho e reconhecida como espécie própria em 2003. Vem de um pegmatito de Madagáscar e deve o nome ao mineralogista italiano Federico Pezzotta."
+      }
+    },
+    "morganite": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The pink to orange-pink gem variety of beryl, the mineral of emerald and aquamarine. Its colour comes from traces of manganese. The gemmologist George Kunz named it in 1910 after the banker J. P. Morgan, a great collector of gems."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade gema rosa a rosa-alaranjada do berilo, o mineral da esmeralda e da água-marinha. A cor vem de vestígios de manganês. O gemólogo George Kunz deu-lhe o nome em 1910, em honra do banqueiro J. P. Morgan, grande colecionador de gemas."
+      }
+    },
+    "heliodor": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A yellow gem variety of beryl, also sold as golden beryl. Its name comes from the Greek words for sun and gift. Unlike emerald, another variety of beryl, it usually has very few flaws."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade gema amarela do berilo, também vendida como berilo dourado. O nome vem das palavras gregas para sol e dádiva. Ao contrário da esmeralda, outra variedade de berilo, costuma ter muito poucos defeitos."
+      }
+    },
+    "watermelon-tourmaline": {
+      "formula": "Na(Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₄",
+      "hardness": "7–7.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A tourmaline crystal that is pink in the centre and green on the outside, like a slice of watermelon. The colours record changes in the fluid the crystal grew from. Crystals are usually cut into slices to show the pattern."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um cristal de turmalina rosa no centro e verde por fora, como uma fatia de melancia. As cores registam mudanças no fluido de onde o cristal cresceu. Os cristais costumam ser cortados em fatias para mostrar o padrão."
+      }
+    },
+    "paraiba-tourmaline": {
+      "formula": "Na(Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₄",
+      "hardness": "7–7.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An intense blue to greenish-blue tourmaline coloured by copper, named after the Brazilian state of Paraíba. Much of the Brazilian material in fact comes from the neighbouring state of Rio Grande do Norte. Copper-bearing tourmaline was later found in Nigeria and Mozambique as well."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma turmalina de azul intenso a azul-esverdeado, colorida pelo cobre, com o nome do estado brasileiro da Paraíba. Grande parte do material brasileiro vem, de facto, do estado vizinho do Rio Grande do Norte. Mais tarde encontrou-se turmalina com cobre também na Nigéria e em Moçambique."
+      }
+    },
+    "rainbow-fluorite": {
+      "formula": "CaF₂",
+      "hardness": "4",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A trade name for fluorite with bands of several colours in one piece. Pure fluorite is colourless; impurities tint it, most often purple, blue, green or yellow, and the colour commonly changes in zones as the crystal grows."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um nome comercial para a fluorite com bandas de várias cores na mesma peça. A fluorite pura é incolor; são as impurezas que a tingem, sobretudo de roxo, azul, verde ou amarelo, e a cor muda muitas vezes por zonas à medida que o cristal cresce."
+      }
+    },
+    "cassiterite": {
+      "formula": "SnO₂",
+      "hardness": "6–7",
+      "system": "Tetragonal",
+      "streakColor": "#e6dccb",
+      "en": {
+        "streak": "White to brownish",
+        "about": "A tin oxide, the chief ore of tin since ancient times. It resists weathering, so much of it is mined from river sands and gravels. Tin workings in Cornwall and Devon, in England, go back about 4500 years. The name comes from the Greek for tin."
+      },
+      "pt-PT": {
+        "streak": "Branco a acastanhado",
+        "about": "Um óxido de estanho, o principal minério de estanho desde a Antiguidade. Resiste à alteração, por isso grande parte é extraída de areias e cascalhos de rios. As explorações de estanho da Cornualha e do Devon, em Inglaterra, têm cerca de 4500 anos. O nome vem do grego para estanho."
+      }
+    },
+    "ferberite": {
+      "formula": "FeWO₄",
+      "hardness": "4–4.5",
+      "system": "Monoclinic",
+      "streakColor": "#2a211d",
+      "en": {
+        "streak": "Brownish black",
+        "about": "A black iron tungstate, the iron end of the wolframite series, and an ore of tungsten. It forms in pegmatites and in hot mineral veins around granite. It was found in 1863 in the Sierra Almagrera, Spain, and is named after the German mineralogist Moritz Rudolph Ferber."
+      },
+      "pt-PT": {
+        "streak": "Preto-acastanhado",
+        "about": "Um tungstato de ferro negro, o extremo de ferro da série da volframite, e um minério de tungsténio. Forma-se em pegmatitos e em filões quentes à volta do granito. Foi encontrada em 1863 na Sierra Almagrera, em Espanha, e deve o nome ao mineralogista alemão Moritz Rudolph Ferber."
+      }
+    },
+    "hubnerite": {
+      "formula": "MnWO₄",
+      "hardness": "4–4.5",
+      "system": "Monoclinic",
+      "streakColor": "#a8672e",
+      "en": {
+        "streak": "Yellow to reddish brown",
+        "about": "A manganese tungstate, the manganese end of the wolframite series, and an ore of tungsten. Its reddish-brown to black crystals are flattened, finely grooved and very heavy. It was first described in 1865 from Nye County, Nevada, and is named after the German metallurgist Adolf Hübner."
+      },
+      "pt-PT": {
+        "streak": "Amarelo a castanho-avermelhado",
+        "about": "Um tungstato de manganês, o extremo de manganês da série da volframite, e um minério de tungsténio. Os seus cristais, castanho-avermelhados a pretos, são achatados, finamente estriados e muito pesados. Foi descrita pela primeira vez em 1865 no condado de Nye, no Nevada, e deve o nome ao metalurgista alemão Adolf Hübner."
+      }
+    },
+    "scheelite": {
+      "formula": "CaWO₄",
+      "hardness": "4.5–5",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium tungstate and an important ore of tungsten. It is named after the Swedish chemist Carl Wilhelm Scheele. Thomas Edison coated the screen of his fluoroscope with calcium tungstate, which made X-ray images much brighter."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um tungstato de cálcio e um minério importante de tungsténio. Deve o nome ao químico sueco Carl Wilhelm Scheele. Thomas Edison revestiu o ecrã do seu fluoroscópio com tungstato de cálcio, o que tornou as imagens de raios X muito mais brilhantes."
+      }
+    },
+    "topaz": {
+      "formula": "Al₂SiO₄(F,OH)₂",
+      "hardness": "8",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An aluminium silicate with fluorine, and the reference for hardness 8 on the Mohs scale. It is colourless when pure; traces of other elements make it pale blue or golden brown to yellow-orange. The name goes back to Topazios, the Greek name of an island in the Red Sea."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de alumínio com flúor e a referência da dureza 8 na escala de Mohs. É incolor quando puro; vestígios de outros elementos dão-lhe um azul pálido ou tons de castanho-dourado a amarelo-alaranjado. O nome remonta a Topázios, nome grego de uma ilha do mar Vermelho."
+      }
+    },
+    "fluorite": {
+      "formula": "CaF₂",
+      "hardness": "4",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Calcium fluoride, and the reference for hardness 4 on the Mohs scale. Its name comes from the Latin for to flow, because it is added to smelting furnaces to make the slag run. Clear fluorite is also ground into camera and telescope lenses."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Fluoreto de cálcio e a referência da dureza 4 na escala de Mohs. O nome vem do latim para fluir, porque é adicionada aos fornos de fundição para tornar a escória mais fluida. A fluorite límpida também é talhada em lentes para câmaras e telescópios."
+      }
+    },
+    "bismuth": {
+      "formula": "Bi",
+      "hardness": "2–2.5",
+      "system": "Trigonal",
+      "streakColor": "#c9c9cc",
+      "en": {
+        "streak": "Silver-white",
+        "about": "A brittle, silvery-white metal that is found in nature as the pure element. A thin oxide film on its surface splits light into rainbow colours, and its crystals can grow as stepped, hollow shapes. In 2003 it was found to be very slightly radioactive."
+      },
+      "pt-PT": {
+        "streak": "Branco-prateado",
+        "about": "Um metal quebradiço, branco-prateado, que existe na natureza como elemento puro. Uma película fina de óxido à superfície decompõe a luz em cores de arco-íris, e os seus cristais podem crescer em formas ocas, em degraus. Em 2003 descobriu-se que é muito ligeiramente radioativo."
+      }
+    },
+    "bismuthinite": {
+      "formula": "Bi₂S₃",
+      "hardness": "2",
+      "system": "Orthorhombic",
+      "streakColor": "#5a5d63",
+      "en": {
+        "streak": "Lead grey",
+        "about": "A bismuth sulphide and an important ore of bismuth. Its steel-grey crystals are dense, yet soft enough to scratch with a fingernail. It was first reported in 1832 from the mines of Potosí, in Bolivia."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-chumbo",
+        "about": "Um sulfureto de bismuto e um minério importante de bismuto. Os seus cristais cinzento-aço são densos, mas macios ao ponto de se riscarem com a unha. Foi assinalada pela primeira vez em 1832, nas minas de Potosí, na Bolívia."
+      }
+    },
+    "molybdenite": {
+      "formula": "MoS₂",
+      "hardness": "1–1.5",
+      "system": "Hexagonal",
+      "streakColor": "#6a737d",
+      "en": {
+        "streak": "Bluish grey",
+        "about": "A molybdenum sulphide that looks and feels like graphite. Its atoms lie in sheets that slide over one another, which makes it a lubricant. It is almost the only source of the metal rhenium. The name comes from the Greek for lead."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-azulado",
+        "about": "Um sulfureto de molibdénio com o aspeto e o toque da grafite. Os seus átomos dispõem-se em folhas que deslizam umas sobre as outras, o que faz dela um lubrificante. É quase a única fonte do metal rénio. O nome vem do grego para chumbo."
+      }
+    },
+    "sanmartinite": {
+      "formula": "ZnWO₄",
+      "system": "Monoclinic",
+      "en": {
+        "about": "A rare zinc tungstate, the zinc counterpart of ferberite and hübnerite in the wolframite group. It is known only as fine-grained masses and microscopic crystals. It was described in 1948 from tungsten ore near San Martín, in San Luis Province, Argentina, which gave it its name."
+      },
+      "pt-PT": {
+        "about": "Um tungstato de zinco raro, o equivalente em zinco da ferberite e da hübnerite no grupo da volframite. Só se conhece em massas de grão fino e em cristais microscópicos. Foi descrita em 1948 em minério de tungsténio perto de San Martín, na província de San Luis, na Argentina, de onde vem o nome."
+      }
+    },
+    "imperial-topaz": {
+      "formula": "Al₂SiO₄(F,OH)₂",
+      "hardness": "8",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A trade name for topaz of reddish-orange to orange-red colour, one of the most expensive colours of this gem. According to the Gemological Institute of America, commercial deposits are found in a single area: Ouro Preto, in Brazil."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um nome comercial para o topázio de cor laranja-avermelhada a vermelho-alaranjada, uma das cores mais caras desta gema. Segundo o Gemological Institute of America, só há jazidas comerciais numa zona: Ouro Preto, no Brasil."
+      }
+    },
+    "acanthite": {
+      "formula": "Ag₂S",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "A silver sulphide and a common ore of silver. It is the form of silver sulphide that is stable below about 173 °C; above that the cubic form, argentite, takes over, and it turns into acanthite as it cools. The name comes from the Greek for thorn, after the shape of its crystals."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "Um sulfureto de prata e um minério de prata comum. É a forma do sulfureto de prata estável abaixo de cerca de 173 °C; acima disso domina a forma cúbica, a argentite, que passa a acantite ao arrefecer. O nome vem do grego para espinho, pela forma dos seus cristais."
+      }
+    },
+    "pyrargyrite": {
+      "formula": "Ag₃SbS₃",
+      "hardness": "2.5",
+      "system": "Trigonal",
+      "streakColor": "#8a2a4c",
+      "en": {
+        "streak": "Purplish red",
+        "about": "A sulphide of silver and antimony, long mined for silver as dark ruby silver. Large crystals look greyish black, but thin splinters glow deep ruby red when light passes through them. The name comes from the Greek for fire and silver."
+      },
+      "pt-PT": {
+        "streak": "Vermelho-púrpura",
+        "about": "Um sulfureto de prata e antimónio, há muito explorado para obter prata, conhecido como prata-rubi escura. Os cristais grandes parecem preto-acinzentados, mas as lascas finas mostram um vermelho-rubi profundo quando a luz as atravessa. O nome vem do grego para fogo e prata."
+      }
+    },
+    "proustite": {
+      "formula": "Ag₃AsS₃",
+      "hardness": "2–2.5",
+      "system": "Trigonal",
+      "streakColor": "#d2382a",
+      "en": {
+        "streak": "Vermilion",
+        "about": "A scarlet sulphide of silver and arsenic, known as light ruby silver. Its brilliant, transparent crystals turn dull and black when left in the light. It is named after the French chemist Joseph Proust, and large crystals came from Chañarcillo, in Chile."
+      },
+      "pt-PT": {
+        "streak": "Vermelhão",
+        "about": "Um sulfureto de prata e arsénio de cor escarlate, conhecido como prata vermelha clara. Os seus cristais, brilhantes e transparentes, ficam baços e pretos quando expostos à luz. Deve o nome ao químico francês Joseph Proust, e houve grandes cristais em Chañarcillo, no Chile."
+      }
+    },
+    "stephanite": {
+      "formula": "Ag₅SbS₄",
+      "hardness": "2–2.5",
+      "system": "Orthorhombic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Iron black",
+        "about": "A black sulphide of silver and antimony that is about two thirds silver by weight. Miners called it brittle silver ore, and Georgius Agricola mentioned it in 1546. It was named in 1845 after Archduke Stephan of Austria."
+      },
+      "pt-PT": {
+        "streak": "Preto-ferro",
+        "about": "Um sulfureto negro de prata e antimónio com cerca de dois terços de prata em peso. Os mineiros chamavam-lhe minério de prata quebradiço, e Georgius Agricola mencionou-a em 1546. Recebeu o nome em 1845, em honra do arquiduque Estêvão da Áustria."
+      }
+    },
+    "polybasite": {
+      "formula": "[(Ag,Cu)₆(Sb,As)₂S₇][Ag₉CuS₄]",
+      "hardness": "2.5–3",
+      "system": "Monoclinic",
+      "streakColor": "#2b1a1c",
+      "en": {
+        "streak": "Black with a reddish tint",
+        "about": "A sulphide of silver, copper, antimony and arsenic, found worldwide and mined as an ore of silver. It forms thin black six-sided plates that can show dark red reflections from inside. The name comes from the Greek for many and base."
+      },
+      "pt-PT": {
+        "streak": "Preto com um tom avermelhado",
+        "about": "Um sulfureto de prata, cobre, antimónio e arsénio, que existe em todo o mundo e é explorado como minério de prata. Forma placas finas e pretas, de seis lados, que podem mostrar reflexos internos vermelho-escuros. O nome vem do grego para muitos e base."
+      }
+    },
+    "galena": {
+      "formula": "PbS",
+      "hardness": "2.5",
+      "system": "Cubic",
+      "streakColor": "#5a5d63",
+      "en": {
+        "streak": "Lead grey",
+        "about": "Lead sulphide, the main ore of lead and an important source of silver. It has been worked since ancient times, because lead can be smelted from it in an ordinary wood fire. The Roman writer Pliny already used the name galena for lead ore."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-chumbo",
+        "about": "Sulfureto de chumbo, o principal minério de chumbo e uma fonte importante de prata. É explorada desde a Antiguidade, porque o chumbo pode ser fundido a partir dela numa simples fogueira de lenha. O escritor romano Plínio já usava o nome galena para o minério de chumbo."
+      }
+    },
+    "sphalerite": {
+      "formula": "(Zn,Fe)S",
+      "hardness": "3.5–4",
+      "system": "Cubic",
+      "streakColor": "#e8dcb8",
+      "en": {
+        "streak": "Brownish white to pale yellow",
+        "about": "A zinc sulphide, usually with some iron, and the main ore of zinc. It also yields cadmium, gallium, germanium and indium. Its name comes from the Greek for deceiving, because it was so hard to identify."
+      },
+      "pt-PT": {
+        "streak": "Branco-acastanhado a amarelo-pálido",
+        "about": "Um sulfureto de zinco, geralmente com algum ferro, e o principal minério de zinco. Dela também se obtêm cádmio, gálio, germânio e índio. O nome vem do grego para enganador, por ser tão difícil de identificar."
+      }
+    },
+    "siderite": {
+      "formula": "FeCO₃",
+      "hardness": "4",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An iron carbonate that is about 48% iron and a valued iron ore, because it holds no sulphur or phosphorus. Its crystals are rhombohedra, often with curved faces, yellow to dark brown. The name comes from the Greek word for iron."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de ferro com cerca de 48% de ferro e um minério de ferro apreciado, porque não contém enxofre nem fósforo. Os seus cristais são romboedros, muitas vezes de faces curvas, amarelos a castanho-escuros. O nome vem da palavra grega para ferro."
+      }
+    },
+    "marcasite": {
+      "formula": "FeS₂",
+      "hardness": "6–6.5",
+      "system": "Orthorhombic",
+      "streakColor": "#2e2d30",
+      "en": {
+        "streak": "Dark grey to black",
+        "about": "An iron sulphide with the same formula as pyrite but a different crystal structure. It is lighter and more brittle than pyrite, and specimens often crumble with time, faster in damp air. Groups of its flat crystals are called cockscombs."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-escuro a preto",
+        "about": "Um sulfureto de ferro com a mesma fórmula da pirite mas outra estrutura cristalina. É mais leve e mais quebradiça do que a pirite, e os exemplares desfazem-se muitas vezes com o tempo, mais depressa em ar húmido. Aos grupos dos seus cristais achatados chama-se cristas de galo."
+      }
+    },
+    "pyrite": {
+      "formula": "FeS₂",
+      "hardness": "6–6.5",
+      "system": "Cubic",
+      "streakColor": "#2a2c25",
+      "en": {
+        "streak": "Greenish black to brownish black",
+        "about": "An iron sulphide, the most abundant of the sulphide minerals, known as fool's gold for its brassy colour. Unlike gold it is hard and brittle and grows as sharp cubes. Its name comes from the Greek for fire, because it throws sparks when struck against steel."
+      },
+      "pt-PT": {
+        "streak": "Preto-esverdeado a preto-acastanhado",
+        "about": "Um sulfureto de ferro, o mais abundante dos sulfuretos, conhecido como ouro dos tolos pela sua cor de latão. Ao contrário do ouro, é dura e quebradiça e cresce em cubos de arestas vivas. O nome vem do grego para fogo, porque solta faíscas quando é batida contra aço."
+      }
+    },
+    "almandine": {
+      "formula": "Fe₃Al₂(SiO₄)₃",
+      "hardness": "7–7.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A deep red garnet of iron and aluminium, leaning towards purple. Cut as a domed stone it was known as carbuncle, and coarse almandine is crushed for use as an abrasive. The name goes back to Alabanda, an ancient town in Asia Minor."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada de ferro e alumínio, de vermelho profundo a puxar para o púrpura. Talhada em cabuchão era conhecida como carbúnculo, e a almandina grosseira é moída para servir de abrasivo. O nome remonta a Alabanda, cidade antiga da Ásia Menor."
+      }
+    },
+    "pyrope": {
+      "formula": "Mg₃Al₂(SiO₄)₃",
+      "hardness": "7–7.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A garnet of magnesium and aluminium that is always red in natural samples. That colour gave it its name, from the Greek words for fire and eye. It is widely used as a gem and has been sold under misleading names such as Cape ruby and Arizona ruby."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada de magnésio e alumínio que é sempre vermelha nas amostras naturais. Foi essa cor que lhe deu o nome, das palavras gregas para fogo e olho. É muito usado como gema e já foi vendido com nomes enganadores, como rubi do Cabo e rubi do Arizona."
+      }
+    },
+    "spessartine": {
+      "formula": "Mn₃Al₂(SiO₄)₃",
+      "hardness": "6.5–7.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A garnet of manganese and aluminium, found mostly in granite pegmatites. It is named after the Spessart hills in Bavaria, Germany, where it was first described. Orange-yellow stones are sold as mandarin garnet."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada de manganês e alumínio, que aparece sobretudo em pegmatitos graníticos. Deve o nome aos montes Spessart, na Baviera, Alemanha, onde foi descrita pela primeira vez. As pedras amarelo-alaranjadas vendem-se como granada mandarim."
+      }
+    },
+    "andradite": {
+      "formula": "Ca₃Fe₂(SiO₄)₃",
+      "hardness": "6.5–7",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A garnet of calcium and iron. Its vivid green variety, demantoid, is one of the most valued garnets, and black melanite owes its colour to titanium. It is named after the Brazilian statesman and naturalist José Bonifácio de Andrada e Silva."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada de cálcio e ferro. A sua variedade verde-viva, o demantoide, é uma das granadas mais valiosas, e a melanite, preta, deve a cor ao titânio. Tem o nome do estadista e naturalista brasileiro José Bonifácio de Andrada e Silva."
+      }
+    },
+    "uvarovite": {
+      "formula": "Ca₃Cr₂(SiO₄)₃",
+      "hardness": "6.5–7.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An emerald-green garnet of calcium and chromium, usually seen as crusts of very small crystals. It is the rarest of the common garnets. Germain Henri Hess discovered it in 1832 and named it after Count Sergei Uvarov, a Russian statesman and mineral collector."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma granada verde-esmeralda de cálcio e crómio, geralmente em crostas de cristais muito pequenos. É a mais rara das granadas comuns. Germain Henri Hess descobriu-a em 1832 e deu-lhe o nome do conde Sergei Uvarov, estadista russo e colecionador de minerais."
+      }
+    },
+    "sillimanite": {
+      "formula": "Al₂SiO₅",
+      "hardness": "7",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An aluminium silicate with the same formula as kyanite and andalusite but a different structure. It forms at high temperature, so geologists use it to read how hot a rock once was. A variety that looks like twisted fibres is called fibrolite. It is named after the American chemist Benjamin Silliman."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de alumínio com a mesma fórmula da cianite e da andaluzite, mas outra estrutura. Forma-se a alta temperatura, por isso os geólogos usam-na para saber quão quente esteve uma rocha. A uma variedade que parece feita de fibras torcidas chama-se fibrolite. Deve o nome ao químico americano Benjamin Silliman."
+      }
+    },
+    "andalusite": {
+      "formula": "Al₂SiO₅",
+      "hardness": "6.5–7.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An aluminium silicate with the same formula as kyanite and sillimanite, formed at lower pressure. It was named after Andalusia, in Spain, by mistake: the first specimens studied came from Guadalajara province. Clear stones show different colours from different directions."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de alumínio com a mesma fórmula da cianite e da silimanite, formado a pressão mais baixa. Recebeu o nome da Andaluzia, em Espanha, por engano: os primeiros exemplares estudados vinham da província de Guadalajara. As pedras límpidas mostram cores diferentes conforme a direção em que são vistas."
+      }
+    },
+    "staurolite": {
+      "formula": "Fe₂Al₉O₆(SiO₄)₄(O,OH)₂",
+      "hardness": "7–7.5",
+      "system": "Monoclinic",
+      "streakColor": "#e4e1da",
+      "en": {
+        "streak": "White to greyish",
+        "about": "A reddish-brown to black silicate of iron and aluminium from metamorphic rocks such as schist and gneiss. Two crystals often grow through each other in the shape of a cross. That gave it its name, from the Greek for cross and stone."
+      },
+      "pt-PT": {
+        "streak": "Branco a acinzentado",
+        "about": "Um silicato de ferro e alumínio, castanho-avermelhado a preto, das rochas metamórficas como o xisto e o gnaisse. É frequente dois cristais crescerem um através do outro em forma de cruz. Daí o nome, do grego para cruz e pedra."
+      }
+    },
+    "corundum": {
+      "formula": "Al₂O₃",
+      "hardness": "9",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A crystalline aluminium oxide and the reference for hardness 9 on the Mohs scale; on that scale only diamond is harder. Red crystals are ruby and those of other colours are sapphire. Emery, a dark granular form mixed with magnetite or hematite, is used as an abrasive."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um óxido de alumínio cristalino e a referência da dureza 9 na escala de Mohs; nessa escala, só o diamante é mais duro. Os cristais vermelhos são rubis e os de outras cores são safiras. O esmeril, uma forma granular escura misturada com magnetite ou hematite, é usado como abrasivo."
+      }
+    },
+    "chrysoberyl": {
+      "formula": "BeAl₂O₄",
+      "hardness": "8.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An oxide of beryllium and aluminium with a hardness of 8.5, between topaz and corundum. Its name joins the Greek for golden with beryl. Its gem varieties are cat's eye, in which fine needles of rutile reflect a band of light, and colour-changing alexandrite."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um óxido de berílio e alumínio com dureza 8,5, entre o topázio e o corindo. O nome junta a palavra grega para dourado a berilo. As suas variedades usadas como gema são o olho-de-gato, em que finas agulhas de rútilo refletem uma faixa de luz, e a alexandrite, que muda de cor."
+      }
+    },
+    "cordierite": {
+      "formula": "(Mg,Fe)₂Al₄Si₅O₁₈",
+      "hardness": "7–7.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A silicate of magnesium, iron and aluminium, found mostly in metamorphic rocks. Its clear gem variety, iolite, shows different colours from different directions. Synthetic cordierite expands very little when heated, so it is used for the honeycomb inside catalytic converters."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de magnésio, ferro e alumínio, que se encontra sobretudo em rochas metamórficas. A sua variedade transparente usada como gema, a iolite, mostra cores diferentes conforme a direção. A cordierite sintética dilata muito pouco com o calor, por isso é usada no favo dos catalisadores dos automóveis."
+      }
+    },
+    "ruby": {
+      "formula": "Al₂O₃",
+      "hardness": "9",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The red variety of corundum, coloured by chromium that takes the place of some aluminium. The Mogok valley in Myanmar was for a long time the main source. A synthetic ruby was at the heart of the first working laser, in 1960. The name comes from the Latin for red."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade vermelha do corindo, corada pelo crómio que ocupa o lugar de algum alumínio. O vale de Mogok, em Myanmar, foi durante muito tempo a principal origem. Um rubi sintético esteve no centro do primeiro laser a funcionar, em 1960. O nome vem do latim para vermelho."
+      }
+    },
+    "sapphire": {
+      "formula": "Al₂O₃",
+      "hardness": "9",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Gem corundum of any colour except red; the classic blue comes from traces of iron and titanium. Pink-orange stones are called padparadscha, from the Sanskrit for lotus colour. Synthetic sapphire is used for watch glasses and scratch-resistant windows."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Corindo de qualidade gema de qualquer cor exceto o vermelho; o azul clássico resulta de vestígios de ferro e titânio. As pedras rosa-alaranjadas chamam-se padparadscha, do sânscrito para cor de lótus. A safira sintética é usada em vidros de relógio e em janelas resistentes a riscos."
+      }
+    },
+    "alexandrite": {
+      "formula": "BeAl₂O₄",
+      "hardness": "8.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of chrysoberyl that changes colour: green to bluish green in daylight, red to purplish red under incandescent light. Chromium in place of some aluminium causes the change. It was first found in the Ural Mountains of Russia and named after the future Tsar Alexander II."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de crisoberilo que muda de cor: verde a verde-azulado à luz do dia, vermelho a vermelho-arroxeado sob luz incandescente. A mudança deve-se ao crómio que substitui algum alumínio. Foi encontrada pela primeira vez nos montes Urais, na Rússia, e recebeu o nome do futuro czar Alexandre II."
+      }
+    },
+    "painite": {
+      "formula": "CaZrAl₉O₁₅(BO₃)",
+      "hardness": "8",
+      "system": "Hexagonal",
+      "en": {
+        "about": "An orange-red to brownish-red borate of calcium, zirconium and aluminium. It was found in the gem gravels of Mogok, in Myanmar, by the British gem collector Arthur C. D. Pain, who at first took it for ruby. Until late 2004 only two stones had been cut as gems."
+      },
+      "pt-PT": {
+        "about": "Um borato de cálcio, zircónio e alumínio, vermelho-alaranjado a vermelho-acastanhado. Foi encontrada nos cascalhos gemíferos de Mogok, em Myanmar, pelo colecionador de gemas britânico Arthur C. D. Pain, que de início a tomou por rubi. Até ao final de 2004 só duas pedras tinham sido lapidadas como gema."
+      }
+    },
+    "serendibite": {
+      "formula": "Ca₂(Mg,Al)₆(Si,Al,B)₆O₂₀",
+      "hardness": "6.5–7",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A boron-bearing silicate of calcium, magnesium and aluminium, pale yellow, blue-green, greyish blue or black. It was first found in Sri Lanka in 1902 and takes its name from Serendib, an old Arabic name for the island. It forms where granite has altered carbonate rocks, and also occurs at Mogok, in Myanmar."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio, magnésio e alumínio com boro, amarelo-pálido, verde-azulado, azul-acinzentado ou preto. Foi encontrada pela primeira vez no Sri Lanka, em 1902, e deve o nome a Serendib, antigo nome árabe da ilha. Forma-se onde o granito alterou rochas carbonatadas e existe também em Mogok, em Myanmar."
+      }
+    },
+    "jadeite": {
+      "formula": "NaAlSi₂O₆",
+      "hardness": "6–7",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium aluminium pyroxene and one of the two minerals called jade; the other is nephrite. It forms under high pressure where one tectonic plate sinks beneath another, and gem material comes almost entirely from northern Myanmar. The Olmec and Maya used jadeite from Guatemala."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma piroxena de sódio e alumínio e um dos dois minerais a que se chama jade; o outro é a nefrite. Forma-se a alta pressão onde uma placa tectónica mergulha sob outra, e o material de qualidade gema vem quase todo do norte de Myanmar. Os olmecas e os maias usaram jadeíte da Guatemala."
+      }
+    },
+    "omphacite": {
+      "formula": "(Ca,Na)(Mg,Fe²⁺,Al)Si₂O₆",
+      "hardness": "5–6",
+      "system": "Monoclinic",
+      "streakColor": "#e3ebdf",
+      "en": {
+        "streak": "Greenish white",
+        "about": "A green pyroxene of calcium, sodium, magnesium, iron and aluminium. It is a major constituent of the rock eclogite and is common in kimberlite pipes, such as the diamond pipes of Yakutia, in Russia. The name comes from the Greek for unripe grape, for its colour."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado",
+        "about": "Uma piroxena verde de cálcio, sódio, magnésio, ferro e alumínio. É um dos principais constituintes da rocha eclogito e é comum em chaminés de kimberlito, como as chaminés diamantíferas da Iacútia, na Rússia. O nome vem do grego para uva verde, por causa da cor."
+      }
+    },
+    "diopside": {
+      "formula": "CaMgSi₂O₆",
+      "hardness": "5.5–6.5",
+      "system": "Monoclinic",
+      "streakColor": "#e2e6dc",
+      "en": {
+        "streak": "White to grey-green",
+        "about": "A calcium magnesium pyroxene found in skarns, in kimberlite and peridotite, and in the Earth's mantle. Chromium colours the deep green gem variety, chrome diopside; its grains near kimberlite pipes are a sign that prospectors use when they look for diamonds. The name comes from the Greek for double appearance."
+      },
+      "pt-PT": {
+        "streak": "Branco a verde-acinzentado",
+        "about": "Uma piroxena de cálcio e magnésio que se encontra em skarns, em kimberlito e peridotito e no manto da Terra. O crómio dá cor à variedade gema verde-escura, o diópsido de crómio; os seus grãos perto de chaminés de kimberlito são um indício que os prospetores usam quando procuram diamantes. O nome vem do grego para dupla aparência."
+      }
+    },
+    "aegirine": {
+      "formula": "NaFe³⁺Si₂O₆",
+      "hardness": "6",
+      "system": "Monoclinic",
+      "streakColor": "#cdc8a9",
+      "en": {
+        "streak": "Pale yellowish grey",
+        "about": "A sodium iron pyroxene of igneous rocks that are rich in alkalis, such as nepheline syenite. It was first described from Norway and is named after Ægir, the Scandinavian god of the sea. An older name, acmite, comes from the Greek for point, for its pointed crystals."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-amarelado claro",
+        "about": "Uma piroxena de sódio e ferro das rochas ígneas ricas em álcalis, como o sienito nefelínico. Foi descrita pela primeira vez na Noruega e deve o nome a Ægir, o deus escandinavo do mar. Um nome mais antigo, acmite, vem do grego para ponta, por causa dos seus cristais pontiagudos."
+      }
+    },
+    "epidote": {
+      "formula": "Ca₂Al₂(Fe³⁺,Al)(SiO₄)(Si₂O₇)O(OH)",
+      "hardness": "6–7",
+      "system": "Monoclinic",
+      "streakColor": "#dedcd5",
+      "en": {
+        "streak": "Greyish white",
+        "about": "A silicate of calcium, aluminium and iron, usually a yellowish, pistachio green. It forms in metamorphic rocks and where hot fluids alter igneous rocks, and it is the green part of the ornamental rock unakite. Knappenwand, in Austria, is known for long, dark green crystals."
+      },
+      "pt-PT": {
+        "streak": "Branco-acinzentado",
+        "about": "Um silicato de cálcio, alumínio e ferro, geralmente de um verde amarelado, cor de pistácio. Forma-se em rochas metamórficas e onde fluidos quentes alteram rochas ígneas, e é a parte verde da rocha ornamental unakite. Knappenwand, na Áustria, é conhecida pelos cristais longos, verde-escuros."
+      }
+    },
+    "clinozoisite": {
+      "formula": "Ca₂Al₃(SiO₄)(Si₂O₇)O(OH)",
+      "hardness": "6.5",
+      "system": "Monoclinic",
+      "streakColor": "#dedcd5",
+      "en": {
+        "streak": "Greyish white",
+        "about": "A calcium aluminium silicate with the same formula as zoisite but monoclinic crystals, which is what its name records. It forms in low- to medium-grade metamorphic rocks and where plagioclase feldspar alters. Good crystals come from the Tirol, in Austria."
+      },
+      "pt-PT": {
+        "streak": "Branco-acinzentado",
+        "about": "Um silicato de cálcio e alumínio com a mesma fórmula da zoisite, mas com cristais monoclínicos, e é isso que o nome regista. Forma-se em rochas metamórficas de grau baixo a médio e onde a plagioclase se altera. Há bons cristais no Tirol, na Áustria."
+      }
+    },
+    "vesuvianite": {
+      "formula": "Ca₁₀(Mg,Fe)₂Al₄(SiO₄)₅(Si₂O₇)₂(OH,F)₄",
+      "hardness": "6–7",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium aluminium silicate, also called idocrase. It was first found in blocks thrown out by Mount Vesuvius, and Abraham Gottlob Werner named it after the volcano in 1795. It forms where limestone is altered by the heat of nearby magma. Californite is a jade-like variety."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio e alumínio, também chamado idocrase. Foi encontrada pela primeira vez em blocos expelidos pelo Vesúvio, e Abraham Gottlob Werner deu-lhe o nome do vulcão em 1795. Forma-se onde o calcário é alterado pelo calor de um magma próximo. A californite é uma variedade parecida com jade."
+      }
+    },
+    "zoisite": {
+      "formula": "Ca₂Al₃(SiO₄)(Si₂O₇)O(OH)",
+      "hardness": "6–7",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium aluminium silicate of metamorphic rocks. Blue-violet tanzanite and pink thulite are varieties of it. It was described in 1805 and named after the naturalist Sigmund Zois, who received specimens from the Saualpe, in Austria, and saw that the mineral was unknown."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio e alumínio das rochas metamórficas. A tanzanite, azul-violeta, e a tulite, cor-de-rosa, são variedades suas. Foi descrita em 1805 e deve o nome ao naturalista Sigmund Zois, que recebeu exemplares do Saualpe, na Áustria, e percebeu que o mineral era desconhecido."
+      }
+    },
+    "rhodonite": {
+      "formula": "CaMn₃Mn(Si₅O₁₅)",
+      "hardness": "5.5–6.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A pink to rose-red manganese silicate, often with black patches of manganese oxides. It has long been an ornamental stone: material from the Urals was used for the tomb of Tsarina Maria Alexandrovna in St Petersburg. The name comes from the Greek for rose."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de manganês cor-de-rosa a vermelho-rosado, muitas vezes com manchas negras de óxidos de manganês. É há muito uma pedra ornamental: material dos Urais serviu para o túmulo da czarina Maria Alexandrovna, em São Petersburgo. O nome vem do grego para rosa."
+      }
+    },
+    "piemontite": {
+      "formula": "Ca₂(Al,Mn³⁺,Fe³⁺)₃(SiO₄)(Si₂O₇)O(OH)",
+      "hardness": "6–6.5",
+      "system": "Monoclinic",
+      "streakColor": "#b4574d",
+      "en": {
+        "streak": "Reddish",
+        "about": "A silicate of calcium, aluminium and manganese, close to epidote in composition, that leaves a reddish streak. It forms in metamorphic rocks and in manganese deposits. It is named after Piedmont, the region of north-western Italy."
+      },
+      "pt-PT": {
+        "streak": "Avermelhado",
+        "about": "Um silicato de cálcio, alumínio e manganês, de composição próxima da do epídoto, que deixa um traço avermelhado. Forma-se em rochas metamórficas e em depósitos de manganês. Deve o nome ao Piemonte, a região do noroeste de Itália."
+      }
+    },
+    "benitoite": {
+      "formula": "BaTiSi₃O₉",
+      "hardness": "6–6.5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A blue silicate of barium and titanium, found in 1907 in San Benito County, California, by a prospector who took it for sapphire. It glows blue under short-wave ultraviolet light. Gem-quality crystals come only from that area, and it has been the state gem of California since 1985."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato azul de bário e titânio, encontrado em 1907 no condado de San Benito, na Califórnia, por um prospetor que o tomou por safira. Brilha a azul sob luz ultravioleta de onda curta. Os cristais de qualidade gema vêm apenas dessa zona, e é a gema oficial da Califórnia desde 1985."
+      }
+    },
+    "sugilite": {
+      "formula": "KNa₂(Fe,Mn,Al)₂Li₃Si₁₂O₃₀",
+      "hardness": "5.5–6.5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A pink to purple silicate of potassium, sodium, lithium, iron and manganese. It was described in 1944 from Iwagi Islet, in Japan, by the petrologist Ken-ichi Sugi, whose name it bears. It is also mined at the Wessels mine, a manganese deposit in South Africa."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato cor-de-rosa a púrpura de potássio, sódio, lítio, ferro e manganês. Foi descrita em 1944 no ilhéu de Iwagi, no Japão, pelo petrólogo Ken-ichi Sugi, de quem tem o nome. É também extraída na mina Wessels, um depósito de manganês na África do Sul."
+      }
+    },
+    "titanite": {
+      "formula": "CaTiSiO₅",
+      "hardness": "5–5.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium titanium silicate, also called sphene, from the Greek for wedge. It is a common minor mineral of granite-like rocks and pegmatites. It splits light into colours more strongly than diamond, and geologists use the uranium and lead in it to date rocks."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio e titânio, também chamado esfena, do grego para cunha. É um mineral acessório comum em rochas do tipo do granito e em pegmatitos. Decompõe a luz em cores com mais força do que o diamante, e os geólogos usam o urânio e o chumbo que contém para datar rochas."
+      }
+    },
+    "charoite": {
+      "formula": "K(Ca,Na)₂Si₄O₁₀(OH,F)·H₂O",
+      "hardness": "5–6",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lavender to purple silicate of potassium, calcium and sodium, first described in 1978. It is reported only from the Murun massif in Yakutia, Siberia, where it formed at the contact of syenite with limestone. Its name is linked to the Chara River, about 70 km away. It is cut and polished as an ornamental stone."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de potássio, cálcio e sódio, de cor lavanda a púrpura, descrito pela primeira vez em 1978. Só é conhecida no maciço de Murun, na Iacútia, Sibéria, onde se formou no contacto de sienito com calcário. O nome está ligado ao rio Chara, a cerca de 70 km. É cortada e polida como pedra ornamental."
+      }
+    },
+    "grandidierite": {
+      "formula": "(Mg,Fe²⁺)Al₃(BO₃)(SiO₄)O₂",
+      "hardness": "7.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A bluish-green silicate of magnesium, aluminium and boron, first found in 1902 in southern Madagascar. It shows three different colours depending on the direction from which it is viewed. It is named after Alfred Grandidier, a French explorer who studied the natural history of Madagascar."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato verde-azulado de magnésio, alumínio e boro, encontrado pela primeira vez em 1902 no sul de Madagáscar. Mostra três cores diferentes conforme a direção de onde é observada. Deve o nome a Alfred Grandidier, explorador francês que estudou a história natural de Madagáscar."
+      }
+    },
+    "clinochlore": {
+      "formula": "(Mg,Fe²⁺)₅Al(Si₃Al)O₁₀(OH)₈",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#e9ede2",
+      "en": {
+        "streak": "Greenish white to white",
+        "about": "A soft, usually green silicate of magnesium, iron and aluminium. It forms where hot fluids alter minerals such as amphibole, pyroxene and biotite, and it is found in chlorite schist and serpentinite. The name comes from the Greek for oblique and green."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado a branco",
+        "about": "Um silicato macio, geralmente verde, de magnésio, ferro e alumínio. Forma-se onde fluidos quentes alteram minerais como anfíbola, piroxena e biotite, e encontra-se em xisto clorítico e serpentinito. O nome vem do grego para oblíquo e verde."
+      }
+    },
+    "tanzanite": {
+      "formula": "Ca₂Al₃(SiO₄)(Si₂O₇)O(OH)",
+      "hardness": "6.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The blue to violet variety of zoisite, coloured by small amounts of vanadium. It is found only near the Mererani Hills in Tanzania, where it was discovered in 1967; the jeweller Tiffany & Co. gave it its name in 1968. Untreated stones show brown, blue and violet from different directions."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade azul a violeta da zoisite, corada por pequenas quantidades de vanádio. Só se encontra perto dos montes Mererani, na Tanzânia, onde foi descoberta em 1967; a joalharia Tiffany & Co. deu-lhe o nome em 1968. As pedras não tratadas mostram castanho, azul e violeta conforme a direção."
+      }
+    },
+    "nephrite": {
+      "formula": "Ca₂(Mg,Fe)₅Si₈O₂₂(OH)₂",
+      "hardness": "6–6.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of the amphiboles tremolite and actinolite, and one of the two minerals called jade; the other is jadeite. Khotan, in Xinjiang, was the main source for much of Chinese history. In New Zealand it is pounamu, which the Māori made into tools, weapons and ornaments. Its name comes from the Latin for kidney stone."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade das anfíbolas tremolite e actinolite e um dos dois minerais a que se chama jade; o outro é a jadeíte. Khotan, em Xinjiang, foi a principal origem durante grande parte da história da China. Na Nova Zelândia é o pounamu, com que os maoris fizeram ferramentas, armas e ornamentos. O nome vem do latim para pedra dos rins."
+      }
+    },
+    "jeremejevite": {
+      "formula": "Al₆B₅O₁₅(F,OH)₃",
+      "hardness": "6.5–7.5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An aluminium borate, colourless, yellowish or blue, first described in 1883 from Mount Soktui, in Siberia. It is named after the Russian mineralogist Pavel Eremeev. It is a rare mineral of granite pegmatites, and gem crystals have come from Namibia."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato de alumínio, incolor, amarelado ou azul, descrito pela primeira vez em 1883 no monte Soktui, na Sibéria. Deve o nome ao mineralogista russo Pavel Eremeev. É um mineral raro dos pegmatitos graníticos, e da Namíbia vieram cristais de qualidade gema."
+      }
+    },
+    "celadonite": {
+      "formula": "K(Mg,Fe²⁺)(Fe³⁺,Al)Si₄O₁₀(OH)₂",
+      "hardness": "2",
+      "system": "Monoclinic",
+      "streakColor": "#e3ebdf",
+      "en": {
+        "streak": "Greenish white",
+        "about": "A soft green mica of potassium, magnesium and iron that lines and fills the gas bubbles of altered basalt lavas. With glauconite, it is one of the two minerals used to make the pigment green earth. Its name comes from the French céladon, sea green."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado",
+        "about": "Uma mica verde e macia de potássio, magnésio e ferro que reveste e preenche as bolhas de gás de lavas basálticas alteradas. Com a glauconite, é um dos dois minerais usados para fazer o pigmento terra verde. O nome vem do francês céladon, verde-mar."
+      }
+    },
+    "saponite": {
+      "formula": "(Ca₀.₅,Na)₀.₃(Mg,Fe²⁺)₃(Si,Al)₄O₁₀(OH)₂·4H₂O",
+      "hardness": "1–2",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A very soft, magnesium-rich clay mineral of the smectite group. It is plastic when wet and brittle when dry, and it fills gas bubbles in basalt and cracks in serpentinite. Its name comes from the Latin for soap, which it resembles; it was described from the Lizard, in Cornwall."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de argila muito macio, rico em magnésio, do grupo das esmectites. É plástica quando húmida e quebradiça quando seca, e preenche bolhas de gás no basalto e fendas no serpentinito. O nome vem do latim para sabão, com que se parece; foi descrita na península de Lizard, na Cornualha."
+      }
+    },
+    "analcime": {
+      "formula": "NaAlSi₂O₆·H₂O",
+      "hardness": "5–5.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated sodium aluminium silicate usually counted among the zeolites, although its structure is closer to the feldspathoids. Its crystals are typically trapezohedra that look almost cubic. The name comes from the Greek for weak, for the weak electric charge it gains when heated or rubbed."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato hidratado de sódio e alumínio que costuma ser contado entre os zeólitos, embora a sua estrutura esteja mais próxima dos feldspatoides. Os cristais são tipicamente trapezoedros de aspeto quase cúbico. O nome vem do grego para fraco, pela fraca carga elétrica que ganha quando é aquecida ou esfregada."
+      }
+    },
+    "chabazite-ca": {
+      "formula": "Ca₂Al₄Si₈O₂₄·13H₂O",
+      "hardness": "4–5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A common zeolite whose rhombohedral crystals look almost like cubes. It grows in cavities of basalt and other volcanic rocks, and also forms in lake beds where volcanic glass alters. Its name comes from chabazios, an ancient Greek name for a stone; the ending -Ca marks calcium as its main extra element."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um zeólito comum cujos cristais romboédricos quase parecem cubos. Cresce em cavidades do basalto e de outras rochas vulcânicas, e forma-se também em depósitos de lagos onde o vidro vulcânico se altera. O nome vem de chabazios, antigo nome grego de uma pedra; a terminação -Ca indica o cálcio como principal elemento adicional."
+      }
+    },
+    "stilbite-ca": {
+      "formula": "NaCa₄(Si₂₇Al₉)O₇₂·28H₂O",
+      "hardness": "3.5–4",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zeolite of sodium and calcium whose thin crystals group into sheaves and bow-tie shapes. It grows at low temperature in cavities of basalt; the Deccan Traps of western India are the most prolific source. The name comes from the Greek for to shine, for its pearly lustre."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um zeólito de sódio e cálcio cujos cristais finos se agrupam em feixes e em forma de laço. Cresce a baixa temperatura em cavidades do basalto; os Trapps do Decão, no oeste da Índia, são a origem mais abundante. O nome vem do grego para brilhar, por causa do seu brilho nacarado."
+      }
+    },
+    "natrolite": {
+      "formula": "Na₂Al₂Si₃O₁₀·2H₂O",
+      "hardness": "5–5.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium zeolite that grows in cavities of basalt, where it is one of the last minerals to form. It also fills seams in granite, gneiss and syenite. The name comes from natron, for its sodium, and the Greek for stone."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um zeólito de sódio que cresce em cavidades do basalto, onde é um dos últimos minerais a formar-se. Também preenche fendas em granito, gnaisse e sienito. O nome vem de natron, pelo sódio que contém, e do grego para pedra."
+      }
+    },
+    "mesolite": {
+      "formula": "Na₂Ca₂Al₆Si₉O₃₀·8H₂O",
+      "hardness": "5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zeolite of sodium and calcium that commonly forms hair-like tufts and sprays of fibres in cavities of basalt and other volcanic rocks. Its name, from the Greek for middle, marks a composition between those of natrolite and scolecite."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um zeólito de sódio e cálcio que forma muitas vezes tufos finos como cabelos e feixes de fibras em cavidades do basalto e de outras rochas vulcânicas. O nome, do grego para meio, assinala uma composição intermédia entre as da natrolite e da escolecite."
+      }
+    },
+    "okenite": {
+      "formula": "Ca₁₀Si₁₈O₄₆·18H₂O",
+      "hardness": "4.5–5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated calcium silicate that often forms white 'cotton balls' of fine, bendable, fragile fibres inside basalt geodes. It was first described in 1828 from Disko Island, in Greenland, and is named after the German naturalist Lorenz Oken. Many specimens come from Maharashtra, in India."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio hidratado que forma muitas vezes «bolas de algodão» brancas, de fibras finas, flexíveis e frágeis, dentro de geodes de basalto. Foi descrita pela primeira vez em 1828 na ilha de Disko, na Gronelândia, e deve o nome ao naturalista alemão Lorenz Oken. Muitos exemplares vêm de Maharashtra, na Índia."
+      }
+    },
+    "fluorapophyllite-k": {
+      "formula": "KCa₄Si₈O₂₀(F,OH)·8H₂O",
+      "hardness": "4.5–5",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated silicate of potassium and calcium, and the member of the apophyllite group in which fluorine predominates. It grows in the gas bubbles of basalt; fine crystals come from the Poona district of India and from Iceland. Apophyllite comes from the Greek for 'it flakes off', because it flakes apart when heated."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato hidratado de potássio e cálcio, e o membro do grupo da apofilite em que predomina o flúor. Cresce nas bolhas de gás do basalto; há belos cristais no distrito de Poona, na Índia, e na Islândia. Apofilite vem do grego para «desfaz-se em folhas», porque se esfolia quando é aquecida."
+      }
+    },
+    "pectolite": {
+      "formula": "NaCa₂Si₃O₈(OH)",
+      "hardness": "4.5–5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium calcium silicate that grows in cavities of basalt and also occurs in nepheline syenite. Its name comes from the Greek for compact, for the way it resists being ground to powder. Blue pectolite from the Dominican Republic is sold as larimar."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de sódio e cálcio que cresce em cavidades do basalto e existe também em sienito nefelínico. O nome vem do grego para compacto, pela forma como resiste a ser reduzida a pó. A pectolite azul da República Dominicana é vendida como larimar."
+      }
+    },
+    "cavansite": {
+      "formula": "Ca(VO)Si₄O₁₀·4H₂O",
+      "hardness": "3–4",
+      "system": "Orthorhombic",
+      "streakColor": "#dfe8ef",
+      "en": {
+        "streak": "Bluish white",
+        "about": "A bright blue silicate named after its ingredients: calcium, vanadium and silicon. The vanadium gives the colour. It was first found in 1967 in Malheur County, Oregon, but remarkable specimens come from basalt quarries around Pune, in India. Pentagonite has the same composition and a different structure."
+      },
+      "pt-PT": {
+        "streak": "Branco-azulado",
+        "about": "Um silicato azul-vivo com o nome dos seus ingredientes: cálcio, vanádio e silício. É o vanádio que lhe dá a cor. Foi encontrada pela primeira vez em 1967 no condado de Malheur, no Oregon, mas os exemplares notáveis vêm de pedreiras de basalto perto de Pune, na Índia. A pentagonite tem a mesma composição e uma estrutura diferente."
+      }
+    },
+    "pentagonite": {
+      "formula": "Ca(VO)Si₄O₁₀·4H₂O",
+      "hardness": "3–4",
+      "system": "Orthorhombic",
+      "streakColor": "#dfe8ef",
+      "en": {
+        "streak": "Bluish white",
+        "about": "A greenish-blue calcium vanadium silicate with the same composition as cavansite but a different crystal structure, and the rarer of the two. It is named for its twinned crystals, which join in fives and look five-sided. It was first described in 1973 from Lake Owyhee State Park, in Oregon."
+      },
+      "pt-PT": {
+        "streak": "Branco-azulado",
+        "about": "Um silicato de cálcio e vanádio azul-esverdeado, com a mesma composição da cavansite mas com outra estrutura cristalina, e o mais raro dos dois. Deve o nome aos seus cristais geminados, que se juntam aos cinco e parecem ter cinco lados. Foi descrita pela primeira vez em 1973 no Lake Owyhee State Park, no Oregon."
+      }
+    },
+    "larimar": {
+      "formula": "NaCa₂Si₃O₈(OH)",
+      "hardness": "4.5–5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A blue variety of pectolite found only in the Dominican Republic, near Barahona. Copper in place of some calcium gives the colour, which can fade with too much light and heat. Miguel Méndez named it in 1974 from his daughter's name, Larissa, and mar, the Spanish for sea."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade azul de pectolite que só se encontra na República Dominicana, perto de Barahona. A cor deve-se ao cobre que substitui algum cálcio e pode desvanecer-se com demasiada luz e calor. Miguel Méndez deu-lhe o nome em 1974, a partir do nome da filha, Larissa, e de mar, em espanhol."
+      }
+    },
+    "peridot": {
+      "formula": "(Mg,Fe)₂SiO₄",
+      "hardness": "6.5–7",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The yellow-green gem variety of olivine, rich in magnesium; its iron gives the colour. It occurs in lavas and in the pieces of mantle rock they carry up, and also in some meteorites. It was mined on Zabargad island, in the Red Sea, from about 300 BCE; the main source today is in Arizona."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade de olivina com qualidade de gema, verde-amarelada, rica em magnésio; é o ferro que lhe dá a cor. Encontra-se em lavas e nos fragmentos de rocha do manto que elas trazem, e também em alguns meteoritos. Foi extraída na ilha de Zabargad, no mar Vermelho, desde cerca de 300 a.C.; hoje a principal origem fica no Arizona."
+      }
+    },
+    "blue-lace-agate": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A pale blue and white agate, that is, a banded chalcedony, which is a fine-grained form of quartz. Its bands swirl and zigzag in a pattern like lace. It fills veins in volcanic rock, and the main source is Namibia."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma ágata azul-clara e branca, ou seja, uma calcedónia com bandas, que é uma forma de quartzo de grão fino. As bandas ondulam e ziguezagueiam num padrão que lembra renda. Preenche filões em rocha vulcânica, e a principal origem é a Namíbia."
+      }
+    },
+    "kutnohorite": {
+      "formula": "CaMn(CO₃)₂",
+      "hardness": "3.5–4",
+      "system": "Trigonal",
+      "streakColor": "#f3e4df",
+      "en": {
+        "streak": "White to pale pink",
+        "about": "A carbonate of calcium and manganese, related to dolomite. Manganese gives it pink shades and iron turns it brown. It forms in manganese-rich sediments and is named after Kutná Hora, in the Czech Republic."
+      },
+      "pt-PT": {
+        "streak": "Branco a rosa-pálido",
+        "about": "Um carbonato de cálcio e manganês, aparentado com a dolomite. O manganês dá-lhe tons rosados e o ferro torna-o castanho. Forma-se em sedimentos ricos em manganês e deve o nome a Kutná Hora, na República Checa."
+      }
+    },
+    "ammolite": {
+      "formula": "CaCO₃",
+      "hardness": "3.5–4.5",
+      "system": "Orthorhombic",
+      "en": {
+        "about": "The iridescent fossil shell of ammonites, made mostly of the mineral aragonite. Its colours come from light interfering in stacked thin plates of the shell, not from pigment. Gem material comes mainly from the Bearpaw Formation in Alberta, Canada, and it is Alberta's official gemstone."
+      },
+      "pt-PT": {
+        "about": "A concha fóssil iridescente de amonites, feita sobretudo do mineral aragonite. As cores resultam da interferência da luz em finas lâminas empilhadas da concha, e não de pigmentos. O material com qualidade de gema vem sobretudo da Formação Bearpaw, em Alberta, no Canadá, e é a gema oficial de Alberta."
+      }
+    },
+    "carnelian": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A brownish-red variety of chalcedony, the fine-grained form of quartz, coloured by iron oxide. The Romans engraved it for signet rings because hot wax does not stick to it. The name goes back to the Latin for the cornel cherry, whose red fruit it resembles."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade vermelho-acastanhada de calcedónia, a forma de grão fino do quartzo, colorida por óxido de ferro. Os romanos gravavam-na em anéis de sinete porque a cera quente não se lhe agarra. O nome remonta ao latim para a cereja do corniso, cujo fruto vermelho faz lembrar."
+      }
+    },
+    "amber": {
+      "hardness": "2–2.5",
+      "system": "Amorphous",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Fossilised tree resin, not a true mineral. It can preserve insects, spiders and plant remains inside it. The Baltic region is the best-known source. Its Greek name, elektron, gave us the word electricity, because amber can hold a static charge."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Resina de árvore fossilizada, e não um verdadeiro mineral. Pode conservar no seu interior insetos, aranhas e restos de plantas. A região do Báltico é a origem mais conhecida. O seu nome grego, elektron, deu origem à palavra eletricidade, porque o âmbar consegue reter carga estática."
+      }
+    },
+    "gold": {
+      "formula": "Au",
+      "hardness": "2.5–3",
+      "system": "Cubic",
+      "streakColor": "#d4a82a",
+      "en": {
+        "streak": "Yellow",
+        "about": "A native metal found in quartz veins and as flakes, grains and nuggets in river gravels. It is the most malleable metal: one gram can be beaten into a sheet of about one square metre. It does not react with oxygen and resists most acids. About half of new gold becomes jewellery."
+      },
+      "pt-PT": {
+        "streak": "Amarelo",
+        "about": "Um metal nativo que se encontra em filões de quartzo e em palhetas, grãos e pepitas nos cascalhos dos rios. É o metal mais maleável: um grama pode ser batido até formar uma folha de cerca de um metro quadrado. Não reage com o oxigénio e resiste à maioria dos ácidos. Cerca de metade do ouro novo vai para joalharia."
+      }
+    },
+    "platinum": {
+      "formula": "Pt",
+      "hardness": "4–4.5",
+      "system": "Cubic",
+      "streakColor": "#c9c9c6",
+      "en": {
+        "streak": "Greyish white",
+        "about": "A native metal, found mostly as grains and nuggets in river deposits and often alloyed with other metals of its group. Its name comes from the Spanish platina, a diminutive of the word for silver. Its largest use is in catalytic converters, and South Africa mines most of the world's supply."
+      },
+      "pt-PT": {
+        "streak": "Branco-acinzentado",
+        "about": "Um metal nativo, encontrado sobretudo em grãos e pepitas nos depósitos dos rios e muitas vezes em liga com outros metais do seu grupo. O nome vem do espanhol platina, diminutivo da palavra para prata. O seu maior uso é nos catalisadores dos automóveis, e a África do Sul extrai a maior parte da produção mundial."
+      }
+    },
+    "osmium": {
+      "formula": "Os",
+      "hardness": "6–7",
+      "system": "Hexagonal",
+      "streakColor": "#8a8d90",
+      "en": {
+        "streak": "Grey",
+        "about": "A bluish-grey metal of the platinum group, found in nature alloyed with iridium. It is the densest stable element, more than 22 times as dense as water. Its name comes from the Greek for smell, after the odour of its oxide. It hardens the alloys used for fountain pen nib tips."
+      },
+      "pt-PT": {
+        "streak": "Cinzento",
+        "about": "Um metal cinzento-azulado do grupo da platina, que na natureza aparece em liga com o irídio. É o elemento estável mais denso, mais de 22 vezes mais denso do que a água. O nome vem do grego para cheiro, por causa do odor do seu óxido. Endurece as ligas usadas nas pontas dos aparos das canetas de tinta permanente."
+      }
+    },
+    "laurite": {
+      "formula": "RuS₂",
+      "hardness": "7.5",
+      "system": "Cubic",
+      "streakColor": "#4a4b4f",
+      "en": {
+        "streak": "Dark grey",
+        "about": "An iron-black ruthenium sulphide of the pyrite group. It forms in ultramafic igneous rocks and collects in the sands and gravels worn from them, alongside platinum minerals. It was found in Borneo in 1866 and named after Laura Joy, wife of the American chemist Charles A. Joy."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-escuro",
+        "about": "Um sulfureto de ruténio negro como ferro, do grupo da pirite. Forma-se em rochas ígneas ultramáficas e acumula-se nas areias e cascalhos que delas resultam, junto de minerais de platina. Foi encontrada no Bornéu em 1866 e deve o nome a Laura Joy, mulher do químico americano Charles A. Joy."
+      }
+    },
+    "zircon": {
+      "formula": "ZrSiO₄",
+      "hardness": "7.5",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zirconium silicate found as an accessory mineral in many kinds of rock. It holds traces of uranium, which lets geologists date it: grains from the Jack Hills, in Western Australia, are about 4.4 billion years old, the oldest minerals dated on Earth. The name comes from the Persian for gold-hued."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de zircónio que aparece como mineral acessório em muitos tipos de rocha. Contém vestígios de urânio, o que permite datá-lo: os grãos de Jack Hills, na Austrália Ocidental, têm cerca de 4,4 mil milhões de anos e são os minerais mais antigos datados na Terra. O nome vem do persa para cor de ouro."
+      }
+    },
+    "sulphur": {
+      "formula": "S",
+      "hardness": "1.5–2.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A native element that forms lemon-yellow crystals near volcanoes and hot springs, and in salt domes. It burns with a blue flame and, once molten, turns dark red above 200 °C. Its old name is brimstone. Most of it is made into sulphuric acid for fertilisers."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um elemento nativo que forma cristais amarelo-limão junto de vulcões e nascentes termais, e em domos salinos. Arde com chama azul e, fundido, torna-se vermelho-escuro acima de 200 °C. A maior parte é transformada em ácido sulfúrico para adubos."
+      }
+    },
+    "cristobalite": {
+      "formula": "SiO₂",
+      "hardness": "6–7",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A form of silica with the same formula as quartz but a different crystal structure, stable only above 1470 °C. It persists in cooled volcanic rocks and makes the white inclusions of snowflake obsidian. It is named after Cerro San Cristóbal, in Mexico."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma forma de sílica com a mesma fórmula do quartzo mas outra estrutura cristalina, estável apenas acima de 1470 °C. Conserva-se em rochas vulcânicas arrefecidas e forma as inclusões brancas da obsidiana floco de neve. Deve o nome ao Cerro San Cristóbal, no México."
+      }
+    },
+    "tridymite": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A high-temperature form of silica that grows as tiny plates in cavities of volcanic rocks. Its name comes from the Greek for triplet, because its crystals often grow as three-part twins. It also occurs in stony meteorites, and the Curiosity rover found it on Mars."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma forma de sílica de alta temperatura que cresce em pequenas placas nas cavidades de rochas vulcânicas. O nome vem do grego para trigémeo, porque os cristais formam muitas vezes maclas de três partes. Existe também em meteoritos rochosos, e o rover Curiosity encontrou-a em Marte."
+      }
+    },
+    "sanidine": {
+      "formula": "KAlSi₃O₈",
+      "hardness": "6",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The high-temperature form of potassium feldspar, found in volcanic rocks such as rhyolite and trachyte. When it cools slowly it turns into orthoclase. Because it is rich in potassium, its crystals are used to date layers of volcanic ash."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A forma de alta temperatura do feldspato de potássio, presente em rochas vulcânicas como o riólito e o traquito. Quando arrefece devagar transforma-se em ortoclase. Por ser rica em potássio, os seus cristais servem para datar camadas de cinza vulcânica."
+      }
+    },
+    "anorthite": {
+      "formula": "CaAl₂Si₂O₈",
+      "hardness": "6",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The calcium end member of the plagioclase feldspars. Pure anorthite is rare on Earth, but it makes up much of the highlands of the Moon. Its name comes from the Greek for not upright, after its oblique crystals. It was first described in 1823, from Italy."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O termo cálcico dos feldspatos plagioclásicos. A anortite pura é rara na Terra, mas constitui grande parte das terras altas da Lua. O nome vem do grego para não direito, por causa dos seus cristais oblíquos. Foi descrita pela primeira vez em 1823, em Itália."
+      }
+    },
+    "augite": {
+      "formula": "(Ca,Na)(Mg,Fe,Al,Ti)(Si,Al)₂O₆",
+      "hardness": "5.5–6",
+      "system": "Monoclinic",
+      "streakColor": "#dfe6d8",
+      "en": {
+        "streak": "Greenish white",
+        "about": "A pyroxene, black, brown or greenish, that is an essential part of basalt and gabbro. It splits along two directions that meet at nearly a right angle. The name comes from the Greek for brightness, although most specimens are dull."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado",
+        "about": "Uma piroxena preta, castanha ou esverdeada, constituinte essencial do basalto e do gabro. Parte-se segundo duas direções que se cruzam quase em ângulo reto. O nome vem do grego para brilho, embora a maioria dos exemplares seja baça."
+      }
+    },
+    "leucite": {
+      "formula": "KAlSi₂O₆",
+      "hardness": "5.5–6",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A potassium aluminium silicate from lavas rich in potassium and poor in silica, such as those of Vesuvius. Its crystals look cubic, with 24 faces, and it was once called white garnet. The name comes from the Greek for white."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de potássio e alumínio das lavas ricas em potássio e pobres em sílica, como as do Vesúvio. Os seus cristais parecem cúbicos, com 24 faces, e já lhe chamaram granada branca. O nome vem do grego para branco."
+      }
+    },
+    "enstatite": {
+      "formula": "MgSiO₃",
+      "hardness": "5–6",
+      "system": "Orthorhombic",
+      "streakColor": "#9a9a98",
+      "en": {
+        "streak": "Grey",
+        "about": "A magnesium pyroxene and an essential mineral of the peridotite of the Earth's mantle. It is common in stony and iron meteorites and has been detected around distant stars. An emerald-green variety coloured by chromium is cut as a gem."
+      },
+      "pt-PT": {
+        "streak": "Cinzento",
+        "about": "Uma piroxena de magnésio e um mineral essencial do peridotito do manto terrestre. É comum em meteoritos rochosos e metálicos e já foi detetada em torno de estrelas distantes. Uma variedade verde-esmeralda, colorida pelo crómio, é lapidada como gema."
+      }
+    },
+    "pseudobrookite": {
+      "formula": "Fe₂TiO₅",
+      "hardness": "6",
+      "system": "Orthorhombic",
+      "streakColor": "#6b4a2e",
+      "en": {
+        "streak": "Brown",
+        "about": "An iron and titanium oxide that grows as striated prisms and needles in cavities of titanium-rich volcanic rocks. Its name means false brookite, because it looks misleadingly like that mineral. It was first described in 1878 from Uroi Hill, in Romania."
+      },
+      "pt-PT": {
+        "streak": "Castanho",
+        "about": "Um óxido de ferro e titânio que cresce em prismas e agulhas estriados nas cavidades de rochas vulcânicas ricas em titânio. O nome significa falsa brookite, porque se confunde com esse mineral. Foi descrita pela primeira vez em 1878, no monte Uroi, na Roménia."
+      }
+    },
+    "hercynite": {
+      "formula": "FeAl₂O₄",
+      "hardness": "7.5",
+      "system": "Cubic",
+      "streakColor": "#2f4a3a",
+      "en": {
+        "streak": "Dark green",
+        "about": "A hard oxide of iron and aluminium. It forms in iron-rich clay sediments changed by strong heat and pressure, and in mafic igneous rocks; being hard, it also survives in river sands. The name comes from Hercynia Silva, an old Latin name for forested mountains."
+      },
+      "pt-PT": {
+        "streak": "Verde-escuro",
+        "about": "Um óxido duro de ferro e alumínio. Forma-se em sedimentos argilosos ricos em ferro transformados por calor e pressão intensos, e em rochas ígneas máficas; por ser dura, conserva-se também nas areias dos rios. O nome vem de Hercynia Silva, antigo nome latino de montanhas cobertas de floresta."
+      }
+    },
+    "opal": {
+      "formula": "SiO₂·nH₂O",
+      "hardness": "5.5–6",
+      "system": "Amorphous",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Hydrated silica with no crystal structure, usually 6 to 10 per cent water. In precious opal, tiny silica spheres packed in regular order diffract light into flashes of colour. It is the national gemstone of Australia, the main source of precious opal."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Sílica hidratada sem estrutura cristalina, em geral com 6 a 10 por cento de água. Na opala preciosa, minúsculas esferas de sílica dispostas de forma regular difratam a luz em clarões de cor. É a gema nacional da Austrália, a principal origem da opala preciosa."
+      }
+    },
+    "black-opal": {
+      "formula": "SiO₂·nH₂O",
+      "hardness": "5.5–6",
+      "system": "Amorphous",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Opal with a dark body, from dark grey to blue-black, that shows play of colour. The main source is Lightning Ridge, in New South Wales, Australia. Like all opal, it is hydrated silica without a crystal structure."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Opala de fundo escuro, do cinzento-escuro ao preto-azulado, que mostra jogo de cores. A principal origem é Lightning Ridge, na Nova Gales do Sul, na Austrália. Como toda a opala, é sílica hidratada sem estrutura cristalina."
+      }
+    },
+    "fire-opal": {
+      "formula": "SiO₂·nH₂O",
+      "hardness": "5.5–6",
+      "system": "Amorphous",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A transparent to translucent opal with a yellow, orange or red body colour. It usually shows no play of colour, though some stones give bright green flashes. The best-known source is Querétaro, in Mexico."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma opala transparente a translúcida, de cor de fundo amarela, laranja ou vermelha. Em geral não mostra jogo de cores, embora algumas pedras deem clarões verdes vivos. A origem mais conhecida é Querétaro, no México."
+      }
+    },
+    "boulder-opal": {
+      "formula": "SiO₂·nH₂O",
+      "hardness": "5.5–6",
+      "system": "Amorphous",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Opal found as fracture fillings and concretions in a dark, silica-rich ironstone. It occurs in western Queensland, Australia, mostly around Jundah and Quilpie. The opal itself is hydrated silica without a crystal structure."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Opala que preenche fraturas e forma concreções numa rocha ferruginosa escura e rica em sílica. Ocorre no oeste de Queensland, na Austrália, sobretudo em redor de Jundah e Quilpie. A opala em si é sílica hidratada sem estrutura cristalina."
+      }
+    },
+    "labradorite": {
+      "formula": "(Ca,Na)(Al,Si)₄O₈",
+      "hardness": "6–6.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A plagioclase feldspar known for labradorescence, flashes of colour produced by very thin layers inside the crystal. It is named after Labrador, in Canada, where it was first identified. Spectrolite is a variety with a richer range of colours, mined in Finland."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um feldspato plagioclásico conhecido pela labradorescência, clarões de cor produzidos por camadas muito finas no interior do cristal. Deve o nome ao Labrador, no Canadá, onde foi identificada pela primeira vez. A espectrolite é uma variedade com uma gama de cores mais rica, extraída na Finlândia."
+      }
+    },
+    "sunstone": {
+      "formula": "(Ca,Na)(Al,Si)₄O₈",
+      "hardness": "6–6.5",
+      "system": "Triclinic",
+      "en": {
+        "about": "A feldspar gem, usually yellow, orange or brown, with a spangled sheen. The glitter is light reflecting off tiny flat inclusions of hematite, goethite or copper. Oregon sunstone owes its colour to copper and is the state gemstone of Oregon."
+      },
+      "pt-PT": {
+        "about": "Um feldspato usado como gema, em geral amarelo, laranja ou castanho, com um brilho cintilante. A cintilação é a luz refletida em minúsculas inclusões planas de hematite, goethite ou cobre. A pedra do sol do Oregon deve a cor ao cobre e é a gema oficial desse estado."
+      }
+    },
+    "fire-agate": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of chalcedony with fire-like iridescent flashes. Its brown colour and its flashes come from layers of iron oxide, goethite or limonite, within the chalcedony. It is found in Mexico and the south-western United States. Despite the name, it is not a true agate."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de calcedónia com clarões iridescentes que lembram o fogo. A cor castanha e os clarões vêm de camadas de óxido de ferro, goethite ou limonite, dentro da calcedónia. Encontra-se no México e no sudoeste dos Estados Unidos. Apesar do nome, não é uma verdadeira ágata."
+      }
+    },
+    "moss-agate": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Chalcedony with green or brown inclusions that look like moss. It has no bands, so it is not a true agate, and it holds no plant matter: the moss is made of other minerals. It was once called Mocha stone, after the city of Mokha in Yemen."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Calcedónia com inclusões verdes ou castanhas que parecem musgo. Não tem bandas, por isso não é uma verdadeira ágata, e não contém matéria vegetal: o musgo é feito de outros minerais. Já foi chamada pedra de Moca, por causa da cidade de Moca, no Iémen."
+      }
+    },
+    "rainbow-obsidian": {
+      "hardness": "5–6",
+      "system": "Amorphous",
+      "en": {
+        "about": "A variety of obsidian, the natural glass formed when lava cools too quickly for crystals to grow. Its coloured stripes come from light interfering with tiny aligned rods of the mineral hedenbergite. It comes from Mexico. Like all obsidian, it breaks with very sharp edges."
+      },
+      "pt-PT": {
+        "about": "Uma variedade de obsidiana, o vidro natural que se forma quando a lava arrefece depressa demais para crescerem cristais. As suas faixas coloridas resultam da interferência da luz em minúsculos bastonetes alinhados do mineral hedenbergite. Vem do México. Como toda a obsidiana, parte-se em arestas muito cortantes."
+      }
+    },
+    "onyx": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of chalcedony with parallel bands, typically black and white. Carvers use the layers for cameos, so that the figure contrasts with the background. Most black onyx on sale is artificially coloured. The name comes from the Greek for fingernail."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de calcedónia com bandas paralelas, tipicamente pretas e brancas. Os gravadores aproveitam as camadas para fazer camafeus, de modo que a figura contraste com o fundo. A maior parte do ónix preto à venda é colorida artificialmente. O nome vem do grego para unha."
+      }
+    },
+    "laguna-agate": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A banded agate from Ojo Laguna, in Chihuahua, Mexico, with vivid bands of red, orange, pink or purple. It formed as nodules in the volcanic rock andesite. Many stones show shadow banding: shadows that seem to move across the bands as the viewing angle changes."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma ágata com bandas de Ojo Laguna, em Chihuahua, no México, de cores vivas: vermelho, laranja, rosa ou roxo. Formou-se em nódulos na rocha vulcânica andesito. Muitas pedras mostram bandas de sombra: sombras que parecem deslocar-se pelas bandas quando muda o ângulo de observação."
+      }
+    },
+    "smithsonite": {
+      "formula": "ZnCO₃",
+      "hardness": "4.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zinc carbonate that forms where zinc ores weather, usually as rounded, grape-like masses rather than crystals. It comes in many colours, among them apple-green, blue, pink and yellow. It is named after the English scientist James Smithson, who first identified it in 1802."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de zinco que se forma onde os minérios de zinco se alteram, em geral em massas arredondadas como cachos e não em cristais. Aparece em muitas cores, entre elas verde-maçã, azul, rosa e amarelo. Deve o nome ao cientista inglês James Smithson, que a identificou pela primeira vez em 1802."
+      }
+    },
+    "hemimorphite": {
+      "formula": "Zn₄Si₂O₇(OH)₂·H₂O",
+      "hardness": "4.5–5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zinc silicate whose crystals end in different faces at each tip, which is what its name refers to. It forms where zinc ores weather near the surface and is an important ore of zinc. It was long taken for the same mineral as smithsonite, and both were called calamine."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de zinco cujos cristais terminam em faces diferentes em cada extremidade, e é a isso que o nome se refere. Forma-se onde os minérios de zinco se alteram perto da superfície e é um minério de zinco importante. Durante muito tempo foi tomada pelo mesmo mineral que a smithsonite, e ambas eram chamadas calamina."
+      }
+    },
+    "hydrozincite": {
+      "formula": "Zn₅(CO₃)₂(OH)₆",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A soft zinc carbonate, also called zinc bloom, that forms crusts and chalky masses where zinc ores weather and on the walls of old mine workings. Under ultraviolet light it glows pale blue to lilac. It was first described in 1853 from Bad Bleiberg, in Austria."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de zinco macio, também chamado flor de zinco, que forma crostas e massas terrosas onde os minérios de zinco se alteram e nas paredes de minas antigas. Sob luz ultravioleta brilha em azul-pálido a lilás. Foi descrita pela primeira vez em 1853, em Bad Bleiberg, na Áustria."
+      }
+    },
+    "aurichalcite": {
+      "formula": "(Zn,Cu)₅(CO₃)₂(OH)₆",
+      "hardness": "2",
+      "system": "Monoclinic",
+      "streakColor": "#b9d9e3",
+      "en": {
+        "streak": "Light blue",
+        "about": "A soft carbonate of zinc and copper that grows as tufts, sprays and crusts of pale green to light blue crystals. It forms where copper and zinc ores weather. Its name recalls orichalcum, the fabled metal of the Atlantis legend."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro",
+        "about": "Um carbonato macio de zinco e cobre que cresce em tufos, feixes e crostas de cristais verde-pálidos a azul-claros. Forma-se onde os minérios de cobre e zinco se alteram. O nome evoca o oricalco, o metal fabuloso da lenda da Atlântida."
+      }
+    },
+    "rosasite": {
+      "formula": "(Cu,Zn)₂CO₃(OH)₂",
+      "hardness": "4",
+      "system": "Monoclinic",
+      "streakColor": "#a9d6cf",
+      "en": {
+        "streak": "Light blue or green",
+        "about": "A blue to green carbonate of copper and zinc that grows as rounded balls and crusts of radiating needles. It forms where copper and zinc ores weather. It was discovered in 1908 at the Rosas mine, in Sardinia, which gave it its name."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro ou verde",
+        "about": "Um carbonato de cobre e zinco, azul a verde, que cresce em esferas e crostas de agulhas radiadas. Forma-se onde os minérios de cobre e zinco se alteram. Foi descoberta em 1908 na mina de Rosas, na Sardenha, que lhe deu o nome."
+      }
+    },
+    "willemite": {
+      "formula": "Zn₂SiO₄",
+      "hardness": "5.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A zinc silicate that glows green under ultraviolet light. It is best known from Franklin and Sterling Hill, New Jersey, where it was an ore of zinc. Synthetic willemite was the light-giving powder of the first fluorescent tubes. It is named after King William I of the Netherlands."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de zinco que brilha em verde sob luz ultravioleta. É mais conhecida em Franklin e Sterling Hill, em Nova Jérsia, onde foi minério de zinco. A willemite sintética foi o pó luminoso das primeiras lâmpadas fluorescentes. Deve o nome ao rei Guilherme I dos Países Baixos."
+      }
+    },
+    "zincite": {
+      "formula": "(Zn,Mn)O",
+      "hardness": "4",
+      "system": "Hexagonal",
+      "streakColor": "#e09a3a",
+      "en": {
+        "streak": "Yellowish orange",
+        "about": "The natural form of zinc oxide, orange to deep red from traces of manganese and iron. It was a major zinc ore at Franklin and Sterling Hill, New Jersey, and well-formed crystals are rare in nature. It served as the detector crystal in early radio sets."
+      },
+      "pt-PT": {
+        "streak": "Laranja-amarelado",
+        "about": "A forma natural do óxido de zinco, laranja a vermelho-escuro devido a vestígios de manganês e ferro. Foi um minério de zinco importante em Franklin e Sterling Hill, em Nova Jérsia, e os cristais bem formados são raros na natureza. Serviu de cristal detetor nos primeiros aparelhos de rádio."
+      }
+    },
+    "anglesite": {
+      "formula": "PbSO₄",
+      "hardness": "2.5–3",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lead sulphate that forms where galena, a lead sulphide, weathers in the upper parts of ore veins. It is about two thirds lead by weight. It is named after the island of Anglesey, in Wales, where it was first recognised in 1783 at the Parys copper mine."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de chumbo que se forma onde a galena, um sulfureto de chumbo, se altera na parte superior dos filões. Tem cerca de dois terços de chumbo em peso. Deve o nome à ilha de Anglesey, no País de Gales, onde foi reconhecida pela primeira vez em 1783, na mina de cobre de Parys."
+      }
+    },
+    "cerussite": {
+      "formula": "PbCO₃",
+      "hardness": "3–3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lead carbonate and an important ore of lead. Its crystals often grow as twins that cross at nearly 60°, making six-rayed stars. The name comes from the Latin for white lead, the pigment of the old lead paints."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de chumbo e um minério de chumbo importante. Os seus cristais crescem muitas vezes em maclas que se cruzam a quase 60°, formando estrelas de seis raios. O nome vem do latim para alvaiade, o pigmento branco das antigas tintas de chumbo."
+      }
+    },
+    "crocoite": {
+      "formula": "PbCrO₄",
+      "hardness": "2.5–3",
+      "system": "Monoclinic",
+      "streakColor": "#e8922e",
+      "en": {
+        "streak": "Yellowish orange",
+        "about": "A lead chromate in which the element chromium was discovered in 1797. Its name comes from the Greek for saffron, after its colour. Dundas, in Tasmania, is a leading source, and it is Tasmania's mineral emblem. It is toxic, as it contains lead and hexavalent chromium."
+      },
+      "pt-PT": {
+        "streak": "Laranja-amarelado",
+        "about": "Um cromato de chumbo no qual o elemento crómio foi descoberto em 1797. O nome vem do grego para açafrão, por causa da cor. Dundas, na Tasmânia, é uma das principais origens, e é o emblema mineral da Tasmânia. É tóxica, pois contém chumbo e crómio hexavalente."
+      }
+    },
+    "wulfenite": {
+      "formula": "PbMoO₄",
+      "hardness": "3",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lead molybdate that grows as thin tabular crystals, yellow, orange or deep red. It forms where lead deposits weather. Named after the Austrian mineralogist Franz Xaver von Wulfen, it is the state mineral of Arizona, where the Red Cloud Mine yields deep red crystals."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um molibdato de chumbo que cresce em cristais tabulares finos, amarelos, laranja ou vermelho-escuros. Forma-se onde os depósitos de chumbo se alteram. Com o nome do mineralogista austríaco Franz Xaver von Wulfen, é o mineral oficial do Arizona, onde a mina Red Cloud dá cristais vermelho-escuros."
+      }
+    },
+    "vanadinite": {
+      "formula": "Pb₅(VO₄)₃Cl",
+      "hardness": "3–4",
+      "system": "Hexagonal",
+      "streakColor": "#b08a3c",
+      "en": {
+        "streak": "Brownish yellow",
+        "about": "A lead vanadate with chlorine that forms short six-sided prisms, usually bright red or orange-red. It grows where lead ores weather, especially in dry climates, and is one of the main ores of vanadium. It was found in Mexico in 1801; Mibladen, in Morocco, is a locality prized by collectors."
+      },
+      "pt-PT": {
+        "streak": "Amarelo-acastanhado",
+        "about": "Um vanadato de chumbo com cloro que forma prismas curtos de seis lados, em geral de um vermelho vivo ou vermelho-alaranjado. Cresce onde os minérios de chumbo se alteram, sobretudo em climas secos, e é um dos principais minérios de vanádio. Foi encontrada no México em 1801; Mibladen, em Marrocos, é uma localidade muito apreciada pelos colecionadores."
+      }
+    },
+    "papagoite": {
+      "formula": "CaCuAlSi₂O₆(OH)₃",
+      "hardness": "5–5.5",
+      "system": "Monoclinic",
+      "streakColor": "#a8cbe6",
+      "en": {
+        "streak": "Light blue",
+        "about": "A rare, bright blue silicate of calcium, copper and aluminium. It was discovered in 1960 at Ajo, in Arizona, and is named after the Papago people who live in that region. It is also found in South Africa and Namibia."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro",
+        "about": "Um silicato raro, de azul vivo, com cálcio, cobre e alumínio. Foi descoberta em 1960 em Ajo, no Arizona, e deve o nome ao povo Papago, que habita essa região. Também se encontra na África do Sul e na Namíbia."
+      }
+    },
+    "cornetite": {
+      "formula": "Cu₃(PO₄)(OH)₃",
+      "hardness": "4.5",
+      "system": "Orthorhombic",
+      "en": {
+        "about": "A deep blue to greenish-blue copper phosphate that forms where copper deposits weather near the surface. It was discovered in 1917 and is named after the Belgian geologist Jules Cornet. Known localities include the Star of the Congo mine, near Lubumbashi."
+      },
+      "pt-PT": {
+        "about": "Um fosfato de cobre, de azul-escuro a azul-esverdeado, que se forma onde os jazigos de cobre se alteram perto da superfície. Foi descoberta em 1917 e deve o nome ao geólogo belga Jules Cornet. Entre as localidades conhecidas está a mina Estrela do Congo, perto de Lubumbashi."
+      }
+    },
+    "halite": {
+      "formula": "NaCl",
+      "hardness": "2–2.5",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Rock salt, the natural form of sodium chloride. It is left behind when seawater or salt lakes dry up, in beds that can be hundreds of metres thick. Its name comes from the Greek word for salt."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O sal-gema, a forma natural do cloreto de sódio. Fica depositado quando a água do mar ou de lagos salgados se evapora, em camadas que podem ter centenas de metros de espessura. O nome vem da palavra grega para sal."
+      }
+    },
+    "sylvite": {
+      "formula": "KCl",
+      "hardness": "2",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Potassium chloride in mineral form, with crystals very like those of rock salt. It tastes salty with a clear bitterness. Its main use is as a potassium fertiliser, and the largest source is in Saskatchewan, Canada."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O cloreto de potássio em forma mineral, com cristais muito parecidos com os do sal-gema. Tem sabor salgado com um amargo nítido. Serve sobretudo como adubo de potássio, e a maior fonte fica no Saskatchewan, no Canadá."
+      }
+    },
+    "carnallite": {
+      "formula": "KMgCl₃·6H₂O",
+      "hardness": "2.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated chloride of potassium and magnesium left by evaporating seas. It draws so much moisture from the air that it dissolves itself, so specimens are kept in airtight containers. It is mined for both potassium and magnesium."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um cloreto hidratado de potássio e magnésio deixado por mares em evaporação. Absorve tanta humidade do ar que acaba por se dissolver, por isso os exemplares guardam-se em recipientes herméticos. É explorada para obter potássio e magnésio."
+      }
+    },
+    "kieserite": {
+      "formula": "MgSO₄·H₂O",
+      "hardness": "3.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A magnesium sulphate with a single water molecule, common in salt deposits left by seas. It is used as a fertiliser and to make Epsom salt. In 2005 the Mars Express orbiter found signs of it in Valles Marineris, a great canyon on Mars."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de magnésio com uma só molécula de água, comum nos depósitos de sal deixados por mares. É usada como adubo e para fazer sal de Epsom. Em 2005, a sonda Mars Express encontrou indícios dela em Valles Marineris, um grande desfiladeiro de Marte."
+      }
+    },
+    "epsomite": {
+      "formula": "MgSO₄·7H₂O",
+      "hardness": "2–2.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Natural Epsom salt, a magnesium sulphate holding seven molecules of water. It is named after Epsom, in England, where it was long known from the mineral waters. It dissolves readily in water and usually grows as crusts, for example on cave walls."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O sal de Epsom natural, um sulfato de magnésio com sete moléculas de água. Deve o nome a Epsom, em Inglaterra, onde era conhecido há muito pelas águas minerais. Dissolve-se facilmente em água e cresce geralmente em crostas, por exemplo nas paredes de grutas."
+      }
+    },
+    "thenardite": {
+      "formula": "Na₂SO₄",
+      "hardness": "2.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium sulphate without water that forms in dry lake beds in arid regions. In humid air it slowly takes up water and turns into mirabilite. It was first described in 1825 from a saltworks in Spain and named after the French chemist Louis Jacques Thénard."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de sódio sem água que se forma em leitos de lagos secos de regiões áridas. Em ar húmido absorve água aos poucos e transforma-se em mirabilite. Foi descrita em 1825, numas salinas em Espanha, e deve o nome ao químico francês Louis Jacques Thénard."
+      }
+    },
+    "mirabilite": {
+      "formula": "Na₂SO₄·10H₂O",
+      "hardness": "1.5–2",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium sulphate full of water, also known as Glauber's salt, that crystallises around salty springs and lakes. In dry air it quickly loses its water and crumbles into a white powder. The name comes from the Latin for \"wonderful salt\", the phrase Johann Glauber used for it."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de sódio cheio de água, também chamado sal de Glauber, que cristaliza junto de nascentes e lagos salgados. Em ar seco perde depressa a água e desfaz-se num pó branco. O nome vem do latim para «sal maravilhoso», a expressão que Johann Glauber lhe deu."
+      }
+    },
+    "glauberite": {
+      "formula": "Na₂Ca(SO₄)₂",
+      "hardness": "2.5–3",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sulphate of sodium and calcium found in dry salt lakes and other evaporite deposits. It dissolves so easily that crystals often vanish and leave hollow casts of their shape, or are replaced by gypsum. It was first described in 1808 from a mine in Castile-La Mancha, Spain."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de sódio e cálcio que se encontra em lagos salgados secos e noutros depósitos evaporíticos. Dissolve-se tão facilmente que os cristais muitas vezes desaparecem e deixam moldes ocos, ou são substituídos por gesso. Foi descrita em 1808 numa mina de Castela-Mancha, em Espanha."
+      }
+    },
+    "celestine": {
+      "formula": "SrSO₄",
+      "hardness": "3–3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A strontium sulphate named, from the Latin for celestial, after its occasional pale blue colour. It is one of the main sources of strontium, which is used in fireworks. The largest known geode, about 11 metres across, is a celestine geode on an island in Lake Erie, Ohio."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de estrôncio cujo nome, do latim para celestial, alude à cor azul-clara que por vezes tem. É uma das principais fontes de estrôncio, usado em fogo de artifício. O maior geode conhecido, com cerca de 11 metros de largura, é de celestite e fica numa ilha do lago Erie, no Ohio."
+      }
+    },
+    "baryte": {
+      "formula": "BaSO₄",
+      "hardness": "3–3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A barium sulphate, the main source of the element barium. Its name comes from the Greek for heavy. Most of it is ground up and added to the drilling mud of oil and gas wells to make the mud heavier."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de bário, a principal fonte do elemento bário. O nome vem do grego para pesado. A maior parte é moída e misturada na lama de perfuração dos poços de petróleo e gás, para a tornar mais pesada."
+      }
+    },
+    "selenite": {
+      "formula": "CaSO₄·2H₂O",
+      "hardness": "2",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The transparent, crystalline variety of gypsum. It contains no selenium: the name comes from the Greek for Moon. Some of the largest crystals ever found are selenite, among them a 12-metre one in the Cave of the Crystals at Naica, Mexico."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade transparente e cristalina do gesso. Não contém selénio: o nome vem do grego para Lua. Alguns dos maiores cristais alguma vez encontrados são de selenite, entre eles um de 12 metros na Gruta dos Cristais, em Naica, no México."
+      }
+    },
+    "pearl": {
+      "formula": "CaCO₃",
+      "hardness": "2.5–4.5",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Not a mineral but a gem grown inside the soft tissue of a living shelled mollusc. It is built of calcium carbonate, mainly aragonite, laid down in concentric layers. Most pearls sold today are cultured ones from pearl oysters and freshwater mussels."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Não é um mineral, mas uma gema que cresce no tecido mole de um molusco vivo com concha. É feita de carbonato de cálcio, sobretudo aragonite, depositado em camadas concêntricas. A maioria das pérolas à venda são de cultura, de ostras perlíferas e mexilhões de água doce."
+      }
+    },
+    "borax": {
+      "formula": "Na₂B₄O₅(OH)₄·8H₂O",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated sodium borate that was first found in dry lake beds in Tibet. It goes into glass, enamels and pottery glazes and serves as a flux for soldering metal. The famous \"twenty-mule teams\" once hauled it out of the deserts of California and Nevada."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato de sódio hidratado, encontrado primeiro em leitos de lagos secos no Tibete. Entra no vidro, nos esmaltes e nos vidrados de cerâmica e serve de fundente para soldar metais. As famosas atrelagens «de vinte mulas» transportavam-no outrora para fora dos desertos da Califórnia e do Nevada."
+      }
+    },
+    "ulexite": {
+      "formula": "NaCaB₅O₆(OH)₆·5H₂O",
+      "hardness": "2.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A borate of sodium and calcium that grows in silky white parallel fibres. The fibres carry light like optical fibres, so a polished slice shows on one face the image of whatever touches the other, which earned it the name TV rock. It is named after the German chemist Georg Ludwig Ulex."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato de sódio e cálcio que cresce em fibras paralelas, brancas e sedosas. As fibras conduzem a luz como fibras óticas, e uma fatia polida mostra numa face a imagem do que toca na outra, o que lhe valeu o nome de pedra-televisão. Deve o nome ao químico alemão Georg Ludwig Ulex."
+      }
+    },
+    "kernite": {
+      "formula": "Na₂B₄O₆(OH)₂·3H₂O",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated sodium borate, colourless to white, that dissolves in cold water. It was discovered in 1926 at Boron, in Kern County, California, which gave it its name. That mine was for a time its only known source; it is now also mined in Argentina and Turkey."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato de sódio hidratado, incolor a branco, que se dissolve em água fria. Foi descoberta em 1926 em Boron, no condado de Kern, na Califórnia, que lhe deu o nome. Essa mina foi durante algum tempo a única fonte conhecida; hoje também é explorada na Argentina e na Turquia."
+      }
+    },
+    "hydroboracite": {
+      "formula": "CaMgB₆O₈(OH)₆·3H₂O",
+      "hardness": "2–3",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated borate of calcium and magnesium, and a minor ore of boron. It was first described in 1834; fine material comes from the Inder deposit, in Kazakhstan. Its name points to the water it holds and to a supposed kinship with the mineral boracite."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borato hidratado de cálcio e magnésio e um minério secundário de boro. Foi descrita pela primeira vez em 1834; há bons exemplares do depósito de Inder, no Cazaquistão. O nome alude à água que contém e a um suposto parentesco com o mineral boracite."
+      }
+    },
+    "searlesite": {
+      "formula": "NaBSi₂O₅(OH)₂",
+      "hardness": "3.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium borosilicate discovered in 1914 at Searles Lake, California. It is named after John W. Searles, the pioneer who drilled the well that yielded the first sample. It mostly occurs as fine grains in lake sediments, often with altered volcanic ash, and rarely as visible crystals."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um borossilicato de sódio descoberto em 1914 no lago Searles, na Califórnia. Deve o nome a John W. Searles, o pioneiro que abriu o furo de onde saiu a primeira amostra. Ocorre sobretudo em grãos finos em sedimentos de lagos, muitas vezes com cinza vulcânica alterada, e raramente em cristais visíveis."
+      }
+    },
+    "trona": {
+      "formula": "Na₃(CO₃)(HCO₃)·2H₂O",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A sodium carbonate mineral left by evaporating lakes rather than seas. In the United States it is mined as the main source of sodium carbonate. The largest known deposit lies underground near Green River, Wyoming, where it settled in an ancient lake."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de carbonato de sódio deixado pela evaporação de lagos, e não de mares. Nos Estados Unidos é explorada como a principal fonte de carbonato de sódio. O maior jazigo conhecido fica no subsolo perto de Green River, no Wyoming, onde se depositou num lago antigo."
+      }
+    },
+    "nahcolite": {
+      "formula": "NaHCO₃",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Sodium bicarbonate in mineral form, soft and colourless or white. Its name spells out the elements it is made of: Na, H, C and O. It was first described in 1928 from a lava tunnel on Mount Vesuvius, and also settles out of hot springs and salt lakes."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O bicarbonato de sódio em forma mineral, macio e incolor ou branco. O nome soletra os elementos de que é feito: Na, H, C e O. Foi descrita pela primeira vez em 1928, num túnel de lava do Vesúvio, e também se deposita em nascentes termais e lagos salgados."
+      }
+    },
+    "gaylussite": {
+      "formula": "Na₂Ca(CO₃)₂·5H₂O",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated carbonate of sodium and calcium that forms in alkaline lakes. It is unstable: it dries out in dry air and breaks down in water. It was first described in 1826 from Lagunillas, in Venezuela, and named after the French chemist Joseph Louis Gay-Lussac."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato hidratado de sódio e cálcio que se forma em lagos alcalinos. É instável: desidrata-se em ar seco e decompõe-se em água. Foi descrita pela primeira vez em 1826 em Lagunillas, na Venezuela, e deve o nome ao químico francês Joseph Louis Gay-Lussac."
+      }
+    },
+    "hanksite": {
+      "formula": "KNa₂₂(SO₄)₉(CO₃)₂Cl",
+      "hardness": "3–3.5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "One of only a handful of minerals that hold both sulphate and carbonate. It was first described in 1888 from Searles Lake, California, and named after Henry Garber Hanks, the first State Mineralogist of California. It tastes salty and sometimes glows pale yellow under ultraviolet light."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um dos poucos minerais que contêm ao mesmo tempo sulfato e carbonato. Foi descrita em 1888 no lago Searles, na Califórnia, e deve o nome a Henry Garber Hanks, o primeiro mineralogista do estado da Califórnia. Tem sabor salgado e por vezes brilha em amarelo-pálido sob luz ultravioleta."
+      }
+    },
+    "quartz": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Silicon dioxide, the second most common mineral in the Earth's rocky outer layer, of which it makes up about 12% by mass. It is the mineral that defines 7 on the Mohs scale. Squeezing a quartz crystal produces a voltage, an effect Jacques and Pierre Curie discovered in 1880."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Dióxido de silício, o segundo mineral mais comum na camada rochosa exterior da Terra, da qual constitui cerca de 12% em massa. É o mineral que define o 7 na escala de Mohs. Um cristal de quartzo comprimido produz uma tensão elétrica, efeito que Jacques e Pierre Curie descobriram em 1880."
+      }
+    },
+    "albite": {
+      "formula": "NaAlSi₃O₈",
+      "hardness": "6–6.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The sodium-rich member of the plagioclase feldspars, common in igneous rocks and in pegmatites. It is usually pure white, hence its name, from the Latin albus. Its crystals are almost always twinned, which often shows as fine parallel lines on their faces."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O membro rico em sódio dos feldspatos plagioclases, comum em rochas ígneas e em pegmatitos. É geralmente de um branco puro, daí o nome, do latim albus. Os cristais apresentam quase sempre maclas, que muitas vezes se veem como finas linhas paralelas nas faces."
+      }
+    },
+    "microcline": {
+      "formula": "KAlSi₃O₈",
+      "hardness": "6–6.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A potassium feldspar common in granite and pegmatites. Its name, from the Greek for small slope, refers to cleavage planes that meet at slightly off a right angle. Crystals reported from a Colorado mine measured about 50 by 36 by 14 metres, possibly among the largest crystals found."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um feldspato de potássio comum no granito e nos pegmatitos. O nome, do grego para pequena inclinação, alude aos planos de clivagem, que se cruzam num ângulo ligeiramente diferente do reto. Cristais de uma mina do Colorado mediam cerca de 50 por 36 por 14 metros, talvez dos maiores alguma vez encontrados."
+      }
+    },
+    "muscovite": {
+      "formula": "KAl₂(AlSi₃O₁₀)(OH)₂",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The most common mica, which splits into very thin, elastic, transparent sheets. The name comes from Muscovy glass, because medieval Russia used it in windows as a cheaper substitute for glass. Sheets of it can still replace glass in the windows of furnaces and ovens."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A mica mais comum, que se separa em folhas muito finas, elásticas e transparentes. O nome vem de «vidro da Moscóvia», porque a Rússia medieval a usava nas janelas como substituto mais barato do vidro. As suas folhas ainda podem substituir o vidro nas janelas de fornos e fornalhas."
+      }
+    },
+    "annite": {
+      "formula": "KFe₃AlSi₃O₁₀(OH)₂",
+      "hardness": "2.5–3",
+      "system": "Monoclinic",
+      "streakColor": "#e6dccb",
+      "en": {
+        "streak": "Brownish white",
+        "about": "The iron-rich end member of the biotite group of micas, the iron counterpart of phlogopite. It forms in igneous and metamorphic rocks that are poor in magnesium. It was first described in 1868 and is named after Cape Ann, in Massachusetts, where it was first noted."
+      },
+      "pt-PT": {
+        "streak": "Branco-acastanhado",
+        "about": "O termo extremo rico em ferro do grupo da biotite, das micas, e o equivalente em ferro da flogopite. Forma-se em rochas ígneas e metamórficas pobres em magnésio. Foi descrita pela primeira vez em 1868 e deve o nome ao cabo Ann, no Massachusetts, onde foi observada primeiro."
+      }
+    },
+    "phlogopite": {
+      "formula": "KMg₃(AlSi₃O₁₀)(F,OH)₂",
+      "hardness": "2–3",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The magnesium-rich mica, yellow, greenish or reddish brown. Its name comes from the Greek for fire-like, after its frequent reddish tint. It grows in marble formed from impure dolomite and in some igneous rocks; a crystal from the Lacey mine in Ontario was about 10 metres long."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A mica rica em magnésio, amarela, esverdeada ou castanho-avermelhada. O nome vem do grego para «semelhante ao fogo», pelo tom avermelhado que muitas vezes tem. Cresce em mármores formados a partir de dolomito impuro e em algumas rochas ígneas; um cristal da mina Lacey, no Ontário, tinha cerca de 10 metros de comprimento."
+      }
+    },
+    "beryl": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A beryllium aluminium silicate found mainly in granitic pegmatites, and an ore of beryllium. Pure beryl is colourless; impurities tint it, and emerald and aquamarine are among its varieties. Its six-sided crystals can reach several metres in size."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de berílio e alumínio que se encontra sobretudo em pegmatitos graníticos, e um minério de berílio. O berilo puro é incolor; as impurezas dão-lhe cor, e a esmeralda e a água-marinha estão entre as suas variedades. Os seus cristais de seis lados podem atingir vários metros."
+      }
+    },
+    "columbite-fe": {
+      "formula": "FeNb₂O₆",
+      "hardness": "6",
+      "system": "Orthorhombic",
+      "streakColor": "#2b2320",
+      "en": {
+        "streak": "Black to dark brown",
+        "about": "A black, dense oxide of iron and niobium found in pegmatites, and an ore of niobium. Niobium was once called columbium, after Columbia, a name for America, where the first specimens came from. Together with its tantalum-rich relative tantalite it is known as coltan."
+      },
+      "pt-PT": {
+        "streak": "Preto a castanho-escuro",
+        "about": "Um óxido de ferro e nióbio, preto e denso, que se encontra em pegmatitos, e um minério de nióbio. O nióbio chamou-se em tempos colúmbio, de Colúmbia, um nome da América, de onde vieram os primeiros exemplares. Juntamente com a tantalite, a sua parente rica em tântalo, é conhecida por coltan."
+      }
+    },
+    "amethyst": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The violet variety of quartz. Its colour comes from traces of iron together with natural irradiation. The name is Greek for \"not intoxicated\": the ancient Greeks wore it and carved drinking vessels from it in the belief that it kept drunkenness away."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade violeta do quartzo. A cor vem de vestígios de ferro juntamente com irradiação natural. O nome é grego e significa «não embriagado»: os antigos Gregos usavam-na e talhavam nela taças, por acreditarem que afastava a embriaguez."
+      }
+    },
+    "ametrine": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of quartz with purple and yellow-orange zones in the same crystal. Its name joins amethyst and citrine. Both colours come from traces of iron in different states, and almost all natural ametrine comes from Bolivia."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de quartzo com zonas roxas e amarelo-alaranjadas no mesmo cristal. O nome junta ametista e citrino. As duas cores vêm de vestígios de ferro em estados diferentes, e quase todo o ametrino natural vem da Bolívia."
+      }
+    },
+    "citrine": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The transparent yellow variety of quartz. Its name comes, through French, from the Latin citrus. Natural citrine is rare: most of what is sold is amethyst or smoky quartz turned yellow by heating, and most citrine comes from Brazil."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade amarela e transparente do quartzo. O nome vem, através do francês, do latim citrus. O citrino natural é raro: a maior parte do que se vende é ametista ou quartzo fumado que amarelece ao ser aquecido, e a maior parte do citrino vem do Brasil."
+      }
+    },
+    "rose-quartz": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A pink, translucent variety of quartz that grows in masses rather than in well-formed crystals. Its colour comes from microscopic fibres of a mineral related to dumortierite. It forms at high temperature in the quartz cores of pegmatites and is commonly used for carvings."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de quartzo rosada e translúcida, que cresce em massas e não em cristais bem formados. A cor vem de fibras microscópicas de um mineral aparentado com a dumortierite. Forma-se a alta temperatura nos núcleos de quartzo dos pegmatitos e é muito usada em escultura."
+      }
+    },
+    "emerald": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The green gem variety of beryl, coloured by traces of chromium or sometimes vanadium. Most emeralds hold many inclusions, so they are less tough than their hardness suggests. Colombia has historically been the world's largest producer."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade gema verde do berilo, corada por vestígios de crómio ou, por vezes, de vanádio. A maioria das esmeraldas tem muitas inclusões, pelo que são menos resistentes do que a dureza faria supor. A Colômbia tem sido, historicamente, o maior produtor mundial."
+      }
+    },
+    "aquamarine": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The pale blue to light green variety of beryl, coloured by traces of iron. Its name comes from the Latin for water of the sea. It forms mainly in granite pegmatites; the Dom Pedro is one of the famous aquamarines."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade do berilo de azul-pálido a verde-claro, corada por vestígios de ferro. O nome vem do latim para água do mar. Forma-se sobretudo em pegmatitos graníticos; a Dom Pedro é uma das águas-marinhas famosas."
+      }
+    },
+    "amazonite": {
+      "formula": "KAlSi₃O₈",
+      "hardness": "6–6.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The green to blue-green variety of the feldspar microcline. It is named after the Amazon River, although it is uncertain that the green stones once said to come from there were amazonite. It has been used in jewellery for over three thousand years, as finds from ancient Egypt show."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade verde a verde-azulada do feldspato microclina. Deve o nome ao rio Amazonas, embora não seja certo que as pedras verdes que se dizia virem de lá fossem amazonite. É usada em joalharia há mais de três mil anos, como mostram achados do Antigo Egito."
+      }
+    },
+    "moonstone": {
+      "formula": "(Na,K)AlSi₃O₈",
+      "hardness": "6–6.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A feldspar gem with a milky, bluish light that seems to come from inside the stone. The effect arises because light is diffracted by very thin alternating layers of two feldspars, orthoclase and albite. Most moonstone on the market today comes from Sri Lanka."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma gema de feldspato com uma luz leitosa e azulada que parece vir de dentro da pedra. O efeito nasce da difração da luz em camadas muito finas e alternadas de dois feldspatos, ortóclase e albite. A maior parte da pedra-da-lua à venda vem hoje do Sri Lanka."
+      }
+    },
+    "bloodstone": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "en": {
+        "about": "Also called heliotrope: a fine-grained form of quartz, classically green chalcedony spotted with red jasper that contains the iron mineral hematite. The red spots can look like drops of blood, which gave it its name. The classic stone comes mainly from the Deccan Traps of India."
+      },
+      "pt-PT": {
+        "about": "Também chamado heliotrópio: uma forma de quartzo de grão fino, classicamente calcedónia verde salpicada de jaspe vermelho que contém o mineral de ferro hematite. As manchas vermelhas lembram gotas de sangue, o que lhe deu o nome. A pedra clássica vem sobretudo dos Trapps do Decão, na Índia."
+      }
+    },
+    "red-beryl": {
+      "formula": "Be₃Al₂Si₆O₁₈",
+      "hardness": "7.5–8",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A red variety of beryl, coloured by manganese, and one of the rarest minerals on Earth. Maynard Bixby discovered it in 1904 in the Thomas Range of Utah, and most gem-quality stones come from Utah's Wah Wah Mountains. Most crystals are under a centimetre long."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade vermelha do berilo, corada por manganês, e um dos minerais mais raros da Terra. Maynard Bixby descobriu-a em 1904 na serra Thomas, no Utah, e a maior parte das pedras com qualidade de gema vem dos montes Wah Wah, também no Utah. A maioria dos cristais tem menos de um centímetro."
+      }
+    },
+    "rutilated-quartz": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Quartz that encloses needle-like crystals of the mineral rutile, also known as Venus' hair stone. The needles mostly look golden, but can be silver, copper-red or black. Inclusions often lower a crystal's value; here they are what the stone is prized for."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Quartzo que encerra cristais em forma de agulha do mineral rútilo, também conhecido por cabelos de Vénus. As agulhas são quase sempre douradas, mas podem ser prateadas, vermelho-cobre ou pretas. As inclusões costumam baixar o valor de um cristal; aqui são precisamente o que se aprecia na pedra."
+      }
+    },
+    "erythrite": {
+      "formula": "Co₃(AsO₄)₂·8H₂O",
+      "hardness": "1.5–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#e79aa6",
+      "en": {
+        "streak": "Pale red to pink",
+        "about": "A pink to crimson cobalt arsenate, also called cobalt bloom. It forms as a coating where cobalt ores weather, so prospectors used it as a guide to cobalt and native silver. The name comes from the Greek for red."
+      },
+      "pt-PT": {
+        "streak": "Vermelho-claro a rosa",
+        "about": "Um arseniato de cobalto rosa a carmesim, também chamado flor de cobalto. Forma-se como revestimento onde os minérios de cobalto se alteram, e por isso servia aos prospetores de guia para o cobalto e a prata nativa. O nome vem do grego para vermelho."
+      }
+    },
+    "annabergite": {
+      "formula": "Ni₃(AsO₄)₂·8H₂O",
+      "hardness": "1.5–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#d5ead0",
+      "en": {
+        "streak": "Pale green to white",
+        "about": "An apple-green nickel arsenate that forms where nickel and cobalt ores weather. It is named after Annaberg, in Saxony, Germany. Nickel and cobalt can replace each other in it, so it grades into pink erythrite."
+      },
+      "pt-PT": {
+        "streak": "Verde-claro a branco",
+        "about": "Um arseniato de níquel verde-maçã que se forma onde os minérios de níquel e cobalto se alteram. Deve o nome a Annaberg, na Saxónia, Alemanha. O níquel e o cobalto podem substituir-se um ao outro, pelo que passa gradualmente à eritrite, cor-de-rosa."
+      }
+    },
+    "cobaltite": {
+      "formula": "CoAsS",
+      "hardness": "5.5",
+      "system": "Orthorhombic",
+      "streakColor": "#2f2f33",
+      "en": {
+        "streak": "Greyish black",
+        "about": "A mineral of cobalt, arsenic and sulphur, mined as a source of cobalt. The word cobalt comes from the German Kobold, a goblin: miners thought these ores bewitched because they smelted badly and gave off poisonous fumes. Fine crystals come from Tunaberg, in Sweden."
+      },
+      "pt-PT": {
+        "streak": "Preto-acinzentado",
+        "about": "Um mineral de cobalto, arsénio e enxofre, explorado como fonte de cobalto. A palavra cobalto vem do alemão Kobold, um duende: os mineiros julgavam estes minérios enfeitiçados, porque fundiam mal e libertavam fumos venenosos. Há belos cristais em Tunaberg, na Suécia."
+      }
+    },
+    "skutterudite": {
+      "formula": "CoAs₃",
+      "hardness": "5.5–6",
+      "system": "Cubic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "A cobalt arsenide mined mainly for cobalt and nickel. It is named after Skuterud, in Norway, where it was found in 1845. Cobalt from it went into smalt, a deep blue pigment."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "Um arsenieto de cobalto explorado sobretudo para obter cobalto e níquel. Deve o nome a Skuterud, na Noruega, onde foi encontrado em 1845. O seu cobalto servia para fazer esmalte de cobalto, um pigmento azul-escuro."
+      }
+    },
+    "nickeline": {
+      "formula": "NiAs",
+      "hardness": "5–5.5",
+      "system": "Hexagonal",
+      "streakColor": "#3a302b",
+      "en": {
+        "streak": "Pale brownish black",
+        "about": "A copper-coloured nickel arsenide. German miners called it Kupfernickel, the devil's copper, because it looked like copper ore but gave none; the metal nickel, first isolated from it, took its name from that word. It is rarely mined, as its arsenic makes smelting difficult."
+      },
+      "pt-PT": {
+        "streak": "Preto-acastanhado claro",
+        "about": "Um arsenieto de níquel cor de cobre. Os mineiros alemães chamavam-lhe Kupfernickel, o cobre do diabo, porque parecia minério de cobre mas não dava cobre nenhum; o metal níquel, isolado pela primeira vez a partir dele, herdou o nome. Raramente é explorado, porque o arsénio dificulta a fundição."
+      }
+    },
+    "gersdorffite": {
+      "formula": "NiAsS",
+      "hardness": "5.5",
+      "system": "Cubic",
+      "streakColor": "#2f2f33",
+      "en": {
+        "streak": "Greyish black",
+        "about": "A mineral of nickel, arsenic and sulphur found in hydrothermal veins with other nickel ores. It is named after Johann von Gersdorff, owner of the nickel mine at Schladming, in Austria, where it was first found. Cobalt can take the place of its nickel, so it grades into cobaltite."
+      },
+      "pt-PT": {
+        "streak": "Preto-acinzentado",
+        "about": "Um mineral de níquel, arsénio e enxofre que ocorre em filões hidrotermais com outros minérios de níquel. Deve o nome a Johann von Gersdorff, dono da mina de níquel de Schladming, na Áustria, onde foi encontrado pela primeira vez. O cobalto pode ocupar o lugar do níquel, e assim passa gradualmente à cobaltite."
+      }
+    },
+    "millerite": {
+      "formula": "NiS",
+      "hardness": "3–3.5",
+      "system": "Trigonal",
+      "streakColor": "#252b24",
+      "en": {
+        "streak": "Greenish black",
+        "about": "A brass-yellow nickel sulphide that usually grows as needles in radiating sprays, often in cavities in limestone; an old name for it is hair pyrites. It is named after the British mineralogist William Hallowes Miller, who first studied its crystals. It holds a higher share of nickel than pentlandite."
+      },
+      "pt-PT": {
+        "streak": "Preto-esverdeado",
+        "about": "Um sulfureto de níquel amarelo-latão que cresce quase sempre em agulhas dispostas em feixes radiados, muitas vezes em cavidades do calcário; um nome antigo é pirite capilar. Deve o nome ao mineralogista britânico William Hallowes Miller, o primeiro a estudar os seus cristais. Tem maior teor de níquel do que a pentlandite."
+      }
+    },
+    "carrollite": {
+      "formula": "CuCo₂S₄",
+      "hardness": "4.5–5.5",
+      "system": "Cubic",
+      "streakColor": "#2f2f33",
+      "en": {
+        "streak": "Grey-black",
+        "about": "A steel-grey sulphide of copper and cobalt that tarnishes easily to copper-red or violet-grey. It is named after Carroll County, Maryland, where it was first found. Large crystals come from the mines of Katanga, in the Democratic Republic of the Congo."
+      },
+      "pt-PT": {
+        "streak": "Preto-acinzentado",
+        "about": "Um sulfureto de cobre e cobalto cinzento-aço que facilmente ganha uma pátina vermelho-cobre ou cinzento-violeta. Deve o nome ao condado de Carroll, no Maryland, onde foi encontrado pela primeira vez. Os grandes cristais vêm das minas do Catanga, na República Democrática do Congo."
+      }
+    },
+    "heterogenite": {
+      "formula": "CoO(OH)",
+      "hardness": "3–5",
+      "system": "Hexagonal",
+      "streakColor": "#3d2a1e",
+      "en": {
+        "streak": "Dark brown",
+        "about": "A black cobalt oxide-hydroxide that forms where other cobalt minerals weather. It is an important ore of cobalt in Katanga; about 70% of the known mineral lies in the Democratic Republic of the Congo. Its name is Greek for \"of another kind\"."
+      },
+      "pt-PT": {
+        "streak": "Castanho-escuro",
+        "about": "Um óxido-hidróxido de cobalto negro que se forma onde outros minerais de cobalto se alteram. É um minério de cobalto importante no Catanga; cerca de 70% do mineral conhecido está na República Democrática do Congo. O nome vem do grego e significa «de outro género»."
+      }
+    },
+    "lazurite": {
+      "formula": "Na₇Ca(Al₆Si₆O₂₄)(SO₄)(S₃)·H₂O",
+      "hardness": "5–5.5",
+      "system": "Cubic",
+      "streakColor": "#3f6fd1",
+      "en": {
+        "streak": "Bright blue",
+        "about": "A deep blue silicate, long known as the blue mineral of lapis lazuli. Its colour comes from sulphur held in its structure, not from copper. It forms where limestone is altered by the heat of nearby magma, and exceptional crystals come from Sar-e-Sang, in Afghanistan."
+      },
+      "pt-PT": {
+        "streak": "Azul-vivo",
+        "about": "Um silicato azul-escuro, conhecido desde há muito como o mineral azul do lápis-lazúli. A cor vem do enxofre preso na sua estrutura, e não de cobre. Forma-se onde o calcário é alterado pelo calor de um magma próximo, e os cristais mais notáveis vêm de Sar-e-Sang, no Afeganistão."
+      }
+    },
+    "hauyne": {
+      "formula": "Na₃Ca(Si₃Al₃)O₁₂(SO₄)",
+      "hardness": "5.5–6",
+      "system": "Cubic",
+      "streakColor": "#e4ecf3",
+      "en": {
+        "streak": "Very pale blue to colourless",
+        "about": "A silicate of the sodalite group, often blue, found in volcanic rocks poor in silica such as phonolite. It was first described in 1807 from lavas of Vesuvius, in Italy, and is named after the French crystallographer René Just Haüy. It is sometimes cut as a gem."
+      },
+      "pt-PT": {
+        "streak": "Azul muito claro a incolor",
+        "about": "Um silicato do grupo da sodalite, muitas vezes azul, que ocorre em rochas vulcânicas pobres em sílica, como o fonólito. Foi descrita pela primeira vez em 1807 em lavas do Vesúvio, em Itália, e deve o nome ao cristalógrafo francês René Just Haüy. Por vezes é lapidada como gema."
+      }
+    },
+    "sodalite": {
+      "formula": "Na₈Al₆Si₆O₂₄Cl₂",
+      "hardness": "5.5–6",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A blue silicate named for the sodium it contains, widely used as an ornamental stone. It was first described in 1811 from the Ilímaussaq complex, in Greenland. Most sodalite glows orange under ultraviolet light."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato azul que deve o nome ao sódio que contém, muito usado como pedra ornamental. Foi descrita pela primeira vez em 1811 no complexo de Ilímaussaq, na Gronelândia. A maior parte da sodalite brilha em tons de laranja sob luz ultravioleta."
+      }
+    },
+    "nosean": {
+      "formula": "Na₈Al₆Si₆O₂₄(SO₄)·H₂O",
+      "hardness": "5.5",
+      "system": "Cubic",
+      "streakColor": "#e4ecf3",
+      "en": {
+        "streak": "Bluish white",
+        "about": "A sodium silicate that also holds sulphate, of the feldspathoid group. It occurs in volcanic rocks poor in silica, mainly phonolites, and grades into haüyne, which holds calcium. It was first described in 1815 from the Rhineland, in Germany, and is named after the German mineralogist Karl Wilhelm Nose."
+      },
+      "pt-PT": {
+        "streak": "Branco-azulado",
+        "about": "Um silicato de sódio que também contém sulfato, do grupo dos feldspatoides. Ocorre em rochas vulcânicas pobres em sílica, sobretudo fonólitos, e passa gradualmente à haüyna, que tem cálcio. Foi descrita pela primeira vez em 1815 na Renânia, na Alemanha, e deve o nome ao mineralogista alemão Karl Wilhelm Nose."
+      }
+    },
+    "nepheline": {
+      "formula": "(Na,K)AlSiO₄",
+      "hardness": "5.5–6",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A silicate of sodium and potassium found in igneous rocks poor in silica; it almost never occurs with quartz. Its name comes from the Greek for cloud, because a clear crystal turns cloudy in strong acid. It is used in place of feldspar to make glass."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de sódio e potássio das rochas ígneas pobres em sílica; quase nunca aparece junto de quartzo. O nome vem do grego para nuvem, porque um cristal límpido fica turvo em ácido forte. Usa-se em vez do feldspato no fabrico de vidro."
+      }
+    },
+    "meionite": {
+      "formula": "Ca₄Al₆Si₆O₂₄CO₃",
+      "hardness": "5–6",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The calcium-rich end member of the scapolite group of silicates, found mostly in marbles and other metamorphic rocks. It was first found in 1801 on Monte Somma, at Vesuvius, in Italy. Its name comes from the Greek for \"less\", because its crystals end in a less steep pyramid than those of vesuvianite."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O termo extremo rico em cálcio do grupo da escapolite, um grupo de silicatos; ocorre sobretudo em mármores e noutras rochas metamórficas. Foi encontrada pela primeira vez em 1801 no monte Somma, no Vesúvio, em Itália. O nome vem do grego para «menos», porque os seus cristais terminam numa pirâmide menos aguda do que os da vesuvianite."
+      }
+    },
+    "wollastonite": {
+      "formula": "CaSiO₃",
+      "hardness": "4.5–5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium silicate that forms where impure limestone is heated, often at the contact with an igneous intrusion. It is named after the English chemist William Hyde Wollaston. It resists heat and chemical attack, and is used in place of asbestos in floor tiles, insulating board and roofing."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de cálcio que se forma onde o calcário impuro é aquecido, muitas vezes no contacto com uma intrusão ígnea. Deve o nome ao químico inglês William Hyde Wollaston. Resiste ao calor e ao ataque químico, e usa-se em vez do amianto em ladrilhos de pavimento, placas isolantes e coberturas."
+      }
+    },
+    "forsterite": {
+      "formula": "Mg₂SiO₄",
+      "hardness": "7",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The magnesium-rich end member of the olivine series. Olivine rich in forsterite is the most abundant mineral in the Earth's upper mantle, and peridot is its gem variety. It has also been found in meteorites and in the comet dust brought back by the Stardust probe."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "O termo extremo rico em magnésio da série da olivina. A olivina rica em forsterite é o mineral mais abundante do manto superior da Terra, e o peridoto é a sua variedade usada como gema. Também foi encontrada em meteoritos e na poeira de cometa trazida pela sonda Stardust."
+      }
+    },
+    "spinel": {
+      "formula": "MgAl₂O₄",
+      "hardness": "7.5–8",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An oxide of magnesium and aluminium, cut as a gem in red, blue and other colours. Two famous \"rubies\" of the British Crown Jewels, the Black Prince's Ruby and the Timur Ruby, are in fact spinels. The name may come from the Latin for thorn, for its sharply pointed crystals."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um óxido de magnésio e alumínio, lapidado como gema em vermelho, azul e outras cores. Dois «rubis» famosos das Joias da Coroa britânica, o Rubi do Príncipe Negro e o Rubi de Timur, são na verdade espinelas. O nome virá do latim para espinho, por causa dos seus cristais pontiagudos."
+      }
+    },
+    "lapis-lazuli": {
+      "en": {
+        "about": "A deep blue rock, not a single mineral: mainly lazurite, with calcite and pyrite. It has been mined at Sar-i Sang, in Afghanistan, for more than 6,000 years. Ground to powder it gave ultramarine, the most expensive pigment of the Middle Ages and the Renaissance."
+      },
+      "pt-PT": {
+        "about": "Uma rocha azul-escura, e não um mineral único: sobretudo lazurite, com calcite e pirite. É extraída em Sar-i Sang, no Afeganistão, há mais de 6000 anos. Moída em pó dava o azul ultramarino, o pigmento mais caro da Idade Média e do Renascimento."
+      }
+    },
+    "hackmanite": {
+      "formula": "Na₈Al₆Si₆O₂₄Cl₂",
+      "hardness": "5.5–6",
+      "system": "Cubic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A variety of sodalite whose colour changes with light. Stones from Afghanistan and Myanmar start creamy white and turn violet to pink-red in sunlight, then fade again in the dark. Those from Greenland and Quebec are violet when freshly dug and soon fade to greyish or greenish white."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma variedade de sodalite cuja cor muda com a luz. As pedras do Afeganistão e de Mianmar começam por ser branco-creme e ficam violeta a vermelho-rosado ao sol, voltando a desbotar no escuro. As da Gronelândia e do Quebeque são violeta quando acabadas de extrair e depressa desbotam para branco-acinzentado ou esverdeado."
+      }
+    },
+    "pietersite": {
+      "formula": "SiO₂",
+      "hardness": "7",
+      "system": "Trigonal",
+      "en": {
+        "about": "A trade name for a variety of chalcedony, itself a variety of quartz, with a broken-up, swirling pattern in blue-grey, brown-red and yellow. Its shifting sheen comes from fibres of crocidolite, the same mineral that gives tiger's eye its sheen. It was first described in Namibia in 1962 and is also found in Henan, in China."
+      },
+      "pt-PT": {
+        "about": "Nome comercial de uma variedade de calcedónia, ela própria uma variedade de quartzo, com um padrão fragmentado e em remoinho, em cinzento-azulado, vermelho-acastanhado e amarelo. O brilho ondulante deve-se a fibras de crocidolite, como no olho-de-tigre. Foi descrita pela primeira vez na Namíbia em 1962 e também existe em Henan, na China."
+      }
+    },
+    "tugtupite": {
+      "formula": "Na₄AlBeSi₄O₁₂Cl",
+      "hardness": "4",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A silicate with beryllium, first found in 1957 in the Ilímaussaq complex, in Greenland, and named in 1962; so far only Greenland has given gem-quality stones. It is named after the place where it was found, a name that goes back to the Greenlandic word for reindeer. It glows crimson under ultraviolet light."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato com berílio, encontrado pela primeira vez em 1957 no complexo de Ilímaussaq, na Gronelândia, e batizado em 1962; até hoje só a Gronelândia deu pedras com qualidade de gema. Deve o nome ao lugar onde foi encontrada, um nome que remonta à palavra gronelandesa para rena. Brilha em carmesim sob luz ultravioleta."
+      }
+    },
+    "eudialyte": {
+      "formula": "Na₁₅Ca₆Fe₃Zr₃Si(Si₂₅O₇₃)(O,OH,H₂O)₃(Cl,OH)₂",
+      "hardness": "5–6",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A pink to red silicate of sodium, calcium, iron and zirconium, found in nepheline syenites. It was first described in 1819 from Greenland and is a minor ore of zirconium. Its name is Greek for \"easily dissolved\", because it dissolves readily in acids."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato rosa a vermelho de sódio, cálcio, ferro e zircónio, que ocorre em sienitos nefelínicos. Foi descrita pela primeira vez em 1819 na Gronelândia e é um minério secundário de zircónio. O nome vem do grego e significa «que se dissolve bem», porque se dissolve facilmente em ácidos."
+      }
+    },
+    "vivianite": {
+      "formula": "Fe²⁺₃(PO₄)₂·8H₂O",
+      "hardness": "1.5–2",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White, turning dark blue or brown",
+        "about": "An iron phosphate that is colourless to pale green when fresh and turns blue, then darker, once light reaches it. It grows in bogs and clays and can replace bones, teeth and shells buried there. Ground up it was the pigment blue ochre, used since Roman times and identified in a painting by Vermeer."
+      },
+      "pt-PT": {
+        "streak": "Branco, passando a azul-escuro ou castanho",
+        "about": "Um fosfato de ferro incolor a verde-claro quando fresco, que fica azul e depois mais escuro quando apanha luz. Cresce em turfeiras e argilas e pode substituir ossos, dentes e conchas aí enterrados. Moída, era o pigmento ocre azul, usado desde a época romana e identificado num quadro de Vermeer."
+      }
+    },
+    "metavivianite": {
+      "formula": "Fe²⁺Fe³⁺₂(PO₄)₂(OH)₂·6H₂O",
+      "system": "Triclinic",
+      "en": {
+        "about": "An iron phosphate that forms when vivianite oxidises, usually keeping the shape of the vivianite crystal it replaces. It was named in 1974 for that relationship, from material found in the Big Chief pegmatite, in South Dakota. It occurs in granite pegmatites and in bogs and soils."
+      },
+      "pt-PT": {
+        "about": "Um fosfato de ferro que se forma quando a vivianite se oxida, conservando em geral a forma do cristal de vivianite que substitui. Recebeu o nome em 1974 por causa dessa relação, a partir de material do pegmatito de Big Chief, no Dakota do Sul. Ocorre em pegmatitos graníticos e em turfeiras e solos."
+      }
+    },
+    "santabarbaraite": {
+      "formula": "Fe³⁺₃(PO₄)₂(OH)₃·5H₂O",
+      "system": "Amorphous",
+      "streakColor": "#c58a2c",
+      "en": {
+        "streak": "Amber",
+        "about": "A brown iron phosphate with no crystal structure, formed when vivianite oxidises while keeping its outward shape. It was first described in 2000 from Tuscany, in Italy, and its name honours Saint Barbara, patron saint of miners. It has also been found in the teeth of a living mollusc, the gumboot chiton."
+      },
+      "pt-PT": {
+        "streak": "Âmbar",
+        "about": "Um fosfato de ferro castanho sem estrutura cristalina, formado quando a vivianite se oxida mantendo a forma exterior. Foi descrita pela primeira vez em 2000 na Toscana, em Itália, e o nome homenageia Santa Bárbara, padroeira dos mineiros. Também foi encontrada nos dentes de um molusco vivo, um quíton (gumboot chiton)."
+      }
+    },
+    "ankerite": {
+      "formula": "Ca(Fe,Mg,Mn)(CO₃)₂",
+      "hardness": "3.5–4",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A carbonate closely related to dolomite, with iron and manganese in place of magnesium. It is common in ironstones, banded iron formations and ore veins, and was once called brown spar. It is named after the Austrian mineralogist Matthias Joseph Anker."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato muito próximo da dolomite, com ferro e manganês no lugar do magnésio. É comum em rochas ferríferas, formações ferríferas bandadas e filões de minério, e já foi chamada espato castanho. Deve o nome ao mineralogista austríaco Matthias Joseph Anker."
+      }
+    },
+    "strengite": {
+      "formula": "FePO₄·2H₂O",
+      "hardness": "3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated iron phosphate, typically lavender, pink or purple, that often grows in rounded or radiating clusters. It forms late, where iron-bearing phosphates alter, in granite pegmatites and iron ores. It is named after the German mineralogist Johann August Streng."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de ferro hidratado, tipicamente lilás, rosa ou púrpura, que cresce muitas vezes em agregados arredondados ou radiados. Forma-se tardiamente, onde os fosfatos com ferro se alteram, em pegmatitos graníticos e minérios de ferro. Deve o nome ao mineralogista alemão Johann August Streng."
+      }
+    },
+    "phosphosiderite": {
+      "formula": "FePO₄·2H₂O",
+      "hardness": "3.5–4",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A hydrated iron phosphate with the same formula as strengite but a different crystal structure. Its name joins phosphorus and the Greek word for iron. The orchid-purple kind, often crossed by yellow veins, is cut into cabochons as an ornamental stone."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de ferro hidratado com a mesma fórmula da strengite, mas com outra estrutura cristalina. O nome junta fósforo e a palavra grega para ferro. A variedade púrpura-orquídea, muitas vezes atravessada por veios amarelos, é talhada em cabochão como pedra ornamental."
+      }
+    },
+    "rockbridgeite": {
+      "formula": "Fe²⁺Fe³⁺₄(PO₄)₃(OH)₅",
+      "hardness": "3.5–4.5",
+      "system": "Orthorhombic",
+      "streakColor": "#7f8a7a",
+      "en": {
+        "streak": "Greenish grey",
+        "about": "A dark green to black iron phosphate that forms where earlier phosphates alter in granite pegmatites, and in some iron ore deposits. It was named in 1949 after Rockbridge County, Virginia, where it was first found."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-esverdeado",
+        "about": "Um fosfato de ferro verde-escuro a preto que se forma onde fosfatos mais antigos se alteram em pegmatitos graníticos, e em alguns depósitos de minério de ferro. Recebeu o nome em 1949, do condado de Rockbridge, na Virgínia, onde foi encontrado pela primeira vez."
+      }
+    },
+    "dufrenite": {
+      "formula": "Ca₀.₅Fe²⁺Fe³⁺₅(PO₄)₄(OH)₆·2H₂O",
+      "hardness": "3.5–4.5",
+      "system": "Monoclinic",
+      "streakColor": "#6f8a3c",
+      "en": {
+        "streak": "Green",
+        "about": "A dark green to greenish-black iron phosphate that forms as a secondary mineral, mainly in iron ore deposits. It was first found at Anglar, in the Limousin, France, and is named after the French mineralogist and geologist Armand Dufrénoy."
+      },
+      "pt-PT": {
+        "streak": "Verde",
+        "about": "Um fosfato de ferro verde-escuro a preto-esverdeado que se forma como mineral secundário, sobretudo em depósitos de minério de ferro. Foi encontrada pela primeira vez em Anglar, no Limousin, em França, e deve o nome ao mineralogista e geólogo francês Armand Dufrénoy."
+      }
+    },
+    "wavellite": {
+      "formula": "Al₃(PO₄)₂(OH,F)₃·5H₂O",
+      "hardness": "3.5–4",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "An aluminium phosphate that rarely shows distinct crystals: it usually grows as green radiating discs and balls in rock fractures. It was first described in 1805 from Devon, in England, and is named after William Wavell, the physician who discovered it. Well-known specimens come from near Mount Ida, in Arkansas."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de alumínio que raramente mostra cristais distintos: cresce em geral em discos e esferas verdes radiados, nas fraturas das rochas. Foi descrita pela primeira vez em 1805 no Devon, em Inglaterra, e deve o nome a William Wavell, o médico que a descobriu. São conhecidos os exemplares dos arredores de Mount Ida, no Arkansas."
+      }
+    },
+    "variscite": {
+      "formula": "AlPO₄·2H₂O",
+      "hardness": "4.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A green aluminium phosphate, coloured by traces of chromium and often confused with turquoise. It is named after Variscia, an old name for the Vogtland district of Germany. Neolithic people in Brittany made beads and pendants of it around 4500 to 4000 BC."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de alumínio verde, colorido por vestígios de crómio e muitas vezes confundido com a turquesa. Deve o nome a Variscia, nome antigo da região de Vogtland, na Alemanha. No Neolítico, na Bretanha, faziam-se com ela contas e pendentes, por volta de 4500 a 4000 a.C."
+      }
+    },
+    "fluorapatite": {
+      "formula": "Ca₅(PO₄)₃F",
+      "hardness": "5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium phosphate with fluorine and the most common phosphate mineral, present in most igneous rocks. It is an important source of phosphoric acid, and it also occurs in tooth enamel. The name apatite comes from the Greek for \"to deceive\", because it was easily confused with other minerals."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de cálcio com flúor e o mineral de fosfato mais comum, presente na maior parte das rochas ígneas. É uma fonte importante de ácido fosfórico e existe também no esmalte dos dentes. O nome apatite vem do grego para «enganar», porque se confundia facilmente com outros minerais."
+      }
+    },
+    "hydroxylapatite": {
+      "formula": "Ca₅(PO₄)₃(OH)",
+      "hardness": "5",
+      "system": "Hexagonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium phosphate with hydroxyl and the mineral of bones and teeth: it makes up about 65 to 70% of bone by mass. In rocks it is much less common than fluorapatite. The club-like limbs that the peacock mantis shrimp strikes with also contain a dense form of it."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de cálcio com hidroxilo e o mineral dos ossos e dos dentes: constitui cerca de 65 a 70% da massa do osso. Nas rochas é muito menos comum do que a fluorapatite. Os apêndices em forma de maça com que o camarão-louva-a-deus-pavão golpeia também contêm uma forma densa deste mineral."
+      }
+    },
+    "brushite": {
+      "formula": "CaHPO₄·2H₂O",
+      "hardness": "2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A soft calcium phosphate and one of the most common cave minerals, formed where solutions from guano react with calcite and clay. It was first described in 1865 from Aves Island, in the Caribbean Sea, and is named after the American mineralogist George Jarvis Brush."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de cálcio macio e um dos minerais mais comuns das grutas, formado onde as soluções vindas do guano reagem com calcite e argila. Foi descrita pela primeira vez em 1865 na ilha de Aves, no mar das Caraíbas, e deve o nome ao mineralogista americano George Jarvis Brush."
+      }
+    },
+    "monetite": {
+      "formula": "CaHPO₄",
+      "hardness": "3.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A calcium phosphate with the composition of brushite minus its water. It forms coatings and cements where guano has altered sedimentary rock. It is named after the Caribbean island of Moneta, now Monito, where it occurs."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de cálcio com a composição da brushite sem a água. Forma revestimentos e cimentos onde o guano alterou rochas sedimentares. Deve o nome à ilha de Moneta, hoje Monito, nas Caraíbas, onde ocorre."
+      }
+    },
+    "crandallite": {
+      "formula": "CaAl₃(PO₄)₂(OH)₅·H₂O",
+      "hardness": "5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A phosphate of calcium and aluminium, grey or yellowish, usually in fibrous or compact masses. It forms where phosphate-bearing rocks weather and where pegmatite phosphates alter. It was first found in the Tintic district of Utah and is named after the mining engineer Milan L. Crandall Jr."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de cálcio e alumínio, cinzento ou amarelado, em geral em massas fibrosas ou compactas. Forma-se onde as rochas com fosfato se alteram à superfície e onde os fosfatos dos pegmatitos se transformam. Foi encontrada pela primeira vez no distrito de Tintic, no Utah, e deve o nome ao engenheiro de minas Milan L. Crandall Jr."
+      }
+    },
+    "goyazite": {
+      "formula": "SrAl₃(PO₄)₂(OH)₅·H₂O",
+      "hardness": "4.5–5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A phosphate of strontium and aluminium, with strontium where crandallite has calcium. It is named after the Brazilian state of Goiás, once spelled Goyaz, and was first found near Diamantina, in Minas Gerais. It occurs in granite pegmatites and as loose grains in sediments."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de estrôncio e alumínio, com estrôncio onde a crandallite tem cálcio. Deve o nome ao estado brasileiro de Goiás, outrora escrito Goyaz, e foi encontrada pela primeira vez perto de Diamantina, em Minas Gerais. Ocorre em pegmatitos graníticos e como grãos soltos em sedimentos."
+      }
+    },
+    "wardite": {
+      "formula": "NaAl₃(PO₄)₂(OH)₄·2H₂O",
+      "hardness": "5",
+      "system": "Tetragonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A phosphate of sodium and aluminium, colourless to pale blue-green. It was first described in 1896 from Clay Canyon, near Fairfield, Utah, where it occurs with variscite in phosphate nodules. It is named after Henry Augustus Ward, an American collector and dealer in natural history specimens."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um fosfato de sódio e alumínio, incolor a verde-azulado claro. Foi descrita pela primeira vez em 1896 em Clay Canyon, perto de Fairfield, no Utah, onde ocorre com variscite em nódulos de fosfato. Deve o nome a Henry Augustus Ward, colecionador e comerciante americano de espécimes de história natural."
+      }
+    },
+    "svanbergite": {
+      "formula": "SrAl₃(PO₄)(SO₄)(OH)₆",
+      "hardness": "5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A mineral of strontium and aluminium that is both a phosphate and a sulphate. It was first described in 1854 from Värmland, in Sweden, and is named after the Swedish chemist Lars Fredrik Svanberg. Its colourless, yellow or reddish crystals occur in aluminium-rich metamorphic rocks and in bauxite."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de estrôncio e alumínio que é ao mesmo tempo fosfato e sulfato. Foi descrita pela primeira vez em 1854 em Värmland, na Suécia, e deve o nome ao químico sueco Lars Fredrik Svanberg. Os seus cristais incolores, amarelos ou avermelhados ocorrem em rochas metamórficas ricas em alumínio e em bauxite."
+      }
+    },
+    "rhodochrosite": {
+      "formula": "MnCO₃",
+      "hardness": "3.5–4",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A rose-pink to red manganese carbonate; its name is Greek for \"rose-coloured\". Banded material from Capillitas, in Argentina, is cut as an ornamental stone, and it is Argentina's national gemstone. The Alma King, the largest known crystal, came from the Sweet Home mine, in Colorado."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um carbonato de manganês rosa a vermelho; o nome vem do grego e significa «cor de rosa». O material com bandas de Capillitas, na Argentina, é talhado como pedra ornamental, e é a gema nacional da Argentina. O Alma King, o maior cristal conhecido, veio da mina Sweet Home, no Colorado."
+      }
+    },
+    "chrysocolla": {
+      "formula": "(Cu,Al)₂H₂Si₂O₅(OH)₄·nH₂O",
+      "hardness": "2–4",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White to blue-green",
+        "about": "A blue-green copper silicate that forms where copper ores weather. It is poorly crystalline, and one study suggests it may be a fine mixture rather than a single mineral. The name is Greek for gold glue, after a material once used to solder gold. It has been carved as an ornamental stone since antiquity."
+      },
+      "pt-PT": {
+        "streak": "Branco a azul-esverdeado",
+        "about": "Um silicato de cobre azul-esverdeado que se forma onde os minérios de cobre se alteram. É mal cristalizada, e um estudo sugere que pode ser uma mistura fina e não um único mineral. O nome é grego e significa cola de ouro, por causa de um material usado para soldar ouro. É talhada como pedra ornamental desde a Antiguidade."
+      }
+    },
+    "azurite": {
+      "formula": "Cu₃(CO₃)₂(OH)₂",
+      "hardness": "3.5–4",
+      "system": "Monoclinic",
+      "streakColor": "#9fc3e6",
+      "en": {
+        "streak": "Pale blue",
+        "about": "A deep blue copper carbonate that forms where copper ores weather, often alongside green malachite, which tends to replace it. It was ground as a blue pigment in antiquity, including in ancient Egypt. Crystals up to 25 cm long came from Tsumeb, in Namibia."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro",
+        "about": "Um carbonato de cobre azul-escuro que se forma onde os minérios de cobre se alteram, muitas vezes ao lado da malaquite verde, que tende a substituí-la. Foi moída como pigmento azul na Antiguidade, incluindo no Antigo Egito. De Tsumeb, na Namíbia, vieram cristais com até 25 cm."
+      }
+    },
+    "cuprite": {
+      "formula": "Cu₂O",
+      "hardness": "3.5–4",
+      "system": "Cubic",
+      "streakColor": "#8a2f22",
+      "en": {
+        "streak": "Brownish red",
+        "about": "A copper oxide whose dark crystals show red reflections inside, which earned it the name ruby copper. It forms in the weathered part of copper deposits and is a minor ore of copper. A variety with hair-thin crystals is called chalcotrichite, from the Greek for copper hair."
+      },
+      "pt-PT": {
+        "streak": "Vermelho-acastanhado",
+        "about": "Um óxido de cobre de cristais escuros com reflexos vermelhos no interior, o que lhe valeu o nome de cobre-rubi. Forma-se na parte alterada dos depósitos de cobre e é um minério menor de cobre. À variedade de cristais finos como cabelos chama-se calcotriquite, do grego para cabelo de cobre."
+      }
+    },
+    "covellite": {
+      "formula": "CuS",
+      "hardness": "1.5–2",
+      "system": "Hexagonal",
+      "streakColor": "#5b5f66",
+      "en": {
+        "streak": "Shining lead-grey",
+        "about": "An indigo-blue copper sulphide, often iridescent. It usually forms as a coating on other copper sulphides, and it conducts electricity like a metal. It was first recorded on Mount Vesuvius and is named after the Italian mineralogist Niccolò Covelli."
+      },
+      "pt-PT": {
+        "streak": "Cinzento-chumbo brilhante",
+        "about": "Um sulfureto de cobre azul-índigo, muitas vezes iridescente. Forma-se sobretudo como película sobre outros sulfuretos de cobre e conduz a eletricidade como um metal. Foi registada pela primeira vez no Vesúvio e deve o nome ao mineralogista italiano Niccolò Covelli."
+      }
+    },
+    "chalcanthite": {
+      "formula": "CuSO₄·5H₂O",
+      "hardness": "2.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Natural copper sulphate, also known as blue vitriol. It dissolves readily in water, so it lasts mainly in dry regions and often grows as crusts on the walls and timbers of copper mines. The name comes from the Greek for copper flower. Swallowing it can cause copper poisoning."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Sulfato de cobre natural, também chamado vitríolo azul. Dissolve-se facilmente em água, por isso conserva-se sobretudo em regiões secas e cresce muitas vezes em crostas nas paredes e nas madeiras das minas de cobre. O nome vem do grego para flor de cobre. Ingerida, pode causar intoxicação por cobre."
+      }
+    },
+    "calcite": {
+      "formula": "CaCO₃",
+      "hardness": "3",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The most stable form of calcium carbonate and a main component of limestone. It is the reference for hardness 3 on the Mohs scale. Clear crystals, called Iceland spar, show double refraction: anything seen through them appears doubled."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A forma mais estável do carbonato de cálcio e um dos principais componentes do calcário. É a referência da dureza 3 na escala de Mohs. Os cristais límpidos, o espato-da-islândia, têm dupla refração: tudo o que se vê através deles aparece em duplicado."
+      }
+    },
+    "lepidocrocite": {
+      "formula": "FeO(OH)",
+      "hardness": "5",
+      "system": "Orthorhombic",
+      "streakColor": "#c9742e",
+      "en": {
+        "streak": "Dull orange",
+        "about": "A red to reddish-brown iron oxide-hydroxide that forms where iron minerals weather and where iron rusts under water. It can be seen as rust scale inside old steel water pipes and tanks. Its weakly bonded layers give it a scaly habit; the name comes from the Greek for scale and thread."
+      },
+      "pt-PT": {
+        "streak": "Laranja baço",
+        "about": "Um óxido-hidróxido de ferro, vermelho a castanho-avermelhado, que se forma onde os minerais de ferro se alteram e onde o ferro enferruja debaixo de água. Vê-se nas escamas de ferrugem do interior de velhos canos e depósitos de água em aço. As suas camadas, fracamente ligadas, dão-lhe um hábito escamoso; o nome vem do grego para escama e fio."
+      }
+    },
+    "pyrolusite": {
+      "formula": "MnO₂",
+      "hardness": "6–6.5",
+      "system": "Tetragonal",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black to bluish black",
+        "about": "Manganese dioxide and an important ore of manganese. Glassmakers used it to remove the green tint that iron gives to glass, hence its name, from the Greek for fire and to wash. Massive pieces are much softer than crystals and soil the fingers. Manganese dioxide was a pigment in some of Europe's early cave paintings."
+      },
+      "pt-PT": {
+        "streak": "Preto a preto-azulado",
+        "about": "Dióxido de manganês e um minério importante de manganês. Os vidreiros usavam-na para tirar ao vidro o tom esverdeado dado pelo ferro; daí o nome, do grego para fogo e lavar. Em massa é muito mais macia do que em cristais e suja os dedos. O dióxido de manganês foi pigmento em algumas das primeiras pinturas rupestres da Europa."
+      }
+    },
+    "manganite": {
+      "formula": "MnO(OH)",
+      "hardness": "4",
+      "system": "Monoclinic",
+      "streakColor": "#4a2a22",
+      "en": {
+        "streak": "Reddish brown to nearly black",
+        "about": "A manganese oxide-hydroxide that grows as steel-grey to black prisms, grooved along their length and often grouped in bundles. Well-formed crystals come from Ilfeld, in the Harz mountains of Germany. Its powder is a common find at Neanderthal sites, where it may have been used to light fires."
+      },
+      "pt-PT": {
+        "streak": "Castanho-avermelhado a quase preto",
+        "about": "Um óxido-hidróxido de manganês que cresce em prismas cinzento-aço a pretos, estriados ao comprido e muitas vezes agrupados em feixes. Os cristais bem formados vêm de Ilfeld, no maciço do Harz, na Alemanha. O seu pó é um achado comum em sítios neandertais, onde talvez servisse para acender fogo."
+      }
+    },
+    "ferrihydrite": {
+      "formula": "Fe³⁺₅O₇(OH)",
+      "system": "Hexagonal",
+      "streakColor": "#a06f22",
+      "en": {
+        "streak": "Yellowish brown",
+        "about": "A hydrated iron oxide that exists only as extremely small, poorly ordered crystals. It is widespread in soils, around springs and in water draining from mines. It binds arsenic, lead and other pollutants, so it is used to clean water. It also forms the core of ferritin, the protein that stores iron in living things."
+      },
+      "pt-PT": {
+        "streak": "Castanho-amarelado",
+        "about": "Um óxido de ferro hidratado que só existe em cristais extremamente pequenos e mal ordenados. É comum nos solos, junto a nascentes e nas águas que escorrem das minas. Fixa o arsénio, o chumbo e outros poluentes, pelo que é usada para limpar água. Forma também o núcleo da ferritina, a proteína que guarda ferro nos seres vivos."
+      }
+    },
+    "spodumene": {
+      "formula": "LiAlSi₂O₆",
+      "hardness": "6.5–7",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium and aluminium silicate of the pyroxene group and an important source of lithium for batteries. It grows in granite pegmatites, sometimes as huge crystals: one over 14 m long is reported from the Black Hills of South Dakota. The name is Greek for burnt to ashes, after its ash-grey colour."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de lítio e alumínio do grupo das piroxenas e uma fonte importante de lítio para baterias. Cresce em pegmatitos graníticos, por vezes em cristais enormes: há registo de um com mais de 14 m nas Black Hills, no Dacota do Sul. O nome é grego e significa reduzido a cinzas, pela cor acinzentada."
+      }
+    },
+    "kunzite": {
+      "formula": "LiAlSi₂O₆",
+      "hardness": "6.5–7",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "The lilac to purple gem variety of spodumene, coloured by traces of manganese. It was discovered in 1902 and named after George Frederick Kunz, chief jeweller of Tiffany & Co. and a noted mineralogist. Its colour can fade in sunlight."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "A variedade gema da espodumena, lilás a púrpura, colorida por vestígios de manganês. Foi descoberta em 1902 e deve o nome a George Frederick Kunz, joalheiro-chefe da Tiffany & Co. e mineralogista de renome. A cor pode desbotar com a luz do sol."
+      }
+    },
+    "elbaite": {
+      "formula": "Na(Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₄",
+      "hardness": "7",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A lithium-bearing member of the tourmaline group, found mainly in granite pegmatites. Traces of other elements tint it almost any colour, and one crystal can show several: watermelon tourmaline has a reddish core and a green rim. It is named after the island of Elba, in Italy."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Uma turmalina com lítio, que se encontra sobretudo em pegmatitos graníticos. Vestígios de outros elementos dão-lhe quase todas as cores, e um só cristal pode ter várias: a turmalina-melancia tem o centro avermelhado e a orla verde. Deve o nome à ilha de Elba, em Itália."
+      }
+    },
+    "fluor-liddicoatite": {
+      "formula": "Ca(Li₂Al)Al₆(BO₃)₃Si₆O₁₈(OH)₃F",
+      "hardness": "7.5",
+      "system": "Trigonal",
+      "streakColor": "#efe6d6",
+      "en": {
+        "streak": "White to very light brown",
+        "about": "A calcium and lithium member of the tourmaline group, known from Madagascar. Slices cut across its crystals show triangular colour zones and a three-rayed star. It is named after Richard T. Liddicoat, the gemmologist who introduced the diamond grading system of the Gemological Institute of America."
+      },
+      "pt-PT": {
+        "streak": "Branco a castanho muito claro",
+        "about": "Uma turmalina de cálcio e lítio, conhecida de Madagáscar. As fatias cortadas de través mostram zonas de cor triangulares e uma estrela de três raios. Deve o nome a Richard T. Liddicoat, o gemólogo que introduziu o sistema de classificação de diamantes do Gemological Institute of America."
+      }
+    },
+    "sperrylite": {
+      "formula": "PtAs₂",
+      "hardness": "6–7",
+      "system": "Cubic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "A platinum arsenide, tin-white and very heavy, and the most widespread platinum mineral. It was found in the nickel ores of Sudbury, in Canada, and is named after Francis L. Sperry, the chemist who collected it there. It also occurs in the Bushveld Complex of South Africa and near Norilsk, in Russia."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "Um arsenieto de platina, branco-estanho e muito pesado, e o mineral de platina mais difundido. Foi encontrada nos minérios de níquel de Sudbury, no Canadá, e deve o nome a Francis L. Sperry, o químico que aí a recolheu. Também ocorre no Complexo de Bushveld, na África do Sul, e perto de Norilsk, na Rússia."
+      }
+    },
+    "diamond": {
+      "formula": "C",
+      "hardness": "10",
+      "system": "Cubic",
+      "en": {
+        "about": "Pure carbon, with its atoms held in a very rigid structure. It is the hardest natural material, the reference for 10 on the Mohs scale, and no natural material conducts heat better. Most diamonds formed 150 to 250 km down in the Earth's mantle, over a billion years ago, and were carried up by volcanic eruptions."
+      },
+      "pt-PT": {
+        "about": "Carbono puro, com os átomos presos numa estrutura muito rígida. É o material natural mais duro, a referência do 10 na escala de Mohs, e nenhum material natural conduz melhor o calor. A maioria dos diamantes formou-se entre 150 e 250 km de profundidade, no manto da Terra, há mais de mil milhões de anos, e subiu em erupções vulcânicas."
+      }
+    },
+    "silver": {
+      "formula": "Ag",
+      "hardness": "2.5–3",
+      "system": "Cubic",
+      "streakColor": "#d9d9dc",
+      "en": {
+        "streak": "Silver-white",
+        "about": "Silver found as a native metal, often in twisted wires or branching shapes. It conducts electricity and heat better than any other metal. Native silver is only a small part of supply: most silver is a by-product of mining lead, zinc, copper and gold."
+      },
+      "pt-PT": {
+        "streak": "Branco-prateado",
+        "about": "Prata no estado nativo, muitas vezes em fios torcidos ou formas ramificadas. Conduz a eletricidade e o calor melhor do que qualquer outro metal. A prata nativa é uma pequena parte da produção: a maior parte da prata é um subproduto da extração de chumbo, zinco, cobre e ouro."
+      }
+    },
+    "iridium": {
+      "formula": "(Ir,Os,Ru)",
+      "hardness": "6–7",
+      "system": "Cubic",
+      "en": {
+        "about": "A native metal of the platinum group, found as tiny grains inside natural platinum-iron alloys. It is one of the densest metals and one of the most resistant to corrosion. The name comes from the word for rainbow, for the many colours of its compounds. A clay layer rich in iridium marks the impact linked to the end of the dinosaurs."
+      },
+      "pt-PT": {
+        "about": "Um metal nativo do grupo da platina, em grãos minúsculos dentro de ligas naturais de platina e ferro. É um dos metais mais densos e um dos mais resistentes à corrosão. O nome vem da palavra para arco-íris, pelas muitas cores dos seus compostos. Uma camada de argila rica em irídio assinala o impacto associado ao fim dos dinossauros."
+      }
+    },
+    "aragonite": {
+      "formula": "CaCO₃",
+      "hardness": "3.5–4",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Calcium carbonate with a different crystal structure from calcite. It makes up almost all mollusc shells and the skeletons of corals. At the Earth's surface it is unstable and in time turns into calcite. It is named after Molina de Aragón, in Spain."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Carbonato de cálcio com uma estrutura cristalina diferente da da calcite. Forma quase todas as conchas de moluscos e os esqueletos dos corais. À superfície da Terra é instável e acaba por se transformar em calcite. Deve o nome a Molina de Aragón, em Espanha."
+      }
+    },
+    "gypsum": {
+      "formula": "CaSO₄·2H₂O",
+      "hardness": "2",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A soft calcium sulphate with water in its structure, deposited where lake or sea water evaporates. It is the reference for hardness 2 on the Mohs scale and the main ingredient of plaster and plasterboard. In the caves of the Naica mine, in Mexico, its crystals reach 11 m in length."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um sulfato de cálcio macio, com água na estrutura, que se deposita onde a água de lagos ou do mar evapora. É a referência da dureza 2 na escala de Mohs e o principal ingrediente do estuque e do gesso cartonado. Nas grutas da mina de Naica, no México, os seus cristais chegam aos 11 m de comprimento."
+      }
+    },
+    "anhydrite": {
+      "formula": "CaSO₄",
+      "hardness": "3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Calcium sulphate without water; the name comes from the Greek for waterless. It forms in beds left by evaporating seawater, often with rock salt and gypsum. In contact with water it takes it up and turns into gypsum."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Sulfato de cálcio sem água; o nome vem do grego para sem água. Forma-se em camadas deixadas pela evaporação da água do mar, muitas vezes com sal-gema e gesso. Em contacto com a água, absorve-a e transforma-se em gesso."
+      }
+    },
+    "kaolinite": {
+      "formula": "Al₂Si₂O₅(OH)₄",
+      "hardness": "2–2.5",
+      "system": "Triclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A soft, white clay mineral formed where feldspar and similar minerals weather. Rock rich in it is kaolin, or china clay, used in ceramics and in papermaking. The name comes from Gaoling, 'high ridge', a village in China that supplied clay to the porcelain works of Jingdezhen."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de argila branco e macio, formado onde o feldspato e minerais semelhantes se alteram. A rocha rica em caulinite é o caulino, usado na cerâmica e no fabrico de papel. O nome vem de Gaoling, «cume alto», uma aldeia da China que fornecia argila às oficinas de porcelana de Jingdezhen."
+      }
+    },
+    "dickite": {
+      "formula": "Al₂Si₂O₅(OH)₄",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A clay mineral with the same composition as kaolinite but a different crystal structure, so X-rays are needed to tell them apart. It often forms where hot fluids alter rock along veins. It is named after Allan Brugh Dick, the Scottish chemist who first described it, from Anglesey, in Wales."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de argila com a mesma composição da caulinite mas outra estrutura cristalina, pelo que são precisos raios X para os distinguir. Forma-se muitas vezes onde fluidos quentes alteram a rocha ao longo de filões. Deve o nome a Allan Brugh Dick, o químico escocês que a descreveu pela primeira vez, em Anglesey, no País de Gales."
+      }
+    },
+    "halloysite": {
+      "formula": "Al₂Si₂O₅(OH)₄",
+      "hardness": "2–2.5",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A clay mineral of the kaolinite group that occurs naturally as tiny hollow tubes, far too small to see. It forms where hot fluids or weathering alter feldspars and volcanic rock. Halloysite mined in New Zealand goes into porcelain and bone china. It is named after the Belgian geologist Omalius d'Halloy."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um mineral de argila do grupo da caulinite que ocorre naturalmente em tubos ocos minúsculos, demasiado pequenos para se verem. Forma-se onde fluidos quentes ou a meteorização alteram feldspatos e rochas vulcânicas. A que se extrai na Nova Zelândia é usada em porcelana e em porcelana de ossos. Deve o nome ao geólogo belga Omalius d'Halloy."
+      }
+    },
+    "talc": {
+      "formula": "Mg₃Si₄O₁₀(OH)₂",
+      "hardness": "1",
+      "system": "Monoclinic",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "A magnesium silicate and the softest mineral: it is the reference for hardness 1 on the Mohs scale. Ground to powder it is talcum powder, and it goes into ceramics, paints and cosmetics. Soapstone is a rock made mostly of talc."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Um silicato de magnésio e o mineral mais macio: é a referência da dureza 1 na escala de Mohs. Moído é o pó de talco, e entra em cerâmica, tintas e cosméticos. A pedra-sabão é uma rocha feita sobretudo de talco."
+      }
+    },
+    "brucite": {
+      "formula": "Mg(OH)₂",
+      "hardness": "2.5",
+      "system": "Trigonal",
+      "streakColor": "#f3efe6",
+      "en": {
+        "streak": "White",
+        "about": "Natural magnesium hydroxide. It forms in marble and in serpentine rocks and has a pearly lustre on its cleavage faces. When heated it gives off water, which makes it useful as a flame retardant. It is named after Archibald Bruce, an early American mineralogist."
+      },
+      "pt-PT": {
+        "streak": "Branco",
+        "about": "Hidróxido de magnésio natural. Forma-se em mármores e em rochas serpentiníticas e tem brilho nacarado nas faces de clivagem. Quando aquecida liberta água, o que a torna útil como retardador de chama. Deve o nome a Archibald Bruce, um dos primeiros mineralogistas americanos."
+      }
+    },
+    "maghemite": {
+      "formula": "γ-Fe₂O₃",
+      "hardness": "5",
+      "system": "Cubic",
+      "streakColor": "#6b4a2f",
+      "en": {
+        "streak": "Brown",
+        "about": "An iron oxide with the formula of hematite and the structure of magnetite, and strongly magnetic like the latter; its name joins the two. It forms where magnetite weathers and is a widespread brown to yellow pigment in soils. It has been used as the magnetic pigment of recording media."
+      },
+      "pt-PT": {
+        "streak": "Castanho",
+        "about": "Um óxido de ferro com a fórmula da hematite e a estrutura da magnetite, e fortemente magnético como esta; o nome junta os dois. Forma-se onde a magnetite se altera e é um pigmento castanho a amarelo muito comum nos solos. Foi usada como pigmento magnético em suportes de gravação."
+      }
+    },
+    "romanechite": {
+      "formula": "(Ba,H₂O)₂(Mn⁴⁺,Mn³⁺)₅O₁₀",
+      "hardness": "5–6",
+      "system": "Monoclinic",
+      "streakColor": "#2a211e",
+      "en": {
+        "streak": "Black to brownish black",
+        "about": "A black oxide of manganese and barium, the main constituent of the mineral mixture known as psilomelane. It forms where manganese minerals weather and is an ore of manganese, a metal used in steelmaking. It is also part of desert varnish, the dark coating on rocks in dry regions. It is named after Romanèche, in France."
+      },
+      "pt-PT": {
+        "streak": "Preto a preto-acastanhado",
+        "about": "Um óxido negro de manganês e bário, o principal constituinte da mistura de minerais conhecida por psilomelano. Forma-se onde os minerais de manganês se alteram e é um minério de manganês, metal usado na siderurgia. Faz parte do verniz do deserto, a película escura das rochas em regiões secas. Deve o nome a Romanèche, em França."
+      }
+    },
+    "birnessite": {
+      "formula": "(Na,Ca,K)ₓ(Mn⁴⁺,Mn³⁺)₂O₄·1.5H₂O",
+      "hardness": "1.5",
+      "system": "Monoclinic",
+      "en": {
+        "about": "A dark brown to black manganese oxide with water between its layers, and the main manganese mineral at the Earth's surface. It occurs as fine coatings in soils, in desert varnish and in the manganese nodules of the sea floor; most of it is thought to be made by bacteria and fungi. It is named after Birness, in Scotland."
+      },
+      "pt-PT": {
+        "about": "Um óxido de manganês castanho-escuro a preto, com água entre as camadas, e o principal mineral de manganês à superfície da Terra. Ocorre em películas finas nos solos, no verniz do deserto e nos nódulos de manganês do fundo do mar; pensa-se que a maior parte é produzida por bactérias e fungos. Deve o nome a Birness, na Escócia."
+      }
+    },
+    "tiger-s-eye": {
+      "formula": "SiO₂",
+      "hardness": "6.5–7",
+      "system": "Trigonal",
+      "en": {
+        "about": "A golden to red-brown gem material made of quartz grown together with fibres of crocidolite, an amphibole, now mostly altered to iron oxides. The parallel fibres give it a silky band of light that moves as the stone turns. It is usually cut as a domed cabochon to show this effect."
+      },
+      "pt-PT": {
+        "about": "Um material gemológico dourado a castanho-avermelhado, feito de quartzo intercrescido com fibras de crocidolite, uma anfíbola, hoje quase toda alterada para óxidos de ferro. As fibras paralelas dão-lhe uma faixa de luz sedosa que se desloca quando a pedra roda. Talha-se geralmente em cabochão abaulado para mostrar esse efeito."
+      }
+    },
+    "copper": {
+      "formula": "Cu",
+      "hardness": "2.5–3",
+      "system": "Cubic",
+      "streakColor": "#c98268",
+      "en": {
+        "streak": "Rose",
+        "about": "Copper found as a native metal, one of the few metals that occur uncombined in nature. It was an important source of metal for prehistoric peoples. The Keweenaw Peninsula of Michigan holds the largest native copper deposits known. The name goes back to Cyprus, where the metal was produced in early times."
+      },
+      "pt-PT": {
+        "streak": "Rosado",
+        "about": "Cobre no estado nativo, um dos poucos metais que ocorrem na natureza sem estarem combinados. Foi uma fonte importante de metal para os povos pré-históricos. A península de Keweenaw, no Michigan, tem os maiores depósitos de cobre nativo conhecidos. O nome remonta a Chipre, de onde o metal era extraído na Antiguidade."
+      }
+    },
+    "chalcopyrite": {
+      "formula": "CuFeS₂",
+      "hardness": "3.5–4",
+      "system": "Tetragonal",
+      "streakColor": "#2a2e27",
+      "en": {
+        "streak": "Greenish black",
+        "about": "A brass-yellow sulphide of copper and iron and the most abundant copper ore mineral. It is often mistaken for pyrite or gold, but it is softer than pyrite, brittle where gold is malleable, and leaves a greenish-black streak. The name comes from the Greek for copper and pyrite."
+      },
+      "pt-PT": {
+        "streak": "Preto-esverdeado",
+        "about": "Um sulfureto de cobre e ferro, amarelo-latão, e o mineral de minério de cobre mais abundante. Confunde-se com a pirite e com o ouro, mas é mais macia do que a pirite, é quebradiça, ao passo que o ouro é maleável, e deixa uma risca preto-esverdeada. O nome vem do grego para cobre e pirite."
+      }
+    },
+    "bornite": {
+      "formula": "Cu₅FeS₄",
+      "hardness": "3",
+      "system": "Orthorhombic",
+      "streakColor": "#3a3a3d",
+      "en": {
+        "streak": "Pale greyish black",
+        "about": "A copper and iron sulphide, about 63 percent copper by weight and an important copper ore. Fresh surfaces are brown to copper-red but tarnish to iridescent blues and purples, hence the nickname peacock ore. It is named after the Austrian mineralogist Ignaz von Born."
+      },
+      "pt-PT": {
+        "streak": "Preto-acinzentado claro",
+        "about": "Um sulfureto de cobre e ferro, com cerca de 63 por cento de cobre em peso, e um minério de cobre importante. As superfícies frescas são castanhas a vermelho-cobre, mas embaciam em tons iridescentes de azul e púrpura; daí a alcunha de minério-pavão. Deve o nome ao mineralogista austríaco Ignaz von Born."
+      }
+    },
+    "tenorite": {
+      "formula": "CuO",
+      "hardness": "3.5",
+      "system": "Monoclinic",
+      "streakColor": "#1b191c",
+      "en": {
+        "streak": "Black",
+        "about": "A dull grey-black copper oxide that forms in the weathered part of copper deposits, often intergrown with blue chrysocolla. It is also deposited directly from volcanic gases, as on Vesuvius and Etna. It is named after the Italian botanist Michele Tenore."
+      },
+      "pt-PT": {
+        "streak": "Preto",
+        "about": "Um óxido de cobre preto-acinzentado e baço que se forma na parte alterada dos depósitos de cobre, muitas vezes intercrescido com crisocola azul. Também se deposita diretamente a partir de gases vulcânicos, como no Vesúvio e no Etna. Deve o nome ao botânico italiano Michele Tenore."
+      }
+    },
+    "turquoise": {
+      "formula": "CuAl₆(PO₄)₄(OH)₈·4H₂O",
+      "hardness": "5–6",
+      "system": "Triclinic",
+      "streakColor": "#dcefe9",
+      "en": {
+        "streak": "White to pale greenish blue",
+        "about": "An opaque blue to green phosphate of copper and aluminium, prized as a gem for thousands of years. Copper gives the blue; iron may shift it towards green. The name means Turkish, because the stone reached Europe through Turkey from mines in Persia, near present-day Nishapur."
+      },
+      "pt-PT": {
+        "streak": "Branco a azul-esverdeado claro",
+        "about": "Um fosfato de cobre e alumínio, opaco, azul a verde, apreciado como gema há milhares de anos. O cobre dá o azul; o ferro pode puxar a cor para o verde. O nome significa turca, porque a pedra chegou à Europa através da Turquia, vinda das minas da Pérsia, perto da atual Nishapur."
+      }
+    },
+    "dioptase": {
+      "formula": "CuSiO₃·H₂O",
+      "hardness": "5",
+      "system": "Trigonal",
+      "streakColor": "#5fae8a",
+      "en": {
+        "streak": "Green",
+        "about": "An emerald-green copper silicate. Miners who found it in Kazakhstan in the 18th century took it for emerald, but it is much softer. Its name, from the Greek for through and to see, refers to the cleavage planes visible inside the crystals. The finest specimens came from Tsumeb, in Namibia."
+      },
+      "pt-PT": {
+        "streak": "Verde",
+        "about": "Um silicato de cobre verde-esmeralda. Os mineiros que a encontraram no Cazaquistão, no século XVIII, julgaram tratar-se de esmeralda, mas é muito mais macia. O nome, do grego para através e ver, alude aos planos de clivagem visíveis no interior dos cristais. Os melhores exemplares vieram de Tsumeb, na Namíbia."
+      }
+    },
+    "brochantite": {
+      "formula": "Cu₄(SO₄)(OH)₆",
+      "hardness": "3.5–4",
+      "system": "Monoclinic",
+      "streakColor": "#a9d6b5",
+      "en": {
+        "streak": "Pale green",
+        "about": "A green copper sulphate that forms where copper ores weather, mainly in dry regions. It is also a common corrosion product on bronze statues in cities. It is named after the French geologist Brochant de Villiers, and veins of it were once mined for copper at Chuquicamata, in Chile."
+      },
+      "pt-PT": {
+        "streak": "Verde-claro",
+        "about": "Um sulfato de cobre verde que se forma onde os minérios de cobre se alteram, sobretudo em regiões secas. É também um produto de corrosão comum nas estátuas de bronze das cidades. Deve o nome ao geólogo francês Brochant de Villiers; em Chuquicamata, no Chile, os seus filões foram explorados para obter cobre."
+      }
+    },
+    "atacamite": {
+      "formula": "Cu₂Cl(OH)₃",
+      "hardness": "3–3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#8fc66b",
+      "en": {
+        "streak": "Apple-green",
+        "about": "A green copper chloride that forms where copper minerals weather in dry, salty conditions; it is named after the Atacama Desert of Chile. It has been found in the patina of the Statue of Liberty and on ancient bronze objects, and it also occurs in the jaws of bloodworms."
+      },
+      "pt-PT": {
+        "streak": "Verde-maçã",
+        "about": "Um cloreto de cobre verde que se forma onde os minerais de cobre se alteram em condições secas e salinas; deve o nome ao deserto de Atacama, no Chile. Foi encontrada na pátina da Estátua da Liberdade e em objetos antigos de bronze, e existe também nas mandíbulas dos vermes marinhos do género Glycera."
+      }
+    },
+    "clinoatacamite": {
+      "formula": "Cu₂Cl(OH)₃",
+      "hardness": "3",
+      "system": "Monoclinic",
+      "streakColor": "#dcebdc",
+      "en": {
+        "streak": "Greenish white",
+        "about": "A green copper chloride with the same composition as atacamite but a different, monoclinic crystal structure, which its name records. It forms where other copper minerals weather. It was described as a new mineral only in 1996, on material from Chuquicamata, in Chile."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado",
+        "about": "Um cloreto de cobre verde com a mesma composição da atacamite mas uma estrutura cristalina diferente, monoclínica, como o nome indica. Forma-se onde outros minerais de cobre se alteram. Só foi descrita como mineral novo em 1996, em material de Chuquicamata, no Chile."
+      }
+    },
+    "shattuckite": {
+      "formula": "Cu₅(SiO₃)₄(OH)₂",
+      "hardness": "3.5",
+      "system": "Orthorhombic",
+      "streakColor": "#a9c8ea",
+      "en": {
+        "streak": "Pale blue",
+        "about": "A blue copper silicate that forms where copper deposits weather, usually in fibrous or granular masses. It was discovered in 1915 at the Shattuck mine in Bisbee, Arizona, which gave it its name; there it replaces malachite while keeping the malachite's shape. It is sometimes cut as a gem."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro",
+        "about": "Um silicato de cobre azul que se forma onde os depósitos de cobre se alteram, em geral em massas fibrosas ou granulares. Foi descoberta em 1915 na mina Shattuck, em Bisbee, no Arizona, que lhe deu o nome; aí substitui a malaquite conservando-lhe a forma. Por vezes é talhada como gema."
+      }
+    },
+    "plancheite": {
+      "formula": "Cu₈Si₈O₂₂(OH)₄·H₂O",
+      "hardness": "6",
+      "system": "Orthorhombic",
+      "streakColor": "#b3d0ee",
+      "en": {
+        "streak": "Light blue",
+        "about": "A blue copper silicate that grows as fine fibres with a satiny lustre, often in radiating clusters, where copper deposits weather. It closely resembles shattuckite in structure and appearance. It is named after a Mr Planche, who supplied the first specimens, from the Congo."
+      },
+      "pt-PT": {
+        "streak": "Azul-claro",
+        "about": "Um silicato de cobre azul que cresce em fibras finas de brilho acetinado, muitas vezes em agregados radiados, onde os depósitos de cobre se alteram. É muito parecida com a shattuckite na estrutura e no aspeto. Deve o nome a um senhor Planche, que forneceu os primeiros exemplares, vindos do Congo."
+      }
+    },
+    "ajoite": {
+      "formula": "K₃Cu²⁺₂₀Al₃Si₂₉O₇₆(OH)₁₆·8H₂O",
+      "hardness": "3.5",
+      "system": "Triclinic",
+      "streakColor": "#dcebe0",
+      "en": {
+        "streak": "Greenish white",
+        "about": "A blue-green silicate of copper and aluminium named after Ajo, in Arizona, where it was collected in 1941 and described as a new mineral in 1958. It forms where copper deposits weather, often with shattuckite. Quartz crystals that enclose it are much sought after by collectors."
+      },
+      "pt-PT": {
+        "streak": "Branco-esverdeado",
+        "about": "Um silicato de cobre e alumínio azul-esverdeado, com o nome de Ajo, no Arizona, onde foi recolhida em 1941 e descrita como mineral novo em 1958. Forma-se onde os depósitos de cobre se alteram, muitas vezes com shattuckite. Os cristais de quartzo que a contêm são muito procurados pelos colecionadores."
+      }
+    }
+  },
   "minerals": {
     "malachite": {
       "name": "Malachite",

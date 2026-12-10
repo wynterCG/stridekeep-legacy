@@ -36,12 +36,11 @@ globalThis.StrideCommunityUI = (() => {
     if (value !== undefined) select.value = value;
   }
   function initialise(root) {
-    const guild = node("select"), work = node("select"), contributions = node("small");
+    const guild = node("select"), contributions = node("small");
     const bar = node("div");
     bar.className = "guild-controls";
-    bar.append(titled(tr("Community", "Comunidade"), guild), titled(tr("Mural", "Mural"), work), contributions);
+    bar.append(titled(tr("Community", "Comunidade"), guild), contributions);
     guild.onchange = () => send("community-select", { id: guild.value });
-    work.onchange = () => send("community-work-select", { id: work.value });
 
     const groups = node("details"), name = node("input"), addGroup = button(tr("Create community", "Criar comunidade"));
     groups.append(node("summary", tr("Create a local community", "Criar uma comunidade local")));
@@ -60,7 +59,11 @@ globalThis.StrideCommunityUI = (() => {
     const tabs = root.closest("section")?.querySelector(".mural-tabs");   // the choice of mural stays in view, outside the folded settings
     tabs ? tabs.after(bar) : root.append(bar);
     root.append(groups);
-    ui = { root, guild, work, contributions };
+    // Every guild mural event that is open: a player can help in several, and the pigment goes where they paint.
+    const events = node("div");
+    events.className = "guild-events";
+    (root.closest("section")?.querySelector(".panel-head") ?? bar).after(events);
+    ui = { root, guild, contributions, events };
     if (!model.illustratedMuralCreation) return;
     const studio = node("details");
     studio.append(node("summary", tr("Create an illustrated mural", "Criar um mural ilustrado")));
@@ -206,7 +209,7 @@ globalThis.StrideCommunityUI = (() => {
   function render(state, data, scope, run) {
     const root = document.getElementById("community-studio");
     if (!ui) initialise(root);
-    root.hidden = scope !== "community";
+    root.hidden = ui.events.hidden = scope !== "community";
     if (root.hidden) return;
     current = state; catalog = data; dispatch = run;
     const directory = model.directory(state);
@@ -224,10 +227,31 @@ globalThis.StrideCommunityUI = (() => {
     }
     active = directory.active;
     options(ui.guild, Object.entries(directory.groups).map(([id, entry]) => [id, model.groupTitle(entry)]), active);
-    options(ui.work, [["fox", nameOf(data.mural.name)],
-      ...Object.entries(data.murals ?? {}).map(([id, mural]) => [id, nameOf(mural.name) + " · " + mural.cells + " px"]),
-      ...Object.entries(entry.works).map(([id, entry]) => [id, entry.mural.name])], entry.selected);
-    ui.contributions.textContent = tr("Pixels you painted here", "Píxeis que pintaste neste mural") + " · " + Object.keys(model.board(state, data).filledPixels).length;
+    const open = Object.entries(directory.groups).map(([id, group]) => [id, group, model.event(state, data, id)]).filter(([, , event]) => event.active);
+    ui.events.hidden = !open.length;
+    const list = node("ul");
+    list.append(...open.map(([id, group, { board }]) => {
+      const item = node("li"), choose = button(""), words = node("span");
+      const needed = Object.values(board.mural.needs).reduce((sum, cells) => sum + cells.length, 0), filled = Object.keys(board.filledPixels).length;
+      const ready = Object.entries(board.mural.needs).reduce((sum, [colour, cells]) => sum + Math.min(state.pigments[colour] ?? 0,
+        cells.filter(([x, y]) => !Object.hasOwn(board.filledPixels, y * board.mural.gridSize + x)).length), 0);
+      words.append(node("strong", model.groupTitle(group)), node("small", nameOf(board.mural.name) + " · " + filled + " / " + needed),
+        node("small", tr("Your stock paints", "O teu stock pinta") + " " + ready + " px"));
+      choose.setAttribute("aria-pressed", String(id === active));
+      choose.onclick = () => { if (id !== active) send("community-select", { id }); };
+      const picture = node("canvas"), ink = picture.getContext("2d");          // the picture, faint where it is still to paint
+      picture.width = picture.height = board.mural.gridSize;
+      for (const [colour, cells] of Object.entries(board.mural.needs)) {
+        ink.fillStyle = data.pigments[colour].color;
+        for (const [x, y] of cells) { ink.globalAlpha = Object.hasOwn(board.filledPixels, y * board.mural.gridSize + x) ? 1 : .35; ink.fillRect(x, y, 1, 1); }
+      }
+      choose.append(picture, words);
+      item.append(choose);
+      return item;
+    }));
+    ui.events.replaceChildren(node("h3", tr("Communities with an open mural", "Comunidades com mural aberto")), list,
+      node("small", tr("You can help in several. Pigment spent on a mural stays there.", "Podes ajudar em vários. O pigmento gasto num mural fica lá.")));
+    ui.contributions.textContent = tr("Pixels you painted here", "Píxeis que pintaste neste mural") + " · " + Object.keys(model.board(state, data)?.filledPixels ?? {}).length;
     if (ui.studio) updatePalette();
   }
   return { render };

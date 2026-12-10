@@ -16,7 +16,7 @@ let muralSize, muralTargets;
 let recentMuralStroke = null, muralStrokeTimeout;
 const guidePreferenceKey = "stridekeep.mural-guide.v1";
 try { byId("mural-guide-toggle").checked = localStorage.getItem(guidePreferenceKey) !== "off"; } catch {}
-let muralScope = location.hash === "#personal-mural" ? "personal" : "community";
+let muralScope = location.hash === "#guild-mural" ? "community" : "personal";
 const dialog = byId("action-dialog");
 const gameGrid = document.querySelector(".game-grid");
 const viewLinks = document.querySelectorAll("[data-game-view]");
@@ -108,12 +108,12 @@ function showGameView() {
   const anchor = location.hash.slice(1);
   const previous = gameGrid.dataset.view;
   const inventoryTab = inventoryAnchors.get(anchor);
-  const view = homeAnchors.has(anchor) || inventoryTab ? "home" : anchor === "personal-mural" ? "mural" : Object.hasOwn(gameViews, anchor) ? anchor
+  const view = homeAnchors.has(anchor) || inventoryTab ? "home" : ["personal-mural", "guild-mural"].includes(anchor) ? "mural" : Object.hasOwn(gameViews, anchor) ? anchor
     : Object.keys(gameViews).find((id) => gameViews[id].includes(anchor)) ?? "home";
   const panels = gameViews[view];
   gameGrid.dataset.view = view;
   if (view === "mural") {
-    const scope = anchor === "personal-mural" ? "personal" : "community";
+    const scope = anchor === "guild-mural" ? "community" : "personal";
     if (muralScope !== scope) {
       muralScope = scope;
       selectedPixel = null;
@@ -313,7 +313,7 @@ function run(action) {
           selectedPixel = null;
           selectedPigment = action.pigment;
           muralScope = action.scope ?? "community";
-          if (action.pixel === undefined && gameGrid.dataset.homeMode !== "watch") location.hash = muralScope === "personal" ? "personal-mural" : "mural";
+          if (action.pixel === undefined && gameGrid.dataset.homeMode !== "watch") location.hash = muralScope === "personal" ? "mural" : "guild-mural";
           muralSize = rules.muralBoard(state, data, muralScope).mural.gridSize;
           recordMuralStroke(landing, action.pigment, priorStock);
           const board = rules.muralBoard(state, data, muralScope);
@@ -333,7 +333,7 @@ function run(action) {
         }
         const acquired = consumed ? data.minerals[consumed.mineral].pigment : action.type === "mix" ? action.recipe : null;
         if (action.type === "mix" && inspectedPigment && !amount(state.pigments, inspectedPigment)) inspectedPigment = acquired;
-        if (acquired && Object.hasOwn(rules.muralBoard(state, data, muralScope).mural.needs, acquired)) {
+        if (acquired && Object.hasOwn(rules.muralBoard(state, data, muralScope)?.mural.needs ?? {}, acquired)) {
           selectedPigment = acquired;
           selectedPixel = null;
         }
@@ -571,7 +571,7 @@ function crushDestination(output) {
         muralScope = scope;
         selectedPigment = output.id;
         selectedPixel = null;
-        openDrawerPage(scope === "personal" ? "personal-mural" : "mural");
+        openDrawerPage(scope === "personal" ? "mural" : "guild-mural");
       }];
     }
   }
@@ -969,9 +969,26 @@ function publishStream() {
 function renderMural() {
   StrideCommunityUI.render(state, data, muralScope, run);
   const board = rules.muralBoard(state, data, muralScope);
+  byId("activity-guild-tools").hidden = byId("mural-chooser").hidden = muralScope !== "community";
+  for (const link of document.querySelectorAll(".mural-tabs [data-scope]")) {
+    if (link.dataset.scope === muralScope) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+  // The guild's mural is an event the streamer opens. With none running the page says so, shows the last one and points to the personal mural.
+  const guildEvent = muralScope === "community" ? StrideCommunity.event(state, data) : null;
+  byId("mural-waiting").hidden = !guildEvent || guildEvent.active;
+  document.querySelector("#mural .mural-body").hidden = !board;
+  if (guildEvent && !guildEvent.active) {
+    const elsewhere = Object.keys(StrideCommunity.directory(state).groups).some(id => StrideCommunity.event(state, data, id).active);
+    write("mural-waiting-title", board ? "The guild's mural event is over" : elsewhere ? "This community has no open mural" : "No guild mural is open");
+    write("mural-waiting-text", (board ? t`${t(board.mural.name)} is finished. The next mural opens when the streamer starts a new event.`
+      : t("A guild mural opens when the streamer starts an event. Until then, your personal mural is always open."))
+      + (elsewhere ? " " + t("You can also help in one of the open murals above.") : ""));
+    byId("open-mural-event").disabled = !guildEvent.next;
+  }
+  if (!board) { write("mural-progress", ""); return; }
   const { mural, painted, filledPixels } = board;
   markMuralCell(byId("pixel-pulse"), mural);
-  byId("activity-guild-tools").hidden = byId("mural-chooser").hidden = muralScope !== "community";
   byId("mural").style.setProperty("--mural-grid", mural.gridSize);
   if (gameGrid.dataset.view === "mural") {
     byId("overlook-mural-reference").replaceChildren(StridePanoramaQuick.muralThumb(mural, null, true));
@@ -984,10 +1001,6 @@ function renderMural() {
   if (!muralTargets[selectedPixel]) selectedPixel = null;
   if (!Object.hasOwn(mural.needs, selectedPigment)) selectedPigment = Object.keys(mural.needs)[0];
   const progress = rules.muralProgress(state, data, muralScope);
-  for (const link of document.querySelectorAll(".mural-tabs [data-scope]")) {
-    if (link.dataset.scope === muralScope) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  }
   const rows = Object.entries(mural.needs).map(([id, pixels]) => {
     const pigment = data.pigments[id];
     const remaining = pixels.length - amount(painted, id);
@@ -1060,7 +1073,7 @@ function renderBackgroundPicker() {
 }
 
 function updateBackgroundLink() {
-  byId("background-mural-link").hash = draftBackground === state.personal.mural.id ? "personal-mural" : "mural";
+  byId("background-mural-link").hash = draftBackground === state.personal.mural.id ? "mural" : "guild-mural";
 }
 
 function renderRecipes() {
@@ -1340,7 +1353,7 @@ function missionChoice(entry, focusedId) {
 // Where a mission is done: the page to open and its name. A mining mission has none; Mine is always in the rail.
 function missionDestination(id, mission) {
   const pages = { "first-pigment": ["inventory-minerals", "Inventory"], sell: ["inventory-minerals", "Inventory"], polish: ["inventory-minerals", "Inventory"],
-    "first-pixel": ["mural", "Murals"], paint: ["mural", "Murals"], complete: ["mural", "Murals"], mix: ["workshop", "Workshop"] };
+    "first-pixel": ["mural", "Murals"], paint: ["guild-mural", "Murals"], complete: ["guild-mural", "Murals"], mix: ["workshop", "Workshop"] };
   return pages[id] ?? (mission.metric === "recipe-variety" ? ["workshop", "Workshop"]
     : mission.metric === "discovered" ? ["journal", "Mineral catalogue"] : ["inventory-minerals", "Inventory"]);
 }
@@ -1560,7 +1573,209 @@ function contractRow(id, contract) {
   return row;
 }
 
+// The collection's other albums. Each group is a heading and its entries; an entry the player has not met shows
+// as "?", one they have met but do not own is dimmed and still opens, so it can say how to get it.
+let album = "minerals";
+const albumPick = {};
+// The parts every album entry is built from: a card of figures, and titled lists of rows (picture, two lines, a figure).
+const row = (icon, title, note, aside) => {
+  const line = element("li"), words = element("span", "album-row-text");
+  words.append(element("strong", "", title), ...(note ? [element("small", "", note)] : []));
+  line.append(icon, words, ...(aside ? [element("span", "album-row-aside", aside)] : []));
+  return line;
+};
+const dot = other => swatch(element("i", "album-dot"), other);
+const glyph = sign => element("span", "album-row-art", sign);
+const section = (title, rows, empty) => {
+  const block = element("section", "album-block"), list = element("ul", "album-rows");
+  list.append(...(rows.length ? rows : [element("li", "album-row-none", t(empty))]));
+  block.append(element("h4", "", t(title)), list);
+  return block;
+};
+const albumFigures = pairs => {
+  const figures = element("dl", "album-figures");
+  for (const [label, value] of pairs) {
+    const pair = element("div");
+    pair.append(element("dt", "", t(label)), element("dd", "", value));
+    figures.append(pair);
+  }
+  return figures;
+};
+const albumBlocks = (...blocks) => { const box = element("div", "album-blocks"); box.append(...blocks); return box; };
+const albums = {
+  pigments: () => [...rarityOrder, "Mixed"].map(tier => ({
+    title: tier, rarity: tier === "Mixed" ? null : tier,
+    entries: Object.entries(data.pigments).filter(([id]) => (rules.pigmentRarity(data, id) ?? "Mixed") === tier).map(([id, pigment]) => {
+      const found = rules.colourFound(state, data, id);          // base colours are free to paint with, but must be found like the rest
+      const recipe = data.recipes[id], sources = catalogue.filter(([, mineral]) => mineral.pigment === id);
+      const pixels = needs => needs?.[id]?.length ?? 0;
+      return {
+        id, name: pigment.name, found, owned: found, rarity: rules.pigmentRarity(data, id), tag: tier,
+        art: () => swatch(element("span", "album-swatch"), pigment),
+        // What the colour is, how to get more of it and where the player's own work still asks for it.
+        body: () => {
+          const stock = amount(state.pigments, id), free = rules.freePaint(data, id), odds = rules.miningOdds(data, state.equipped, rules.activeTip(state, data));
+          const card = element("div", "album-card");
+          card.append(swatch(element("span", "album-swatch"), pigment), albumFigures([["In stock", "×" + stock], ["Colour", pigment.color.toUpperCase()],
+            ["Clothing", free ? t("Free") : t`1 unit = ${rules.pixelsPerUnit} pixels`], ["Murals", t("1 unit = 1 pixel")]]));
+          const from = recipe ? Object.entries(recipe.ingredients).map(([part, parts]) =>
+              row(dot(data.pigments[part]), `${parts} × ${t(data.pigments[part].name)}`, t`You have ${amount(state.pigments, part)}`, amount(state.pigments, part) >= parts ? "✓" : ""))
+            : sources.map(([mineral, entry]) => {
+              const known = Boolean(state.records[mineral]), picture = element(known ? "img" : "span", "album-row-art", known ? undefined : "?");
+              if (known) { picture.src = sprite({ mineral }); picture.alt = ""; }
+              return row(picture, known ? t(entry.name) : t("Undiscovered mineral"),
+                t(entry.rarity) + " · " + t`about ${decimal(rules.expectedPigmentYield(entry), 1)} units a piece`, odds[mineral] ? chanceLabel(odds[mineral]) : "0%");
+            });
+          const wanted = ["community", "personal"].flatMap(scope => {
+            const board = rules.muralBoard(state, data, scope), cells = board?.mural.needs[id] ?? [];
+            const left = cells.filter(([x, y]) => !Object.hasOwn(board.filledPixels, y * board.mural.gridSize + x)).length;
+            if (!left) return [];
+            const picture = element("img", "album-row-art"); picture.src = (finishedMural(board.mural).url ??= finishedMural(board.mural).toDataURL()); picture.alt = "";
+            return [[left, row(picture, t(board.mural.name), t(scope === "personal" ? "Personal mural" : "Guild mural"), t`${left} pixels left`)]];
+          });
+          const need = wanted.reduce((sum, [left]) => sum + left, 0);
+          const mixes = Object.entries(data.recipes).filter(([, other]) => Object.hasOwn(other.ingredients, id)).map(([result, other]) =>
+            rules.colourFound(state, data, result) || state.recipeBook.includes(result)
+              ? row(dot(data.pigments[result]), t(data.pigments[result].name), t("Mixed colour"), `${other.ingredients[id]} ×`)
+              : row(element("span", "album-row-art", "?"), t("Undiscovered mix"), t("Mixed colour"), `${other.ingredients[id]} ×`));
+          const cover = element("p", "album-cover", need ? t`Your murals still ask for ${need}; you have ${stock}.` : t("None of your murals asks for it now."));
+          cover.toggleAttribute("data-short", need > stock);
+          const blocks = albumBlocks(section(recipe ? "Mixed in the workshop from" : "Crushed from", from, ""),
+            section("Where it is needed", [...wanted.map(([, line]) => line), ...mixes], "Nothing asks for it now."));
+          return need ? [card, blocks, cover] : [card, blocks];          // with nothing asked, the section already says so
+        },
+      };
+    }),
+  })),
+  pieces: () => Object.keys(slotLabels).filter(slot => rules.styles[slot]?.length).map(slot => ({
+    title: slotLabels[slot],
+    entries: rules.styles[slot].map(piece => {
+      const lock = rules.pieceLock(state, data, slot, piece), rule = rules.unlocks[slot]?.[piece], icon = galleryIcon(piece);
+      const grade = state.designs?.[paintKey(slot, { [slot]: piece }) ?? ""]?.grade;
+      const status = lock ? "Locked" : state.character?.[slot] === piece ? "Wearing" : "Owned";
+      const entryArt = () => {
+        if (icon) { const image = element("img", "album-icon"); image.src = icon; image.alt = ""; return image; }
+        const flat = element("span", skinSwatches[piece] ? "album-swatch" : "album-none", skinSwatches[piece] ? "" : "∅");
+        if (skinSwatches[piece]) flat.style.setProperty("--pigment", skinSwatches[piece]);
+        return flat;
+      };
+      return {
+        id: slot + ":" + piece, name: pieceNames[piece] ?? piece, found: !lock || Boolean(rule?.coins), owned: !lock, rarity: grade, tag: status,
+        art: entryArt,
+        // What it is, what it asks for and whether it takes paint.
+        body: () => {
+          const card = element("div", "album-card"), stage = element("div", "album-picture"), paints = Boolean(paintKey(slot, { [slot]: piece }));
+          stage.toggleAttribute("data-missing", Boolean(lock));
+          stage.append(entryArt());
+          card.dataset.plain = "";
+          card.append(stage, albumFigures([["State", t(status)], ["Worn on", t(slotLabels[slot])], ...(grade ? [["Painted grade", t(grade)]] : [])]));
+          const how = !rule ? row(glyph("★"), t("Yours from the start"), "", "✓")
+            : row(glyph(rule.coins ? "◆" : rule.mould ? "▣" : rule.level ? "▲" : "✦"), lockText(rule),
+              rule.coins ? t("Sold in the shop.") + (lock ? " " + t`You have ${state.coins}` + "." : "") : rule.mould ? t("Moulds turn up while mining.") : "", lock ? "" : "✓");
+          const paint = !paints ? [] : [
+            row(glyph("✎"), t(lock ? "Takes paint once it is yours" : "You can paint it in the character editor."), t("The 64 base colours are free."), ""),
+            row(glyph("▦"), t("Any other colour"), t`1 unit = ${rules.pixelsPerUnit} pixels`, ""),
+            ...(grade ? [row(glyph("✦"), t("Painted grade"), t("The rarest colour on a tenth of the cloth sets it."), t(grade))] : []),
+          ];
+          return [card, albumBlocks(section("How to get it", [how], ""), section("Painting", paint, "This piece does not take paint."))];
+        },
+      };
+    }),
+  })),
+  murals: () => {
+    const boards = StrideCommunity.allBoards(state, data).filter(Boolean);
+    const sheet = (mural, board, kind) => {
+      const needed = Object.values(mural.needs).reduce((sum, cells) => sum + cells.length, 0), filled = Object.keys(board?.filledPixels ?? {}).length;
+      return {
+        tag: filled >= needed ? "Finished" : filled ? Math.floor(100 * filled / needed) + "%" : "Not started", owned: filled >= needed,
+        art: () => { const image = element("img", "album-icon"); image.src = (finishedMural(mural).url ??= finishedMural(mural).toDataURL()); image.alt = ""; return image; },
+        // How far it is, and colour by colour what it still asks for against what the player holds.
+        body: () => {
+          const card = element("div", "album-card"), picture = element("img", "album-picture"), bar = element("progress", "album-progress");
+          picture.src = (finishedMural(mural).url ??= finishedMural(mural).toDataURL()); picture.alt = "";
+          bar.max = needed; bar.value = filled;
+          card.append(picture, bar, albumFigures([["Painted", `${filled} / ${needed}`], ["Kind", t(kind)], ["Size", `${mural.gridSize} × ${mural.gridSize}`], ["Colours", String(Object.keys(mural.needs).length)]]));
+          let ready = 0;
+          const rows = Object.entries(mural.needs).map(([id, cells]) => {
+            const left = cells.filter(([x, y]) => !Object.hasOwn(board?.filledPixels ?? {}, y * mural.gridSize + x)).length, stock = amount(state.pigments, id);
+            ready += Math.min(left, stock);
+            return [left, row(dot(data.pigments[id]), t(data.pigments[id].name), left ? t`You have ${stock}` + (stock >= left ? " ✓" : "") : t("Done"), left ? t`${left} pixels left` : "✓")];
+          }).sort((a, b) => b[0] - a[0]).map(([, line]) => line);
+          const cover = element("p", "album-cover", filled >= needed ? t("A finished mural can be the background of your miner.")
+            : t`You can paint ${ready} of the ${needed - filled} pixels left with what you have.`);
+          cover.toggleAttribute("data-short", filled < needed && !ready);
+          const blocks = albumBlocks(section("Colours it asks for", rows, ""));
+          blocks.dataset.columns = 2;
+          return [card, blocks, cover];
+        },
+      };
+    };
+    const best = name => boards.filter(board => board.mural.name === name).sort((a, b) => Object.keys(b.filledPixels).length - Object.keys(a.filledPixels).length)[0];
+    const done = Object.values(state.personalHistory ?? {}), mine = [...done, state.personal].filter(Boolean);
+    return [
+      { title: "Guild murals", entries: [["fox", data.mural], ...Object.entries(data.murals)].map(([id, mural]) =>
+        ({ id: "guild:" + id, name: mural.name, found: StrideCommunity.opened(state, data, id), ...sheet(mural, best(mural.name), "Guild mural") })) },
+      { title: "Personal murals", entries: data.personalPatterns.map(pattern => {
+        const board = mine.findLast(entry => entry.mural.id.match(/^personal-\d+-(.+)$/)?.[1] === pattern.id);
+        return { id: "personal:" + pattern.id, name: pattern.name, found: Boolean(board), owned: false,
+          ...(board ? sheet(board.mural, board, "Personal mural") : {}), ...(board && done.includes(board) ? { owned: true, tag: "Finished" } : {}) };
+      }) },
+    ];
+  },
+};
+const albumCounts = { pigments: "colours", pieces: "pieces", murals: "murals" };
+
+function renderAlbum() {
+  const groups = albums[album]().filter(group => group.entries.length), all = groups.flatMap(group => group.entries);
+  if (!all.some(entry => entry.found && entry.id === albumPick[album])) albumPick[album] = (all.find(entry => entry.owned) ?? all.find(entry => entry.found))?.id ?? null;
+  let number = 0;
+  byId("journal-list").replaceChildren(...groups.flatMap(group => {
+    const heading = element("li", "journal-tier");
+    heading.dataset.rarity = group.rarity ?? "";
+    heading.append(element("strong", "", t(group.title)), element("span", "", `${group.entries.filter(entry => entry.owned).length}/${group.entries.length}`));
+    return [heading, ...group.entries.map(entry => {
+      const row = element("li", "journal-entry"), slot = entry.found ? button("") : element("div"), label = "#" + String(++number).padStart(3, "0");
+      row.dataset.rarity = entry.rarity ?? "";
+      row.dataset.discovered = entry.found;
+      slot.className = "journal-slot";
+      slot.append(element("span", "journal-number", label), entry.found ? entry.art() : element("span", "journal-mystery", "?"));
+      if (entry.found) {
+        const active = entry.id === albumPick[album];
+        slot.dataset.albumId = entry.id;
+        slot.toggleAttribute("data-missing", !entry.owned);
+        slot.setAttribute("aria-pressed", String(active));
+        slot.tabIndex = active ? 0 : -1;
+        slot.title = label + " · " + t(entry.name) + " · " + t(entry.tag);
+        slot.setAttribute("aria-label", slot.title);
+      } else row.setAttribute("aria-label", label + " · " + t("Undiscovered"));
+      row.append(slot);
+      return row;
+    })];
+  }));
+  byId("journal-no-results").hidden = true;
+  const entry = all.find(item => item.id === albumPick[album]), sheet = byId("album-entry");
+  sheet.hidden = !entry;
+  byId("journal-empty").hidden = Boolean(entry);
+  if (!entry) write("journal-empty", "Nothing found here yet.");
+  else {
+    const tag = element("span", "rarity", t(entry.tag));
+    sheet.dataset.rarity = tag.dataset.rarity = entry.rarity ?? "";
+    sheet.toggleAttribute("data-custom", true);
+    sheet.replaceChildren(element("h3", "", t(entry.name)), tag, ...entry.body());
+  }
+  const have = all.filter(item => item.owned).length, progress = `${have}/${all.length} ${t(albumCounts[album])}`, meter = byId("journal-meter");
+  write("journal-progress", progress);
+  meter.max = all.length;
+  meter.value = have;
+  meter.setAttribute("aria-valuetext", progress);
+}
+onChoice("journal-albums", "album", chosen => { album = chosen; renderJournal(); byId("journal-list").scrollTop = 0; StridePanorama.refresh(); });
+
 function renderJournal() {
+  for (const tab of byId("journal-albums").children) tab.setAttribute("aria-pressed", String(tab.dataset.album === album));
+  byId("journal").dataset.album = album;
+  byId("album-entry").hidden = true;
+  if (album !== "minerals") { byId("journal-species").hidden = true; return renderAlbum(); }
   const records = Object.values(state.records);
   const discoveries = records.length;
   const total = catalogue.length;
@@ -1656,6 +1871,39 @@ function renderJournalDetail() {
   else polished.removeAttribute("src");
   polished.hidden = !record.polished;
   byId("journal-locked").hidden = Boolean(record.polished);
+  // The real mineral: a short sheet and a few sentences, for the entries that have them.
+  const fact = data.facts?.[journalSelection], words = fact?.[globalThis.StrideLocale?.language] ?? fact?.en;
+  byId("journal-facts").hidden = !fact;
+  if (fact) {
+    byId("journal-formula").parentElement.hidden = !fact.formula;
+    byId("journal-formula").toggleAttribute("data-long", (fact.formula ?? "").length > 24);          // long formulas are set smaller, so the sheet keeps its height
+    byId("journal-streak").parentElement.parentElement.hidden = !words.streak;
+    byId("journal-system").parentElement.hidden = !fact.system;
+    // Subscripts and charges become real <sub> and <sup>, which read better than the font's small digits.
+    // A long formula may break before a bracket or the water.
+    const low = "₀₁₂₃₄₅₆₇₈₉ₙₓ₋", high = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", plain = "0123456789nx−0123456789+−", small = low + high;
+    byId("journal-formula").replaceChildren(...(fact.formula ?? "").replace(/(?<=.)(?=[(·])/g, "\u200b").split(new RegExp(`([${low}]+|[${high}]+)`)).filter(Boolean).map(part =>
+      small.includes(part[0]) ? element(low.includes(part[0]) ? "sub" : "sup", "", Array.from(part, sign => plain[small.indexOf(sign)]).join("")) : part));
+    byId("journal-hardness").parentElement.hidden = !fact.hardness;
+    byId("journal-hardness").textContent = globalThis.StrideLocale?.language === "pt-PT" ? fact.hardness?.replaceAll(".", ",") : fact.hardness;
+    // The hardness as a mark on the scale of ten, with what that means in the hand. Wide ranges get no such note.
+    const [soft, hard = soft] = (fact.hardness ?? "").split("–").map(Number);
+    byId("journal-mohs").style.setProperty("--from", (soft - .25) * 10 + "%");
+    byId("journal-mohs").style.setProperty("--to", (hard + .25) * 10 + "%");
+    write("journal-hardness-note", !fact.hardness || hard - soft > 1.5 ? "" : hard <= 2.5 ? "A fingernail scratches it." : hard < 5.5 ? "A steel knife scratches it."
+      : soft >= 7 ? "It scratches glass and steel." : soft >= 5.5 ? "It scratches glass." : "About as hard as glass.");
+    byId("journal-streak").textContent = words.streak ?? "";
+    byId("journal-streak-mark").style.setProperty("--mark", fact.streakColor);
+    write("journal-system", fact.system ?? "");
+    // The first sentence leads; the others follow as a short list. A full stop after an initial does not end a sentence.
+    const [lead, ...rest] = words.about.split(/(?<=[^\p{Lu}]\.)\s+(?=\p{Lu})/u), list = element("ul");
+    list.append(...rest.map(sentence => element("li", "", sentence)));
+    byId("journal-about").replaceChildren(element("p", "", lead), ...(rest.length ? [list] : []));
+  }
+  byId("journal-species").dataset.rarity = mineral.rarity;
+  const ink = data.pigments[mineral.pigment];
+  byId("journal-gives").hidden = !ink;
+  if (ink) { byId("journal-gives-swatch").style.backgroundColor = ink.color; write("journal-gives-name", ink.name); }
   renderMineralHints(byId("journal-hints"), mineral);
   for (const form of byId("journal-species").querySelectorAll("[data-journal-form]")) {
     form.disabled = form.dataset.journalForm === "Polished" && !record.polished;
@@ -1687,6 +1935,14 @@ byId("journal-list").addEventListener("click", event => {
 });
 
 byId("journal-list").addEventListener("keydown", navigateSlots);
+byId("journal-list").addEventListener("click", event => {
+  const slot = event.target.closest("button[data-album-id]");
+  if (!slot) return;
+  albumPick[album] = slot.dataset.albumId;
+  renderAlbum();
+  byId("journal-list").querySelector("[aria-pressed=true]")?.focus({ preventScroll: true });
+  StridePanorama.refresh();
+});
 byId("journal-species").addEventListener("click", event => {
   const form = event.target.closest("[data-journal-form]");
   if (!form || form.disabled) return;
@@ -2525,7 +2781,10 @@ function readOutfit() {
 const backgroundImages = new Map();
 function completedBackground(background) {
   const mural = rules.backgroundMural(state, data, background);
-  if (!mural) return null;
+  return mural ? finishedMural(mural) : null;
+}
+// A mural as it looks when every pixel is painted, drawn once.
+function finishedMural(mural) {
   const key = JSON.stringify([mural.id, Object.keys(mural.needs)]);
   if (!backgroundImages.has(key)) {
     const canvas = document.createElement("canvas");
@@ -2651,6 +2910,7 @@ byId("equip-mural").addEventListener("click", async () => {
   if (state.background === id) location.hash = "home";
 });
 byId("next-personal-mural").addEventListener("click", () => run({ type: "new-personal-mural" }));
+byId("open-mural-event").addEventListener("click", () => run({ type: "community-event-open", group: StrideCommunity.directory(state).active }));
 byId("background-mural-link").addEventListener("click", event => {
   const archive = state.personalHistory[draftBackground] ?? StrideCommunity.allBoards(state, data).find(entry => entry.mural.id === draftBackground && StrideCommunity.complete(entry));
   if (!archive) return;

@@ -619,7 +619,7 @@ globalThis.StrideRules = (() => {
     const communities = globalThis.StrideCommunity;
     if (communities) {
       const entry = communities.allBoards(state, data).find(board => board.mural.id === background);
-      if (communities.complete(entry)) return entry.mural;
+      if (communities.credited(entry)) return entry.mural;
     } else if (background === data.mural.id && muralComplete(state, data)) return data.mural;
     const personal = personalBackground(state, background);
     return personalComplete(personal) ? personal.mural : null;
@@ -638,8 +638,9 @@ globalThis.StrideRules = (() => {
 
   function muralBoard(state, data, scope = "community") {
     if (scope === "personal") return state.personal ?? null;
-    if (scope === "community") return globalThis.StrideCommunity?.board(state, data) ??
-      { mural: data.mural, filledPixels: state.filledPixels, painted: state.painted };
+    // With communities, the guild board is the event's mural: none until the streamer opens one.
+    if (scope === "community") return globalThis.StrideCommunity ? globalThis.StrideCommunity.board(state, data)
+      : { mural: data.mural, filledPixels: state.filledPixels, painted: state.painted };
     return null;
   }
 
@@ -742,7 +743,8 @@ globalThis.StrideRules = (() => {
     if (rule.level) return rank(state).level >= rule.level;
     if (rule.mission) return state.claimed.includes(rule.mission);
     if (rule.expedition) return state.expedition?.phase === "claimed";
-    if (rule.mural === "community") return muralComplete(state, data, "community");
+    if (rule.mural === "community") return globalThis.StrideCommunity ? globalThis.StrideCommunity.allBoards(state, data).some(globalThis.StrideCommunity.credited)
+      : muralComplete(state, data, "community");
     if (rule.mural === "personal") return Object.keys(state.personalHistory ?? {}).length > 0 || (state.personal ? personalComplete(state.personal) : false);
     if (rule.rarity) return Object.keys(state.records).some(id => rarities.indexOf(data.minerals[id]?.rarity) >= rarities.indexOf(rule.rarity));
     return false;                                      // a shop piece is only ever bought

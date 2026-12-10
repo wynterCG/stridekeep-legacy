@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en" data-mak-report="document" data-mak-theme="custom">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stridekeep — Playtest</title>
+  <link rel="icon" href="data:,">
+  <!-- Earlier sheets sit in one layer so ui-system.css sets the shared look without specificity fights. -->
+  <style>
+    @import url("_shared/report.css") layer(legacy);
+    @import url("ui-concept/screen.css") layer(legacy);
+    @import url("game/play.css") layer(legacy);
+    @import url("game/community.css") layer(legacy);
+    @import url("game/streams.css") layer(legacy);
+    @import url("game/field-ui.css") layer(legacy);
+    @import url("game/panorama.css") layer(legacy);
+    @import url("game/panorama-content.css") layer(legacy);
+    @import url("game/panorama-art.css") layer(legacy);
+    @import url("game/drawer-design.css") layer(legacy);
+    @import url("game/drawer-activities.css") layer(legacy);
+  </style>
+  <link rel="stylesheet" href="game/ui-system.css">
+  <script defer src="ui-concept/mural-art.js"></script>
+  <script defer src="game/data.js"></script>
+  <script defer src="game/locale.js"></script>
+  <script defer src="game/community.js"></script>
+  <script defer src="game/rules.js"></script>
+  <script defer src="game/character-art.js"></script>
+  <script defer src="game/lotus-study.js"></script>
+  <script defer src="game/community-ui.js"></script>
+  <script defer src="game/panorama.js"></script>
+  <script defer src="game/frontend/home.js"></script>
+  <script defer src="game/panorama-content.js"></script>
+  <script defer src="game/stream-feed.js"></script>
+  <script defer src="game/play.js"></script>
+  <script defer src="game/tooltips.js"></script>
+  <script defer src="game/streams.js"></script>
+</head>
+<body data-variant="expedition" class="playtest">
+  <div class="frame">
+    <header class="site-header game-masthead">
+      <div id="profile" class="miner-account">
+        <h1 class="panorama-wordmark">Stridekeep</h1>
+        <button type="button" id="panorama-player-toggle" aria-label="Player card" aria-expanded="false" aria-controls="panorama-player">
+          <span class="miner-avatar"><canvas id="profile-avatar" width="96" height="96" aria-hidden="true"></canvas></span>
+          <span class="miner-identity">
+            <span class="miner-nameplate"><strong id="profile-name" tabindex="-1"></strong><span id="profile-level"></span></span>
+            <span class="profile-progress"><progress id="profile-meter" max="1" value="0" aria-label="Level progress"></progress><span id="profile-xp"></span></span>
+          </span>
+        </button>
+      </div>
+      <nav class="play-nav" aria-label="Playtest sections">
+        <a href="#home" data-game-view data-text>Inventory</a>
+        <a href="#journal" data-game-view data-text>Collection</a>
+        <a href="#workshop" data-game-view data-text>Workshop</a>
+        <a href="#missions" data-game-view data-text>Missions</a>
+        <a href="#guild-expedition" data-game-view data-text>Expeditions</a>
+        <a href="#mural" data-game-view data-text>Murals</a>
+        <a href="#shop" data-game-view data-text>Shop</a>
+        <a href="#market" data-game-view data-soon data-text>Market</a>
+        <a href="#tournament" data-game-view data-soon data-text>Tournaments</a>
+        <a href="#leaderboard" data-game-view data-soon data-text>Leaderboard</a>
+      </nav>
+      <div class="panorama-tools">
+        <nav class="home-modes" id="panorama-mode" aria-label="Inventory modes">
+          <a href="#home" data-home-mode="play" aria-current="page" data-text>Play</a>
+          <a href="#watch" data-home-mode="watch" data-text>Watch and play</a>
+        </nav>
+        <a id="coins" class="account-stat coins" href="#gear">0 coins</a>
+        <details id="panorama-menu">
+          <summary aria-label="More options"><span aria-hidden="true">&#8943;</span></summary>
+          <div>
+            <a href="play-guide.html" target="_blank" rel="noopener" data-guide>Wiki</a>
+            <a id="language-switch" href="?lang=pt-PT" hreflang="pt-PT" lang="pt-PT">Português</a>
+            <a href="overlay.html" target="_blank" rel="noopener" data-text>Stream overlay</a>
+            <button type="button" id="shortcut-toggle" aria-pressed="true"></button>
+            <button type="button" id="export-save" data-text>Export save</button>
+            <button type="button" id="import-save" data-text>Import save</button>
+            <input type="file" id="import-file" accept="application/json,.json" hidden>
+            <button type="button" id="reset-button" data-text>Reset playtest</button>
+          </div>
+        </details>
+      </div>
+    </header>
+    <div class="home-bar" id="home-bar"><p id="feedback" role="status" aria-live="polite"></p></div>
+    <main class="game-grid" id="panorama-stage">
+      <div id="panorama-backdrop">
+      <section id="watch-stream" class="panel stream-video" aria-labelledby="video-title" data-watch-only hidden></section>
+      <section id="watch-chat" class="panel" aria-labelledby="watch-chat-title" data-watch-only hidden>
+        <div class="watch-heading">
+          <h2 id="watch-chat-title" data-text>Stream chat</h2>
+          <div id="stream-chat-actions" hidden>
+            <button type="button" id="expand-stream-chat" aria-controls="stream-chat" aria-expanded="false" data-text>Expand chat</button>
+            <a id="standalone-chat" target="_blank" rel="noopener" data-text>Open chat on Twitch</a>
+          </div>
+        </div>
+        <div id="watch-discovery" role="status" aria-live="polite" aria-atomic="true"></div>
+        <template id="watch-discovery-template">
+          <div class="discovery-plate">
+            <div class="discovery-mount"><img width="64" height="64" alt=""></div>
+            <div class="discovery-copy">
+              <span class="discovery-tier"></span>
+              <strong class="discovery-name"></strong>
+              <span class="discovery-miner"></span>
+              <dl class="discovery-stats">
+                <div><dt></dt><dd></dd></div><div><dt></dt><dd></dd></div><div><dt></dt><dd></dd></div>
+              </dl>
+            </div>
+          </div>
+        </template>
+        <p id="stream-chat-placeholder" data-text>Choose a channel to open its chat.</p>
+        <div id="stream-chat"></div>
+      </section>
+
+      <section class="panel mine" id="mine" aria-labelledby="mine-title">
+        <div class="mine-hero">
+          <div class="mine-identity">
+            <h2 id="mine-title" data-text>The mine</h2>
+          </div>
+        </div>
+        <div class="overlook-scene" aria-hidden="true"></div>
+        <a id="overlook-objective" href="#missions" hidden>
+          <span class="overlook-objective-icon" aria-hidden="true"></span>
+          <span><small id="overlook-objective-label"></small><strong id="overlook-objective-name"></strong></span>
+          <b id="overlook-objective-count"></b>
+        </a>
+      </section>
+      </div>
+
+      <aside id="panorama-player" class="panel" aria-labelledby="panorama-player-name" hidden>
+        <canvas id="panorama-portrait" width="320" height="440" role="img" aria-label="Your character"></canvas>
+        <div class="panorama-player-info">
+          <strong id="panorama-player-name"></strong><span id="panorama-player-level"></span>
+          <progress id="panorama-player-meter" max="1" value="0" aria-label="Level progress"></progress>
+          <small id="panorama-player-xp"></small>
+          <a id="edit-character-link" href="#edit-character" data-text>Edit character</a>
+        </div>
+      </aside>
+
+      <div id="action-toasts" role="status" aria-live="polite"></div>
+      <section id="panorama-drawer" data-height="third" aria-label="Game panel">
+        <button type="button" id="panorama-grip" aria-label="Change panel height" aria-controls="panorama-quick panorama-full" aria-expanded="false"><span aria-hidden="true"></span></button>
+        <aside id="panorama-side" aria-label="Section pages">
+          <nav id="panorama-side-links" aria-label="Section pages"></nav>
+          <div id="panorama-side-card">
+            <canvas id="side-avatar" width="320" height="440" aria-hidden="true"></canvas>
+            <div class="side-who"><div><strong id="side-name"></strong><span id="side-level"></span></div></div>
+            <dl>
+              <div><dt data-text>Coins</dt><dd id="side-coins"></dd></div>
+              <div><dt data-text>Pickaxe</dt><dd id="side-pick"></dd></div>
+              <div><dt data-text>Next pickaxe</dt><dd id="side-next"></dd></div>
+              <div><dt data-text>Species</dt><dd id="side-species"></dd></div>
+              <div id="side-outfit-row" hidden><dt data-text>Painted outfit</dt><dd id="side-outfit"></dd></div>
+            </dl>
+            <a href="#edit-character" data-text>Edit character</a>
+          </div>
+        </aside>
+        <div id="panorama-quick" hidden></div>
+        <div id="panorama-chapter" hidden>
+          <span class="panorama-emblem" aria-hidden="true"></span><strong tabindex="-1"></strong>
+          <div id="panorama-chapter-tools" class="journal-progress">
+            <span id="journal-progress"></span><progress id="journal-meter" max="1" value="0" aria-label="Mineral discoveries"></progress>
+          </div>
+          <nav id="panorama-chapter-links" aria-label="Game panel"></nav>
+        </div>
+        <div id="panorama-full" hidden>
+      <section class="panel missions" id="missions" aria-labelledby="mission-title">
+        <div class="panel-head"><h2 id="mission-title" data-text>Missions</h2><span id="rank-progress"></span><a id="view-all-missions" href="#missions" data-text>All missions</a></div>
+        <p id="level-strip"><strong></strong><small data-text>1 XP per strike, polish, mix and painted pixel.</small></p>
+        <div class="panorama-master-detail"><div class="mission-list" id="mission-list"></div><div id="panorama-mission-focus" class="panorama-focus" hidden></div></div>
+        <p id="mission-preview" hidden></p>
+        <p id="empty-home-missions" data-text hidden>All mission rewards claimed.</p>
+      </section>
+
+      <section class="panel" id="edit-character" aria-labelledby="edit-character-title" hidden>
+        <div class="panel-head"><h2 id="edit-character-title" tabindex="-1" data-text>Edit character</h2></div>
+        <div class="wardrobe-layout">
+          <div class="wardrobe-display">
+            <div class="wardrobe-stage">
+              <canvas id="outfit-preview" width="640" height="880" role="img" aria-label="Outfit preview"></canvas>
+            </div>
+            <div class="background-picker">
+              <label for="character-background" data-text>Character background</label>
+              <select id="character-background">
+                <option value="plain" data-text>Plain background</option>
+                <option id="mural-background-option" disabled></option>
+              </select>
+              <a id="background-mural-link" href="#mural" data-text>View mural</a>
+            </div>
+            <div class="equipment-info"><span><small data-text>Equipped pickaxe</small><strong id="wardrobe-tool"></strong></span><a href="#gear" data-text>Open workshop</a></div>
+          </div>
+          <form id="wardrobe-form">
+            <label><span data-text>Display name</span><input id="character-name" maxlength="24" required autocomplete="off"></label>
+            <div id="wardrobe-tabs" role="group" aria-label="Wardrobe zones"></div>
+            <p id="piece-offer" hidden><span id="piece-offer-text"></span> <button type="button" id="buy-piece"></button></p>
+            <div id="piece-gallery" role="group" aria-label="Wardrobe pieces"></div>
+            <div id="wardrobe-colours" role="group" aria-label="Colour" hidden></div>
+            <button type="button" id="paint-piece" hidden data-text>Paint this piece</button>
+            <!-- The drop-downs stay as the form's state; the tabs, tiles and swatches above drive them. -->
+            <div class="wardrobe-source" hidden>
+              <div id="look-options"></div>
+              <select id="piece-category" aria-label="Category"></select>
+              <div class="outfit-dyes">
+                <label><span data-text>Top colour</span><select id="cloth-dye"></select></label>
+                <label><span data-text>Headwear colour</span><select id="hat-dye"></select></label>
+                <label><span data-text>Hair colour</span><select id="hair-dye"></select></label>
+                <label><span data-text>Trouser colour</span><select id="trouser-dye"></select></label>
+                <label><span data-text>Scarf</span><select id="scarf-dye"></select></label>
+              </div>
+            </div>
+            <p id="dye-cost" aria-live="polite"></p>
+            <p id="wardrobe-feedback" role="status" hidden></p>
+            <div class="wardrobe-actions">
+              <button class="primary" id="save-outfit" type="button" data-text>Save outfit</button>
+              <a id="cancel-outfit" class="sk-btn" href="#home" data-text>Cancel</a>
+              <small id="save-reason" role="status"></small>
+            </div>
+          </form>
+        </div>
+      </section>
+      <section class="panel find" id="find" aria-labelledby="find-context">
+        <div class="panel-head find-heading">
+          <h2 id="find-context" tabindex="-1">Latest find</h2>
+          <button type="button" id="show-latest-find" data-text hidden>Show latest find</button>
+        </div>
+        <p id="empty-find" data-text>Mine to see your first raw mineral, its purity and weight.</p>
+        <div id="crush-result" hidden></div>
+        <div id="pigment-details" hidden>
+          <div class="pigment-summary">
+            <span class="swatch" id="stock-pigment-swatch" aria-hidden="true"></span>
+            <div><h3 id="stock-pigment-name"></h3><span id="stock-pigment-count"></span></div>
+          </div>
+          <div id="pigment-actions"></div>
+        </div>
+        <div id="material-details" hidden>
+          <div class="pigment-summary"><span class="stock-material-icon" aria-hidden="true"></span>
+            <div><h3 data-text>Diamond Powder</h3><span id="material-detail-stock"></span></div></div>
+          <p data-text>Crush a raw diamond to get powder for a high-gloss finish.</p>
+        </div>
+        <div id="find-details" hidden>
+          <div class="find-summary">
+            <div class="specimen-stage">
+              <i aria-hidden="true"></i>
+              <img id="find-sprite" width="48" height="48" alt="">
+            </div>
+            <div class="find-identity">
+              <h3 id="find-name">Your first find</h3>
+              <span id="find-state"></span>
+              <span class="rarity" id="find-rarity" hidden></span>
+              <span id="find-weight"></span>
+            </div>
+            <div class="find-purity-group">
+              <div class="purity-label"><label for="find-purity" data-text>Purity</label><strong id="purity-label"></strong></div>
+              <meter id="find-purity" min="0" max="100" value="0">0%</meter>
+            </div>
+          </div>
+          <div id="find-output" hidden>
+            <i id="find-output-art" aria-hidden="true"></i>
+            <div><small id="find-output-label"></small><strong id="find-output-name"></strong><span id="crush-quote"></span></div>
+          </div>
+          <p class="mineral-hints" id="find-hints" hidden></p>
+          <div class="find-actions">
+            <button type="button" id="polish-button" aria-describedby="polish-funding" data-text>Polish</button>
+            <button type="button" id="crush-button" aria-describedby="crush-quote" data-text>Crush</button>
+            <button type="button" id="sell-button">Sell</button>
+            <button type="button" id="move-button"></button>
+          </div>
+          <small id="market-note" data-text hidden>Polished specimens wait for the player market, which is not open yet: they are not sold for coins.</small>
+          <div class="specimen-finish" id="finish-controls" hidden>
+            <button type="button" id="finish-button" data-text>Apply high-gloss finish</button>
+            <small id="finish-stock"></small>
+          </div>
+          <small id="polish-funding" data-text hidden>Sell a spare specimen or claim a mission reward to pay for polishing.</small>
+          <div class="specimen-settings">
+          <details id="find-more">
+            <summary data-text>Specimen details</summary>
+            <dl class="find-stats">
+              <div><dt data-text>Best purity</dt><dd id="find-best"></dd></div>
+              <div><dt data-text>Heaviest find</dt><dd id="find-heaviest"></dd></div>
+            </dl>
+            <p id="collector-note" data-text hidden>This collector’s specimen stays intact. You can polish, keep or sell it.</p>
+            <small id="polish-offer" hidden></small>
+          </details></div>
+        </div>
+      </section>
+
+      <section class="panel collection" id="collection" aria-labelledby="collection-title">
+        <div class="panel-head inventory-heading">
+          <h2 id="collection-title" data-text>Inventory</h2>
+          <div class="inventory-tabs" id="inventory-tabs" role="tablist" aria-label="Inventory categories">
+            <button type="button" role="tab" id="inventory-tab-minerals" aria-controls="inventory-minerals" aria-selected="true" data-inventory-tab="minerals" data-text>Minerals</button>
+            <button type="button" role="tab" id="inventory-tab-pigments" aria-controls="inventory-pigments" aria-selected="false" tabindex="-1" data-inventory-tab="pigments" data-text>Pigments</button>
+            <button type="button" role="tab" id="inventory-tab-materials" aria-controls="inventory-materials" aria-selected="false" tabindex="-1" data-inventory-tab="materials" data-text>Materials</button>
+          </div>
+        </div>
+        <section id="inventory-minerals" role="tabpanel" aria-labelledby="inventory-tab-minerals" tabindex="0">
+          <div class="bag-head"><h3 data-text>Special pouch</h3><span id="special-count">0 / 6</span>
+            <small id="special-note" data-text>Never sold or crushed.</small></div>
+          <div id="special-specimens" class="specimens"></div>
+          <div class="bag-head"><h3 data-text>General bag</h3><span id="collection-count">0 / 20</span>
+            <label class="bag-sort"><span data-text>Sort</span> <select id="bag-sort"></select></label>
+            <button type="button" id="sell-common-button" data-text>Sell common</button>
+            <button type="button" id="sell-all-button" data-text>Sell all</button></div>
+          <p id="bag-full" hidden>Bag full: sell or crush a specimen to mine again.</p>
+          <p id="empty-collection" data-text>Finds are kept here until you sell or crush them.</p>
+          <div id="specimens" class="specimens"></div>
+        </section>
+        <section class="inventory-pigments" id="inventory-pigments" role="tabpanel" aria-labelledby="inventory-tab-pigments" tabindex="0" hidden>
+          <p id="empty-pigment-stock" data-text>Crush a raw mineral to add a pigment.</p>
+          <div id="pigment-stock" class="specimens"></div>
+        </section>
+        <section class="inventory-pigments" id="inventory-materials" role="tabpanel" aria-labelledby="inventory-tab-materials" tabindex="0" hidden>
+          <p id="empty-material-stock" data-text>Crush a raw diamond to get powder for a high-gloss finish.</p>
+          <ul id="material-stock" class="pigment-stock"></ul>
+        </section>
+      </section>
+
+      <section class="panel mural" id="mural" aria-labelledby="mural-title">
+        <div class="panel-head">
+          <nav class="mural-tabs" aria-label="Murals"><a href="#mural" data-scope="personal" data-text>Personal mural</a><a href="#guild-mural" data-scope="community" data-text>Community mural</a></nav><span id="mural-progress"></span>
+        </div>
+        <div id="mural-waiting" class="mural-waiting" hidden>
+          <h2 id="mural-waiting-title"></h2>
+          <p id="mural-waiting-text"></p>
+          <a class="mural-waiting-link" href="#mural" data-text>Paint your personal mural</a>
+          <div class="streamer-test">
+            <small data-text>Test panel: in this prototype you also play the streamer.</small>
+            <button type="button" id="open-mural-event" data-text>Open a guild mural event</button>
+          </div>
+        </div>
+        <div class="mural-body">
+          <div class="mural-board">
+            <div class="mural-controls">
+              <label><input id="mural-guide-toggle" type="checkbox" checked> <span data-text>Colour guide</span></label>
+              <label><input id="mural-zoom" type="checkbox"> <span data-text>Zoom in</span></label>
+            </div>
+            <div class="mural-scroll"><div class="mural-surface">
+              <canvas id="mural-canvas" width="512" height="512" tabindex="0" role="group" aria-label="Community mural" aria-describedby="pixel-help"></canvas>
+              <i id="pixel-pulse" aria-hidden="true" hidden></i>
+            </div></div>
+          </div>
+          <div class="mural-detail">
+            <div class="overlook-mural-heading">
+              <div id="overlook-mural-reference"></div>
+              <div><h2 id="mural-title"></h2><p id="mural-status"></p></div>
+            </div>
+            <div class="activity-mural-action">
+              <span id="activity-current-colour"></span>
+              <button class="primary" type="button" id="paint-button" aria-describedby="activity-current-colour" disabled>Apply pigment</button>
+              <button type="button" id="find-pigment" hidden></button>
+            </div>
+            <p id="pixel-selection" role="status"></p>
+            <p id="pixel-help" data-text>Select a pixel on the mural or choose a colour below to find a matching pixel.</p>
+            <ul class="pigments" id="pigments" aria-label="Pigment requirements"></ul>
+            <button type="button" id="wash-brush" hidden></button>
+            <button class="primary" type="button" id="equip-mural" hidden data-text>Use as background</button>
+            <button type="button" id="next-personal-mural" hidden data-text>Start another personal mural</button>
+            <p><a href="play-guide.html#mural" target="_blank" rel="noopener" data-guide data-text>How to paint</a></p>
+          </div>
+        </div>
+        <details id="activity-guild-tools">
+          <summary data-text>Community settings</summary>
+          <div id="community-studio"></div>
+        </details>
+      </section>
+
+      <section class="panel workshop" id="workshop" aria-labelledby="workshop-title">
+        <div class="activity-workspace">
+          <div class="activity-recipes">
+            <h2 id="workshop-title" data-text>Pigment recipes</h2>
+            <div class="activity-recipe-tools">
+              <label><span data-text>Colour or ingredient</span><input type="search" id="recipe-query"></label>
+              <label class="check-filter"><input id="recipe-ready" type="checkbox"><span data-text>Ready to mix</span></label>
+            </div>
+            <div class="work-list" id="recipe-list" role="region" tabindex="0" aria-labelledby="workshop-title"></div>
+            <p id="recipe-empty" data-text hidden>No results</p>
+          </div>
+          <div class="activity-bench">
+            <div id="panorama-recipe-focus" class="panorama-focus"></div>
+            <a class="activity-guide" href="play-guide.html#recipes" target="_blank" rel="noopener" data-guide data-text>How to mix</a>
+          </div>
+        </div>
+        <section class="activity-stock" aria-labelledby="activity-stock-title">
+          <h3 id="activity-stock-title" data-text>Pigments in stock</h3>
+          <div id="activity-stock-rack"></div>
+        </section>
+        <details id="palette-book" class="palette-book">
+          <summary data-text>Colour catalogue</summary>
+          <div class="list-filters">
+            <label><span data-text>Find a colour</span><input type="search" id="palette-query"></label>
+            <label><span data-text>Colour source</span><select id="palette-source"><option value="" data-text>All colours</option><option value="base" data-text>From minerals</option><option value="recipe" data-text>From recipes</option></select></label>
+          </div>
+          <ul id="palette-list" class="palette-list" role="list" tabindex="0"></ul>
+          <p id="palette-empty" data-text hidden>No results</p>
+          <div id="palette-pages" class="list-pages"></div>
+        </details>
+      </section>
+
+      <section class="panel gear" id="gear" aria-labelledby="gear-title">
+        <div class="panel-head"><h2 id="gear-title" data-text>Pickaxes</h2><span id="gear-coins">0 coins</span></div>
+        <div class="work-list" id="tool-list"></div>
+      </section>
+
+      <section class="panel" id="shop" aria-labelledby="shop-title" hidden>
+        <div class="shop-head"><h2 id="shop-title" data-text hidden>Shop</h2><strong id="shop-coins"></strong><span id="shop-count"></span></div>
+        <div class="shop-layout">
+          <div class="shop-main">
+            <div id="shop-tabs" role="group" aria-label="Shop sections"></div>
+            <div id="shop-list"></div>
+          </div>
+          <aside class="shop-try" aria-live="polite">
+            <div class="shop-figure"><canvas id="shop-preview" width="640" height="880" role="img" aria-label="Outfit preview"></canvas><img id="shop-art" alt="" hidden></div>
+            <strong id="shop-preview-name"></strong>
+            <small id="shop-preview-note"></small>
+            <button type="button" class="primary" id="shop-buy"></button>
+            <button type="button" id="shop-use" hidden></button>
+            <a class="sk-btn" id="shop-edit" href="#edit-character" data-text>Edit character</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="panel coming-soon" id="market" aria-labelledby="market-title" hidden>
+        <div class="coming-plate">
+          <span class="sk-chip" data-text>Not open yet</span>
+          <h2 id="market-title" data-text>Market</h2>
+          <p data-text>Trade specimens and pigments with other players.</p>
+          <ul><li data-text>List a polished specimen or a pigment for other players.</li><li data-text>Buy what your mural is missing.</li><li data-text>See recent prices before you sell.</li></ul>
+          <p class="coming-need" data-text>Needs player accounts and a shared server.</p>
+        </div>
+      </section>
+      <section class="panel coming-soon" id="tournament" aria-labelledby="tournament-title" hidden>
+        <div class="coming-plate">
+          <span class="sk-chip" data-text>Not open yet</span>
+          <h2 id="tournament-title" data-text>Tournaments</h2>
+          <p data-text>Timed contests a streamer starts for the channel.</p>
+          <ul><li data-text>Join while the entry window is open.</li><li data-text>The best find by weight or purity wins.</li><li data-text>Prizes come from the streamer's campaign.</li></ul>
+          <p class="coming-need" data-text>Needs player accounts and a shared server.</p>
+        </div>
+      </section>
+      <section class="panel coming-soon" id="leaderboard" aria-labelledby="leaderboard-title" hidden>
+        <div class="coming-plate">
+          <span class="sk-chip" data-text>Not open yet</span>
+          <h2 id="leaderboard-title" data-text>Leaderboard</h2>
+          <p data-text>Rankings across players and communities.</p>
+          <ul><li data-text>Species discovered and best purity.</li><li data-text>Pixels painted on community murals.</li><li data-text>Expeditions completed by each guild.</li></ul>
+          <p class="coming-need" data-text>Needs player accounts and a shared server.</p>
+        </div>
+      </section>
+      <section class="panel guild-expedition" id="guild-expedition" aria-labelledby="expedition-title">
+        <div class="panel-head"><h2 id="expedition-title" data-text>Guild Expedition</h2><span data-text>Simulated crew</span></div>
+        <div class="expedition-layout">
+          <img id="expedition-art" alt="Silver Fault, a ravine with a silver seam and a timber winch" loading="lazy">
+          <div class="expedition-brief">
+            <h3 id="expedition-name">Silver Fault Survey</h3>
+            <p id="expedition-stage"></p>
+            <ol id="expedition-stages" class="expedition-stages" aria-label="Expedition objectives"></ol>
+            <p id="expedition-loot" class="expedition-loot"></p>
+          </div>
+          <div class="expedition-controls">
+            <ul id="expedition-crew" class="expedition-crew" aria-label="Expedition crew"></ul>
+            <p id="expedition-status"></p>
+            <div class="expedition-actions">
+              <button type="button" class="primary" id="expedition-button">Join crew</button>
+              <button type="button" id="expedition-leave" data-text hidden>Leave crew</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel contracts" id="contracts" aria-labelledby="contract-title">
+        <div class="panel-head"><h2 id="contract-title" data-text>Guild contracts</h2><span id="contract-progress"></span></div>
+        <div class="work-list" id="contract-list"></div>
+      </section>
+
+      <section class="panel journal" id="journal" aria-labelledby="journal-title" hidden>
+        <div class="panel-head journal-heading">
+          <h2 id="journal-title" tabindex="-1" data-text>Minerals found</h2>
+        </div>
+        <div class="journal-layout"><div class="journal-drawer">
+        <div id="journal-albums" class="journal-albums" role="group" aria-label="Collection sections">
+          <button type="button" data-album="minerals" data-text>Minerals</button><button type="button" data-album="pigments" data-text>Pigments</button><button type="button" data-album="pieces" data-text>Pieces</button><button type="button" data-album="murals" data-text>Murals</button>
+        </div>
+        <div class="list-filters">
+          <label><input type="search" id="journal-query" aria-label="Name or catalogue number"></label>
+          <label class="check-filter"><input id="journal-discovered" type="checkbox"><span data-text>Discovered only</span></label>
+        </div>
+        <ol id="journal-list" class="journal-list" role="list" tabindex="0" aria-labelledby="journal-title"></ol>
+        <p id="journal-no-results" hidden data-text>No results</p>
+        </div>
+        <section class="journal-detail" aria-live="polite">
+          <p id="journal-empty" data-text>Mine a mineral to reveal its collection entry.</p>
+          <div id="album-entry" hidden></div>
+          <div id="journal-species" hidden>
+            <h3 id="journal-name"></h3>
+            <span id="journal-rarity" class="rarity"></span>
+            <div class="journal-art">
+              <button type="button" class="journal-form" data-journal-form="Raw"><span data-text>Raw</span><img id="journal-raw" alt=""></button>
+              <button type="button" class="journal-form" data-journal-form="Polished"><span data-text>Polished</span><span id="journal-locked" class="journal-mystery">?</span><img id="journal-polished" alt="" hidden></button>
+            </div>
+            <div id="journal-facts" hidden>
+              <dl class="journal-sheet">
+                <div><dt data-text>Formula</dt><dd id="journal-formula"></dd></div>
+                <div><dt data-text>Hardness (Mohs)</dt><dd><span id="journal-hardness"></span><span id="journal-mohs" class="mohs" aria-hidden="true"></span><small id="journal-hardness-note"></small></dd></div>
+                <div><dt data-text>Streak</dt><dd class="streak"><span id="journal-streak-mark" class="streak-plate" aria-hidden="true"></span><span id="journal-streak"></span></dd></div>
+                <div><dt data-text>Crystal system</dt><dd id="journal-system"></dd></div>
+              </dl>
+              <div id="journal-about"></div>
+            </div>
+            <div class="mineral-hints" id="journal-hints" hidden></div>
+            <dl class="journal-records">
+              <div><dt id="journal-purity-label" data-text>Best purity</dt><dd><span id="journal-purity"></span><progress id="journal-purity-meter" max="10000" aria-labelledby="journal-purity-label"></progress></dd></div>
+              <div><dt data-text>Heaviest find</dt><dd id="journal-weight"></dd></div>
+              <div id="journal-gives" hidden><dt data-text>Pigment</dt><dd><i id="journal-gives-swatch" aria-hidden="true"></i><span id="journal-gives-name"></span></dd></div>
+            </dl>
+          </div>
+        </section></div>
+      </section>
+
+        </div>
+        <footer id="panorama-rail">
+          <div id="panorama-summary"></div>
+          <div class="panorama-heights" role="group" aria-label="Panel height">
+            <button type="button" data-panorama-height="bar" aria-label="Bottom bar" title="Bottom bar"><span aria-hidden="true">&#9601;</span></button>
+            <button type="button" data-panorama-height="third" aria-label="One third" title="One third"><span aria-hidden="true">&#9603;</span></button>
+            <button type="button" data-panorama-height="full" aria-label="Full height" title="Full height"><span aria-hidden="true">&#9607;</span></button>
+          </div>
+          <a id="rail-objective" href="#missions" hidden><small></small><strong></strong></a>
+          <div id="rail-purse" aria-live="off"><strong id="rail-coins"></strong><small id="rail-next"></small></div>
+          <div id="mining-status" hidden><label id="mining-label" for="mining-meter"></label><progress id="mining-meter" max="1" value="0"></progress></div>
+          <button type="button" class="primary" id="mine-button" data-text aria-keyshortcuts="M" disabled>Mine</button>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span id="save-status">Progress is stored in this browser.</span>
+    </footer>
+  </div>
+
+  <dialog id="action-dialog" aria-labelledby="action-title">
+    <h2 id="action-title"></h2>
+    <p id="action-copy"></p>
+    <div class="dialog-actions">
+      <button type="button" id="action-cancel" data-text autofocus>Cancel</button>
+      <button type="button" class="primary" id="action-confirm">Confirm</button>
+    </div>
+  </dialog>
+  <dialog id="paint-dialog" aria-labelledby="paint-title">
+    <h2 id="paint-title"></h2>
+    <div class="paint-layout">
+      <div class="paint-board"><canvas id="paint-canvas" tabindex="0" role="application" aria-label="Piece to paint" aria-describedby="paint-keys"></canvas></div>
+      <div class="paint-side">
+        <canvas id="paint-preview" width="640" height="880" role="img" aria-label="Outfit preview"></canvas>
+        <div id="paint-brushes" role="group" aria-label="Brush size"></div>
+        <p id="paint-colour" aria-live="polite"></p>
+        <div id="paint-palette" role="group" aria-label="Colours found"></div>
+        <p id="paint-bill" aria-live="polite"></p>
+        <p id="paint-keys" data-text>Keyboard: the arrows move the brush, Space paints.</p>
+        <p id="paint-rule" data-text>Base colours are free. Other colours cost 1 unit of pigment for every 16 pixels, when you save.</p>
+      </div>
+    </div>
+    <div class="dialog-actions">
+      <button type="button" id="paint-cancel" data-text>Cancel</button>
+      <button type="button" id="paint-clear" data-text>Clear painting</button>
+      <button type="button" class="primary" id="paint-save" data-text>Save painting</button>
+    </div>
+  </dialog>
+  <dialog id="archived-mural" aria-labelledby="archived-mural-name">
+    <h2 id="archived-mural-name"></h2>
+    <canvas width="384" height="384" aria-labelledby="archived-mural-name"></canvas>
+    <form method="dialog"><button type="submit" data-text>Close</button></form>
+  </dialog>
+</body>
+</html>

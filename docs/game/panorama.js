@@ -29,7 +29,7 @@ globalThis.StridePanorama = (() => {
     mine: [["home", "Inventory"], ["journal", "Collection"], ["missions", "Missions"], ["contracts", "Guild contracts"]],
     workshop: [["workshop", "Pigment recipes"], ["gear", "Pickaxes"]],
     "guild-expedition": [["guild-expedition", "Expedition"]],
-    mural: [["mural", "Community mural"], ["personal-mural", "Personal mural"]],
+    mural: [["mural", "Personal mural"], ["guild-mural", "Community mural"]],
     shop: [["shop", "Shop"]], market: [["market", "Market"]], tournament: [["tournament", "Tournaments"]], leaderboard: [["leaderboard", "Leaderboard"]]
   };
   const sideGroup = name => ["home", "journal", "missions", "edit-character"].includes(name) ? "mine" : name;
@@ -196,7 +196,7 @@ globalThis.StridePanorama = (() => {
       link.href = destination.href;
     }
     const requested = url.searchParams.get("drawer");
-    const deep = anchor && !primary.has(anchor) && !["watch", "character", "profile", "mine", "personal-mural"].includes(anchor);
+    const deep = anchor && !primary.has(anchor) && !["watch", "character", "profile", "mine", "personal-mural", "guild-mural"].includes(anchor);
     if (changed) full.scrollTop = quick.scrollTop = 0;
     summary = primary.has(view) && !deep;
     // The drawer keeps the height the player chose; only the first load picks one.

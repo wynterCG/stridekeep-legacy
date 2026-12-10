@@ -1046,12 +1046,12 @@
 }
 
 /* ---------- Character creator: a large figure, zones as tabs, pieces as pictures, dyes as swatches ---------- */
-.playtest :is(#wardrobe-tabs, #shop-tabs) { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 12px; }
-.playtest :is(#wardrobe-tabs, #shop-tabs) button {
+.playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 12px; }
+.playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) button {
   min-height: 34px; padding: 2px 12px; font-size: var(--sk-size-2); color: var(--sk-ink); background: none; border: 2px solid transparent;
   border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated; box-shadow: 0 3px 0 #0d0714;
 }
-.playtest :is(#wardrobe-tabs, #shop-tabs) button[aria-pressed=true] { border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0; }
+.playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) button[aria-pressed=true] { border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0; }
 .playtest :is(#piece-gallery, #shop-list) { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin: 0; align-content: start; }
 .playtest :is(#piece-gallery, #shop-list) button {
   display: grid; grid-template-rows: 72px auto; justify-items: center; align-content: start; gap: 4px; padding: 8px 6px; min-height: 118px;
@@ -1291,7 +1291,7 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest #rail-next:empty { display: none; }
 
 /* One focus ring for every grid of pieces, colours, specimens and pigments. It comes last and at ID level, so no rule above hides it. */
-.playtest :is(#piece-gallery, #wardrobe-colours, #wardrobe-tabs, #shop-tabs, #shop-list, #specimens, #special-specimens, #pigments, #panorama-quick) :is(button, a):focus-visible {
+.playtest :is(#piece-gallery, #wardrobe-colours, #wardrobe-tabs, #shop-tabs, #journal-albums, #shop-list, #specimens, #special-specimens, #pigments, #panorama-quick) :is(button, a):focus-visible {
   outline: 3px solid #fff; outline-offset: 1px; box-shadow: 0 0 0 5px #100818; z-index: 1;
 }
 
@@ -1615,3 +1615,316 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 @keyframes shop-breathe { from { opacity: .65; } to { opacity: 1; } }
 @keyframes shop-float { from { transform: scale(1.08) rotate(-3deg); } to { transform: scale(1.08) rotate(-3deg) translateY(-3px); } }
 @keyframes shop-lift { from { transform: scale(1.08) rotate(-3deg); } to { transform: scale(1.12) rotate(2deg) translateY(-3px); } }
+/* ---------- Collection entry: small art, then what the real mineral is ----------
+   The two forms sit side by side at a whole multiple of the 96 px art, so the panel has room for the fact sheet. */
+#panorama-full #journal .journal-art { flex: none; height: auto; min-height: 0; margin: 10px 0; grid-template-columns: repeat(2, max-content); justify-content: start; }
+#panorama-full #journal .journal-form { padding: 6px 12px 10px; }
+#panorama-full #journal .journal-form img, #panorama-full #journal .journal-form .journal-mystery { flex: none; width: 96px; height: 96px; }
+#panorama-full #journal .journal-form .journal-mystery { display: grid; place-items: center; }
+#panorama-full #journal .journal-form .journal-mystery[hidden] { display: none; }
+@media (min-width: 1700px) and (min-height: 1000px) { #panorama-full #journal .journal-form img, #panorama-full #journal .journal-form .journal-mystery { width: 192px; height: 192px; } }
+.playtest .journal-sheet { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 14px; margin: 0 0 8px; font-size: var(--sk-size-2); }
+.playtest .journal-sheet > div { display: contents; }
+.playtest .journal-sheet dt { font-size: var(--sk-size-2); color: var(--sk-dim); }
+.playtest .journal-sheet dd { margin: 0; color: #fff; overflow-wrap: anywhere; }
+.playtest #journal-about { margin: 0 0 10px; max-width: 62ch; font: 500 var(--sk-size-2)/1.45 var(--sk-body); color: var(--sk-ink); }
+/* The fact sheet stands beside the art, so the entry fits a short window without scrolling. */
+#panorama-full #journal-species:not([hidden]) { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-content: start; column-gap: 18px; height: auto; }
+#panorama-full #journal-species > * { grid-column: 1 / -1; }
+#panorama-full #journal-species > .journal-art { grid-column: 1; }
+#panorama-full #journal-facts:not([hidden]) { display: contents; }
+#panorama-full #journal-facts > .journal-sheet { grid-column: 2; align-self: center; margin: 0; }
+#panorama-full #journal-facts > #journal-about { grid-column: 1 / -1; }
+/* Beside the art the sheet is narrow: each label sits over its value, and a long formula breaks at its brackets. */
+#panorama-full #journal-species > .journal-art { align-self: start; }
+#panorama-full #journal-facts > .journal-sheet { grid-template-columns: minmax(0, 1fr); gap: 0; }
+#panorama-full #journal-facts > .journal-sheet dt { font-size: var(--sk-size-1); margin-top: 5px; }
+#panorama-full #journal-facts > .journal-sheet dd { overflow-wrap: normal; }
+.playtest .journal-sheet > div[hidden] { display: none; }
+/* An entry with a hint line too still fits a 768 px window. */
+#panorama-full #journal .journal-art { margin: 6px 0; }
+.playtest #journal-about { margin-bottom: 4px; line-height: 1.35; }
+#panorama-full #journal #journal-hints { margin: 2px 0; }
+/* ---------- Collection entry, second pass: something to look at before something to read ----------
+   The entry takes its rarity's colour; hardness is a mark on the scale, the streak a smear on a plate, the text a lead
+   line and a short list, and the records are tiles. */
+.playtest #journal-species[data-rarity] { --sk-rarity: #cdb9d6; }
+.playtest #journal-species[data-rarity=Uncommon] { --sk-rarity: #9fe3a8; }
+.playtest #journal-species[data-rarity=Rare] { --sk-rarity: #8fc7ff; }
+.playtest #journal-species[data-rarity="Very Rare"] { --sk-rarity: #d2b7ff; }
+.playtest #journal-species[data-rarity=Exceptional] { --sk-rarity: #ffbd81; }
+.playtest #journal-species[data-rarity=Legendary] { --sk-rarity: #f7a6d6; }
+.playtest #journal-species[data-rarity=Mythic] { --sk-rarity: #b7f1ff; }
+.playtest #journal-species[data-rarity=Artifact] { --sk-rarity: #ffe2a1; }
+#panorama-full #journal #journal-name { font-size: var(--sk-size-6); line-height: 1.1; text-shadow: 0 3px 0 #0d0714; }
+#panorama-full #journal #journal-rarity { justify-self: start; width: auto; padding: 2px 10px; color: var(--sk-rarity); background: color-mix(in srgb, var(--sk-rarity) 14%, #100818); border: 0; box-shadow: 0 0 0 1px color-mix(in srgb, var(--sk-rarity) 55%, #100818), 0 2px 0 #0d0714; }
+#panorama-full #journal .journal-form { background: radial-gradient(circle at 50% 58%, color-mix(in srgb, var(--sk-rarity) 30%, transparent), transparent 68%), #1c1328; }
+#panorama-full #journal .journal-form img { filter: drop-shadow(0 4px 0 #0d071490); }
+#panorama-full #journal #journal-facts > .journal-sheet dt { letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--sk-rarity) 70%, var(--sk-dim)); }
+#panorama-full #journal #journal-formula { font-family: var(--sk-display); font-size: var(--sk-size-4); color: #ffe9b0; }
+/* Mohs scale: ten steps, the mineral's range lit. */
+.playtest .mohs {
+  display: block; height: 8px; margin: 3px 0 2px; max-width: 220px;
+  background: linear-gradient(90deg, transparent var(--from), var(--sk-rarity, #ffc64f) var(--from) var(--to), transparent var(--to)),
+    repeating-linear-gradient(90deg, #100818 0 1px, #3a2c4a 1px calc(10% - 1px), #100818 calc(10% - 1px) 10%);
+  box-shadow: 0 0 0 1px #100818;
+}
+.playtest #journal-hardness-note { display: block; font-size: var(--sk-size-1); color: var(--sk-dim); }
+.playtest #journal-hardness-note:empty { display: none; }
+/* Streak: the powder the mineral leaves on an unglazed plate. */
+.playtest .journal-sheet dd.streak { display: flex; align-items: center; gap: 8px; }
+.playtest .streak-plate { flex: none; width: 46px; height: 18px; background: #6f6878; box-shadow: 0 0 0 1px #100818, inset 0 -2px 0 #00000030; position: relative; overflow: hidden; }
+.playtest .streak-plate::after { content: ""; position: absolute; left: 6px; right: 5px; top: 7px; height: 4px; background: var(--mark); transform: rotate(-7deg); box-shadow: 3px 1px 0 -1px var(--mark), -2px -1px 0 -1px var(--mark); }
+/* The text: one lead line, then the rest as a list. */
+.playtest #journal-about { margin: 4px 0; max-width: 62ch; }
+.playtest #journal-about p { margin: 0 0 4px; padding-left: 10px; border-left: 3px solid var(--sk-rarity, #ffc64f); font: 700 var(--sk-size-3)/1.3 var(--sk-body); color: #ffe9b0; }
+.playtest #journal-about ul { margin: 0; padding: 0; list-style: none; }
+.playtest #journal-about li { position: relative; padding-left: 16px; font: 500 var(--sk-size-2)/1.35 var(--sk-body); color: var(--sk-ink); }
+.playtest #journal-about li::before { content: ""; position: absolute; left: 3px; top: .5em; width: 6px; height: 6px; background: var(--sk-rarity, #ffc64f); transform: rotate(45deg); }
+/* Records and the pigment as three tiles. */
+#panorama-full #journal .journal-records { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; padding-top: 8px; border-top: 0; }
+#panorama-full #journal .journal-records > div, #panorama-full #journal .journal-records > div:first-child { display: flex; flex-direction: column; gap: 2px; padding: 6px 10px; background: #1c1328; box-shadow: 0 0 0 1px #100818, inset 0 2px 0 #ffffff0a; }
+#panorama-full #journal .journal-records > div[hidden] { display: none; }
+#panorama-full #journal .journal-records dt { font-size: var(--sk-size-1); letter-spacing: .06em; text-transform: uppercase; color: var(--sk-dim); }
+#panorama-full #journal .journal-records dd, #panorama-full #journal .journal-records > div:first-child dd { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-family: var(--sk-display); font-size: var(--sk-size-4); color: #fff; }
+#panorama-full #journal .journal-records progress { flex: 1 0 100%; }
+#panorama-full #journal #journal-gives-swatch { width: 16px; height: 16px; box-shadow: 0 0 0 2px #100818; }
+#panorama-full #journal #journal-gives-name { font: 700 var(--sk-size-2)/1.2 var(--sk-body); }
+/* The entry gets the wider side: there is more to read in it than to pick from in the list. A window with room
+   (wide panel) sets the sheet in two columns beside the art. */
+@media (min-width: 1001px) {
+  #panorama-full #journal .journal-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  #panorama-full #journal #journal-facts > .journal-sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 16px; align-self: start; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div { display: block; min-width: 0; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div[hidden] { display: none; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div:first-child { grid-column: 1 / -1; }
+}
+.playtest .journal-sheet dd.streak { flex-wrap: wrap; gap: 2px 8px; }
+@media (max-height: 820px) {
+  #panorama-full #journal #journal-name { font-size: var(--sk-size-5); }
+  #panorama-full #journal .journal-records { padding-top: 4px; }
+  #panorama-full #journal .journal-records > div, #panorama-full #journal .journal-records > div:first-child { padding: 4px 8px; }
+}
+.playtest #journal-about { max-width: 84ch; }
+@media (max-height: 820px) {
+  #panorama-full #journal #journal-formula { font-size: var(--sk-size-3); }
+  #panorama-full #journal .journal-detail { padding-block: 12px; }
+}
+/* ---------- Collection entry, third pass: balance ----------
+   Two equal halves under the name: the forms on the left, the sheet as tiles on the right, both the same height.
+   The text runs the full width, in two columns when there is room, and the records sit on the bottom edge; spare
+   height is shared between the blocks instead of pooling under them. */
+@media (min-width: 1001px) {
+  #panorama-full #journal #journal-species:not([hidden]) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); height: 100%; align-content: space-between; column-gap: 12px; row-gap: 6px; }
+  #panorama-full #journal #journal-species > .journal-art { align-self: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; margin: 0; min-height: clamp(140px, 24svh, 300px); }
+  #panorama-full #journal #journal-species:has(#journal-facts[hidden]) > .journal-art { grid-column: 1 / -1; }
+  #panorama-full #journal .journal-form { display: flex; flex-direction: column; align-items: center; }
+  #panorama-full #journal .journal-form :is(img, .journal-mystery) { margin-block: auto; }
+  #panorama-full #journal #journal-facts > .journal-sheet { align-self: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 8px; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div { display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 6px 10px; background: #1c1328; box-shadow: 0 0 0 1px #100818, inset 0 2px 0 #ffffff0a; }
+  /* Two rows of two: formula and crystal system, then hardness and streak. */
+  #panorama-full #journal #journal-facts > .journal-sheet > div { order: 2; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div:first-child { order: 0; grid-column: auto; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div:last-child { order: 1; }
+  #panorama-full #journal #journal-facts > .journal-sheet dt { margin-top: 0; }
+  #panorama-full #journal #journal-facts > .journal-sheet .mohs { max-width: none; width: 100%; }
+  .playtest #journal-about { max-width: none; }
+  .playtest #journal-about ul { columns: 2 340px; column-gap: 28px; }
+  .playtest #journal-about li { break-inside: avoid; }
+}
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal #journal-species > .journal-art { min-height: 0; }
+  #panorama-full #journal #journal-facts > .journal-sheet { gap: 6px; }
+  #panorama-full #journal #journal-facts > .journal-sheet > div { padding: 4px 8px; }
+}
+@media (min-width: 1001px) {
+  /* The rarity sits on the name's line, at the far end. */
+  #panorama-full #journal #journal-species > #journal-name { grid-column: 1; }
+  #panorama-full #journal #journal-species > #journal-rarity { grid-column: 2; justify-self: end; align-self: center; }
+}
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal #journal-species:not([hidden]) { row-gap: 3px; }
+  .playtest #journal-about li { line-height: 1.25; }
+}
+/* ---------- Collection entry: a stage for each form, louder with the rarity ----------
+   Raw stands on the mine floor, lit from below by its own colour. Polished stands on a plinth under a lamp.
+   From Rare there are rays behind the piece; from Very Rare they turn; from Exceptional a light crosses the polished
+   form now and then; from Legendary dust rises and the piece glows. Nothing moves under reduced motion. */
+@property --stage-spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.playtest #journal-species[data-rarity] { --glow: 16%; --rays: 0%; }
+.playtest #journal-species[data-rarity=Uncommon] { --glow: 26%; --rays: 0%; }
+.playtest #journal-species[data-rarity=Rare] { --glow: 36%; --rays: 14%; }
+.playtest #journal-species[data-rarity="Very Rare"] { --glow: 46%; --rays: 22%; }
+.playtest #journal-species[data-rarity=Exceptional] { --glow: 56%; --rays: 30%; }
+.playtest #journal-species[data-rarity=Legendary] { --glow: 66%; --rays: 38%; }
+.playtest #journal-species[data-rarity=Mythic] { --glow: 76%; --rays: 46%; }
+.playtest #journal-species[data-rarity=Artifact] { --glow: 86%; --rays: 54%; }
+#panorama-full #journal .journal-form { position: relative; isolation: isolate; overflow: hidden; }
+#panorama-full #journal .journal-form[data-journal-form=Raw] {
+  background:
+    repeating-linear-gradient(90deg, #0d071466 0 2px, transparent 2px 26px) 7px 100% / 100% 13% no-repeat,
+    linear-gradient(0deg, #1a1322 0 11%, #3b2d47 11% 13%, transparent 13%),
+    radial-gradient(ellipse 62% 20% at 50% 88%, color-mix(in srgb, var(--sk-rarity) var(--glow), transparent), transparent),
+    radial-gradient(circle at 50% 60%, color-mix(in srgb, var(--sk-rarity) calc(var(--glow) * .55), transparent), transparent 66%),
+    linear-gradient(180deg, #1b1424, #120c19);
+}
+#panorama-full #journal .journal-form[data-journal-form=Polished]:not(:disabled) {
+  background:
+    linear-gradient(0deg, #2a1d36 0 9%, #6b5683 9% 11%, #3a2a4a 11% 13%, transparent 13%),
+    radial-gradient(ellipse 40% 12% at 50% 87%, #0d0714aa, transparent),
+    radial-gradient(ellipse 46% 95% at 50% -6%, color-mix(in srgb, #fff calc(var(--glow) * .35), transparent), transparent 72%),
+    radial-gradient(circle at 50% 56%, color-mix(in srgb, var(--sk-rarity) calc(var(--glow) * .7), transparent), transparent 62%),
+    linear-gradient(180deg, color-mix(in srgb, var(--sk-rarity) 12%, #2b1838), #170f20);
+}
+#panorama-full #journal .journal-form::before, #panorama-full #journal .journal-form::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+#panorama-full #journal .journal-form:not(:disabled)::before {
+  background: repeating-conic-gradient(from var(--stage-spin) at 50% 56%, color-mix(in srgb, var(--sk-rarity) var(--rays), transparent) 0 8deg, transparent 8deg 24deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 56%, #000 8%, transparent 62%); mask-image: radial-gradient(circle at 50% 56%, #000 8%, transparent 62%);
+}
+#panorama-full #journal #journal-species:is([data-rarity=Exceptional], [data-rarity=Legendary], [data-rarity=Mythic], [data-rarity=Artifact]) .journal-form:not(:disabled) { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--sk-rarity) 70%, #100818), inset 0 0 22px color-mix(in srgb, var(--sk-rarity) 30%, transparent); }
+#panorama-full #journal #journal-species:is([data-rarity=Legendary], [data-rarity=Mythic], [data-rarity=Artifact]) .journal-form img { filter: drop-shadow(0 4px 0 #0d071490) drop-shadow(0 0 10px color-mix(in srgb, var(--sk-rarity) 70%, transparent)); }
+@media (prefers-reduced-motion: no-preference) {
+  #panorama-full #journal #journal-species:is([data-rarity="Very Rare"], [data-rarity=Exceptional], [data-rarity=Legendary], [data-rarity=Mythic], [data-rarity=Artifact]) .journal-form:not(:disabled)::before { animation: stage-spin 28s linear infinite; }
+  #panorama-full #journal #journal-species:is([data-rarity=Mythic], [data-rarity=Artifact]) .journal-form:not(:disabled)::before { animation-duration: 16s; }
+  #panorama-full #journal #journal-species:is([data-rarity=Exceptional], [data-rarity=Legendary], [data-rarity=Mythic], [data-rarity=Artifact]) .journal-form[data-journal-form=Polished]:not(:disabled)::after {
+    z-index: 1; background: linear-gradient(112deg, transparent 44%, #ffffff38 50%, transparent 56%) 150% 0 / 320% 100% no-repeat; animation: stage-shine 4.5s ease-in-out infinite;
+  }
+  /* Dust: small squares drifting up without a break. */
+  #panorama-full #journal #journal-species:is([data-rarity=Legendary], [data-rarity=Mythic], [data-rarity=Artifact]) .journal-form[data-journal-form=Raw]::after {
+    --dot: linear-gradient(var(--sk-rarity) 0 3px, transparent 3px);
+    background: var(--dot) 18% 0 / 3px 3px, var(--dot) 46% 40px / 2px 2px, var(--dot) 72% 90px / 3px 3px, var(--dot) 88% 20px / 2px 2px, var(--dot) 32% 120px / 2px 2px;
+    background-repeat: repeat-y; background-size: 3px 160px, 2px 160px, 3px 160px, 2px 160px, 2px 160px; opacity: .7;
+    -webkit-mask-image: linear-gradient(0deg, transparent, #000 30% 70%, transparent); mask-image: linear-gradient(0deg, transparent, #000 30% 70%, transparent);
+    animation: stage-dust 7s linear infinite;
+  }
+}
+@keyframes stage-spin { to { --stage-spin: 360deg; } }
+@keyframes stage-shine { 0%, 55% { background-position: 150% 0; } 90%, 100% { background-position: -50% 0; } }
+@keyframes stage-dust { to { background-position: 18% -160px, 46% -120px, 72% -70px, 88% -140px, 32% -40px; } }
+#panorama-full #journal #journal-formula[data-long] { font-family: var(--sk-body); font-size: var(--sk-size-2); line-height: 1.3; }
+@media (min-width: 1001px) and (max-height: 820px) {
+  /* The longest sheets still fit a 768 px window: tighter text and a shorter stage. */
+  .playtest #journal-about p { line-height: 1.3; margin-block: 2px; }
+  .playtest #journal-about li { line-height: 1.2; }
+  #panorama-full #journal .journal-form :is(img, .journal-mystery) { max-height: 22svh; width: auto; }
+  #panorama-full #journal .streak, #panorama-full #journal #journal-hardness-note { line-height: 1.2; }
+}
+@media (min-width: 1001px) and (max-height: 820px) {
+  /* Each row of the sheet is as tall as its own tiles, so one long value does not stretch the other row. */
+  #panorama-full #journal #journal-facts > .journal-sheet { grid-auto-rows: auto; align-content: stretch; }
+  #panorama-full #journal .journal-sheet dt { margin-bottom: 0; }
+}
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal .journal-detail { padding-block: 6px; }
+  #panorama-full #journal #journal-name { line-height: 1.1; }
+}
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal #journal-formula[data-long] { line-height: 1.1; letter-spacing: -.2px; }
+  #panorama-full #journal .journal-records dd { line-height: 1.1; }
+  #panorama-full #journal #journal-gives-name { font-size: var(--sk-size-1); }
+}
+/* ---------- Collection albums: minerals, pigments, pieces and murals ----------
+   The other albums use the minerals' list and frame. Their entry is a stage for the picture, tiles of facts and a few lines. */
+.playtest #journal-albums { margin: 0 0 10px; }
+.playtest #journal:not([data-album=minerals]) .list-filters { display: none; }
+.playtest #journal-list :is(.album-swatch, .album-icon, .album-none) { width: 62%; height: 62%; }
+.playtest .album-swatch { display: block; background: var(--pigment); box-shadow: inset 0 0 0 2px #100818, inset 3px 3px 0 #ffffff40, inset -3px -3px 0 #00000040; }
+.playtest .album-icon { object-fit: contain; image-rendering: pixelated; }
+.playtest .album-none { display: grid; place-items: center; color: var(--sk-dim); font-size: var(--sk-size-5); }
+.playtest #journal-list .journal-slot[data-missing] :is(.album-swatch, .album-icon, .album-none) { filter: grayscale(.85) brightness(.6); }
+.playtest #journal-list .journal-tier[data-rarity=""] strong { color: #ffe9b0; }
+.playtest #album-entry:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px 12px; align-content: start; --sk-rarity: #cdb9d6; }
+.playtest #album-entry h3 { margin: 0; font-family: var(--sk-display); font-size: var(--sk-size-6); color: #ffe9b0; overflow-wrap: anywhere; }
+.playtest #album-entry > .rarity { justify-self: end; align-self: center; }
+.playtest #album-entry[data-rarity=Uncommon] { --sk-rarity: #9fe3a8; } .playtest #album-entry[data-rarity=Rare] { --sk-rarity: #8fc7ff; }
+.playtest #album-entry[data-rarity="Very Rare"] { --sk-rarity: #d2b7ff; } .playtest #album-entry[data-rarity=Exceptional] { --sk-rarity: #ffbd81; }
+.playtest #album-entry[data-rarity=Legendary] { --sk-rarity: #f7a6d6; } .playtest #album-entry[data-rarity=Mythic] { --sk-rarity: #b7f1ff; }
+.playtest #album-entry[data-rarity=Artifact] { --sk-rarity: #ffe2a1; }
+  background: linear-gradient(0deg, #2a1d36 0 9%, #6b5683 9% 11%, #3a2a4a 11% 13%, transparent 13%),
+    radial-gradient(circle at 50% 52%, color-mix(in srgb, var(--sk-rarity) 34%, transparent), transparent 64%), linear-gradient(180deg, #2b1838, #170f20); }
+@media (max-width: 1000px) { .playtest #album-entry:not([hidden]) { grid-template-columns: minmax(0, 1fr); } .playtest #album-entry > .rarity { justify-self: start; } }
+/* The album entry fills the panel: the stage and the tiles share its height. */
+.playtest #panorama-full #album-entry:not([hidden]) { height: 100%; grid-template-rows: auto minmax(0, 1fr) auto; }
+/* ---------- Pigment entry: the colour and its figures on the left, where it comes from and where it is needed on the right ---------- */
+.playtest #panorama-full #album-entry[data-custom]:not([hidden]) { grid-template-columns: minmax(190px, .8fr) minmax(0, 1.6fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 12px 16px; }
+.playtest .album-card { display: grid; align-content: start; gap: 12px; padding: 14px; background: #1f1629; border: 1px solid #3d2e4a; }
+.playtest .album-card > .album-swatch { width: 100%; aspect-ratio: 16 / 10; box-shadow: inset 0 0 0 3px #100818, inset 6px 6px 0 #ffffff40, inset -6px -6px 0 #00000040, 0 0 24px color-mix(in srgb, var(--pigment) 45%, transparent); }
+.playtest .album-figures { display: grid; gap: 0; margin: 0; }
+.playtest .album-figures > div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 6px 0; border-top: 1px solid #3d2e4a; }
+.playtest .album-figures dt { font-size: var(--sk-size-1); letter-spacing: .06em; text-transform: uppercase; color: var(--sk-dim); }
+.playtest .album-figures dd { margin: 0; font-weight: 700; font-size: var(--sk-size-2); color: #fff; text-align: right; }
+.playtest .album-figures > div:first-child dd { font-family: var(--sk-display); font-size: var(--sk-size-5); color: #ffe9b0; }
+.playtest .album-blocks { display: grid; align-content: start; gap: 12px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.playtest .album-block h4 { margin: 0 0 6px; font-size: var(--sk-size-1); letter-spacing: .08em; text-transform: uppercase; color: color-mix(in srgb, var(--sk-rarity) 70%, var(--sk-dim)); }
+.playtest .album-rows { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.playtest .album-rows li { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 6px 10px; background: #1f1629; border: 1px solid #3d2e4a; }
+.playtest .album-rows li.album-row-none { display: block; color: var(--sk-dim); font-size: var(--sk-size-2); }
+.playtest .album-row-art { width: 40px; height: 40px; object-fit: contain; image-rendering: pixelated; display: grid; place-items: center; color: var(--sk-dim); font-family: var(--sk-display); }
+.playtest .album-dot { width: 28px; height: 28px; justify-self: center; background: var(--pigment); box-shadow: 0 0 0 2px #100818, inset 2px 2px 0 #ffffff40; }
+.playtest .album-row-text { display: grid; min-width: 0; }
+.playtest .album-row-text strong { font-size: var(--sk-size-2); color: #fff; overflow-wrap: anywhere; }
+.playtest .album-row-text small { font-size: var(--sk-size-1); color: var(--sk-dim); }
+.playtest .album-row-aside { font-weight: 700; font-size: var(--sk-size-2); color: #ffe9b0; white-space: nowrap; }
+.playtest .album-cover { grid-column: 1 / -1; margin: 0; padding: 8px 12px; font-size: var(--sk-size-2); border-left: 3px solid #9fe3a8; background: #1f1629; }
+.playtest .album-cover[data-short] { border-left-color: #ff9d8a; }
+@media (max-width: 1000px) { .playtest #panorama-full #album-entry[data-custom]:not([hidden]) { grid-template-columns: minmax(0, 1fr); } }
+.playtest #album-entry[data-custom] > h3 { grid-row: 1; grid-column: 1 / -1; padding-right: 150px; font-size: var(--sk-size-5); }
+.playtest #album-entry[data-custom] > .rarity { grid-row: 1; grid-column: 1 / -1; }
+.playtest .album-row-text strong { font-family: var(--sk-body); font-weight: 700; line-height: 1.25; }
+.playtest .album-figures dd { white-space: nowrap; }
+.playtest .album-card { min-height: 0; overflow: hidden; }
+@media (max-height: 820px) { .playtest .album-card > .album-swatch { aspect-ratio: 16 / 7; } .playtest .album-rows li { padding-block: 4px; } }
+.playtest #album-entry .album-row-text strong { font-family: var(--sk-body); font-size: var(--sk-size-2); font-weight: 700; line-height: 1.3; }
+.playtest #album-entry .album-card { align-self: start; }
+/* Formulas in the text face, with true subscripts: the display face crowds the letters and its small digits are hard to read. */
+#panorama-full #journal #journal-formula, #panorama-full #journal #journal-formula[data-long] { font-family: var(--sk-body); font-weight: 700; letter-spacing: .03em; line-height: 1.5; }
+#panorama-full #journal #journal-formula { font-size: var(--sk-size-4); }
+#panorama-full #journal #journal-formula[data-long] { font-size: var(--sk-size-3); }
+#panorama-full #journal #journal-formula :is(sub, sup) { font-size: .68em; line-height: 0; letter-spacing: 0; color: color-mix(in srgb, #ffe9b0 72%, #6f6878); }
+#panorama-full #journal #journal-formula sub { vertical-align: -.32em; } #panorama-full #journal #journal-formula sup { vertical-align: .5em; }
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal #journal-formula { font-size: var(--sk-size-3); line-height: 1.35; }
+  #panorama-full #journal #journal-formula[data-long] { font-size: var(--sk-size-2); line-height: 1.3; letter-spacing: 0; }
+}
+#panorama-full #journal #journal-formula { overflow-wrap: anywhere; }
+/* A plain sans for formulas: chemistry needs clear digits more than the pixel face. */
+#panorama-full #journal #journal-formula, #panorama-full #journal #journal-formula[data-long] { font-family: "Segoe UI", system-ui, "Trebuchet MS", sans-serif; font-weight: 600; letter-spacing: .02em; line-height: 1.45; }
+#panorama-full #journal #journal-formula { font-size: 21px; }
+#panorama-full #journal #journal-formula[data-long] { font-size: 17px; }
+#panorama-full #journal #journal-formula :is(sub, sup) { font-size: .7em; font-weight: 700; }
+@media (min-width: 1001px) and (max-height: 820px) {
+  #panorama-full #journal #journal-formula { font-size: 18px; line-height: 1.35; }
+  #panorama-full #journal #journal-formula[data-long] { font-size: 14px; line-height: 1.3; letter-spacing: 0; }
+}
+/* Pieces and murals use the pigment entry's card and rows. */
+.playtest .album-picture { display: grid; place-items: center; width: 100%; aspect-ratio: 1; object-fit: contain; image-rendering: pixelated; background: radial-gradient(circle at 50% 45%, #3a2a48, #1a1222 75%); box-shadow: inset 0 0 0 2px #100818; }
+.playtest div.album-picture > * { width: 70%; height: 70%; filter: drop-shadow(0 4px 0 #0d071490); }
+.playtest div.album-picture[data-missing] > * { filter: grayscale(.85) brightness(.6); }
+.playtest .album-progress { width: 100%; height: 10px; appearance: none; border: 2px solid #100818; background: #100818; }
+.playtest .album-progress::-webkit-progress-bar { background: #100818; } .playtest .album-progress::-webkit-progress-value { background: #9fe3a8; } .playtest .album-progress::-moz-progress-bar { background: #9fe3a8; }
+.playtest .album-blocks[data-columns="2"] .album-rows { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.playtest .album-row-art { font-size: var(--sk-size-4); color: color-mix(in srgb, var(--sk-rarity) 70%, var(--sk-dim)); }
+@media (max-height: 820px) { .playtest .album-picture { aspect-ratio: 16 / 10; } }
+.playtest .album-picture { min-width: 0; overflow: hidden; }
+.playtest div.album-picture > * { max-width: 70%; max-height: 70%; object-fit: contain; }
+.playtest .album-card[data-plain] .album-figures > div:first-child dd { font-family: var(--sk-body); font-size: var(--sk-size-2); color: #fff; }
+
+/* ---------- Guild mural events: what the page shows while no event runs ---------- */
+.playtest .mural-body[hidden] { display: none; }
+.playtest .mural-waiting:not([hidden]) { display: grid; justify-items: start; gap: 10px; margin: 12px 0; padding: 16px 18px; background: #1f1629; border: 1px solid #3d2e4a; border-left: 4px solid #ffbd81; }
+.playtest .mural-waiting h2 { margin: 0; font-family: var(--sk-display); font-size: var(--sk-size-5); color: #ffe9b0; }
+.playtest .mural-waiting p { margin: 0; max-width: 62ch; font-size: var(--sk-size-3); }
+.playtest .mural-waiting-link { color: #ffe9b0; font-weight: 700; font-size: var(--sk-size-3); }
+.playtest .streamer-test { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px; padding: 10px 12px; border: 1px dashed #6f5a80; }
+.playtest .streamer-test small { color: var(--sk-dim); font-size: var(--sk-size-1); }
+.playtest .guild-events:not([hidden]) { display: grid; gap: 8px; margin: 10px 0; }
+.playtest .guild-events h3 { margin: 0; font-size: var(--sk-size-1); letter-spacing: .08em; text-transform: uppercase; color: var(--sk-dim); }
+.playtest .guild-events ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.playtest .guild-events button { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: center; gap: 10px; min-width: 230px; padding: 8px 10px; text-align: left; background: #1f1629; border: 2px solid #3d2e4a; color: inherit; cursor: pointer; }
+.playtest .guild-events button[aria-pressed=true] { border-color: #ffbd81; }
+.playtest .guild-events button:focus-visible { outline: 2px solid #ffe9b0; outline-offset: 2px; }
+.playtest .guild-events button > :first-child { width: 56px; height: 56px; image-rendering: pixelated; }
+.playtest .guild-events button span { display: grid; min-width: 0; }
+.playtest .guild-events strong { color: #fff; font-size: var(--sk-size-2); } .playtest .guild-events small { color: var(--sk-dim); font-size: var(--sk-size-1); }
+.playtest .guild-events ul button, .playtest .guild-events ul button[aria-pressed=true] { border: 2px solid #3d2e4a; border-image: none; box-shadow: none; background: #1f1629; }
+.playtest .guild-events ul button[aria-pressed=true] { border-color: #ffbd81; background: #2c2038; }

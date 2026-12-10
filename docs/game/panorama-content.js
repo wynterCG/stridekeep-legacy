@@ -471,7 +471,7 @@ globalThis.StridePanoramaQuick = (() => {
     const board = rules.muralBoard(state, data, muralScope);
     if (!board) {
       rail(summary, mark(4), t("Murals"));
-      if (panel) panel.append(go("studio", "Community mural", "mural"));
+      if (panel) panel.append(element("small", "", t("No guild mural is open")), go("studio", "Personal mural", "mural"));
       return;
     }
     const { mural, painted, filledPixels } = board;
@@ -491,7 +491,7 @@ globalThis.StridePanoramaQuick = (() => {
       scopeButtons.append(
         choosePill("scope-" + scope, t(name), muralScope === scope, () => {
           StridePanorama.setHeight("third");
-          location.hash = scope === "personal" ? "personal-mural" : "mural";
+          location.hash = scope === "personal" ? "mural" : "guild-mural";
         }),
       );
     }
@@ -509,7 +509,7 @@ globalThis.StridePanoramaQuick = (() => {
           "panq-band panq-paint",
           previews,
           info,
-          go("view-mural", text("View mural", "Ver mural"), muralScope === "personal" ? "personal-mural" : "mural"),
+          go("view-mural", text("View mural", "Ver mural"), muralScope === "personal" ? "mural" : "guild-mural"),
         ),
       );
       return;

@@ -12,7 +12,8 @@ globalThis.StrideCommunity = (() => {
   const cleanName = value => typeof value === "string" && value.trim().length > 0 && value.trim().length <= 45;
   const blank = () => ({ painted: {}, filledPixels: {} });
   // `catalogue` holds this community's progress on the game's own murals (data.murals); the art stays in the data.
-  const group = name => ({ name, selected: FOX, works: {}, catalogue: {}, fox: blank() });
+  // `event` is the mural of the guild's event: null until the streamer opens one, and it stays on the finished mural until the next opens.
+  const group = name => ({ name, event: null, works: {}, catalogue: {}, fox: blank() });
   const listed = (data, id) => Object.hasOwn(data.murals ?? {}, id);
   const initial = () => ({ active: HOME, groups: { home: group("") } });
   const directory = state => state.communities ?? initial();
@@ -38,7 +39,8 @@ globalThis.StrideCommunity = (() => {
   function board(state, data, groupId = directory(state).active, key) {
     const entry = directory(state).groups[groupId];
     if (!entry) return null;
-    const selected = key ?? entry.selected;
+    const selected = key ?? entry.event;
+    if (selected == null) return null;
     if (listed(data, selected) && Object.hasOwn(entry.catalogue ?? {}, selected)) {
       return { ...entry.catalogue[selected], mural: { ...data.murals[selected], id: groupId + "-" + selected } };
     }
@@ -55,6 +57,23 @@ globalThis.StrideCommunity = (() => {
 
   const complete = entry => entry && Object.keys(entry.filledPixels).length ===
     Object.values(entry.mural.needs).reduce((sum, pixels) => sum + pixels.length, 0);
+
+  // A finished guild mural counts for a player's unlocks (background, beret) only with a few pixels of their own on it:
+  // a visitor who paints one pixel does not ride on the others' work.
+  const ownShare = 10;
+  const credited = entry => Boolean(complete(entry)) && Object.values(entry.painted ?? {}).reduce((sum, pixels) => sum + pixels, 0) >=
+    Math.min(ownShare, Object.keys(entry.filledPixels).length);
+
+  // The streamer opens an event and the game picks its mural: the fox first, then the catalogue from the quickest to the slowest.
+  const order = data => [FOX, ...Object.keys(data.murals ?? {}).sort((a, b) => data.murals[a].days - data.murals[b].days)];
+  function event(state, data, groupId = directory(state).active) {
+    const current = board(state, data, groupId);
+    return { board: current, active: Boolean(current) && !complete(current),
+      next: order(data).find(key => !complete(board(state, data, groupId, key))) ?? null };
+  }
+  // A guild mural is known to the player once an event of one of their communities has had it.
+  const opened = (state, data, key) => Object.entries(directory(state).groups).some(([id, entry]) => entry.event === key ||
+    (key === FOX ? Object.keys(board(state, data, id, FOX).filledPixels).length > 0 : Object.hasOwn(entry.catalogue ?? {}, key)));
 
   function validArtwork(mural, data) {
     if (!mural || !cleanName(mural.name) || !sizes.includes(mural.gridSize) || !mural.needs || Array.isArray(mural.needs)) return false;
@@ -94,7 +113,11 @@ globalThis.StrideCommunity = (() => {
         const { painted, filledPixels } = restoreBoard(data.murals[key], value?.filledPixels);
         target.catalogue[key] = { painted, filledPixels };
       }
-      if (Object.hasOwn(target.works, entry.selected) || Object.hasOwn(target.catalogue, entry.selected)) target.selected = entry.selected;
+      // A save from before events: the mural the player had chosen becomes the event; the fox only if it was started.
+      const legacy = !Object.hasOwn(entry, "event"), key = legacy ? entry.selected : entry.event;
+      const foxStarted = Object.keys((id === HOME ? state.filledPixels : target.fox.filledPixels) ?? {}).length > 0;
+      if (Object.hasOwn(target.works, key) || Object.hasOwn(target.catalogue, key) || (key === FOX && !legacy)) target.event = key;
+      else if (legacy && foxStarted) target.event = FOX;
       restored.groups[id] = target;
     }
     if (typeof saved.active === "string" && Object.hasOwn(restored.groups, saved.active)) restored.active = saved.active;
@@ -116,10 +139,12 @@ globalThis.StrideCommunity = (() => {
       const id = Array.from({ length: maxGroups - 1 }, (_, i) => "guild-" + (i + 1)).find(key => !Object.hasOwn(dir.groups, key));
       dir.groups[id] = group(name);
       dir.active = id;
-    } else if (action.type === "community-work-select") {
-      if (action.id !== FOX && !Object.hasOwn(current.works, action.id) && !listed(data, action.id)) fail("Unknown mural.", "Mural desconhecido.");
-      if (listed(data, action.id)) (current.catalogue ??= {})[action.id] ??= blank();
-      current.selected = action.id;
+    } else if (action.type === "community-event-open") {
+      const { active, next } = event(state, data, dir.active);
+      if (active) fail("A guild mural event is already running.", "Já há um evento de mural a decorrer.");
+      if (!next) fail("Every guild mural is finished.", "Todos os murais da guilda estão concluídos.");
+      if (listed(data, next)) (current.catalogue ??= {})[next] ??= blank();
+      current.event = next;
     } else if (action.type === "community-work-create") {
       if (!illustratedMuralCreation) fail("Mural creation is paused.", "A criação de murais está em pausa.");
       if (!validArtwork(action.mural, data)) fail("Check the image, title and grid.", "Verifica a imagem, o título e a grelha.");
@@ -129,7 +154,7 @@ globalThis.StrideCommunity = (() => {
       if (!key) fail("The local mural shelf is full.", "A galeria local de murais está cheia.");
       const { name, gridSize, needs, backing } = action.mural;
       current.works[key] = { mural: { id: dir.active + "-" + key, name: name.trim(), gridSize, needs: structuredClone(needs), ...(backing && { backing }) }, filledPixels: {}, painted: {} };
-      current.selected = key;
+      current.event = key;
     } else fail("Unknown action.", "Ação desconhecida.");
   }
 
@@ -155,5 +180,5 @@ globalThis.StrideCommunity = (() => {
     return needs;
   }
 
-  return { sizes, text, directory, groupTitle, board, allBoards, complete, restore, availableColors, act, mapImage, illustratedMuralCreation };
+  return { sizes, text, directory, groupTitle, board, allBoards, complete, credited, event, opened, restore, availableColors, act, mapImage, illustratedMuralCreation };
 })();
