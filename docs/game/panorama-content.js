@@ -467,22 +467,7 @@ globalThis.StridePanoramaQuick = (() => {
     return tile("panq-form panq-live-board", tile("panq-grid-surface", canvas, marker), labelGuide);
   }
 
-  function murals(summary, panel) {
-    const board = rules.muralBoard(state, data, muralScope);
-    if (!board) {
-      rail(summary, mark(4), t("Murals"));
-      if (panel) panel.append(element("small", "", t("No guild mural is open")), go("studio", "Personal mural", "mural"));
-      return;
-    }
-    const { mural, painted, filledPixels } = board;
-    const colors = Object.keys(mural.needs);
-    const pigment = colors.includes(selectedPigment) ? selectedPigment : colors[0];
-    const progress = rules.muralProgress(state, data, muralScope);
-    const count = progress.filled + "/" + progress.needed;
-    const stock = amount(state.pigments, pigment);
-    rail(summary, powder(pigment), t(data.pigments[pigment].name),
-      t(mural.name) + " · " + count + " · " + t`${stock} in stock`, t`${stock} in stock`);
-    if (!panel) return;
+  function muralScopes() {
     const scopeButtons = tile("panq-pills");
     for (const [scope, name] of [
       ["personal", "Personal mural"],
@@ -495,6 +480,55 @@ globalThis.StridePanoramaQuick = (() => {
         }),
       );
     }
+    return scopeButtons;
+  }
+
+  // The community tab at this height: the open murals as a row of cards; one click opens that mural to paint.
+  function communityMurals(summary, panel) {
+    rail(summary, mark(4), t("Murals"));
+    if (!panel) return;
+    panel.classList.add("panq-guild-list");
+    const directory = StrideCommunity.directory(state);
+    const open = Object.entries(directory.groups).map(([id, group]) => [id, group, StrideCommunity.event(state, data, id)]).filter(([, , event]) => event.active);
+    title(panel, 4, t("Murals"), muralScopes(), element("small", "panq-meta", open.length ? text("Communities with an open mural", "Comunidades com mural aberto") : ""));
+    if (!open.length) {
+      panel.append(element("small", "panq-guild-none", text("No community mural is open. One opens when a streamer starts an event.",
+        "Não há murais de comunidade abertos. Abrem quando um streamer começa um evento.")));
+      return;
+    }
+    const row = tile("panq-guilds");
+    for (const [id, group, { board }] of open) {
+      const progress = Object.values(board.mural.needs).reduce((sum, cells) => sum + cells.length, 0), filled = Object.keys(board.filledPixels).length;
+      const card = action("guild-" + id, "", false, () => {
+        StrideCommunityUI.enter();
+        if (id === directory.active) { renderMural(); render(currentView); }
+        else run({ type: "community-select", group: directory.active, id });
+      });
+      card.className = "panq-guild";
+      const picture = muralThumb(board.mural, board.filledPixels, false).querySelector("canvas");
+      card.append(picture, tile("panq-stack", element("strong", "", StrideCommunity.groupTitle(group)), element("small", "", t(board.mural.name)),
+        gauge(filled, progress, t(board.mural.name)), element("small", "", filled + " / " + progress + " px")));
+      row.append(card);
+    }
+    panel.append(row);
+  }
+
+  function murals(summary, panel) {
+    const board = rules.muralBoard(state, data, muralScope);
+    if (muralScope === "community" && (!board || !StrideCommunityUI.inside())) return communityMurals(summary, panel);
+    const { mural, painted, filledPixels } = board;
+    const colors = Object.keys(mural.needs);
+    const pigment = colors.includes(selectedPigment) ? selectedPigment : colors[0];
+    const progress = rules.muralProgress(state, data, muralScope);
+    const count = progress.filled + "/" + progress.needed;
+    const stock = amount(state.pigments, pigment);
+    rail(summary, powder(pigment), t(data.pigments[pigment].name),
+      t(mural.name) + " · " + count + " · " + t`${stock} in stock`, t`${stock} in stock`);
+    if (!panel) return;
+    const scopeButtons = muralScopes();
+    if (muralScope === "community")
+      scopeButtons.append(choosePill("guild-back", text("← Communities", "← Comunidades"), false, () => { StrideCommunityUI.leave(); renderMural(); render(currentView); }),
+        element("small", "panq-guild-name", StrideCommunity.groupTitle(StrideCommunity.directory(state).groups[StrideCommunity.directory(state).active])));
     title(panel, 4, t("Murals"), scopeButtons, element("small", "panq-meta", count + " " + t("pixels")));
     const previews = tile("panq-boards", muralThumb(mural, filledPixels, false), muralThumb(mural, filledPixels, true));
     const info = tile(

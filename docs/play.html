@@ -32,6 +32,8 @@
   <script defer src="game/frontend/home.js"></script>
   <script defer src="game/panorama-content.js"></script>
   <script defer src="game/stream-feed.js"></script>
+  <script defer src="game/vendor/supabase.js"></script>
+  <script defer src="game/cloud.js"></script>
   <script defer src="game/play.js"></script>
   <script defer src="game/tooltips.js"></script>
   <script defer src="game/streams.js"></script>
@@ -73,6 +75,8 @@
             <a href="play-guide.html" target="_blank" rel="noopener" data-guide>Wiki</a>
             <a id="language-switch" href="?lang=pt-PT" hreflang="pt-PT" lang="pt-PT">Português</a>
             <a href="overlay.html" target="_blank" rel="noopener" data-text>Stream overlay</a>
+            <button type="button" id="cloud-account" hidden></button>
+            <small id="cloud-status" role="status" hidden></small>
             <button type="button" id="shortcut-toggle" aria-pressed="true"></button>
             <button type="button" id="export-save" data-text>Export save</button>
             <button type="button" id="import-save" data-text>Import save</button>
@@ -318,15 +322,6 @@
       <section class="panel mural" id="mural" aria-labelledby="mural-title">
         <div class="panel-head">
           <nav class="mural-tabs" aria-label="Murals"><a href="#mural" data-scope="personal" data-text>Personal mural</a><a href="#guild-mural" data-scope="community" data-text>Community mural</a></nav><span id="mural-progress"></span>
-        </div>
-        <div id="mural-waiting" class="mural-waiting" hidden>
-          <h2 id="mural-waiting-title"></h2>
-          <p id="mural-waiting-text"></p>
-          <a class="mural-waiting-link" href="#mural" data-text>Paint your personal mural</a>
-          <div class="streamer-test">
-            <small data-text>Test panel: in this prototype you also play the streamer.</small>
-            <button type="button" id="open-mural-event" data-text>Open a guild mural event</button>
-          </div>
         </div>
         <div class="mural-body">
           <div class="mural-board">

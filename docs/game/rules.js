@@ -559,8 +559,10 @@ globalThis.StrideRules = (() => {
     const bestTool = state.owned.reduce((best, id) => data.tools[id].tier > data.tools[best].tier ? id : best, "starter");
     const costs = reachablePigmentCosts(data, bestTool);
     const tier = data.tools[bestTool].tier;
-    const [minSlots, maxSlots] = tier === 1 ? [3, 4] : tier <= 3 ? [8, 10] : [11, 16];
-    const eligible = data.personalPatterns.filter((pattern) => pattern.slots <= Math.min(costs.requirements.size, maxSlots));
+    // The mural grows with the pickaxe: 8 cells a side at first, so a first mural fits in a session, then 12, then 16.
+    const [size, minSlots, maxSlots] = tier === 1 ? [8, 3, 4] : tier <= 3 ? [12, 3, 10] : tier <= 6 ? [16, 8, 10] : [16, 11, 16];
+    const sized = data.personalPatterns.filter((pattern) => pattern.gridSize === size);
+    const eligible = (sized.length ? sized : data.personalPatterns).filter((pattern) => pattern.slots <= Math.min(costs.requirements.size, maxSlots));
     if (!eligible.length) return null;
     const preferred = eligible.filter((pattern) => pattern.slots >= minSlots);
     const last = Object.keys(state.personalHistory).map((id) => id.match(personalIds))

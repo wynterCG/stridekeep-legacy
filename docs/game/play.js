@@ -202,6 +202,7 @@ function save() {
   if (storageOn) {
     try {
       localStorage.setItem(storageKey, JSON.stringify(state));
+      globalThis.StrideCloud?.changed();
     } catch {
       // Said once where the player looks: the footer line alone sits below the fold.
       if (storageOn) notify({ title: t("Progress is not being saved"), lines: [t("This browser refused storage. Export your save before closing the tab.")] });
@@ -313,6 +314,7 @@ function run(action) {
           selectedPixel = null;
           selectedPigment = action.pigment;
           muralScope = action.scope ?? "community";
+          if (muralScope === "community") StrideCommunityUI.enter();    // a stroke from a mission or the quick panel lands on the painting, not the list
           if (action.pixel === undefined && gameGrid.dataset.homeMode !== "watch") location.hash = muralScope === "personal" ? "mural" : "guild-mural";
           muralSize = rules.muralBoard(state, data, muralScope).mural.gridSize;
           recordMuralStroke(landing, action.pigment, priorStock);
@@ -967,25 +969,17 @@ function publishStream() {
 }
 
 function renderMural() {
-  StrideCommunityUI.render(state, data, muralScope, run);
+  StrideCommunityUI.render(state, data, muralScope, run, renderMural);
   const board = rules.muralBoard(state, data, muralScope);
-  byId("activity-guild-tools").hidden = byId("mural-chooser").hidden = muralScope !== "community";
+  byId("activity-guild-tools").hidden = muralScope !== "community" || StrideCommunityUI.inside();   // the settings sit under the list, not under the painting
   for (const link of document.querySelectorAll(".mural-tabs [data-scope]")) {
     if (link.dataset.scope === muralScope) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
   }
-  // The guild's mural is an event the streamer opens. With none running the page says so, shows the last one and points to the personal mural.
-  const guildEvent = muralScope === "community" ? StrideCommunity.event(state, data) : null;
-  byId("mural-waiting").hidden = !guildEvent || guildEvent.active;
-  document.querySelector("#mural .mural-body").hidden = !board;
-  if (guildEvent && !guildEvent.active) {
-    const elsewhere = Object.keys(StrideCommunity.directory(state).groups).some(id => StrideCommunity.event(state, data, id).active);
-    write("mural-waiting-title", board ? "The guild's mural event is over" : elsewhere ? "This community has no open mural" : "No guild mural is open");
-    write("mural-waiting-text", (board ? t`${t(board.mural.name)} is finished. The next mural opens when the streamer starts a new event.`
-      : t("A guild mural opens when the streamer starts an event. Until then, your personal mural is always open."))
-      + (elsewhere ? " " + t("You can also help in one of the open murals above.") : ""));
-    byId("open-mural-event").disabled = !guildEvent.next;
-  }
+  // The community tab lists the open murals first (drawn by StrideCommunityUI); the board shows once the player opens one.
+  const listed = muralScope === "community" && !StrideCommunityUI.inside();
+  document.querySelector("#mural .mural-body").hidden = !board || listed;
+  if (listed) { write("mural-progress", ""); return; }
   if (!board) { write("mural-progress", ""); return; }
   const { mural, painted, filledPixels } = board;
   markMuralCell(byId("pixel-pulse"), mural);
@@ -2910,7 +2904,6 @@ byId("equip-mural").addEventListener("click", async () => {
   if (state.background === id) location.hash = "home";
 });
 byId("next-personal-mural").addEventListener("click", () => run({ type: "new-personal-mural" }));
-byId("open-mural-event").addEventListener("click", () => run({ type: "community-event-open", group: StrideCommunity.directory(state).active }));
 byId("background-mural-link").addEventListener("click", event => {
   const archive = state.personalHistory[draftBackground] ?? StrideCommunity.allBoards(state, data).find(entry => entry.mural.id === draftBackground && StrideCommunity.complete(entry));
   if (!archive) return;
