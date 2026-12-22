@@ -217,7 +217,7 @@ globalThis.StrideCommunityUI = (() => {
   function streamer() {
     const channel = globalThis.StrideCloud?.channel?.(), line = node("p"), open = button(tr("Open a mural event on my channel", "Abrir evento de mural no meu canal"));
     line.className = "guild-streamer";
-    if (!channel) { line.append(node("small", tr("Streamer? Sign in with Twitch in the ⋯ menu to open a mural on your channel.", "És streamer? Entra com Twitch no menu ⋯ para abrires um mural no teu canal."))); return line; }
+    if (!channel) { line.append(node("small", tr("Streamer? Sign in with Twitch at the top to open a mural on your channel.", "És streamer? Entra com a Twitch no topo para abrires um mural no teu canal."))); return line; }
     const answers = { opened: tr("The mural is open. Your viewers see it when they watch your channel here.", "O mural está aberto. Quem vir o teu canal aqui passa a vê-lo."),
       running: tr("Your channel's mural is still being painted.", "O mural do teu canal ainda está a ser pintado."),
       finished: tr("Your community has finished every mural.", "A tua comunidade já concluiu todos os murais."),

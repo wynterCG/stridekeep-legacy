@@ -325,8 +325,6 @@
 .playtest #gear .panel-head { padding-top: 14px; }
 @media (max-width: 760px) {
   .playtest #coins { padding: 3px 7px 3px 6px; font-size: var(--sk-size-1); }
-  /* The level stays on the player card; the masthead needs the room for the purse. */
-  .playtest #profile-level { display: none; }
   .playtest #panorama-mode a { padding-inline: 6px; font-size: var(--sk-size-1); }
 }
 .playtest .channel-monogram { font-family: var(--sk-display); }
@@ -634,15 +632,6 @@
   max-width: 560px; padding: 14px 18px; border: 2px solid transparent; border-image: url("ui-art/frames/well.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated; color: var(--sk-dim);
 }
 
-/* Tablets and narrow windows: the five sections share one row without touching. */
-@media (min-width: 761px) and (max-width: 1180px) {
-  .playtest .play-nav { gap: 2px; }
-  .playtest .play-nav a { font-size: var(--sk-size-3); padding-inline: 6px; --field-icon-size: 18px; }
-  .playtest .play-nav a::before { margin-inline-end: 3px; }
-  .playtest #panorama-mode a { font-size: var(--sk-size-1); padding-inline: 6px; }
-  .playtest #profile-level { display: none; }
-}
-
 /* ---------- Desktop, full height: Collection, Murals, Workshop and wardrobe ---------- */
 @media (min-width: 1001px) {
   /* Collection: the cabinet of drawers on the left is a framed piece like the record beside it. */
@@ -692,7 +681,6 @@
 .playtest .panq-ink { border-image: none; background: var(--ink); border: 2px solid #100818; box-shadow: 0 2px 0 #0d0714; }
 .playtest .panq-ink[aria-pressed=true] { border-image: none; background: var(--ink); box-shadow: 0 0 0 2px #f0b45e, 0 0 0 4px #100818; }
 /* The player plate keeps its text inside its frame. */
-.playtest #panorama-player-toggle { overflow: hidden; }
 .playtest .miner-identity { min-width: 0; overflow: hidden; }
 .playtest :is(#profile-name, #profile-xp) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .playtest .profile-progress { min-width: 0; }
@@ -774,18 +762,11 @@
 .playtest .coming-plate .coming-need { font-size: var(--sk-size-1); color: var(--sk-cost); }
 .playtest #panorama-full > .coming-soon { grid-column: 1 / -1; }
 
-/* ---------- Nine sections: a smaller face so every one stays in view ---------- */
-.playtest .play-nav { gap: 2px; }
-.playtest .play-nav a { font-size: var(--sk-size-3); padding-inline: 8px; --field-icon-size: 22px; }
-.playtest .play-nav a::before { margin-inline-end: 4px; }
 .playtest .play-nav a:is([href="#shop"], [href="#market"], [href="#tournament"], [href="#leaderboard"])::before { background: center / contain no-repeat; image-rendering: pixelated; }
 .playtest .play-nav a[href="#shop"]::before { background-image: url("ui-art/frames/coin.svg"); }
 .playtest .play-nav a[href="#market"]::before { background-image: url("ui-art/frames/icon-market.svg"); }
 .playtest .play-nav a[href="#tournament"]::before { background-image: url("ui-art/frames/icon-tournament.svg"); }
 .playtest .play-nav a[href="#leaderboard"]::before { background-image: url("ui-art/frames/icon-leaderboard.svg"); }
-@media (min-width: 761px) and (max-width: 1500px) {
-  .playtest .play-nav a { font-size: var(--sk-size-2); padding-inline: 5px; --field-icon-size: 18px; }
-}
 .playtest .contract-done { align-self: center; color: var(--sk-progress); font: 700 var(--sk-size-1)/1.2 var(--sk-body); white-space: nowrap; }
 .playtest .activity-goto { justify-self: start; color: #ffc64f; font: 700 var(--sk-size-1)/1.2 var(--sk-body); }
 /* The labels of the find figures read at body size, not at 11 px. */
@@ -837,19 +818,10 @@
 
 /* A long name is cut with an ellipsis; the level keeps its place beside it and the bar keeps its height. */
 @media (min-width: 1181px) {
-  .playtest #panorama-player-toggle .miner-nameplate { flex-wrap: nowrap; }
   .playtest #panorama-player-toggle #profile-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .playtest #panorama-player-toggle #profile-level { flex: none; }
 }
 /* Pages that are not open yet step back in the bar, so the open ones lead. */
 .playtest .play-nav a[data-soon]:not([aria-current]) { opacity: .62; }
-@media (min-width: 761px) and (max-width: 1180px) {
-  /* The bar takes its own row under the player plate. */
-  .playtest .game-masthead { flex-wrap: wrap; }
-  .playtest .game-masthead .play-nav { order: 3; flex: 1 0 100%; justify-content: space-between; }
-  .playtest .play-nav a { font-size: var(--sk-size-1); padding-inline: 4px; --field-icon-size: 16px; }
-}
-
 /* ---------- Phones: the sections live in a bar at the bottom, in two rows ---------- */
 @media (max-width: 760px) {
   body.playtest .game-masthead .play-nav {
@@ -865,37 +837,14 @@
   body.playtest #panorama-stage.game-grid { height: clamp(210px, calc(100svh - var(--panorama-top, 72px) - 98px), 1200px); }
   body.playtest { padding-bottom: 100px; }
 }
-@media (min-width: 761px) {
-  /* Nine sections in one row; the older sheet laid out five in a grid. */
-  body.playtest .game-masthead .play-nav { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; max-width: none; width: auto; gap: 2px; }
-  body.playtest .game-masthead .play-nav a { flex: none; width: auto; min-width: 0; }
-}
-@media (min-width: 761px) and (max-width: 1180px) {
-  body.playtest .game-masthead .play-nav { justify-content: space-between; grid-column: 1 / -1; }
-  body.playtest .game-masthead { grid-template-areas: "player tools" "navigation navigation"; grid-template-columns: auto 1fr; row-gap: 6px; }
-  body.playtest .game-masthead .panorama-tools { justify-self: end; }
-}
 @media (max-width: 760px) {
   body.playtest .game-masthead .play-nav { left: 0; right: 0; width: 100vw; max-width: none; justify-self: stretch; box-sizing: border-box; }
 }
-@media (min-width: 1181px) and (max-width: 1700px) {
-  /* A laptop-wide window: the section names step down so all nine fit between the plate and the tools. */
-  body.playtest .game-masthead .play-nav { gap: 0; min-width: 0; }
-  body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-1); padding-inline: 4px; --field-icon-size: 16px; }
-  body.playtest .game-masthead .play-nav a::before { width: 16px; height: 16px; margin-inline-end: 3px; }
-  body.playtest .game-masthead { column-gap: 8px; }
-  .playtest #panorama-mode a { font-size: var(--sk-size-1); padding-inline: 6px; }
-}
-@media (min-width: 1181px) and (max-width: 1320px) {
-  /* Narrower still: names only, as text tabs. */
-  body.playtest .game-masthead .play-nav a::before { display: none; }
-}
-
 /* ---------- Watch and play, reorganised: stage beside the open drawer, side tabs, player card ---------- */
 .playtest #panorama-side { display: none; }
 @media (min-width: 1001px) {
-  /* The inventory column takes over these pages from the narrow navigation bar. */
-  body.playtest .game-masthead .play-nav a:is([href="#journal"], [href="#missions"], [href="#contracts"]) { display: none; }
+  /* The inventory column lists these pages. */
+  body.playtest .game-masthead .play-nav a[data-column] { display: none; }
   .playtest #panorama-chapter-links { display: none; }
 
   .playtest #panorama-side:not([hidden]) {
@@ -1938,11 +1887,11 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest #community-studio > small { display: block; margin-bottom: 8px; color: var(--sk-dim); font-size: var(--sk-size-1); }
 
 /* Account line in the options menu. */
-#panorama-menu #cloud-status { display: block; max-width: 220px; padding: 2px 10px 8px; color: #cdb9d6; font-size: 15px; line-height: 1.2; }
-#panorama-menu #cloud-status[hidden] { display: none; }
+#panorama-player #cloud-status { display: block; max-width: 220px; padding: 2px 10px 8px; color: #cdb9d6; font-size: 15px; line-height: 1.2; }
+#panorama-player #cloud-status[hidden] { display: none; }
 #panorama-menu[open] > div { max-height: calc(100dvh - 110px); overflow-y: auto; }
-#panorama-menu #cloud-status + span { display: grid; max-width: 240px; border-block: 1px solid #735875; }
-#panorama-menu #cloud-status + span button { color: #ffda87; white-space: normal; }
+#panorama-player #cloud-status + span { display: grid; max-width: 240px; border-block: 1px solid #735875; }
+#panorama-player #cloud-status + span button { color: #ffda87; white-space: normal; }
 
 /* Community murals at one-third height: a row of cards. */
 .playtest .panq-guilds { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 8px; }

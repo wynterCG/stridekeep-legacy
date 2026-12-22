@@ -146,10 +146,10 @@ globalThis.drawStrideCharacter = (() => {
     return hidden;
   }
 
-  function drawExhibitedLook(ctx, frame, mural, portrait) {
-    const w = portrait ? 320 : width, h = portrait ? 320 : height;
-    const x = portrait ? 12 : 24, y = portrait ? 42 : 122;
-    const size = portrait ? 104 : 224;
+  function drawExhibitedLook(ctx, frame, mural) {
+    const w = width, h = height;
+    const x = 24, y = 122;
+    const size = 224;
     ctx.save();
     ctx.scale(ctx.canvas.width / w, ctx.canvas.height / h);
 
@@ -170,8 +170,7 @@ globalThis.drawStrideCharacter = (() => {
     ctx.imageSmoothingEnabled = false;
     ctx.drawImage(mural, x, y, size, size);
     ctx.imageSmoothingEnabled = true;
-    if (portrait) ctx.drawImage(frame, 160, 0, 320, 400, 75, 10, 264, 330);
-    else ctx.drawImage(frame, 111, 60, width * .88, height * .88);
+    ctx.drawImage(frame, 111, 60, width * .88, height * .88);
     ctx.restore();
   }
 
@@ -186,7 +185,7 @@ globalThis.drawStrideCharacter = (() => {
     const pair = hat && drawnWithHair.has(hat) ? "combos/" + hair + "+" + hat : null;
     const whiskers = !look.face || look.face === "Clean-shaven" || look.face === "Freckles" ? null : file(look.face);
     const key = [top, garmentDye, trousers, trouserColour, boots, face, hair, hat, hairColour,
-      look.face, look.skin, scarf, equipped, portrait, painted?.key].join("|");
+      look.face, look.skin, scarf, equipped, portrait && canvas.width, painted?.key].join("|");
     const previous = requests.get(canvas);
     if (previous?.key === key && previous.mural === mural) return;
     const request = { key, mural };
@@ -250,8 +249,11 @@ globalThis.drawStrideCharacter = (() => {
         const target = canvas.getContext("2d");
         target.clearRect(0, 0, canvas.width, canvas.height);
         target.imageSmoothingEnabled = false;
-        if (mural) drawExhibitedLook(target, frame, mural, portrait);
-        else if (portrait) target.drawImage(frame, (width - 320) / 2, 0, 320, 320, 0, 0, canvas.width, canvas.height);
+        if (portrait) {
+          // The face and its hat, about 60 art pixels across, at a whole number of canvas pixels for each art pixel.
+          const step = Math.max(1, Math.floor(canvas.width / 56)), across = canvas.width / step;
+          target.drawImage(small, Math.round((W - across) / 2), Math.max(0, Math.round((64 - across) * .4)), across, across, 0, 0, canvas.width, canvas.height);
+        } else if (mural) drawExhibitedLook(target, frame, mural);
         else target.drawImage(frame, 0, 0, canvas.width, canvas.height);
       };
       show(stack);

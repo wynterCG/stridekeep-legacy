@@ -168,5 +168,6 @@ globalThis.StrideContest = (() => {
     setInterval(collect, 5000);
   }
 
-  return { render, start };
+  const waiting = () => left() > 0 && contest.mine.length < total;   // open, with strikes to use
+  return { render, start, waiting };
 })();

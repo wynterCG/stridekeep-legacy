@@ -23,10 +23,18 @@ body.playtest .game-masthead {
   box-shadow: none;
 }
 .playtest #panorama-player-toggle .miner-avatar {
+  width: 64px; height: 64px; overflow: visible; box-sizing: content-box;
   border: 2px solid #e7b958;
   border-radius: 4px;
-  box-shadow: 0 0 0 2px #503246, inset 0 0 0 2px #795042;
-  background: radial-gradient(ellipse at bottom, #593347, #211329);
+  box-shadow: 0 0 0 2px #503246;
+  background: linear-gradient(#5b3a63, #38223f);
+}
+.playtest #profile-avatar { width: 100%; height: 100%; image-rendering: pixelated; }
+/* The level is a badge on the corner of the frame. */
+.playtest .miner-avatar #profile-level {
+  position: absolute; right: -8px; bottom: -3px; display: block; min-width: 24px; box-sizing: border-box; padding: 2px 5px;
+  border: 2px solid #100818; background: #ffc64f; color: #2a1607; text-align: center;
+  font: 700 var(--sk-size-1)/1 var(--sk-body);
 }
 .playtest #panorama-player-toggle .miner-identity { padding: 0; gap: 5px; }
 .playtest #panorama-player-toggle #profile-meter {
@@ -92,77 +100,70 @@ body.playtest .game-masthead .play-nav a:focus-visible {
     grid-template-rows:minmax(108px,1fr) auto; align-self:stretch;
   }
   .playtest #panorama-side #panorama-portrait { height:100%; max-height:100%; }
-  body.playtest .game-masthead {
-    grid-template-areas: "player navigation tools";
-    grid-template-columns: minmax(184px, 20%) minmax(0, 1fr) max-content;
-    min-height: 64px;
-    column-gap: clamp(4px, .7vw, 14px);
-    padding: 4px clamp(8px, 1.25vw, 23px);
-  }
-  .playtest #profile #panorama-player-toggle {
-    grid-template-columns: clamp(42px, 3.5vw, 58px) minmax(0, 1fr);
-    gap: clamp(8px, 1vw, 16px);
-    padding: 2px 6px 2px 0;
-    min-height: 52px;
-  }
-  .playtest #panorama-player-toggle .miner-avatar {
-    width: clamp(42px, 3.5vw, 58px);
-    height: clamp(42px, 3.5vw, 58px);
-  }
-  .playtest #panorama-player-toggle .miner-nameplate,
-  .playtest #panorama-player-toggle .profile-progress {
-    width: 100%;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: nowrap;
-  }
-  .playtest #panorama-player-toggle .profile-progress { align-items: center; }
-  .playtest #panorama-player-toggle #profile-name { font: 400 var(--sk-size-4)/1 var(--sk-display); }
-  .playtest #panorama-player-toggle #profile-level,
-  .playtest #panorama-player-toggle #profile-xp {
-    display: block;
-    font: 400 var(--sk-size-2)/1 var(--sk-body);
-    color: #e6c6d9;
-  }
-  body.playtest .game-masthead .play-nav {
-    grid-column: navigation;
-    gap: 0;
-    width: 100%;
-    justify-content: space-evenly;
-  }
-  body.playtest .game-masthead .play-nav a {
-    flex-direction: row;
-    gap: clamp(3px, .5vw, 9px);
-    min-height: 43px;
-    padding: 2px clamp(4px, .6vw, 11px);
-    border: 0;
-    border-radius: 0;
-    border-image: none;
-    font: 400 var(--sk-size-3)/1 var(--sk-display);
-    color: #f5e1e4;
-  }
-  body.playtest .game-masthead .play-nav a::before {
-    display: block;
-    width: clamp(21px, 2vw, 36px);
-    height: clamp(21px, 2vw, 36px);
-    margin: 0;
-  }
-  body.playtest .game-masthead .panorama-tools { gap: clamp(3px, .45vw, 8px); }
-  .playtest .game-masthead #panorama-mode a,
-  .playtest .game-masthead #coins,
-  .playtest .game-masthead #panorama-menu summary {
-    font-size: var(--sk-size-2);
-    min-height: 36px;
-  }
 }
-@media (min-width: 1001px) and (max-width: 1180px) {
+
+/* ---------- The bar: portrait, sections, tools ----------
+   Wide: icon beside the name. Narrower: icon above the name. Under 1001px the sections take a row of their own. */
+.playtest #panorama-player-toggle .profile-progress { width: 100%; align-items: center; }
+.playtest #panorama-player-toggle #profile-name { font: 400 var(--sk-size-3)/1 var(--sk-display); max-width: 100%; }
+.playtest #panorama-player-toggle #profile-xp { font: 400 var(--sk-size-1)/1 var(--sk-body); color: #e6c6d9; }
+.playtest .game-masthead #panorama-mode a,
+.playtest .game-masthead #coins,
+.playtest .game-masthead #cloud-signin,
+.playtest .game-masthead #panorama-menu summary { box-sizing: border-box; height: 40px; min-height: 0; font-size: var(--sk-size-2); line-height: 1; }
+.playtest .game-masthead #cloud-signin { padding: 0 12px; margin: 0; white-space: nowrap; border: 1px solid #a98be0; border-image: none; border-radius: 5px 2px; background: #5a3f8f; box-shadow: none; color: #fff0fb; }
+.playtest .game-masthead #cloud-signin:hover { background: #6d4dab; }
+.playtest .game-masthead #panorama-menu summary { width: 40px; }
+.playtest .game-masthead #panorama-menu summary::before { content: ""; width: 24px; height: 24px; background: url("ui-art/frames/icon-options.svg") center / contain no-repeat; image-rendering: pixelated; }
+.playtest #panorama-menu #reset-button { margin-top: 6px; border-top: 2px solid #735875; color: #ff9d94; }
+
+/* Something waits in this section. */
+.playtest .play-nav a[data-news]::after {
+  content: "!"; flex: none; min-width: 18px; box-sizing: border-box; padding: 1px 4px; border: 2px solid #100818; background: #ffc64f; color: #2a1607;
+  text-align: center; font: 700 15px/1 var(--sk-body);
+}
+
+@media (min-width: 761px) {
+  body.playtest .game-masthead {
+    display: grid; grid-template-areas: "player tools" "navigation navigation"; grid-template-columns: minmax(0, 260px) 1fr;
+    align-items: center; gap: 6px 12px; min-height: 0; padding: 2px 12px;
+  }
+  .playtest #profile #panorama-player-toggle { grid-template-columns: max-content minmax(0, 1fr); gap: 16px; min-height: 0; padding: 2px 6px 3px 2px; }
+  body.playtest .game-masthead .panorama-tools { justify-self: end; gap: 6px; }
+  body.playtest .game-masthead .play-nav { grid-area: navigation; display: flex; flex-wrap: nowrap; justify-content: space-between; width: 100%; max-width: none; min-width: 0; gap: 0; }
+  body.playtest .game-masthead .play-nav a {
+    position: relative; flex: 0 1 auto; flex-direction: column; justify-content: center; align-items: center; gap: 3px; width: auto; min-width: 0; min-height: 50px; padding: 2px 4px;
+    border: 0; border-image: none; border-radius: 0; white-space: nowrap; font: 400 15px/1 var(--sk-body); color: #f5e1e4;
+  }
+  body.playtest .game-masthead .play-nav a::before { display: block; width: 24px; height: 24px; margin: 0; }
+  .playtest .play-nav a[data-news]::after { position: absolute; top: 0; left: calc(50% + 8px); }
+}
+@media (min-width: 1001px) {
+  body.playtest .game-masthead { grid-template-areas: "player navigation tools"; grid-template-columns: 206px minmax(0, 1fr) max-content; }
+  body.playtest .game-masthead .play-nav { justify-content: space-evenly; }
+}
+/* A short window leaves the figure of the side card a few pixels; the portrait in the bar already shows the character. */
+@media (max-height: 820px) { .playtest #panorama-side-card #side-avatar { display: none; } }
+@media (min-width: 1181px) {
   body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-2); }
 }
-@media (min-width: 1600px) {
+@media (min-width: 1500px) {
+  .playtest #panorama-player-toggle #profile-name { font-size: var(--sk-size-4); }
+  body.playtest .game-masthead { grid-template-columns: 250px minmax(0, 1fr) max-content; }
+  body.playtest .game-masthead .play-nav a { flex-direction: row; gap: 7px; font: 400 var(--sk-size-3)/1 var(--sk-display); }
+  .playtest .play-nav a[data-news]::after { position: static; }
+}
+@media (min-width: 1800px) {
   body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-4); }
+  body.playtest .game-masthead .play-nav a::before { width: 32px; height: 32px; }
 }
 @media (max-width: 760px) {
-  body.playtest .game-masthead .play-nav { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  body.playtest .game-masthead .play-nav { grid-template-columns: repeat(5, minmax(0,1fr)); }
+  .playtest #profile #panorama-player-toggle { grid-template-columns: max-content minmax(0, 1fr); gap: 12px; }
+  .playtest #panorama-player-toggle .miner-avatar { width: 56px; height: 56px; }
+  .playtest .play-nav a[data-news]::after { position: absolute; top: 0; left: calc(50% + 8px); }
+  /* The player card has the same button. */
+  .playtest .game-masthead #cloud-signin { display: none; }
   .playtest #mine #overlook-objective { max-width: 68%; padding: 6px 8px; }
   .playtest #mine #overlook-objective-name { font-size: var(--sk-size-3); }
 }

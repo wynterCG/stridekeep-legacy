@@ -127,7 +127,7 @@ function setInventoryTab(id, updateLocation = false) {
 const inventoryColumn = matchMedia("(min-width: 1001px)");
 function markActivePage() {
   const view = gameGrid.dataset.view;
-  const inInventory = ["journal", "missions", "diary"].includes(view);
+  const inInventory = ["journal", "diary"].includes(view) || location.hash === "#contracts";
   const section = inventoryColumn.matches && inInventory ? "home" :
     location.hash === "#contracts" ? "contracts" : view;
   for (const link of viewLinks) {
@@ -136,6 +136,21 @@ function markActivePage() {
   }
 }
 inventoryColumn.addEventListener("change", markActivePage);
+
+// A mark on the sections where something waits for the player.
+function markNews() {
+  const news = {
+    missions: gameGrid.dataset.noteMissions && t("A reward to claim"),
+    "guild-expedition": rules.tripStatus(state, data, Date.now()).phase === "back" && t("The crew is back"),
+    tournament: StrideContest.waiting() && t("The contest is open"),
+  };
+  for (const [section, text] of Object.entries(news)) {
+    const link = document.querySelector(`.play-nav a[href="#${section}"]`);
+    if (Boolean(text) === "news" in link.dataset) continue;
+    link.toggleAttribute("data-news", Boolean(text));
+    if (text) link.setAttribute("aria-description", text); else link.removeAttribute("aria-description");
+  }
+}
 
 function showGameView() {
   const anchor = location.hash.slice(1);
@@ -363,7 +378,7 @@ function run(action) {
   if (action.type === "community-sync") action.group = place.active;
   // A channel's mural is shared: a pixel only counts for everyone when the server knows who painted it.
   if (communityPaint && here.shared && !globalThis.StrideCloud?.name()) {
-    notify({ title: t("Sign in with Twitch to paint here"), lines: [t("This mural is shared by the whole community. Open the ⋯ menu and sign in.")], error: true });
+    notify({ title: t("Sign in with Twitch to paint here"), lines: [t("This mural is shared by the whole community. Use the Sign in button at the top.")], error: true });
     return false;
   }
   if (action.type === "paint") action.muralId = rules.muralBoard(state, data, action.scope)?.mural.id;
@@ -2086,7 +2101,8 @@ function render() {
     purse.dataset.change = (state.coins > Number(before) ? "+" : "") + (state.coins - Number(before));
     replay(purse);
   }
-  write("coins", t`${state.coins} coins`);
+  write("coins", state.coins.toLocaleString(language));
+  purse.setAttribute("aria-label", t`${state.coins} coins`);
   write("gear-coins", t`${state.coins} coins`);
   renderMine();
   renderFind();
@@ -2872,6 +2888,14 @@ for (const id of ["outfit-preview", "side-avatar", "shop-preview"]) {
   new ResizeObserver(() => requestAnimationFrame(() => fitFigure(byId(id), id === "side-avatar" ? 128 : 160))).observe(byId(id).parentElement);
 }
 
+// The portrait in the bar has one canvas pixel for each screen pixel.
+new ResizeObserver(() => {
+  const avatar = byId("profile-avatar"), size = Math.round(avatar.getBoundingClientRect().width * devicePixelRatio);
+  if (!size || avatar.width === size) return;
+  avatar.width = avatar.height = size;
+  drawLook(avatar, state.character ?? starterLook, null, true);
+}).observe(byId("profile-avatar").parentElement);
+
 function previewOutfit() {
   const look = readOutfit();
   drawLook(byId("outfit-preview"), look, draftBackground);
@@ -2898,17 +2922,20 @@ function updateSave() {
 
 function renderProfile() {
   const rank = rules.rank(state);
-  drawLook(byId("profile-avatar"), state.character ?? starterLook, state.background, true);
+  drawLook(byId("profile-avatar"), state.character ?? starterLook, null, true);
   byId("profile-name").textContent = state.character?.name ?? t("New miner");
-  write("profile-level", t`Level ${rank.level}`);
+  write("profile-level", String(rank.level));
   renderExperience(rank, "profile-meter", "profile-xp");
   drawLook(byId("panorama-portrait"), state.character ?? starterLook, state.background);
   byId("panorama-player-name").textContent = byId("profile-name").textContent;
-  byId("panorama-player-level").textContent = byId("profile-level").textContent;
+  byId("panorama-player-level").textContent = t`Level ${rank.level}`;
+  const wins = state.contests.wins;
+  byId("panorama-player-wins").hidden = !wins;
+  byId("panorama-player-wins").textContent = t`Contests won: ${wins}`;
   renderExperience(rank, "panorama-player-meter", "panorama-player-xp");
   // The side card repeats the essentials beside every page.
   byId("side-name").textContent = byId("profile-name").textContent;
-  byId("side-level").textContent = byId("profile-level").textContent;
+  byId("side-level").textContent = t`Level ${rank.level}`;
   byId("side-coins").textContent = t`${state.coins} coins`;
   byId("side-pick").textContent = t(data.tools[state.equipped].name) + tipSuffix();
   const nextPick = Object.entries(data.tools).find(([id, tool]) => !state.owned.includes(id) && (!tool.requires || state.owned.includes(tool.requires)));
@@ -3377,6 +3404,7 @@ showGameView();
 render();
 setInterval(() => {
   tickMining();
+  markNews();
 }, 250);
 StrideDiary.start();
 StrideExpedition.start();

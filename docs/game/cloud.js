@@ -172,8 +172,10 @@ globalThis.StrideCloud = (() => {
     } catch { return false; }
   }
 
+  let asked = false;                                                   // whether the browser has told us if there is an account
   function render() {
-    const control = button();
+    const control = button(), enter = document.getElementById("cloud-signin");
+    if (enter) enter.hidden = !client || !asked || Boolean(user);
     if (!control) return;
     control.hidden = !client;
     control.textContent = user ? t("Sign out · {0}", user.user_metadata?.nickname ?? user.user_metadata?.name ?? "Twitch") : t("Sign in with Twitch");
@@ -268,7 +270,7 @@ globalThis.StrideCloud = (() => {
     s.conflicted = true;
     s.ready = false;
     say(t("Another save exists on this account. Keep playing locally or load the account progress."));
-    if (!s.controls) globalThis.notify?.({ title: "Save conflict. Open the ⋯ menu to choose your progress.", error: true });
+    if (!s.controls) globalThis.notify?.({ title: "Save conflict. Click your portrait to choose your progress.", error: true });
     s.controls?.remove();
     const controls = document.createElement("span");
     s.controls = controls;
@@ -370,6 +372,7 @@ globalThis.StrideCloud = (() => {
     client.auth.onAuthStateChange((event, authSession) => {
       const before = user?.id;
       user = authSession?.user ?? null;
+      asked = true;
       render();
       if (user?.id === before) return;
       clearTimeout(timer);
@@ -387,6 +390,7 @@ globalThis.StrideCloud = (() => {
     render();
     const failed = new URLSearchParams(location.search).get("error_description");
     if (failed) say(t("Twitch sign-in did not finish. Try again."));
+    document.getElementById("cloud-signin")?.addEventListener("click", () => button().click());
     button()?.addEventListener("click", async () => {
       if (user) { await client.auth.signOut(); say(""); return; }
       const { error } = await client.auth.signInWithOAuth({ provider: "twitch", options: { redirectTo: location.origin + location.pathname } });
