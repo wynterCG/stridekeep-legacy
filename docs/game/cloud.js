@@ -30,7 +30,6 @@ globalThis.StrideCloud = (() => {
 
   // Shared murals: the server keeps one mural event for each Twitch channel. This browser asks for the murals of the
   // channels the player follows, listens to the one they are watching, and sends each pixel they paint.
-  const sent = new Set();
   let room = null;
   const mine = () => login(user?.user_metadata?.name?.toLowerCase());   // shown only: the server reads the login from the Twitch identity
   async function murals() {
@@ -47,20 +46,31 @@ globalThis.StrideCloud = (() => {
     if (room) client.removeChannel(room.live);
     room = channel && { channel, live: client.channel("mural:" + channel, { config: { private: true } })
       .on("broadcast", { event: "pixel" }, ({ payload }) => {
-        if (sent.delete([channel, payload?.key, payload?.pixel].join("|"))) return;     // this player's own pixel, already on screen
         if (typeof run === "function") run({ type: "community-sync", murals: [{ channel, key: payload?.key, pixels: { [payload?.pixel]: payload?.pigment } }] });
       })
       .on("broadcast", { event: "event" }, murals).subscribe() };
     murals();
   }
-  function paint(channel, key, pixel, pigment) {
-    if (!client || !user) return;
-    sent.add([channel, key, pixel].join("|"));
-    client.rpc("paint_pixel", { channel, key, pixel, pigment }).then(({ data: painted, error }) => {
-      if (error || painted) return;
-      sent.delete([channel, key, pixel].join("|"));
-      murals();                                                       // someone else was first on that cell: show the mural as it is
-    }, () => {});
+  async function paint(channel, key, pixels, pigment) {
+    const account = user?.id;
+    // The stroke holds the save lock, so a slow server must not hold the game for long.
+    const saved = client && account && await Promise.race([flush(), new Promise(resolve => setTimeout(resolve, 5000, false))]);
+    if (!saved || user?.id !== account) return null;
+    // Each cell has its own winner, even in a single brush stroke. A broadcast
+    // alone does not identify that winner. Only the RPC can grant credit.
+    const results = await Promise.all(pixels.map(async pixel => {
+      try {
+        const { data, error } = await client.rpc("paint_pixel", { channel, key, pixel, pigment })
+          .abortSignal(AbortSignal.timeout(5000));
+        if (!error && typeof data === "boolean") return data;
+      } catch {
+        // The reply may have been lost. Refresh the board without charging for this cell.
+      }
+      return null;
+    }));
+    if (user?.id !== account) return null;
+    if (results.some(result => !result)) void murals();
+    return results;
   }
   // The streamer opens the next mural on their own channel; the game picks it, as in the design.
   async function openEvent() {
@@ -80,11 +90,34 @@ globalThis.StrideCloud = (() => {
   }
 
   const t = (text, ...values) => globalThis.StrideLocale?.t(text, ...values) ?? text;
-  let client = null, user = null, ready = false, timer = 0, sending = false, again = false;
+  let client = null, user = null, session = null, timer = 0;
   const button = () => document.getElementById("cloud-account"), status = () => document.getElementById("cloud-status");
   const say = text => { const line = status(); if (line) { line.textContent = text; line.hidden = !text; } };
   const read = key => { try { return localStorage.getItem(key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem(key, value); return true; } catch { return false; } };
+  const baselineKey = saveKey + ".last-upload";
+  const offline = () => say(t("Could not reach the server. Progress stays in this browser."));
+  const unreadable = () => say(t("Could not read the save. Sync paused to protect your progress."));
+
+  function usable(raw) {
+    if (!raw) return false;
+    if (!globalThis.StrideRules || !globalThis.StrideData) return true;
+    return StrideRules.restore(raw, StrideData, false) !== false;
+  }
+
+  // This script runs before play.js can replace missing progress with a fresh game.
+  // An old stamp must never authorize that replacement as an offline edit.
+  if (button() && read(stampKey) && !usable(read(saveKey))) write(stampKey, "");
+
+  // Postgres jsonb can return keys in a different order from the original browser save.
+  function sameSave(raw, row) {
+    if (!raw) return false;
+    const canonical = (_, value) => value && typeof value === "object" && !Array.isArray(value)
+      ? Object.fromEntries(Object.keys(value).sort().map(key => [key, value[key]])) : value;
+    try {
+      return raw === JSON.stringify(row) || JSON.stringify(JSON.parse(raw), canonical) === JSON.stringify(row, canonical);
+    } catch { return false; }
+  }
 
   function render() {
     const control = button();
@@ -93,54 +126,207 @@ globalThis.StrideCloud = (() => {
     control.textContent = user ? t("Sign out · {0}", user.user_metadata?.nickname ?? user.user_metadata?.name ?? "Twitch") : t("Sign in with Twitch");
   }
 
-  async function push() {
-    if (!ready || !user) return;
-    if (sending) { again = true; return; }
-    const raw = read(saveKey);
-    if (!raw) return;
-    sending = true;
+  // Tabs of one browser share the save, its stamp and its baseline: only one of them talks to the server at a time.
+  function hold() {
+    const locks = globalThis.navigator?.locks;
+    if (!locks) return Promise.resolve(() => {});
+    return new Promise(resolve => {
+      locks.request(saveKey + ".cloud", () => new Promise(release => resolve(release))).catch(() => resolve(() => {}));
+    });
+  }
+
+  // Another tab may have saved since: the shared progress already includes that revision.
+  function catchUp(s) {
+    const stamp = read(stampKey), revision = stamp?.startsWith(s.id + "|") ? stamp.slice(s.id.length + 1) : null;
+    if (!revision || revision === s.version) return;
+    s.version = revision;
+    s.last = read(baselineKey);
+  }
+
+  // Capture the exact row revision that was read. Never retry a failed write with a newer revision.
+  async function push(s, checkRevision = false) {
+    if (s !== session || !s.ready || s.busy) return;
+    let raw = read(saveKey);
+    if (!raw || (!checkRevision && raw === s.last)) return;
+    let done;
+    s.busy = new Promise(resolve => { done = resolve; });
+    const release = await hold();
     try {
-      const { data, error } = await client.from("saves").upsert({ user_id: user.id, state: JSON.parse(raw) }).select("updated_at").single();
-      if (error) throw error;
-      write(stampKey, user.id + "|" + data.updated_at);
+      if (s !== session) return;
+      catchUp(s);
+      raw = read(saveKey);
+      if (!usable(raw)) { unreadable(); return; }
+      const table = client.from("saves");
+      let query;
+      if (s.version === null) {
+        query = table.insert({ user_id: s.id, state: JSON.parse(raw) }).select("updated_at");
+      } else {
+        // A preflight for an unchanged save only reads its revision. Touching
+        // the row here would create conflicts even for a rejected stroke.
+        query = raw === s.last ? table.select("updated_at") : table.update({ state: JSON.parse(raw) }).select("updated_at");
+        query = query.eq("user_id", s.id).eq("updated_at", s.version);
+      }
+      const { data, error } = await query.abortSignal(AbortSignal.timeout(12000)).maybeSingle();
+      if (s !== session) return;
+      if (error && error.code !== "23505") throw error;
+      if (!data || error) {
+        s.ready = false;
+        s.conflicted = true;
+        return;
+      }
+      s.version = data.updated_at;
+      s.last = raw;
+      remember(s);
       say(t("Progress saved to your account."));
     } catch {
-      say(t("Could not reach the server. Progress stays in this browser."));
+      if (s === session) offline();
+      return;
+    } finally {
+      release();
+      s.busy = false;
+      done();
+      if (s === session && s.conflicted) void sync(s);
     }
-    sending = false;
-    if (again) { again = false; changed(); }
+    if (s === session && raw !== read(saveKey)) changed();
+    return true;
   }
 
-  async function sync() {
-    const { data: row, error } = await client.from("saves").select("state, updated_at").maybeSingle();
-    if (error) return say(t("Could not reach the server. Progress stays in this browser."));
-    if (!user) return;
-    if (plan(row, read(stampKey), user.id) === "adopt") {
-      const local = read(saveKey);
-      if (local) write(saveKey + ".before-cloud", local);            // the browser's copy is kept aside, never dropped
-      if (write(saveKey, JSON.stringify(row.state)) && write(stampKey, user.id + "|" + row.updated_at)) return location.reload();
-      return say(t("Could not reach the server. Progress stays in this browser."));
-    }
-    ready = true;
-    push();
+  function remember(s) {
+    // Invalidate the previous baseline before replacing it, including on storage quota failure.
+    if (write(stampKey, "") && write(baselineKey, s.last)) write(stampKey, s.id + "|" + s.version);
   }
 
-  // shortcut: the last write wins when two devices play at once; move to per-action writes on the server when shared murals arrive.
-  function changed() {
-    if (!ready || !user) return;
-    clearTimeout(timer);
-    timer = setTimeout(push, 4000);
+  function adopt(s, row) {
+    const raw = read(saveKey);
+    if (raw && s.conflicted && !write(saveKey + ".before-cloud." + s.id + "." + Date.now(), raw) && raw !== s.downloaded) {
+      offerRecovery(s);
+      say(t("Could not keep a backup in this browser. Download your progress before continuing."));
+      return;
+    }
+    const next = JSON.stringify(row.state);
+    if (!write(saveKey, next)) { offline(); return; }
+    s.last = next;
+    s.version = row.updated_at;
+    remember(s);
+    location.reload();
+  }
+
+  function offerRecovery(s) {
+    s.conflicted = true;
+    s.ready = false;
+    say(t("Another save exists on this account. Keep playing locally or load the account progress."));
+    if (!s.controls) globalThis.notify?.({ title: "Save conflict. Open the ⋯ menu to choose your progress.", error: true });
+    s.controls?.remove();
+    const controls = document.createElement("span");
+    s.controls = controls;
+    const action = (label, click) => {
+      const control = document.createElement("button");
+      control.type = "button";
+      control.textContent = t(label);
+      control.addEventListener("click", click);
+      controls.append(control);
+    };
+    action("Download local progress", () => {
+      const raw = read(saveKey);
+      if (!raw) return;
+      const link = document.createElement("a");
+      link.download = "stridekeep-local-save.json";
+      link.href = URL.createObjectURL(new Blob([raw], { type: "application/json" }));
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+      s.downloaded = raw;
+    });
+    action("Load account progress", () => {
+      if (session === s) void sync(s, true);    // refresh before replacing, in case the other device kept playing
+    });
+    status()?.after(controls);
+  }
+
+  async function sync(s, accept = false) {
+    if (!s || s !== session || s.busy) return;
+    s.ready = false;
+    let done;
+    s.busy = new Promise(resolve => { done = resolve; });
+    let loaded = false;
+    const release = await hold();
+    try {
+      if (s !== session) return;
+      const { data: row, error } = await client.from("saves").select("state, updated_at").eq("user_id", s.id).abortSignal(AbortSignal.timeout(12000)).maybeSingle();
+      if (s !== session) return;
+      if (error) throw error;
+      if (row && !usable(JSON.stringify(row.state))) { unreadable(); return; }
+      const raw = read(saveKey);
+      const stamp = read(stampKey);
+      const matches = row && sameSave(raw, row.state);
+      if (row && !matches && (accept || plan(row, stamp, s.id) === "adopt")) {
+        const previous = stamp?.startsWith(s.id + "|") ? read(baselineKey) : null;
+        if (!accept && raw && (s.conflicted || raw !== previous)) {
+          offerRecovery(s);
+          return;
+        }
+        adopt(s, row);
+        return;
+      }
+      s.conflicted = false;
+      s.controls?.remove();
+      s.controls = null;
+      s.version = row?.updated_at ?? null;
+      if (!row) write(stampKey, "");
+      s.last = matches ? raw : null;
+      if (!matches && row && stamp === s.id + "|" + row.updated_at) s.last = read(baselineKey);
+      if (row && s.last === raw) remember(s);
+      s.ready = true;
+      loaded = true;
+    } catch { if (s === session) offline(); }
+    finally { release(); s.busy = false; done(); }
+    if (loaded) void push(s);
+  }
+
+  async function flush() {
+    const s = session;
+    if (!s || s.conflicted) return false;
+    while (s.busy) await s.busy;
+    if (s !== session || !s.ready || s.conflicted) return false;
+    const saved = await push(s, true);
+    return saved === true && s === session && s.ready && s.last === read(saveKey);
+  }
+
+  function changed(immediate = false) {
+    const s = session;
+    if (!s || s.controls) return;
+    if (immediate === true && s.ready) {
+      clearTimeout(timer);
+      timer = 0;
+      void push(s);
+      return;
+    }
+    if (timer) return;                                                // steady play must not keep putting the upload off
+    timer = setTimeout(() => { timer = 0; if (s.ready) void push(s); else void sync(s); }, 4000);
+  }
+
+  // Pixels from the server are not progress of this account. Move the baseline with them, so they neither cause
+  // an upload nor make an idle device look changed.
+  function received(before) {
+    const s = session, raw = read(saveKey);
+    if (!s || !before || read(baselineKey) !== before || !write(baselineKey, raw)) return;
+    if (s.last === before) s.last = raw;
   }
 
   try {
     client = globalThis.supabase.createClient(address, publicKey, { auth: { flowType: "pkce" } });
-    client.auth.onAuthStateChange((event, session) => {
+    client.auth.onAuthStateChange((event, authSession) => {
       const before = user?.id;
-      user = session?.user ?? null;
+      user = authSession?.user ?? null;
       render();
-      if (!user) { ready = false; return; }
-      if (user.id !== before) setTimeout(sync, 0);                   // outside the callback: the client must not be called from inside it
-      if (user.id !== before) setTimeout(murals, 0);                  // a streamer sees their own channel's mural
+      if (user?.id === before) return;
+      clearTimeout(timer);
+      timer = 0;
+      session?.controls?.remove();
+      say("");
+      session = user && button() ? { id: user.id, ready: false, busy: false, conflicted: false } : null;
+      const current = session;
+      if (current) setTimeout(() => sync(current), 0);                   // outside the callback: the client must not be called from inside it
+      if (current) setTimeout(murals, 0);                  // a streamer sees their own channel's mural
     });
   } catch { client = null; }
 
@@ -154,12 +340,15 @@ globalThis.StrideCloud = (() => {
       if (error) say(t("Twitch sign-in did not finish. Try again."));
     });
   });
-  addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && timer) { clearTimeout(timer); timer = 0; push(); } });
+  addEventListener("online", changed);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden" && timer && session?.ready) { clearTimeout(timer); timer = 0; void push(session); }
+  });
 
   if (client && document.getElementById("mural")) {                   // the game page, not the overlay
     new MutationObserver(follow).observe(document.documentElement, { attributes: true, attributeFilter: ["data-watching"] });
     addEventListener("load", () => { follow(); murals(); });
     document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") murals(); });
   }
-  return { plan, changed, show, listen, paint, openEvent, channel: mine, name: () => user?.user_metadata?.nickname ?? user?.user_metadata?.name ?? null };
+  return { plan, changed, received, flush, show, listen, paint, openEvent, channel: mine, name: () => user?.user_metadata?.nickname ?? user?.user_metadata?.name ?? null };
 })();

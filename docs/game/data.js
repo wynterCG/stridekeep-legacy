@@ -41721,48 +41721,177 @@ globalThis.StrideData = {
     }
   },
   "expedition": {
-    "mine": "silver-fault",
-    "name": "Silver Fault Survey",
-    "art": "world-concepts/mines/silver-fault.webp",
     "minFinds": 1,
-    "lobbySeconds": 3,
+    "lobbySeconds": 4,
+    "legSeconds": 300,
+    "exclusive": "silver",
     "crew": [
       {
         "name": "Mara",
-        "role": "Scout",
-        "leadSeconds": 1
+        "leadSeconds": 2
       },
       {
         "name": "Ivo",
-        "role": "Hauler",
         "leadSeconds": 0
       }
     ],
-    "stages": [
-      {
-        "name": "Survey the split",
-        "action": "Mark the vein",
-        "text": "Mark a silver seam while the crew maps the split and sets the guide line.",
-        "seconds": 5
+    "roles": {
+      "scout": {
+        "name": "Pathfinder",
+        "text": "Two looks at the specimen: the purer one comes home."
       },
-      {
-        "name": "Secure the shaft",
-        "action": "Brace the face",
-        "text": "Brace the working face while the crew anchors the rope and winch.",
-        "seconds": 6
+      "bracer": {
+        "name": "Bracer",
+        "text": "Props the roof. Half the risk of a rockfall."
       },
-      {
-        "name": "Recover the sample",
-        "action": "Raise the basket",
-        "text": "Recover the silver sample as the crew steadies the line and clears the landing.",
-        "seconds": 5
+      "hauler": {
+        "name": "Hauler",
+        "text": "One more unit of colour in the cart."
       }
-    ],
-    "reward": {
-      "coins": 18,
-      "mineral": "silver",
-      "purity": 9125,
-      "weight": 84
+    },
+    "conditions": {
+      "steady": {
+        "name": "Steady ground",
+        "text": "No change to the trip.",
+        "cargo": 0,
+        "hazard": 1
+      },
+      "rich": {
+        "name": "Rich seam",
+        "text": "One more unit of colour.",
+        "cargo": 1,
+        "hazard": 1
+      },
+      "loose": {
+        "name": "Loose rock",
+        "text": "Half as much risk again, and one more unit of colour.",
+        "cargo": 1,
+        "hazard": 1.5
+      },
+      "dry": {
+        "name": "Dry air",
+        "text": "Half the risk of a rockfall.",
+        "cargo": 0,
+        "hazard": 0.5
+      }
+    },
+    "routes": {
+      "safe": {
+        "name": "The timbered way",
+        "text": "Slow and steady along the old props.",
+        "cargo": 3,
+        "hazard": 1,
+        "odds": {
+          "Common": 60,
+          "Uncommon": 30,
+          "Rare": 10
+        }
+      },
+      "deep": {
+        "name": "The deep seam",
+        "text": "Richer rock, and twice the risk.",
+        "cargo": 5,
+        "hazard": 2,
+        "odds": {
+          "Common": 25,
+          "Uncommon": 40,
+          "Rare": 25,
+          "Very Rare": 8,
+          "Exceptional": 2
+        }
+      }
+    },
+    "destinations": {
+      "redbank-cut": {
+        "name": "Redbank Cut",
+        "text": "Red benches with black ribs. Earth colours for big murals.",
+        "tool": "starter",
+        "hazard": 0.05,
+        "minerals": [
+          "hematite",
+          "goethite",
+          "lepidocrocite",
+          "magnetite",
+          "maghemite",
+          "pyrolusite",
+          "manganite",
+          "romanechite",
+          "birnessite",
+          "ferrihydrite",
+          "tiger-s-eye"
+        ],
+        "art": "world-concepts/mines/redbank-cut.webp"
+      },
+      "silver-fault": {
+        "name": "Silver Fault",
+        "text": "A steep split lined with silver. The only place that yields it.",
+        "tool": "copper",
+        "hazard": 0.1,
+        "minerals": [
+          "silver",
+          "acanthite",
+          "pyrargyrite",
+          "proustite",
+          "stephanite",
+          "polybasite",
+          "galena",
+          "sphalerite",
+          "siderite",
+          "marcasite",
+          "pyrite"
+        ],
+        "art": "world-concepts/mines/silver-fault.webp"
+      },
+      "jade-gorge": {
+        "name": "Jade Gorge",
+        "text": "A green ravine with a pink stripe.",
+        "tool": "iron",
+        "hazard": 0.15,
+        "minerals": [
+          "jadeite",
+          "omphacite",
+          "diopside",
+          "aegirine",
+          "epidote",
+          "clinozoisite",
+          "vesuvianite",
+          "zoisite",
+          "rhodonite",
+          "piemontite",
+          "benitoite",
+          "sugilite",
+          "titanite",
+          "charoite",
+          "clinochlore",
+          "tanzanite",
+          "nephrite"
+        ],
+        "art": "world-concepts/mines/jade-gorge.webp"
+      },
+      "violet-galleries": {
+        "name": "Violet Galleries",
+        "text": "Lilac prisms rise over the walkways.",
+        "tool": "survey",
+        "hazard": 0.2,
+        "minerals": [
+          "spodumene",
+          "petalite",
+          "eucryptite",
+          "amblygonite",
+          "montebrasite",
+          "triphylite",
+          "lithiophilite",
+          "polylithionite",
+          "elbaite",
+          "danburite",
+          "morganite",
+          "heliodor",
+          "kunzite",
+          "watermelon-tourmaline",
+          "rainbow-fluorite"
+        ],
+        "art": "world-concepts/mines/violet-galleries.webp"
+      }
     }
   },
   "facts": {

@@ -1,0 +1,168 @@
+﻿/* The mine HUD follows the inventory study: portrait, destinations, broadcast controls. */
+body.playtest .game-masthead {
+  background: linear-gradient(110deg, #26162e, #190f21 46%, #26162e);
+  border: 0;
+  border-bottom: 2px solid #6d4269;
+  box-shadow: inset 0 1px #704766, 0 2px #160c1d;
+}
+
+.playtest #profile .panorama-wordmark,
+.playtest #overlook-objective-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.playtest #profile #panorama-player-toggle {
+  border: 0;
+  border-image: none;
+  background: none;
+  box-shadow: none;
+}
+.playtest #panorama-player-toggle .miner-avatar {
+  border: 2px solid #e7b958;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px #503246, inset 0 0 0 2px #795042;
+  background: radial-gradient(ellipse at bottom, #593347, #211329);
+}
+.playtest #panorama-player-toggle .miner-identity { padding: 0; gap: 5px; }
+.playtest #panorama-player-toggle #profile-meter {
+  flex: 1;
+  max-width: 116px;
+  border: 1px solid #8e698a;
+  border-radius: 4px;
+}
+.playtest #profile-meter::-webkit-progress-bar { background-color: #2e2133; }
+.playtest .game-masthead .play-nav a[href="#shop"]::before {
+  background: url("ui-art/frames/icon-market.svg") center / contain no-repeat;
+}
+body.playtest .game-masthead .play-nav a[aria-current=page] {
+  border-image: none;
+  background: transparent;
+  color: #ffe8ae;
+  box-shadow: inset 0 -3px #ffc664;
+}
+body.playtest .game-masthead .play-nav a:focus-visible {
+  outline: 2px solid #ffdc8c;
+  outline-offset: -2px;
+}
+
+.playtest #mine #overlook-objective {
+  right: clamp(8px, 1.15vw, 22px);
+  top: clamp(8px, 1vw, 18px);
+  width: max-content;
+  max-width: min(60%, 410px);
+  padding: 8px 13px;
+  gap: 9px;
+  border: 1px solid #967392;
+  border-image: none;
+  border-radius: 4px;
+  background: linear-gradient(#38243d, #211425);
+  box-shadow: inset 0 1px #bc8e9c, inset 0 -2px #150c1b, 0 3px #130a1ab3;
+}
+.playtest #mine #overlook-objective[hidden] { display: none; }
+.playtest #mine #overlook-objective-name {
+  font: 400 var(--sk-size-4)/1.05 var(--sk-display);
+  color: #fff3db;
+  margin: 0;
+}
+.playtest #mine #overlook-objective-count { color: #e9c5e1; }
+.playtest #panorama-stage:has(#rail-objective[data-ready]) #overlook-objective-count {
+  position: relative;
+  min-width: 20px;
+  color: transparent;
+}
+.playtest #panorama-stage:has(#rail-objective[data-ready]) #overlook-objective-count::before {
+  content: "✓";
+  position: absolute;
+  inset: 50% 0 auto;
+  transform: translateY(-50%);
+  font: bold 22px/1 system-ui;
+  color: #ffc257;
+}
+.playtest #mine #overlook-objective:is(:hover, :focus-visible) { outline: 2px solid #edc581; }
+
+@media (min-width: 1001px) {
+  .playtest #panorama-side:has(> #panorama-player:not([hidden])) #panorama-side-card { display:none; }
+  .playtest #panorama-side > #panorama-player {
+    position:relative; inset:auto; width:100%; min-height:0; max-height:100%; overflow:auto;
+    grid-template-rows:minmax(108px,1fr) auto; align-self:stretch;
+  }
+  .playtest #panorama-side #panorama-portrait { height:100%; max-height:100%; }
+  body.playtest .game-masthead {
+    grid-template-areas: "player navigation tools";
+    grid-template-columns: minmax(184px, 20%) minmax(0, 1fr) max-content;
+    min-height: 64px;
+    column-gap: clamp(4px, .7vw, 14px);
+    padding: 4px clamp(8px, 1.25vw, 23px);
+  }
+  .playtest #profile #panorama-player-toggle {
+    grid-template-columns: clamp(42px, 3.5vw, 58px) minmax(0, 1fr);
+    gap: clamp(8px, 1vw, 16px);
+    padding: 2px 6px 2px 0;
+    min-height: 52px;
+  }
+  .playtest #panorama-player-toggle .miner-avatar {
+    width: clamp(42px, 3.5vw, 58px);
+    height: clamp(42px, 3.5vw, 58px);
+  }
+  .playtest #panorama-player-toggle .miner-nameplate,
+  .playtest #panorama-player-toggle .profile-progress {
+    width: 100%;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: nowrap;
+  }
+  .playtest #panorama-player-toggle .profile-progress { align-items: center; }
+  .playtest #panorama-player-toggle #profile-name { font: 400 var(--sk-size-4)/1 var(--sk-display); }
+  .playtest #panorama-player-toggle #profile-level,
+  .playtest #panorama-player-toggle #profile-xp {
+    display: block;
+    font: 400 var(--sk-size-2)/1 var(--sk-body);
+    color: #e6c6d9;
+  }
+  body.playtest .game-masthead .play-nav {
+    grid-column: navigation;
+    gap: 0;
+    width: 100%;
+    justify-content: space-evenly;
+  }
+  body.playtest .game-masthead .play-nav a {
+    flex-direction: row;
+    gap: clamp(3px, .5vw, 9px);
+    min-height: 43px;
+    padding: 2px clamp(4px, .6vw, 11px);
+    border: 0;
+    border-radius: 0;
+    border-image: none;
+    font: 400 var(--sk-size-3)/1 var(--sk-display);
+    color: #f5e1e4;
+  }
+  body.playtest .game-masthead .play-nav a::before {
+    display: block;
+    width: clamp(21px, 2vw, 36px);
+    height: clamp(21px, 2vw, 36px);
+    margin: 0;
+  }
+  body.playtest .game-masthead .panorama-tools { gap: clamp(3px, .45vw, 8px); }
+  .playtest .game-masthead #panorama-mode a,
+  .playtest .game-masthead #coins,
+  .playtest .game-masthead #panorama-menu summary {
+    font-size: var(--sk-size-2);
+    min-height: 36px;
+  }
+}
+@media (min-width: 1001px) and (max-width: 1180px) {
+  body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-2); }
+}
+@media (min-width: 1600px) {
+  body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-4); }
+}
+@media (max-width: 760px) {
+  body.playtest .game-masthead .play-nav { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .playtest #mine #overlook-objective { max-width: 68%; padding: 6px 8px; }
+  .playtest #mine #overlook-objective-name { font-size: var(--sk-size-3); }
+}

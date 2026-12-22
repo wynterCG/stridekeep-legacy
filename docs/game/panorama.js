@@ -18,7 +18,7 @@ globalThis.StridePanorama = (() => {
   let height = "third", view = null, watch = false, drag = null, skipClick = false;
   let initialized = false, playerPreference = false;
 
-  const chapterNames = { home: "Inventory", journal: "Collection", workshop: "Workshop", missions: "Missions", mural: "Murals", "edit-character": "Edit character", "guild-expedition": "Expeditions", shop: "Shop", market: "Market", tournament: "Tournaments", leaderboard: "Leaderboard" };
+  const chapterNames = { home: "Inventory", journal: "Collection", workshop: "Workshop", missions: "Missions", mural: "Murals", "edit-character": "Edit character", "guild-expedition": "Expeditions", diary: "Mine Diary", shop: "Shop", market: "Market", tournament: "Tournaments", leaderboard: "Leaderboard" };
   const subpages = {
     home: [["collection", "Inventory"]],
     workshop: [["workshop", "Pigment recipes"], ["gear", "Pickaxes"]],
@@ -26,13 +26,13 @@ globalThis.StridePanorama = (() => {
   };
   // Each destination of the top bar has its pages listed in a column beside the content.
   const sidePages = {
-    mine: [["home", "Inventory"], ["journal", "Collection"], ["missions", "Missions"], ["contracts", "Guild contracts"]],
+    mine: [["home", "Inventory"], ["journal", "Collection"], ["missions", "Missions"], ["contracts", "Guild contracts"], ["diary", "My activity"]],
     workshop: [["workshop", "Pigment recipes"], ["gear", "Pickaxes"]],
     "guild-expedition": [["guild-expedition", "Expedition"]],
     mural: [["mural", "Personal mural"], ["guild-mural", "Community mural"]],
     shop: [["shop", "Shop"]], market: [["market", "Market"]], tournament: [["tournament", "Tournaments"]], leaderboard: [["leaderboard", "Leaderboard"]]
   };
-  const sideGroup = name => ["home", "journal", "missions", "edit-character"].includes(name) ? "mine" : name;
+  const sideGroup = name => ["home", "journal", "missions", "diary", "edit-character"].includes(name) ? "mine" : name;
   function updateSide() {
     const links = get("panorama-side-links");
     const group = sideGroup(view);
@@ -57,6 +57,8 @@ globalThis.StridePanorama = (() => {
     get("panorama-side").hidden = height === "bar";
   }
   const wide = matchMedia("(min-width: 1200px)");
+  const sideColumn = matchMedia("(min-width: 1001px)");
+  sideColumn.addEventListener("change", () => setPlayer(playerPreference));
   wide.addEventListener("change", () => updateVisibility());
   function updateChapter() {
     const chapter = get("panorama-chapter");
@@ -122,6 +124,10 @@ globalThis.StridePanorama = (() => {
     if (view && primary.has(view)) globalThis.StridePanoramaQuick?.render(view);
   }
   function setPlayer(open) {
+    // At full height the large portrait replaces the smaller one below the section links.
+    const dock = open && height === "full" && sideColumn.matches;
+    if (dock && player.parentNode === stage) get("panorama-side").append(player);
+    if (!dock && player.parentNode !== stage) stage.insertBefore(player, get("action-toasts"));
     player.hidden = !open;
     toggle.setAttribute("aria-expanded", String(open));
   }
@@ -137,8 +143,17 @@ globalThis.StridePanorama = (() => {
     setTimeout(floor, 400);          // again once the height change has settled
     // A page with no one-third summary shows its whole content in the one-third drawer instead of forcing it open.
     quick.hidden = height !== "third" || !summary;
-    // The closed bar names the page when it has no summary of its own, instead of keeping the last one.
-    if (!summary) document.getElementById("panorama-summary").textContent = StrideLocale.t(chapterNames[view] ?? "") + (height === "bar" ? " · " + StrideLocale.t("Open the panel to see this page") : "");
+    // The inventory owns a React portal in the rail. Release it before replacing the rail's children.
+    const bar = get("panorama-summary");
+    if (!summary) {
+      window.StrideHomeDrawer?.unmount();
+      delete quick.dataset.section;
+      delete bar.dataset.rarity;
+      bar.removeAttribute("title");
+      bar.textContent = StrideLocale.t(chapterNames[view] ?? "") + (height === "bar" ? " · " + StrideLocale.t("Open the panel to see this page") : "");
+    } else if (!quick.dataset.section) {
+      bar.replaceChildren();
+    }
     full.hidden = height === "bar" || (height === "third" && summary);
     updateChapter();
     updateSide();
@@ -166,6 +181,10 @@ globalThis.StridePanorama = (() => {
     }
     updateVisibility();
     if (remember && height === "full") {
+      if (view === "home") requestAnimationFrame(() => {
+        const selected = get("inventory-minerals").querySelector('.specimens [aria-pressed="true"]');
+        if (height === "full" && selected?.offsetWidth) selected.scrollIntoView({ block: "nearest", inline: "nearest" });
+      });
       if (view === "workshop") renderRecipes();
       if (view === "missions") {
         renderMissions();

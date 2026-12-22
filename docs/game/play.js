@@ -4,7 +4,6 @@ const data = globalThis.StrideData;
 const rules = globalThis.StrideRules;
 const { language, t } = globalThis.StrideLocale;
 const storageKey = "stridekeep.expedition-playtest.v1";
-const mission = data.expedition;
 const byId = (id) => document.getElementById(id);
 const write = (id, value) => { byId(id).textContent = t(value); };
 const decimal = (value, digits) => value.toLocaleString(language, { minimumFractionDigits: digits, maximumFractionDigits: digits });
@@ -28,6 +27,7 @@ const gameViews = {
   missions: ["missions", "contracts"],
   mural: ["mural"],
   "guild-expedition": ["guild-expedition"],
+  diary: ["diary"],
   shop: ["shop"],
   market: ["market"],
   tournament: ["tournament"],
@@ -37,6 +37,25 @@ const homeAnchors = new Set(["watch", "character", "profile", "mine", "collectio
 const inventoryTabs = [...document.querySelectorAll("[data-inventory-tab]")];
 const inventoryAnchors = new Map(inventoryTabs.map(tab => [tab.getAttribute("aria-controls"), tab.dataset.inventoryTab]));
 const catalogue = Object.entries(data.minerals);
+const tierMembers = new Map(rules.rarities.map(tier => [
+  tier, catalogue.filter(([, entry]) => entry.rarity === tier).map(([id]) => id)
+]));
+
+// Only the action which fills the last gap in a tier earns a moment on the rail.
+// Revisiting the album, loading an old save or finding a duplicate must stay quiet.
+let completionTimer;
+function celebrateTier(item, previous, polished) {
+  if (!item) return;
+  const known = record => polished ? record?.polished : Boolean(record);
+  if (known(previous[item.mineral])) return;
+  const tier = data.minerals[item.mineral].rarity;
+  const members = tierMembers.get(tier);
+  if (!members?.every(id => known(state.records[id]))) return;
+  const strip = byId("collection-complete");
+  strip.textContent = t(tier) + " · " + t(polished ? "Polished" : "Raw") + " " + members.length + "/" + members.length;
+  clearTimeout(completionTimer);
+  completionTimer = setTimeout(() => strip.replaceChildren(), 3600);
+}
 const sourceMinerals = new Map(catalogue.filter(([, mineral]) => mineral.pigment).map(([id, mineral]) => [mineral.pigment, id]));
 const listPages = { palette: 0 };
 const searchKey = value => String(value).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
@@ -49,6 +68,7 @@ let lockingOn = true;
 let state = readSave(rules.create(data), true);
 let selected = state.latest;
 let emptyStrike = false;
+let latestMilestone = null; // Only a live find has a trustworthy before/after record.
 let inspectedPigment = null;
 let lastCrush = null;
 let journalSelection = null;
@@ -104,6 +124,19 @@ function setInventoryTab(id, updateLocation = false) {
   }
 }
 
+const inventoryColumn = matchMedia("(min-width: 1001px)");
+function markActivePage() {
+  const view = gameGrid.dataset.view;
+  const inInventory = ["journal", "missions", "diary"].includes(view);
+  const section = inventoryColumn.matches && inInventory ? "home" :
+    location.hash === "#contracts" ? "contracts" : view;
+  for (const link of viewLinks) {
+    if (link.hash === "#" + section) link.setAttribute("aria-current", "page");
+    else link.removeAttribute("aria-current");
+  }
+}
+inventoryColumn.addEventListener("change", markActivePage);
+
 function showGameView() {
   const anchor = location.hash.slice(1);
   const previous = gameGrid.dataset.view;
@@ -150,19 +183,14 @@ function showGameView() {
     if (previous !== view && StridePanorama.height === "full") StridePanorama.reveal(byId("journal-list"), byId("journal-list").querySelector("[aria-pressed=true]"));
   }
   if (view === "shop") renderShop();
+  if (view === "guild-expedition") StrideExpedition.render();
+  if (view === "diary") StrideDiary.render();
   if (view === "workshop") {
     renderRecipes();
     renderPalette();
     renderGear();
   }
-  // Collection and Missions are pages of the mine; on a desktop only the mine shows in the top bar.
-  const desktop = matchMedia("(min-width: 1001px)").matches;
-  // The editor is its own page: no section of the bar is "current" while it is open.
-  const active = view === "edit-character" ? "" : desktop && (view === "journal" || view === "missions") ? "home" : view;
-  for (const link of viewLinks) {
-    if (link.hash === `#${active}`) link.setAttribute("aria-current", "page");
-    else link.removeAttribute("aria-current");
-  }
+  markActivePage();
   syncLanguageLink();
   StridePanorama.refresh();
   requestAnimationFrame(() => {
@@ -198,11 +226,13 @@ function readSave(fallback, initialise = false) {
   return fallback;
 }
 
-function save() {
+function save(immediate = false, fromServer = false) {
   if (storageOn) {
     try {
+      const before = fromServer && localStorage.getItem(storageKey);
       localStorage.setItem(storageKey, JSON.stringify(state));
-      globalThis.StrideCloud?.changed();
+      if (fromServer) globalThis.StrideCloud?.received(before);
+      else globalThis.StrideCloud?.changed(immediate);
     } catch {
       // Said once where the player looks: the footer line alone sits below the fold.
       if (storageOn) notify({ title: t("Progress is not being saved"), lines: [t("This browser refused storage. Export your save before closing the tab.")] });
@@ -216,10 +246,11 @@ function save() {
 // started the action (a button here, or later a chat command through the server), so a silent or
 // rate-limited chat bot never leaves anyone guessing. `notify` takes plain data for that reason.
 // `stream: true` also shows the card on the streamer's overlay. It never goes to chat.
-function notify({ title, tag = "", rarity = "", art = "", lines = [], purity, error = false, stream = false, find = null }) {
+function notify({ title, tag = "", rarity = "", art = "", lines = [], purity, error = false, stream = false, find = null, strike = false }) {
   // On stream a player goes by their Twitch name when signed in; the character's name otherwise.
   if (stream) StrideFeed.event({ player: globalThis.StrideCloud?.name() ?? state.character?.name ?? t("New miner"), title: t(title), tag, rarity, art, lines, ...(find && { find }) });
   const card = element("div", "action-toast");
+  if (strike) card.dataset.strike = "";
   if (error) card.dataset.kind = "error";
   if (rarity) card.dataset.rarity = rarity;
   if (art) {
@@ -241,12 +272,12 @@ function notify({ title, tag = "", rarity = "", art = "", lines = [], purity, er
 }
 globalThis.StrideNotify = notify;
 
-function notifyFind(item) {
+function notifyFind(item, strike) {
   const mineral = data.minerals[item.mineral];
   // The stream sees the finds worth stopping for, as a card: a Rare or better mineral, or any specimen of 99% purity and up
   // (one strike in a hundred). Common ones stay in the player's own game.
   const pure = item.purity >= 10000 ? "perfect" : item.purity >= 9900 ? "high" : "";
-  notify({ title: t(mineral.name), tag: t(mineral.rarity), rarity: mineral.rarity, art: sprite(item), purity: item.purity,
+  notify({ title: t(mineral.name), tag: t(mineral.rarity), rarity: mineral.rarity, art: sprite(item), purity: item.purity, strike,
     stream: Boolean(pure) || rarityOrder.indexOf(mineral.rarity) >= rarityOrder.indexOf("Rare"),
     find: { purity: percent(item.purity), weight: grams(item.weight), pure, item: { mineral: item.mineral, purity: item.purity, weight: item.weight, polished: Boolean(item.polished) } },
     lines: [t("Purity") + " " + percent(item.purity) + " · " + grams(item.weight)] });
@@ -279,21 +310,70 @@ function showWatchDiscovery(item) {
   discoveryTimeout = setTimeout(() => output.replaceChildren(), 12000);
 }
 
+// Also serialize broadcasts and player actions where Web Locks are unavailable.
+// In particular, a pixel broadcast can arrive before the RPC confirms its owner.
+let localActions = Promise.resolve();
+function withSaveLock(operation) {
+  if (storageOn && lockingOn && navigator.locks) {
+    let started = false;
+    return navigator.locks.request(storageKey, () => {
+      started = true;
+      return operation();
+    }).catch(error => {
+      if (started) throw error;
+      lockingOn = false;
+      return withSaveLock(operation);
+    });
+  }
+  const pending = localActions.then(operation);
+  localActions = pending.catch(() => {});
+  return pending;
+}
+
+async function sharedStroke(here, action, landing, draft) {
+  const pixels = action.type === "wash-brush"
+    ? rules.brushStroke(rules.muralBoard(state, data), action.pigment, landing)
+    : [landing];
+  const slow = setTimeout(announce, 400, "Painting…", { speak: true });
+  const replies = await StrideCloud.paint(here.name, here.event, pixels, action.pigment).finally(() => clearTimeout(slow));
+  if (!replies) throw Error(t("Sync your account before painting this mural."));
+  const accepted = pixels.filter((_, index) => replies[index] === true);
+  if (accepted.length === pixels.length) return { result: draft, landing };
+  const message = replies.includes(null)
+    ? "Some pixels could not be confirmed. You kept their pigment."
+    : "Another player painted first. You kept the pigment for those pixels.";
+  if (!accepted.length) throw Error(t(message));
+  // A wide brush can succeed on either side of a contested cell.
+  const unlocked = [];
+  let next = state;
+  for (const pixel of accepted) {
+    const step = rules.apply(next, data, { ...action, type: "paint", pixel });
+    next = step.state;
+    unlocked.push(...step.unlocked);
+  }
+  announce(message, { error: true });
+  return { result: { state: next, unlocked }, landing: accepted[0] };
+}
+
 function run(action) {
   const place = StrideCommunity.directory(state), here = place.groups[place.active];
+  const painting = action.type === "paint" || action.type === "wash-brush";
+  const communityPaint = painting && action.scope !== "personal";
   if (action.type === "community-sync") action.group = place.active;
   // A channel's mural is shared: a pixel only counts for everyone when the server knows who painted it.
-  if (action.type === "paint" && action.scope !== "personal" && here.shared && !globalThis.StrideCloud?.name()) {
+  if (communityPaint && here.shared && !globalThis.StrideCloud?.name()) {
     notify({ title: t("Sign in with Twitch to paint here"), lines: [t("This mural is shared by the whole community. Open the ⋯ menu and sign in.")], error: true });
     return false;
   }
   if (action.type === "paint") action.muralId = rules.muralBoard(state, data, action.scope)?.mural.id;
-  const applyAction = () => {
-    let success = false;
+  const applyAction = async () => {
+    let success = false, before, result;
     try {
       state = readSave(state);
       if (action.type === "reset") {
         lastCrush = null;
+        latestMilestone = null;
+        byId("collection-complete").replaceChildren();
         state = { ...rules.create(data), nextId: state.nextId };
         selected = null;
         inspectedPigment = null;
@@ -304,12 +384,23 @@ function run(action) {
         announce("A new playtest has started.");
       } else {
         const consumed = action.type === "crush" ? state.items.find((item) => item.id === action.id) : undefined;
-        const painting = action.type === "paint" || action.type === "wash-brush";
+        const currentPlace = StrideCommunity.directory(state);
+        const group = currentPlace.groups[currentPlace.active];
+        if (communityPaint && (place.active !== currentPlace.active || here.event !== group.event ||
+            here.name !== group.name || here.shared !== group.shared)) {
+          throw Error(t("Select the pixel again."));
+        }
         const priorStock = painting ? amount(state.pigments, action.pigment) : 0;
-        const landing = painting ? action.pixel ?? rules.nextMuralPixel(state, data, action.pigment, action.scope) : null;
+        let landing = painting ? action.pixel ?? rules.nextMuralPixel(state, data, action.pigment, action.scope) : null;
         const levelBefore = rules.rank(state).level;
-        const result = rules.apply(state, data, action);
+        const previousRecords = state.records;
+        before = state;
+        result = rules.apply(state, data, action);
+        if (communityPaint && group.shared) {
+          ({ result, landing } = await sharedStroke(group, action, landing, result));
+        }
         state = result.state;
+        if (action.type === "polish") celebrateTier(state.items.find(item => item.id === action.id), previousRecords, true);
         // A new level gets its own moment; the pieces it opens follow as their own cards.
         if (rules.rank(state).level > levelBefore) notify({ title: t`Level ${rules.rank(state).level}`, tag: t("Level up"), stream: true });
         if (lastCrush && !amount(lastCrush.material ? state.materials : state.pigments, lastCrush.id)) lastCrush = null;
@@ -325,7 +416,6 @@ function run(action) {
           selectedPixel = null;
           selectedPigment = action.pigment;
           muralScope = action.scope ?? "community";
-          if (muralScope === "community" && here.shared) globalThis.StrideCloud?.paint(here.name, here.event, landing, action.pigment);
           if (muralScope === "community") StrideCommunityUI.enter();    // a stroke from a mission or the quick panel lands on the painting, not the list
           if (action.pixel === undefined && gameGrid.dataset.homeMode !== "watch") location.hash = muralScope === "personal" ? "mural" : "guild-mural";
           muralSize = rules.muralBoard(state, data, muralScope).mural.gridSize;
@@ -336,14 +426,19 @@ function run(action) {
         }
         if (action.type === "mine") emptyStrike = Boolean(result.empty);      // stays on screen until the next strike
         if (result.empty) {
-          notify({ title: t("Nothing this time"), lines: [t("The strike found no mineral. A better pickaxe misses less often.")] });
+          notify({ title: t("Nothing this time"), lines: [t("The strike found no mineral. A better pickaxe misses less often.")], strike: true });
         } else if (["mine", "collect", "expedition-claim"].includes(action.type)) {
           selected = state.latest;
+          const found = current();
+          celebrateTier(found, previousRecords, false);
+          const prior = found && previousRecords[found.mineral];
+          latestMilestone = found && (!prior || found.purity > prior.purity)
+            ? { id: found.id, kind: prior ? "record" : "discovery" } : null;
           inspectedPigment = null;
           setInventoryTab("minerals");
           byId("find-more").open = false;
           if (action.type === "mine") showWatchDiscovery(current());
-          if (current()) notifyFind(current());
+          if (current()) notifyFind(current(), action.type === "mine");
         }
         const acquired = consumed ? data.minerals[consumed.mineral].pigment : action.type === "mix" ? action.recipe : null;
         if (action.type === "mix" && inspectedPigment && !amount(state.pigments, inspectedPigment)) inspectedPigment = acquired;
@@ -359,15 +454,20 @@ function run(action) {
         }
         for (const { piece } of result.unlocked ?? []) notify({ title: t(pieceNames[piece] ?? piece), tag: t("Unlocked"), art: galleryIcon(piece) ?? "", lines: [t("New piece in your wardrobe.")] });
         // A find, an empty strike and a painted pixel are already shown where the player looks: no second card for them.
-        const shown = result.empty || ["mine", "collect", "expedition-claim", "buy-tip", "fit-tip"].includes(action.type);      // the shop panel already shows a tip bought or fitted
+        const shown = result.empty || ["mine", "collect", "buy-tip", "fit-tip"].includes(action.type) || action.type.startsWith("expedition-");      // the shop panel and the expedition screen already show the result
         if (result.message) announce(result.message, { toast: !shown && !painting, speak: painting });
       }
-      save();
+      save(communityPaint && here.shared, action.type === "community-sync");
       success = true;
+      StrideDiary.record(action, before, state, result);
     } catch (error) {
       announce(error.message, { error: true });
     }
     render();
+    if (success && action.type === "mine") {
+      const mineral = !emptyStrike && data.minerals[current()?.mineral];
+      globalThis.StrideFeedback?.strike(data.tools[state.equipped].art, mineral?.rarity ?? null);
+    }
     if (success && action.type === "crush" && gameGrid.dataset.view === "home") {
       const target = StridePanorama.height === "third" ? byId("panorama-quick") : byId("crush-result");
       target.scrollTop = 0;
@@ -375,21 +475,10 @@ function run(action) {
     }
     return success;
   };
-  if (storageOn && lockingOn && navigator.locks) {
-    let started = false;
-    return navigator.locks.request(storageKey, () => {
-      started = true;
-      return applyAction();
-    }).catch((error) => {
-      if (started) {
-        announce(error.message, { error: true });
-        return false;
-      }
-      lockingOn = false;
-      return applyAction();
-    });
-  }
-  return applyAction();
+  return withSaveLock(applyAction).catch(error => {
+    announce(error.message, { error: true });
+    return false;
+  });
 }
 
 function element(tag, className = "", text) {
@@ -481,6 +570,7 @@ function listPage(key, matches, size) {
 
 function renderMine() {
   byId("mine").style.setProperty("--mine-art", `url("${new URL(data.mine.art, document.baseURI).href}")`);
+  byId("panorama-drawer").style.setProperty("--equipped-pick", `url("${new URL(data.tools[state.equipped].art, document.baseURI).href}")`);
   tickMining();
 }
 
@@ -528,19 +618,26 @@ function tickMining() {
   control.textContent = t(remaining > 0 ? "Mining…" : "Collect find");
 }
 
+function neededPigments() {
+  const needed = new Set();
+  for (const scope of ["personal", "community"]) {
+    const board = rules.muralBoard(state, data, scope);
+    if (!board) continue;
+    for (const [colour, targets] of Object.entries(board.mural.needs)) {
+      const outstanding = targets.length - amount(board.painted, colour) - amount(state.pigments, colour);
+      if (outstanding <= 0) continue;
+      needed.add(colour);
+      for (const [pigment, units] of Object.entries(data.recipes[colour]?.ingredients ?? {})) {
+        if (units * outstanding > amount(state.pigments, pigment)) needed.add(pigment);
+      }
+    }
+  }
+  return needed;
+}
+
 function renderMineralHints(container, mineral) {
   const pigment = mineral.pigment;
-  const needed = pigment && ["personal", "community"].some(scope => {
-    const board = rules.muralBoard(state, data, scope);
-    if (!board) return false;
-    return Object.entries(board.mural.needs).some(([colour, targets]) => {
-      const outstanding = targets.length - amount(board.painted, colour) - amount(state.pigments, colour);
-      if (outstanding <= 0) return false;
-      if (colour === pigment) return true;
-      const units = data.recipes[colour]?.ingredients[pigment] ?? 0;
-      return units * outstanding > amount(state.pigments, pigment);
-    });
-  });
+  const needed = pigment && neededPigments().has(pigment);
   container.hidden = !needed;
   container.textContent = needed ? t`Colour needed · ${data.pigments[pigment].name}` : "";
 }
@@ -1833,9 +1930,16 @@ function renderJournal() {
   const rows = rarityOrder.filter(tier => groups[tier]).flatMap(tier => {
     const heading = element("li", "journal-tier");
     heading.dataset.rarity = tier;
-    const owned = catalogue.filter(([id, mineral]) => mineral.rarity === tier && state.records[id]).length;
-    const size = catalogue.filter(([, mineral]) => mineral.rarity === tier).length;
-    heading.append(element("strong", "", t(tier)), element("span", "", `${owned}/${size}`),
+    const members = tierMembers.get(tier);
+    const owned = members.filter(id => state.records[id]).length;
+    const polished = members.filter(id => state.records[id]?.polished).length;
+    const counts = element("span", "journal-tier-counts");
+    for (const [label, count] of [["Raw", owned], ["Polished", polished]]) {
+      const progress = element("span", "", t(label) + " " + count + "/" + members.length);
+      if (count === members.length) progress.dataset.complete = "";
+      counts.append(progress);
+    }
+    heading.append(element("strong", "", t(tier)), counts,
       element("span", "journal-tier-chance", tier in chances ? chanceLabel(chances[tier]) : "0%"));
     return [heading, ...groups[tier]];
   });
@@ -1959,79 +2063,6 @@ byId("journal-species").addEventListener("click", event => {
 });
 byId("journal-query").placeholder = t("Name or catalogue number");
 
-const crewMembers = [{ name: "You", role: "Miner" }, ...mission.crew];
-const crewBadges = crewMembers.map((member) => {
-  const row = element("li");
-  const badge = element("span");
-  row.append(element("strong", "", `${t(member.name)} · ${t(member.role)}`), badge);
-  byId("expedition-crew").append(row);
-  return badge;
-});
-
-function renderExpedition() {
-  const group = state.expedition;
-  const complete = group?.phase === "complete" || group?.phase === "claimed";
-  const active = group?.phase === "active";
-  const currentStage = active ? mission.stages[group.stage] : undefined;
-  write("expedition-stage", currentStage?.text ?? "Take a crew into Silver Fault to survey a silver seam and recover a sample.");
-  byId("expedition-stages").replaceChildren(...mission.stages.map((stage, index) => {
-    const row = element("li", "", stage.name);
-    if (active && index === group.stage) row.setAttribute("aria-current", "step");
-    if (complete || (active && index < group.stage)) row.dataset.done = "true";
-    return row;
-  }));
-  byId("expedition-leave").hidden = group?.phase !== "lobby";
-  tickExpedition();
-}
-
-function tickExpedition() {
-  const group = state.expedition;
-  const phase = group?.phase;
-  const remaining = group ? Math.max(0, group.readyAt - Date.now()) : 0;
-  const seconds = Math.ceil(remaining / 1000);
-  const access = state.stats.mined >= mission.minFinds;
-  let type = "expedition-join";
-  let text = "Join crew";
-  let disabled = !access;
-  let status = access ? "Ready to join the guild survey." : "Collect your first personal mining find to join.";
-
-  if (phase === "lobby") {
-    type = "expedition-depart";
-    text = "Depart";
-    disabled = remaining > 0;
-    status = remaining ? t`Crew assembling · ${seconds}s` : "The full crew is ready to depart.";
-  } else if (phase === "active") {
-    type = group.worked ? "expedition-advance" : "expedition-contribute";
-    const last = group.stage === mission.stages.length - 1;
-    text = group.worked ? (last ? "Finish survey" : "Next stage") : mission.stages[group.stage].action;
-    disabled = group.worked && remaining > 0;
-    const step = t`Stage ${group.stage + 1}/${mission.stages.length}`;
-    status = !group.worked ? t`${step} · Your action is needed.` :
-      (remaining ? t`${step} · Crew working · ${seconds}s` : t`${step} · Crew finished.`);
-  } else if (phase === "claimed") {
-    text = StrideCommunity.text("Join another survey", "Participar noutra expedição");
-    status = "Reward claimed";
-  } else if (phase === "complete") {
-    type = "expedition-claim";
-    text = "Claim reward";
-    disabled = false;
-    status = "Silver Fault Survey complete.";
-  }
-  const control = byId("expedition-button");
-  control.dataset.action = type;
-  if (control.textContent !== t(text)) control.textContent = t(text);
-  control.disabled = disabled;
-  if (byId("expedition-status").textContent !== t(status)) write("expedition-status", status);
-  crewBadges.forEach((badge, index) => {
-    const ready = Boolean(group) && (index === 0 ?
-      (phase !== "active" || group.worked) : remaining <= crewMembers[index].leadSeconds * 1000);
-    const label = !group ? "Waiting" : phase === "lobby" ? (ready ? "Ready" : "Joining") :
-      (ready ? "Contributed" : index === 0 ? "Action needed" : "Working");
-    if (badge.textContent !== t(label)) badge.textContent = t(label);
-    badge.dataset.ready = String(ready);
-  });
-}
-
 function render() {
   const usingPigmentAction = byId("pigment-actions").contains(document.activeElement);
   publishStream();
@@ -2065,7 +2096,8 @@ function render() {
   renderMissions();
   renderContracts();
   if (gameGrid.dataset.view === "journal") renderJournal();
-  renderExpedition();
+  if (gameGrid.dataset.view === "guild-expedition") StrideExpedition.render();
+  if (gameGrid.dataset.view === "diary") StrideDiary.render();
   write("save-status", storageOn ? "Progress is stored in this browser." : "Progress lasts while this tab is open.");
   StridePanorama.refresh();
 }
@@ -3008,8 +3040,6 @@ document.addEventListener("keydown", event => {
   if (event.target.closest("input, textarea, select, [contenteditable]") || document.querySelector("dialog[open]")) return;
   byId("mine-button").click();
 });
-byId("expedition-button").addEventListener("click", (event) => run({ type: event.currentTarget.dataset.action }));
-byId("expedition-leave").addEventListener("click", () => run({ type: "expedition-leave" }));
 
 function inspectSpecimen(id) {
   selected = id;
@@ -3270,15 +3300,18 @@ byId("import-file").addEventListener("change", async (event) => {
   const none = {};
   const restored = rules.restore(await file.text(), data, none);
   if (restored === none) return announce("This file is not a Stridekeep save.", { error: true });
-  try { localStorage.setItem(storageKey + ".before-import", JSON.stringify(state)); } catch {}
-  state = restored;
-  selected = null;
-  save();
-  render();
-  announce("Save imported.");
+  await withSaveLock(() => {
+    try { localStorage.setItem(storageKey + ".before-import", JSON.stringify(readSave(state))); } catch {}
+    state = restored;
+    latestMilestone = null;
+    selected = null;
+    save();
+    render();
+    announce("Save imported.");
+  });
 });
 byId("reset-button").addEventListener("click", () => ask(
-  { type: "reset" }, "Reset the local playtest?", "This clears your character, wardrobe, collection, journal, equipment, contracts, expedition and mural progress.", "Reset progress"
+  { type: "reset" }, "Reset the local playtest?", "This clears your character, wardrobe, collection, journal, equipment, contracts, expedition, diary and mural progress.", "Reset progress"
 ));
 byId("action-cancel").addEventListener("click", () => {
   pendingAction = null;
@@ -3301,6 +3334,7 @@ dialog.addEventListener("cancel", () => { pendingAction = null; });
 window.addEventListener("storage", (event) => {
   if (event.key === storageKey) {
     state = readSave(state);
+    latestMilestone = null;
     render();
   }
 });
@@ -3335,13 +3369,9 @@ window.addEventListener("pageshow", () => {
   });
 }, { once: true });
 showGameView();
-const expeditionArt = byId("expedition-art");
-expeditionArt.src = mission.art;
-expeditionArt.alt = t(expeditionArt.alt);
-write("expedition-name", mission.name);
-write("expedition-loot", t`Reward · ${data.minerals[mission.reward.mineral].name} specimen + ${mission.reward.coins} coins`);
 render();
 setInterval(() => {
   tickMining();
-  tickExpedition();
 }, 250);
+StrideDiary.start();
+StrideExpedition.start();

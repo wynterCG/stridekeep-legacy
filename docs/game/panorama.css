@@ -102,7 +102,7 @@ body.playtest {
   --hud-face:Georgia,"Times New Roman",serif; --hud-gold:#ffce78; --hud-lilac:#a38ab2;
   background:#171322; color:var(--p-ink);
 }
-body.playtest .frame { width:100%; max-width:1800px; padding:0 0 8px; }
+body.playtest .frame { --play-frame-limit:1800px; width:100%; max-width:var(--play-frame-limit); padding:0 0 8px; }
 body.playtest .game-masthead {
   position:relative; z-index:8; display:grid; grid-template-areas:"player navigation tools";
   grid-template-columns:minmax(155px,235px) minmax(0,1fr) auto;
@@ -288,7 +288,7 @@ html[data-mak-report=document] #panorama-full :is(.panel-head h2,#find-context,#
 @media(prefers-reduced-motion:no-preference) {
   #panorama-player-toggle,.play-nav a,#panorama-rail #mine-button { transition:background-color .12s,border-color .12s; }
 }
-html[data-mak-report=document] body.playtest:not(.play-guide) .frame { width:100%; max-width:1800px; padding-inline:0; }
+html[data-mak-report=document] body.playtest:not(.play-guide) .frame { width:100%; max-width:var(--play-frame-limit); padding-inline:0; }
 #panorama-rail #mine-button::before {
   width:22px; height:22px; mask:none;
   clip-path:polygon(29% 17%,40% 11%,52% 9%,62% 12%,69% 16%,74% 15%,81% 21%,79% 26%,86% 35%,92% 47%,97% 65%,98% 74%,91% 63%,82% 52%,72% 42%,65% 37%,29% 91%,24% 97%,14% 90%,17% 83%,55% 31%,46% 24%,37% 20%);

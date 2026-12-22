@@ -1,6 +1,10 @@
-/* One visual system for the playtest. The earlier sheets load in @layer legacy,
-   so every rule here wins without matching their specificity.
-   Design: projects/stridekeep/game/ui-system-design.md */
+/* Shared controls. The earlier sheets load in @layer legacy. */
+.playtest {
+  --sk-button: url("ui-art/copper/button.png");
+  --sk-button-gold: url("ui-art/copper/button-gold.png");
+  --sk-button-chosen: url("ui-art/copper/button-chosen.png");
+  --sk-button-off: url("ui-art/copper/button-off.png");
+}
 
 /* Jersey (SIL Open Font Licence): one pixel family, a large cut for titles and a small cut for text. */
 @font-face { font-family: "Jersey 20"; font-weight: 100 900; font-display: swap; src: url("fonts/jersey-20-latin-400-normal.woff2") format("woff2"); }
@@ -124,8 +128,7 @@
 .playtest .activity-palette-label strong { font-size: var(--sk-size-3); }
 .playtest #mural label > span { font-size: var(--sk-size-2); }
 
-/* Guild Expedition and wardrobe */
-.playtest #guild-expedition li > span { font-size: var(--sk-size-1); }
+/* Wardrobe */
 .playtest #wardrobe-tool { font-size: var(--sk-size-3); }
 .playtest .equipment-info a { font-size: var(--sk-size-2); }
 
@@ -150,10 +153,9 @@
 .playtest progress::-webkit-progress-value { background: var(--sk-progress); }
 .playtest progress::-moz-progress-bar { background: var(--sk-progress); }
 .playtest #journal-purity-meter { height: 6px; }
-.playtest :is(.expedition-brief, .expedition-controls, .wardrobe-stage, .expedition-crew li) {
+.playtest .wardrobe-stage {
   background: var(--sk-panel-bg); border: 1px solid var(--sk-line);
 }
-.playtest :is(.expedition-brief, .expedition-controls) { padding: 14px 16px; border-radius: var(--sk-radius-panel); }
 .playtest .wardrobe-stage { border-radius: var(--sk-radius-panel); }
 
 /* The panel border carries the rarity of the specimen it shows. Common keeps the default. */
@@ -166,10 +168,6 @@
 
 /* Guild Expedition: the chapter bar already names the screen. */
 .playtest :is(#expedition-title, #edit-character-title) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.playtest #expedition-name { font-weight: 700; }
-.playtest .expedition-loot { color: var(--sk-ink); }
-.playtest .expedition-crew li span { padding: 1px 7px; border: 1px solid var(--sk-line); color: var(--sk-dim); }
-.playtest .expedition-crew li span[data-ready=true] { color: var(--sk-progress); }
 
 /* Phones step the scale down one notch so five sections and their tabs fit. */
 @media (max-width: 760px) {
@@ -232,7 +230,7 @@
 
 /* Cards sit on a shelf. */
 .playtest :is(.find-summary, .journal-detail, .activity-recipes, .panorama-focus, .activity-stock, .work-row, .mission-list,
-  .mural-board, .mural-detail, .expedition-brief, .expedition-controls, .wardrobe-stage, .sk-panel) {
+  .mural-board, .mural-detail, .wardrobe-stage, .sk-panel) {
   background: var(--sk-card); border: 1px solid var(--sk-line); border-radius: var(--sk-radius-panel); box-shadow: var(--sk-shelf);
 }
 
@@ -365,7 +363,7 @@
 
 /* Panels */
 .playtest :is(.find-summary, .journal-detail, .activity-recipes, .panorama-focus, .activity-stock, .work-row, .mission-list,
-  .mural-board, .mural-detail, .expedition-brief, .expedition-controls, .wardrobe-stage, .sk-panel) {
+  .mural-board, .mural-detail, .wardrobe-stage, .sk-panel) {
   background: none; border: 2px solid transparent; border-radius: 0; box-shadow: 4px 4px 0 #0d0714;
   border-image: url("ui-art/frames/panel.svg") 5 fill / 10px / 0 stretch; image-rendering: pixelated;
 }
@@ -374,16 +372,16 @@
 /* Buttons: a slab with a lit top and a dark base. */
 .playtest :is(button, .sk-btn) {
   background: none; border: 2px solid transparent; border-radius: 0; box-shadow: 0 3px 0 #0d0714; filter: none;
-  border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated;
+  border-image: var(--sk-button) 4 fill / 8px / 0 stretch; image-rendering: pixelated;
 }
 .playtest :is(.sk-btn[data-kind=primary], button.primary, .activity-reward > button, .activity-mix-actions > button, #crush-button[data-needed]) {
-  background: none; box-shadow: 0 3px 0 #4a2607; border-image-source: url("ui-art/frames/button-gold.svg"); color: var(--sk-on-gold); font-weight: 700;
+  background: none; box-shadow: 0 3px 0 #4a2607; border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); font-weight: 700;
 }
 .playtest :is(button, .sk-btn):is([aria-selected=true], [aria-pressed=true], [aria-current]) {
-  background: none; box-shadow: 0 3px 0 #0d0714; border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0;
+  background: none; box-shadow: 0 3px 0 #0d0714; border-image-source: var(--sk-button-chosen); color: #ffe9b0;
 }
 /* The id in the list lifts this above the gold rule, so a disabled gold button still reads as off. */
-.playtest :is(button, .sk-btn, #crush-button):disabled { filter: none; opacity: 1; box-shadow: none; border-image-source: url("ui-art/frames/button-off.svg"); color: #a89db3; font-weight: 600; }
+.playtest :is(button, .sk-btn, #crush-button):disabled { filter: none; opacity: 1; box-shadow: none; border-image-source: var(--sk-button-off); color: #d7d1e5; font-weight: 600; }
 .playtest :is(.sk-btn[data-kind=quiet], .activity-component > button, .panq-specimen-name, .panorama-heights button) { border-image: none; box-shadow: none; }
 /* Tiles are wells cut into the bench. */
 .playtest :is(.panq-slot, .journal-slot, .journal-form) {
@@ -415,7 +413,7 @@
 /* Masthead: a riveted beam. */
 .playtest .game-masthead { background: #2f2243; border-bottom: 4px solid #100818; box-shadow: inset 0 2px 0 #4f3b66, inset 0 -2px 0 #21172f; }
 .playtest .play-nav a { border-radius: 0; border: 2px solid transparent; }
-.playtest .play-nav a[aria-current] { background: none; box-shadow: 0 3px 0 #0d0714; border-image: url("ui-art/frames/button-chosen.svg") 4 fill / 8px / 0 stretch; color: #ffe9b0; }
+.playtest .play-nav a[aria-current] { background: none; box-shadow: 0 3px 0 #0d0714; border-image: var(--sk-button-chosen) 4 fill / 8px / 0 stretch; color: #ffe9b0; }
 .playtest #coins { border: 2px solid #100818; border-radius: 0; box-shadow: inset 0 2px 0 #0b0611, 0 2px 0 #4b3962; }
 .playtest #coins::before { border-radius: 0; width: 10px; height: 10px; background: #ffc64f; box-shadow: 0 -2px 0 #fff3b0, 0 2px 0 #d2812a, -2px 0 0 #d2812a, 2px 0 0 #d2812a; margin-inline: 2px; }
 .playtest #panorama-chapter strong { text-shadow: 3px 3px 0 #100818; }
@@ -434,7 +432,7 @@
 }
 .playtest #panorama-grip {
   top: 6px; height: 20px; border: 2px solid transparent; border-radius: 0; background: none; box-shadow: 0 3px 0 #0d0714;
-  border-image: url("ui-art/frames/button-gold.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated;
+  border-image: var(--sk-button-gold) 4 fill / 8px / 0 stretch; image-rendering: pixelated;
 }
 .playtest #panorama-quick, .playtest #panorama-full { padding-top: 18px; }
 .playtest #panorama-rail { background: #1c1328; border-top: 4px solid #100818; box-shadow: inset 0 2px 0 #3b2c52; }
@@ -467,7 +465,7 @@
 .playtest .activity-list-title { display: inline-block; margin: 4px 0 8px; padding: 2px 12px; font-family: var(--sk-body); font-size: var(--sk-size-2); color: var(--sk-ink); text-shadow: none; background: #4a3860; border: 2px solid #100818; box-shadow: inset 0 2px 0 #6f5686, 3px 3px 0 #0d0714; }
 .playtest .activity-list-title[data-ready] { color: var(--sk-on-gold); background: #ffc64f; border-color: #4a2607; box-shadow: inset 0 2px 0 #fff3b0, inset 0 -2px 0 #d2812a, 3px 3px 0 #0d0714; }
 .playtest #mission-list button { padding: 8px 12px; min-height: 56px; }
-.playtest #mission-list button[data-ready] { border-image-source: url("ui-art/frames/button-gold.svg"); color: var(--sk-on-gold); }
+.playtest #mission-list button[data-ready] { border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); }
 .playtest #mission-list button[data-ready] :is(strong, b) { color: var(--sk-on-gold); }
 .playtest #mission-list button[data-ready][aria-pressed=true] { box-shadow: 0 0 0 2px #fff3b0, 0 3px 0 #4a2607; }
 .playtest .activity-mission-icon { padding: 3px; background: #1a1226; outline: 2px solid #100818; image-rendering: pixelated; }
@@ -536,7 +534,7 @@
 .playtest .panq-coin { width: 14px; height: 14px; border-radius: 0; border: 0; box-shadow: none; background: url("ui-art/frames/coin.svg") center / contain no-repeat; image-rendering: pixelated; }
 /* Claiming a reward and mixing a colour are the gold actions of their plates. */
 .playtest .panq-action:is([data-quick-key=claim], [data-quick-key=mix]):not(:disabled) {
-  border-image-source: url("ui-art/frames/button-gold.svg"); color: var(--sk-on-gold); box-shadow: 0 3px 0 #4a2607;
+  border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); box-shadow: 0 3px 0 #4a2607;
 }
 .playtest .panq-action { padding: 8px 18px; }
 /* Reagents rest in dishes cut into the plate. */
@@ -609,13 +607,6 @@
   .playtest .activity-objective-body { display: flex; flex-direction: column; gap: 14px; padding: 26px 28px; min-height: 0; }
   .playtest .activity-objective-body p { min-height: 2.4em; margin: 0; }
   .playtest .activity-objective-body .activity-reward { margin-top: auto; }
-
-  /* Guild Expedition: picture, brief and crew share the height. */
-  .playtest .expedition-layout { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, .9fr); gap: 22px; align-items: stretch; min-height: 480px; }
-  .playtest .expedition-layout > img { width: 100%; height: 100%; object-fit: cover; border: 2px solid #100818; box-shadow: 4px 4px 0 #0d0714; }
-  .playtest :is(.expedition-brief, .expedition-controls) { display: flex; flex-direction: column; padding: 22px 24px; }
-  .playtest .expedition-actions { margin-top: auto; }
-  .playtest #expedition-name { font-size: var(--sk-size-5); color: #ffe9b0; }
 
   /* Pickaxes: every card the same height, whatever its text. */
   .playtest #tool-list { grid-auto-rows: 1fr; }
@@ -745,15 +736,15 @@
 .playtest #panorama-chapter-links a, .playtest .mural-tabs a {
   display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 18px; font-family: var(--sk-body); font-size: var(--sk-size-4);
   color: var(--sk-ink); text-decoration: none; background: none; border: 2px solid transparent; box-shadow: 0 3px 0 #0d0714;
-  border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated;
+  border-image: var(--sk-button) 4 fill / 8px / 0 stretch; image-rendering: pixelated;
 }
-.playtest #panorama-chapter-links a[aria-current], .playtest .mural-tabs a[aria-current] { border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0; }
+.playtest #panorama-chapter-links a[aria-current], .playtest .mural-tabs a[aria-current] { border-image-source: var(--sk-button-chosen); color: #ffe9b0; }
 .playtest .mural-tabs { gap: 8px; padding: 0; border: 0; background: none; }
 /* A note on a tab: the next pickaxe's price, gold when the player can pay it. */
 .playtest #panorama-chapter-links a[data-note]::after {
   content: attr(data-note); padding: 1px 8px; font-size: var(--sk-size-1); color: #ffc64f; background: var(--sk-well-bg); border: 2px solid #100818; box-shadow: inset 0 0 0 1px #8a6a3a; white-space: nowrap;
 }
-.playtest #panorama-stage[data-gear-ready] #panorama-chapter-links a[href="#gear"] { border-image-source: url("ui-art/frames/button-gold.svg"); color: var(--sk-on-gold); box-shadow: 0 3px 0 #4a2607; }
+.playtest #panorama-stage[data-gear-ready] #panorama-chapter-links a[href="#gear"] { border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); box-shadow: 0 3px 0 #4a2607; }
 .playtest #panorama-stage[data-gear-ready] #panorama-chapter-links a[href="#gear"]::after { color: var(--sk-on-gold); background: #fff3b0; box-shadow: none; border-color: #4a2607; }
 @media (max-width: 760px) {
   .playtest #panorama-chapter-links { margin-left: 8px; gap: 4px; }
@@ -903,8 +894,8 @@
 /* ---------- Watch and play, reorganised: stage beside the open drawer, side tabs, player card ---------- */
 .playtest #panorama-side { display: none; }
 @media (min-width: 1001px) {
-  /* Collection and Missions are pages of the mine here; phones keep them in the bottom bar. */
-  body.playtest .game-masthead .play-nav a:is([href="#journal"], [href="#missions"]) { display: none; }
+  /* The inventory column takes over these pages from the narrow navigation bar. */
+  body.playtest .game-masthead .play-nav a:is([href="#journal"], [href="#missions"], [href="#contracts"]) { display: none; }
   .playtest #panorama-chapter-links { display: none; }
 
   .playtest #panorama-side:not([hidden]) {
@@ -917,11 +908,11 @@
   .playtest #panorama-side-links a {
     display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 38px; padding: 4px 12px; text-decoration: none; white-space: nowrap;
     font-size: var(--sk-size-3); color: var(--sk-ink); border: 2px solid transparent; box-shadow: 0 3px 0 #0d0714;
-    border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated;
+    border-image: var(--sk-button) 4 fill / 8px / 0 stretch; image-rendering: pixelated;
   }
-  .playtest #panorama-side-links a[aria-current] { border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0; }
+  .playtest #panorama-side-links a[aria-current] { border-image-source: var(--sk-button-chosen); color: #ffe9b0; }
   .playtest #panorama-side-links a[data-note]::after { content: attr(data-note); font-size: var(--sk-size-1); color: #ffc64f; white-space: normal; text-align: right; line-height: 1; }
-  .playtest #panorama-stage[data-gear-ready] #panorama-side-links a[href="#gear"] { border-image-source: url("ui-art/frames/button-gold.svg"); color: var(--sk-on-gold); }
+  .playtest #panorama-stage[data-gear-ready] #panorama-side-links a[href="#gear"] { border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); }
   .playtest #panorama-stage[data-gear-ready] #panorama-side-links a[href="#gear"]::after { color: var(--sk-on-gold); }
 
   .playtest #panorama-side-card {
@@ -940,7 +931,7 @@
   .playtest #panorama-side-card dl div { display: flex; justify-content: space-between; gap: 8px; padding: 3px 8px; border: 2px solid transparent; border-image: url("ui-art/frames/well.svg") 4 fill / 8px / 0 stretch; }
   .playtest #panorama-side-card dt { font-size: var(--sk-size-1); color: var(--sk-dim); }
   .playtest #panorama-side-card dd { margin: 0; font-size: var(--sk-size-1); color: #ffe9b0; text-align: right; }
-  .playtest #panorama-side-card > a { justify-self: stretch; text-align: center; padding: 5px 8px; font-size: var(--sk-size-1); color: var(--sk-ink); text-decoration: none; border: 2px solid transparent; border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; box-shadow: 0 3px 0 #0d0714; }
+  .playtest #panorama-side-card > a { justify-self: stretch; text-align: center; padding: 5px 8px; font-size: var(--sk-size-1); color: var(--sk-ink); text-decoration: none; border: 2px solid transparent; border-image: var(--sk-button) 4 fill / 8px / 0 stretch; box-shadow: 0 3px 0 #0d0714; }
   /* At a third there is room for the tabs and the top of the card only. */
   .playtest #panorama-drawer[data-height=third] #panorama-side-card { display: none; }
   .playtest #panorama-drawer[data-height=third] #panorama-side-links a { min-height: 32px; padding-block: 2px; font-size: var(--sk-size-2); }
@@ -961,14 +952,14 @@
 }
 
 /* Collection grouped by rarity: a coloured heading, then that rarity's species. */
-.playtest :is(.journal-tier, .journal-entry)[data-rarity] { --sk-rarity: #cdb9d6; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Uncommon] { --sk-rarity: #9fe3a8; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Rare] { --sk-rarity: #8fc7ff; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity="Very Rare"] { --sk-rarity: #d2b7ff; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Exceptional] { --sk-rarity: #ffbd81; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Legendary] { --sk-rarity: #f7a6d6; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Mythic] { --sk-rarity: #b7f1ff; }
-.playtest :is(.journal-tier, .journal-entry)[data-rarity=Artifact] { --sk-rarity: #ffe2a1; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity] { --sk-rarity: #cdb9d6; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Uncommon] { --sk-rarity: #9fe3a8; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Rare] { --sk-rarity: #8fc7ff; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity="Very Rare"] { --sk-rarity: #d2b7ff; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Exceptional] { --sk-rarity: #ffbd81; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Legendary] { --sk-rarity: #f7a6d6; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Mythic] { --sk-rarity: #b7f1ff; }
+.playtest :is(.journal-tier, .journal-entry, .trip-find, .trip-prize, .diary-row)[data-rarity=Artifact] { --sk-rarity: #ffe2a1; }
 .playtest #journal-list .journal-tier {
   grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; list-style: none; margin-top: 6px; padding: 4px 10px;
   border-left: 6px solid var(--sk-rarity); background: color-mix(in srgb, var(--sk-rarity) 10%, #231831); font-size: var(--sk-size-3); color: var(--sk-dim);
@@ -1049,9 +1040,9 @@
 .playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 12px; }
 .playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) button {
   min-height: 34px; padding: 2px 12px; font-size: var(--sk-size-2); color: var(--sk-ink); background: none; border: 2px solid transparent;
-  border-image: url("ui-art/frames/button.svg") 4 fill / 8px / 0 stretch; image-rendering: pixelated; box-shadow: 0 3px 0 #0d0714;
+  border-image: var(--sk-button) 4 fill / 8px / 0 stretch; image-rendering: pixelated; box-shadow: 0 3px 0 #0d0714;
 }
-.playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) button[aria-pressed=true] { border-image-source: url("ui-art/frames/button-chosen.svg"); color: #ffe9b0; }
+.playtest :is(#wardrobe-tabs, #shop-tabs, #journal-albums) button[aria-pressed=true] { border-image-source: var(--sk-button-chosen); color: #ffe9b0; }
 .playtest :is(#piece-gallery, #shop-list) { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; margin: 0; align-content: start; }
 .playtest :is(#piece-gallery, #shop-list) button {
   display: grid; grid-template-rows: 72px auto; justify-items: center; align-content: start; gap: 4px; padding: 8px 6px; min-height: 118px;
@@ -1251,13 +1242,13 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest .panq-bags .slot-purity { left: 3px; right: 3px; bottom: 2px; height: 4px; }
 .playtest .panq-bags .slot-star { top: -3px; right: -3px; padding: 3px 5px 5px; font-size: 14px; }       /* a target a finger can hit */
 .playtest .panq-bags .panq-slot[data-rarity] { outline: 2px solid var(--slot-rarity, transparent); outline-offset: -3px; }
-.playtest .panq-slot[data-rarity=Uncommon] { --slot-rarity: #9fe3a8; }
-.playtest .panq-slot[data-rarity=Rare] { --slot-rarity: #8fc7ff; }
-.playtest .panq-slot[data-rarity="Very Rare"] { --slot-rarity: #d2b7ff; }
-.playtest .panq-slot[data-rarity=Exceptional] { --slot-rarity: #ffbd81; }
-.playtest .panq-slot[data-rarity=Legendary] { --slot-rarity: #f7a6d6; }
-.playtest .panq-slot[data-rarity=Mythic] { --slot-rarity: #b7f1ff; }
-.playtest .panq-slot[data-rarity=Artifact] { --slot-rarity: #ffe2a1; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Uncommon"] { --slot-rarity: #9fe3a8; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Rare"] { --slot-rarity: #8fc7ff; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Very Rare"] { --slot-rarity: #d2b7ff; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Exceptional"] { --slot-rarity: #ffbd81; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Legendary"] { --slot-rarity: #f7a6d6; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Mythic"] { --slot-rarity: #b7f1ff; }
+.playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Artifact"] { --slot-rarity: #ffe2a1; }
 /* The purity meter in the specimen summary takes the same three colours. */
 .playtest .panq-purity[data-tier=low] :is(b, progress) { color: #ff7a66; accent-color: #ff7a66; }
 .playtest .panq-purity[data-tier=mid] :is(b, progress) { color: #ffd36b; accent-color: #ffd36b; }
@@ -1302,9 +1293,12 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest #rail-objective[data-ready] { color: #ffc64f; border-color: #8a6a3a; }
 .playtest #rail-objective[data-ready]:not([hidden]), .playtest #panorama-stage[data-home-mode=watch] #rail-objective:not([hidden]) { display: block; }
 
-/* The countdown sits on its own line inside Mine, so it can never run off the rail. */
-.playtest #panorama-rail #mine-button[data-cooldown] { display: grid; grid-template-columns: auto auto; justify-content: center; column-gap: 6px; row-gap: 0; line-height: 1; }
-.playtest #panorama-rail #mine-button[data-cooldown]::after { content: attr(data-cooldown); grid-column: 1 / -1; font-size: .7em; }
+/* Wide rails fit the timer beside the label, keeping Mine the same size during cooldown. */
+.playtest #panorama-rail #mine-button[data-cooldown]::after { content: attr(data-cooldown); font-size: .75em; }
+@media (max-width: 760px) {
+  .playtest #panorama-rail #mine-button[data-cooldown] { display: grid; grid-template-columns: auto auto; justify-content: center; column-gap: 6px; row-gap: 0; line-height: 1; }
+  .playtest #panorama-rail #mine-button[data-cooldown]::after { grid-column: 1 / -1; font-size: .7em; }
+}
 /* Twitch panel width: the rail keeps the heights, the coins and Mine. */
 @media (max-width: 380px) {
   .playtest #rail-next, .playtest #panorama-summary .panq-icon { display: none; }
@@ -1938,6 +1932,9 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 /* Account line in the options menu. */
 #panorama-menu #cloud-status { display: block; max-width: 220px; padding: 2px 10px 8px; color: #cdb9d6; font-size: 15px; line-height: 1.2; }
 #panorama-menu #cloud-status[hidden] { display: none; }
+#panorama-menu[open] > div { max-height: calc(100dvh - 110px); overflow-y: auto; }
+#panorama-menu #cloud-status + span { display: grid; max-width: 240px; border-block: 1px solid #735875; }
+#panorama-menu #cloud-status + span button { color: #ffda87; white-space: normal; }
 
 /* Community murals at one-third height: a row of cards. */
 .playtest .panq-guilds { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 8px; }

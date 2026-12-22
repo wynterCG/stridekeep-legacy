@@ -169,7 +169,7 @@ globalThis.StrideRules = (() => {
     const state = {
       version: 3, coins: 0, equipped: "starter", owned: ["starter"], nextId: 1,
       tips: {}, tip: null,
-      route: data.mine.id, mineReadyAt: 0, mining: null, expedition: null,
+      route: data.mine.id, mineReadyAt: 0, mining: null, expedition: null, trip: null,
       items: [], latest: null, records: {}, visits: {}, pigments: {}, materials: {}, painted: {}, claimed: [], contracts: [],
       muralId: data.mural.id, filledPixels: {},
       personalHistory: {}, personalSeed: validSeed(seed) ? seed : newPersonalSeed(), recipeBook: [], lessonUnlocks: [],
@@ -233,8 +233,8 @@ globalThis.StrideRules = (() => {
           !Object.entries(saved.records).every(([key, item]) =>
             known(data.minerals, key) && item && integer(item.purity, 0, 10000) && integer(item.weight, 1)) ||
           (saved.mining !== null && !(saved.mining && known(mineHistory, saved.mining.route) &&
-            integer(saved.mining.endsAt) && validItem(saved.mining.find))) ||
-          !validExpedition(saved.expedition, data.expedition)) return fallback ?? create(data);
+            integer(saved.mining.endsAt) && validItem(saved.mining.find)))) return fallback ?? create(data);
+      restoreTrip(saved, data);
       saved.route = data.mine.id;
       // Tips are newer than the save format: an older save simply has none, and a tip the data dropped is forgotten.
       saved.tips = Object.fromEntries(Object.entries(record(saved.tips) ? saved.tips : {})
@@ -300,13 +300,78 @@ globalThis.StrideRules = (() => {
     }
   }
 
-  function validExpedition(group, mission) {
-    if (group === null) return true;
-    if (!mission || !group || !integer(group.readyAt) || typeof group.worked !== "boolean" ||
-        !integer(group.stage, 0, mission.stages.length - 1)) return false;
-    if (group.phase === "lobby") return group.stage === 0 && !group.worked;
-    if (group.phase === "active") return true;
-    return ["complete", "claimed"].includes(group.phase) && group.worked && group.stage === mission.stages.length - 1;
+  // Expeditions live in `trip`. `expedition` is the slot of the first survey: a finished one still counts for what it unlocked,
+  // and it stays readable for a tab that runs the earlier version of the game.
+  function restoreTrip(saved, data) {
+    const places = data.expedition?.destinations ?? {}, old = saved.expedition, trip = saved.trip;
+    const valid = trip && known(places, trip.place) && known(data.expedition.roles, trip.role) && known(data.expedition.conditions, trip.condition) &&
+      ["lobby", "active", "claimed"].includes(trip.phase) && integer(trip.readyAt) && integer(trip.leg, 1) && integer(trip.day) &&
+      (trip.route === null || known(data.expedition.routes, trip.route)) && Number.isFinite(trip.luck) &&
+      (trip.phase !== "claimed" || (integer(trip.haul?.item) && Object.entries(trip.haul.cargo ?? {}).every(([id, units]) => known(data.pigments, id) && integer(units))));
+    if (!valid) saved.trip = null;
+    if (old?.phase === "complete" && !saved.trip && known(places, "silver-fault")) {
+      saved.trip = { place: "silver-fault", role: "scout", phase: "active", readyAt: 0, leg: 1, condition: "steady", route: "safe", luck: 1, day: 0 };
+    }
+    if (old?.phase !== "claimed") saved.expedition = null;
+  }
+
+  // Every destination has a condition, the same for everyone, which turns every six hours.
+  const conditionSpan = 6 * 3600 * 1000, dayMs = 24 * 3600 * 1000;
+  function tripCondition(data, place, now) {
+    const conditions = Object.keys(data.expedition.conditions), turn = Math.floor(now / conditionSpan);
+    return { id: conditions[(turn * 3 + Object.keys(data.expedition.destinations).indexOf(place)) % conditions.length], until: (turn + 1) * conditionSpan };
+  }
+
+  // What a route offers, worked out in one place for the screen and for the reward.
+  function tripOffer(data, { place, role, condition }, route) {
+    const way = data.expedition.routes[route], air = data.expedition.conditions[condition];
+    return {
+      cargo: way.cargo + air.cargo + (role === "hauler" ? 1 : 0),
+      hazard: Math.min(1, data.expedition.destinations[place].hazard * way.hazard * air.hazard * (role === "bracer" ? 0.5 : 1)),
+    };
+  }
+
+  // Where a trip stands now. The crew keeps walking with the game closed, so everything comes from the clock.
+  function tripStatus(state, data, now) {
+    const trip = state.trip;
+    if (!trip || trip.phase === "claimed") return { phase: "none", next: trip && trip.day === Math.floor(now / dayMs) ? (trip.day + 1) * dayMs : 0 };
+    if (trip.phase === "lobby") return { phase: "lobby", left: Math.max(0, trip.readyAt - now) };
+    const span = trip.leg * 1000, leg = Math.min(3, Math.floor(Math.max(0, now - trip.readyAt) / span)), route = trip.route ?? (leg >= 2 ? "safe" : null);
+    return {
+      phase: leg === 3 ? "back" : "active", leg, route, left: Math.max(0, trip.readyAt + 3 * span - now), forkLeft: Math.max(0, trip.readyAt + 2 * span - now),
+      done: Math.min(1, Math.max(0, now - trip.readyAt) / (3 * span)),
+      rockfall: leg >= 2 && trip.luck < tripOffer(data, trip, route).hazard,
+    };
+  }
+
+  // The colours a place yields, and how many units of each the channel's mural still asks for beyond the player's stock.
+  function tripColours(state, data, place) {
+    const board = muralBoard(state, data, "community");
+    return data.expedition.destinations[place].minerals.map((mineral) => {
+      const pigment = data.minerals[mineral].pigment, needs = board && known(board.mural.needs, pigment) ? board.mural.needs[pigment].length : 0;
+      return { pigment, mineral, needed: Math.max(0, needs - count(board?.painted ?? {}, pigment) - count(state.pigments, pigment)) };
+    });
+  }
+
+  function tripCargo(state, data, place, units, random) {
+    const colours = tripColours(state, data, place), cargo = {};
+    const plain = colours.filter(({ mineral }) => data.minerals[mineral].rarity === "Common");
+    for (let unit = 0; unit < units; unit++) {
+      const wanted = colours.filter((colour) => colour.needed > 0).sort((a, b) => b.needed - a.needed)[0];
+      const colour = wanted ?? plain[Math.floor(random() * plain.length)] ?? colours[0];
+      if (wanted) wanted.needed--;
+      cargo[colour.pigment] = (cargo[colour.pigment] ?? 0) + 1;
+    }
+    return cargo;
+  }
+
+  function tripMineral(data, place, route, random) {
+    const odds = data.expedition.routes[route].odds, members = data.expedition.destinations[place].minerals;
+    const tiers = Object.keys(odds).filter((tier) => members.some((id) => data.minerals[id].rarity === tier));
+    let pick = random() * tiers.reduce((sum, tier) => sum + odds[tier], 0), found = tiers.at(-1);
+    for (const tier of tiers) { pick -= odds[tier]; if (pick < 0) { found = tier; break; } }
+    const pool = members.filter((id) => data.minerals[id].rarity === found);
+    return pool[Math.floor(random() * pool.length)];
   }
 
   function rawSalePrice(item, data) {
@@ -744,7 +809,7 @@ globalThis.StrideRules = (() => {
   function earned(state, data, rule) {
     if (rule.level) return rank(state).level >= rule.level;
     if (rule.mission) return state.claimed.includes(rule.mission);
-    if (rule.expedition) return state.expedition?.phase === "claimed";
+    if (rule.expedition) return state.expedition?.phase === "claimed" || state.trip?.phase === "claimed";
     if (rule.mural === "community") return globalThis.StrideCommunity ? globalThis.StrideCommunity.allBoards(state, data).some(globalThis.StrideCommunity.credited)
       : muralComplete(state, data, "community");
     if (rule.mural === "personal") return Object.keys(state.personalHistory ?? {}).length > 0 || (state.personal ? personalComplete(state.personal) : false);
@@ -923,55 +988,56 @@ globalThis.StrideRules = (() => {
       state.mining = null;
       return recordMine(state, data, mining.route, mining.find);
     },
-    "expedition-join"(state, data, _action, now) {
-      if (state.expedition && state.expedition.phase !== "claimed") fail("You have already joined this expedition.");
-      if (state.stats.mined < data.expedition.minFinds) fail("Collect your first mining find to join the crew.");
-      state.expedition = { phase: "lobby", stage: 0, readyAt: now + data.expedition.lobbySeconds * 1000, worked: false };
-      return "You joined the Silver Fault crew. Wait for the other miners to be ready.";
+    // `quick` is the test address: short legs and no daily limit.
+    "expedition-join"(state, data, { place, quick = false }, now) {
+      const trips = data.expedition, status = tripStatus(state, data, now);
+      if (!known(trips.destinations, place)) fail("Unknown destination.");
+      if (status.phase !== "none") fail("You are already on an expedition.");
+      if (state.stats.mined < trips.minFinds) fail("Collect your first mining find to join the crew.");
+      if (status.next && !quick) fail("One expedition a day. The crew rests until tomorrow.");
+      if (data.tools[state.equipped].tier < data.tools[trips.destinations[place].tool].tier) fail("This destination needs a better pickaxe.");
+      state.trip = { place, role: "scout", phase: "lobby", readyAt: now + trips.lobbySeconds * 1000, leg: quick ? 8 : trips.legSeconds,
+        condition: tripCondition(data, place, now).id, route: null, luck: 1, day: Math.floor(now / dayMs) };
+      return "You joined the crew. Choose your role.";
+    },
+    "expedition-role"(state, data, { role }) {
+      if (state.trip?.phase !== "lobby") fail("Roles are set before departure.");
+      if (!known(data.expedition.roles, role)) fail("Unknown role.");
+      state.trip.role = role;
+      return "Role chosen.";
     },
     "expedition-leave"(state) {
-      if (state.expedition?.phase !== "lobby") fail("You can leave the crew before departure.");
-      state.expedition = null;
+      if (state.trip?.phase !== "lobby") fail("You can leave the crew before departure.");
+      state.trip = null;
       return "You left the crew before departure.";
     },
-    "expedition-depart"(state, data, _action, now) {
-      const group = state.expedition;
-      if (group?.phase !== "lobby" || now < group.readyAt) fail("Wait for the full crew before departure.");
-      group.phase = "active";
-      group.readyAt = now + data.expedition.stages[0].seconds * 1000;
-      return "The crew departed for Silver Fault.";
+    "expedition-depart"(state, data, _action, now, random) {
+      const trip = state.trip;
+      if (trip?.phase !== "lobby" || now < trip.readyAt) fail("Wait for the full crew before departure.");
+      Object.assign(trip, { phase: "active", readyAt: now, luck: random() });
+      return "The crew is on its way.";
     },
-    "expedition-contribute"(state, data) {
-      const group = state.expedition;
-      if (group?.phase !== "active") fail("Depart with the crew first.");
-      if (group.worked) fail("You already helped with this stage.");
-      group.worked = true;
-      return t`${t(data.expedition.stages[group.stage].name)} contribution recorded.`;
+    "expedition-route"(state, data, { route }, now) {
+      const status = tripStatus(state, data, now);
+      if (!known(data.expedition.routes, route)) fail("Unknown route.");
+      if (status.phase !== "active" || status.route) fail("The crew has already taken its way.");
+      state.trip.route = route;
+      return "The crew takes the way you chose.";
     },
-    "expedition-advance"(state, data, _action, now) {
-      const group = state.expedition;
-      if (group?.phase !== "active") fail("There is no active expedition stage.");
-      if (!group.worked) fail("Contribute to this stage first.");
-      if (now < group.readyAt) fail("Wait for the rest of the crew.");
-      const next = data.expedition.stages[group.stage + 1];
-      if (!next) {
-        group.phase = "complete";
-        return "The crew completed the Silver Fault Survey.";
-      }
-      group.stage++;
-      group.worked = false;
-      group.readyAt = now + next.seconds * 1000;
-      return t`${t(next.name)} started.`;
-    },
-    "expedition-claim"(state, data) {
-      const group = state.expedition;
-      if (group?.phase === "claimed") fail("The expedition reward was already claimed.");
-      if (group?.phase !== "complete") fail("Complete the crew mission first.");
-      const { coins, ...find } = data.expedition.reward;
-      giveSpecimen(state, { ...find, polished: false, origin: data.expedition.name });
-      state.coins += coins;
-      group.phase = "claimed";
-      return t`Expedition reward. ${data.minerals[find.mineral].name} and ${coins} coins.`;
+    "expedition-claim"(state, data, _action, now, random) {
+      const trip = state.trip, status = tripStatus(state, data, now);
+      if (trip?.phase === "claimed") fail("The expedition reward was already claimed.");
+      if (status.phase !== "back") fail("The crew is not back yet.");
+      const units = tripOffer(data, trip, status.route).cargo;
+      const cargo = tripCargo(state, data, trip.place, status.rockfall ? Math.ceil(units / 2) : units, random);
+      for (const [pigment, amount] of Object.entries(cargo)) state.pigments[pigment] = count(state.pigments, pigment) + amount;
+      const mineral = tripMineral(data, trip.place, status.route, random);
+      const [minWeight, maxWeight] = data.minerals[mineral].weight ?? defaultWeightRange;
+      const looks = trip.role === "scout" ? [random(), random()] : [random()];
+      const { item } = giveSpecimen(state, { mineral, purity: Math.floor(Math.max(...looks) * 10001),
+        weight: minWeight + Math.floor(random() * (maxWeight - minWeight + 1)), polished: false, origin: data.expedition.destinations[trip.place].name });
+      Object.assign(trip, { phase: "claimed", route: status.route, haul: { item: item.id, cargo, rockfall: status.rockfall } });
+      return "The crew is home.";
     },
     buy(state, data, action) {
       if (!known(data.tools, action.tool)) fail("Unknown pickaxe.");
@@ -1142,6 +1208,7 @@ globalThis.StrideRules = (() => {
 
   return {
     create, restore, apply, salePrice, polishFee, yieldFrom, muralBoard, muralProgress, nextMuralPixel, missionProgress, backgroundMural, brushStroke,
+    tripCondition, tripOffer, tripStatus, tripColours,
     rank, missionAvailable, hasStock, emptyChance, bags, stage, stageStart, pieceLock, activeTip, unlocks, contractSpecimens, styles, newOutfitDyes, crushOutput, miningOdds, crewOffers, expectedPigmentYield, mineSeconds,
     moulds, mouldChance, mouldPity, paintCost, colourFound, freePaint, pigmentRarity, designGrade, ownsPiece, pixelsPerUnit, rarities,
   };

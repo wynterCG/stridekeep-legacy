@@ -20,6 +20,12 @@
     @import url("game/drawer-activities.css") layer(legacy);
   </style>
   <link rel="stylesheet" href="game/ui-system.css">
+  <link rel="stylesheet" href="game/mine-header.css">
+  <link rel="stylesheet" href="game/inventory-drawer.css">
+  <link rel="stylesheet" href="game/copper.css">
+  <link rel="stylesheet" href="game/specimen-notes.css">
+  <link rel="stylesheet" href="game/mine-feedback.css">
+  <link rel="stylesheet" href="game/expedition-diary.css">
   <script defer src="ui-concept/mural-art.js"></script>
   <script defer src="game/data.js"></script>
   <script defer src="game/locale.js"></script>
@@ -34,6 +40,9 @@
   <script defer src="game/stream-feed.js"></script>
   <script defer src="game/vendor/supabase.js"></script>
   <script defer src="game/cloud.js"></script>
+  <script defer src="game/mine-feedback.js"></script>
+  <script defer src="game/expedition-ui.js"></script>
+  <script defer src="game/diary.js"></script>
   <script defer src="game/play.js"></script>
   <script defer src="game/tooltips.js"></script>
   <script defer src="game/streams.js"></script>
@@ -54,14 +63,12 @@
       <nav class="play-nav" aria-label="Playtest sections">
         <a href="#home" data-game-view data-text>Inventory</a>
         <a href="#journal" data-game-view data-text>Collection</a>
-        <a href="#workshop" data-game-view data-text>Workshop</a>
         <a href="#missions" data-game-view data-text>Missions</a>
+        <a href="#contracts" data-game-view data-text>Contracts</a>
+        <a href="#workshop" data-game-view data-text>Workshop</a>
         <a href="#guild-expedition" data-game-view data-text>Expeditions</a>
         <a href="#mural" data-game-view data-text>Murals</a>
         <a href="#shop" data-game-view data-text>Shop</a>
-        <a href="#market" data-game-view data-soon data-text>Market</a>
-        <a href="#tournament" data-game-view data-soon data-text>Tournaments</a>
-        <a href="#leaderboard" data-game-view data-soon data-text>Leaderboard</a>
       </nav>
       <div class="panorama-tools">
         <nav class="home-modes" id="panorama-mode" aria-label="Inventory modes">
@@ -72,11 +79,20 @@
         <details id="panorama-menu">
           <summary aria-label="More options"><span aria-hidden="true">&#8943;</span></summary>
           <div>
+            <a href="#journal" data-text>Collection</a>
+            <a href="#missions" data-text>Missions</a>
+            <a href="#contracts" data-text>Guild contracts</a>
+            <a href="#diary" data-game-view data-text>Mine Diary</a>
+            <a href="#market" data-game-view data-soon data-text>Market</a>
+            <a href="#tournament" data-game-view data-soon data-text>Tournaments</a>
+            <a href="#leaderboard" data-game-view data-soon data-text>Leaderboard</a>
             <a href="play-guide.html" target="_blank" rel="noopener" data-guide>Wiki</a>
             <a id="language-switch" href="?lang=pt-PT" hreflang="pt-PT" lang="pt-PT">Português</a>
             <a href="overlay.html" target="_blank" rel="noopener" data-text>Stream overlay</a>
             <button type="button" id="cloud-account" hidden></button>
             <small id="cloud-status" role="status" hidden></small>
+            <button type="button" id="mine-motion" aria-pressed="true" hidden></button>
+            <button type="button" id="mine-sound" aria-pressed="false" hidden></button>
             <button type="button" id="shortcut-toggle" aria-pressed="true"></button>
             <button type="button" id="export-save" data-text>Export save</button>
             <button type="button" id="import-save" data-text>Import save</button>
@@ -144,6 +160,7 @@
       <div id="action-toasts" role="status" aria-live="polite"></div>
       <section id="panorama-drawer" data-height="third" aria-label="Game panel">
         <button type="button" id="panorama-grip" aria-label="Change panel height" aria-controls="panorama-quick panorama-full" aria-expanded="false"><span aria-hidden="true"></span></button>
+        <output id="collection-complete" aria-live="polite"></output>
         <aside id="panorama-side" aria-label="Section pages">
           <nav id="panorama-side-links" aria-label="Section pages"></nav>
           <div id="panorama-side-card">
@@ -264,8 +281,8 @@
           </div>
           <p class="mineral-hints" id="find-hints" hidden></p>
           <div class="find-actions">
-            <button type="button" id="polish-button" aria-describedby="polish-funding" data-text>Polish</button>
             <button type="button" id="crush-button" aria-describedby="crush-quote" data-text>Crush</button>
+            <button type="button" id="polish-button" aria-describedby="polish-funding" data-text>Polish</button>
             <button type="button" id="sell-button">Sell</button>
             <button type="button" id="move-button"></button>
           </div>
@@ -298,9 +315,6 @@
           </div>
         </div>
         <section id="inventory-minerals" role="tabpanel" aria-labelledby="inventory-tab-minerals" tabindex="0">
-          <div class="bag-head"><h3 data-text>Special pouch</h3><span id="special-count">0 / 6</span>
-            <small id="special-note" data-text>Never sold or crushed.</small></div>
-          <div id="special-specimens" class="specimens"></div>
           <div class="bag-head"><h3 data-text>General bag</h3><span id="collection-count">0 / 20</span>
             <label class="bag-sort"><span data-text>Sort</span> <select id="bag-sort"></select></label>
             <button type="button" id="sell-common-button" data-text>Sell common</button>
@@ -308,6 +322,9 @@
           <p id="bag-full" hidden>Bag full: sell or crush a specimen to mine again.</p>
           <p id="empty-collection" data-text>Finds are kept here until you sell or crush them.</p>
           <div id="specimens" class="specimens"></div>
+          <div class="bag-head"><h3 data-text>Special pouch</h3><span id="special-count">0 / 6</span>
+            <small id="special-note" data-text>Never sold or crushed.</small></div>
+          <div id="special-specimens" class="specimens"></div>
         </section>
         <section class="inventory-pigments" id="inventory-pigments" role="tabpanel" aria-labelledby="inventory-tab-pigments" tabindex="0" hidden>
           <p id="empty-pigment-stock" data-text>Crush a raw mineral to add a pigment.</p>
@@ -443,23 +460,24 @@
       </section>
       <section class="panel guild-expedition" id="guild-expedition" aria-labelledby="expedition-title">
         <div class="panel-head"><h2 id="expedition-title" data-text>Guild Expedition</h2><span data-text>Simulated crew</span></div>
-        <div class="expedition-layout">
-          <img id="expedition-art" alt="Silver Fault, a ravine with a silver seam and a timber winch" loading="lazy">
-          <div class="expedition-brief">
-            <h3 id="expedition-name">Silver Fault Survey</h3>
-            <p id="expedition-stage"></p>
-            <ol id="expedition-stages" class="expedition-stages" aria-label="Expedition objectives"></ol>
-            <p id="expedition-loot" class="expedition-loot"></p>
+        <div id="expedition-view"></div>
+      </section>
+      <section class="panel diary" id="diary" aria-labelledby="diary-title" hidden>
+        <div class="panel-head"><h2 id="diary-title" data-text>My activity</h2><small id="diary-note"></small></div>
+        <ul id="diary-summary" class="diary-summary" aria-label="Today"></ul>
+        <div class="diary-tools">
+          <div id="diary-days" role="group" aria-label="Days shown">
+            <button type="button" data-day="today" data-text>Today</button>
+            <button type="button" data-day="all" data-text>All days</button>
           </div>
-          <div class="expedition-controls">
-            <ul id="expedition-crew" class="expedition-crew" aria-label="Expedition crew"></ul>
-            <p id="expedition-status"></p>
-            <div class="expedition-actions">
-              <button type="button" class="primary" id="expedition-button">Join crew</button>
-              <button type="button" id="expedition-leave" data-text hidden>Leave crew</button>
-            </div>
-          </div>
+          <select id="diary-kind" aria-label="Type"></select>
+          <select id="diary-rarity" aria-label="Rarity"></select>
+          <input id="diary-query" type="search" aria-label="Search the diary">
+          <button type="button" id="diary-export" data-text>Export CSV</button>
         </div>
+        <ol id="diary-list" class="diary-list"></ol>
+        <p id="diary-empty" hidden></p>
+        <button type="button" id="diary-more" data-text hidden>Show more</button>
       </section>
 
       <section class="panel contracts" id="contracts" aria-labelledby="contract-title">

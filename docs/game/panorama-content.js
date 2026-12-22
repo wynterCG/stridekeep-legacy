@@ -116,12 +116,49 @@ globalThis.StridePanoramaQuick = (() => {
     return node;
   }
 
-  /** @returns {import("../../../projects/stridekeep/game/frontend/src/home-types").HomeState} */
+  // Keep the most important mark visible and the complete context in the slot's accessible name.
+  function specimenNotes() {
+    const needed = neededPigments();
+    const objective = activeMission();
+    const mission = data.missions[objective];
+    const metric = mission && rules.missionProgress(state, data, objective) < mission.goal ? mission.metric : null;
+    const stage = rules.stage(state);
+    const contracts = new Map();
+    for (const [id, contract] of Object.entries(data.contracts)) {
+      if (contract.pigment || state.contracts.includes(id) || stage < contract.level) continue;
+      for (const piece of rules.contractSpecimens(state, contract)) contracts.set(piece.id, contract);
+    }
+    const notes = {};
+    for (const item of state.items) {
+      const contract = contracts.get(item.id);
+      const pigment = data.minerals[item.mineral].pigment;
+      const hints = [];
+      if (item.protected) hints.push(["protected", t("In the special pouch")]);
+      if (contract) hints.push(["contract", t("Guild contract"), t(contract.name)]);
+      if (item.id === latestMilestone?.id) {
+        const { kind } = latestMilestone;
+        hints.push([kind, t(kind === "record" ? "Purity record" : "New discovery")]);
+      }
+      if (!item.polished && needed.has(pigment)) hints.push(["mural", t("Colour needed"), t(data.pigments[pigment].name)]);
+      // Only direct, currently usable contributions. A sale target must never mark the whole bag for sale.
+      if (!item.polished && !item.protected && (
+        (metric === "pigment-stocked" && pigment) ||
+        (metric === "polished" || (metric === "polish-variety" && !state.records[item.mineral]?.polished)) &&
+          specimenOffers(item).canPolish
+      )) hints.push(["mission", t("Current mission"), t(mission.name)]);
+      if (!hints.length) continue;
+      const [kind, label] = hints[0];
+      notes[item.id] = { kind, label, description: hints.map(([, ...parts]) => parts.join(" · ")).join(" · ") };
+    }
+    return notes;
+  }
+
+  /** @returns {import("../../frontend/src/home-types").HomeState} */
   function homeState() {
     const tab = document.querySelector("#inventory-tabs [aria-selected=true]")?.dataset.inventoryTab ?? "minerals";
     const receipt = activeCrushResult(tab);
     return {
-      tab, items: sortedBag(state.items), item: current() ?? state.items[0], latest: state.latest, emptyStrike,
+      tab, items: sortedBag(state.items), notes: specimenNotes(), item: current() ?? state.items[0], latest: state.latest, emptyStrike,
       mined: state.stats.mined, coins: state.coins, pigments: state.pigments, materials: state.materials,
       tool: data.tools[state.equipped], data, receipt: receipt ? crushReceiptModel(receipt) : null,
       // Near a full bag the one-third view offers the bulk sale the full view has.
@@ -174,12 +211,14 @@ globalThis.StridePanoramaQuick = (() => {
     const species = state.records[journalSelection] ? journalSelection : records.at(-1)?.[0];
     rail(summary, species ? icon({ mineral: species }) : mark(1), species ? t(data.minerals[species].name) : t("Collection"), count);
     if (!panel) return;
-    title(
-      panel,
-      1,
-      t("Collection"),
-      element("small", "panq-meta", count),
-    );
+    const totals = tile("panq-totals");
+    for (const [finish, found] of [["Raw", discovered], ["Polished", records.filter(([, entry]) => entry.polished).length]]) {
+      const label = t(finish) + " " + found + "/" + catalogue.length;
+      const total = element("span", "", label);
+      total.append(gauge(found, catalogue.length, label));
+      totals.append(total);
+    }
+    title(panel, 1, t("Collection"), totals);
     const visible = records
       .slice(-5)
       .reverse()
@@ -187,15 +226,17 @@ globalThis.StridePanoramaQuick = (() => {
     if (species && !visible.includes(species)) visible[visible.length - 1] = species;
     const strip = tile("panq-strip");
     for (const id of visible) {
-      strip.append(
-        specimenSlot({ mineral: id }, "journal-" + id, t(data.minerals[id].name), species === id, () => {
-          journalSelection = id;
-          journalFinish = "Raw";
-          byId("journal-query").value = "";
-          renderJournal();
-          render(currentView);
-        }),
-      );
+      const mineral = data.minerals[id];
+      const slot = specimenSlot({ mineral: id }, "journal-" + id, t(mineral.name) + " · " + t(mineral.rarity), species === id, () => {
+        album = "minerals";
+        journalSelection = id;
+        journalFinish = "Raw";
+        byId("journal-query").value = "";
+        renderJournal();
+        render(currentView);
+      });
+      slot.dataset.rarity = mineral.rarity;
+      strip.append(slot);
     }
     for (let i = visible.length; i < 5 && i - visible.length < catalogue.length - discovered; i++) {
       const lock = element("span", "panq-locked", "?");
@@ -205,6 +246,8 @@ globalThis.StridePanoramaQuick = (() => {
     const details = tile("panq-detail");
     if (species) {
       const rec = state.records[species];
+      const rarity = element("small", "panq-specimen-rarity panq-record-rarity", data.minerals[species].rarity);
+      rarity.dataset.rarity = data.minerals[species].rarity;
       for (const [finish, known] of [
         ["Raw", true],
         ["Polished", rec.polished],
@@ -221,10 +264,13 @@ globalThis.StridePanoramaQuick = (() => {
         tile(
           "panq-stack",
           element("strong", "", data.minerals[species].name),
+          rarity,
           element("small", "", t("Best purity") + " " + percent(rec.purity)),
+          element("small", "panq-heaviest", t("Heaviest find") + " " + grams(rec.weight)),
         ),
       );
       details.append(action("catalogue", text("View record", "Ver registo"), false, () => {
+        album = "minerals";
         journalSelection = species;
         byId("journal-query").value = "";
         renderJournal();
@@ -252,7 +298,7 @@ globalThis.StridePanoramaQuick = (() => {
     if (data.recipes[id]) return data.recipes[id].name;
     const source = sourceMinerals.get(id);
     if (state.records[source]) return data.minerals[source].name;
-    return source === data.expedition.reward.mineral ? t(data.expedition.name) : t("Mineral source undiscovered");
+    return source === data.expedition.exclusive ? t("Silver Fault") : t("Mineral source undiscovered");
   }
 
   function ingredientSource(id) {
@@ -265,7 +311,7 @@ globalThis.StridePanoramaQuick = (() => {
       const source = sourceMinerals.get(id);
       const piece = state.items.find((it) => it.mineral === source && !it.polished && !it.protected);
       if (piece) inspectItem(piece);
-      else if (source === data.expedition.reward.mineral) full("guild-expedition");
+      else if (source === data.expedition.exclusive) full("guild-expedition");
       else {
         // Nothing to crush and no page of chances: a card says what to look for and how often it turns up.
         const mineral = data.minerals[source], chance = rules.miningOdds(data, state.equipped, rules.activeTip(state, data))[source];
@@ -357,9 +403,8 @@ globalThis.StridePanoramaQuick = (() => {
         const pending = Object.values(data.missions)
           .filter((m) => m.level > rank.level)
           .sort((a, b) => a.level - b.level)[0];
-        const next = pending ? t`Next at level ${pending.level}: ${t(pending.name)}` : t(data.expedition.name);
-        const reward =
-          t`${data.expedition.reward.coins} coins` + " · " + t(data.minerals[data.expedition.reward.mineral].name);
+        const next = pending ? t`Next at level ${pending.level}: ${t(pending.name)}` : t("Expeditions");
+        const reward = t("One specimen and colours for the channel mural");
         panel.append(
           tile(
             "panq-band",
@@ -424,8 +469,8 @@ globalThis.StridePanoramaQuick = (() => {
         ? action("claim", "Claim", false, () => run({ type: "claim", mission: id }))
         : item
           ? action("objective", "Inspect a specimen", false, () => inspectItem(item))
-          : mission.metric === "mined"   // a mining mission leads to Mine itself; the rail shows the countdown
-            ? action("objective", "Mine", byId("mine-button").disabled, () => byId("mine-button").click())
+          : mission.metric === "mined"
+            ? element("span", "panq-mine-prompt", "Use the Mine button")
             : go("objective", label, anchor);
     panel.append(tile("panq-band panq-objective", objective, award, control));
   }

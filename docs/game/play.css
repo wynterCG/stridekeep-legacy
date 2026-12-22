@@ -222,47 +222,6 @@ html[data-mak-report=document] .play-guide h1 { font: 500 clamp(34px, 6vw, 58px)
 .guide-mural figcaption { text-align: left; color: var(--ink); }
 .guide-mural p { margin: 4px 0 8px; }
 .guide-mural output { display: block; margin-bottom: 8px; color: var(--accent); }
-.expedition-layout {
-  display: grid;
-  grid-template-columns: minmax(160px, 1.1fr) minmax(160px, .85fr) minmax(180px, 1fr);
-  align-items: start;
-  gap: 14px;
-  margin-top: 12px;
-}
-.expedition-layout > img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-}
-html[data-mak-report=document] #expedition-name {
-  margin: 1px 0 6px;
-  color: var(--ink);
-  font: 500 22px/1.25 var(--display);
-}
-.expedition-layout p { color: var(--dim); margin: 0 0 8px; font-size: 12px; }
-.expedition-brief .expedition-loot { color: var(--accent); }
-.expedition-stages { margin: 5px 0 10px; padding-left: 20px; font-size: 12px; color: var(--dim); }
-.expedition-stages [aria-current=step] { color: var(--accent); font-weight: bold; }
-.expedition-stages [data-done=true] { color: var(--meter); }
-.expedition-crew { list-style: none; padding: 0; margin: 0 0 10px; }
-.expedition-crew li {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  padding: 6px 8px;
-  gap: 2px 10px;
-  background: var(--well);
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  margin-bottom: 4px;
-}
-.expedition-crew li span { font-size: 11px; color: var(--dim); }
-.expedition-crew li span[data-ready=true] { color: var(--meter); }
-.expedition-actions { display: flex; flex-wrap: wrap; gap: 6px; }
 .work-list { display: grid; gap: 8px; margin-top: 12px; }
 .list-filters, .list-pages { display:flex; gap:12px; align-items:end; flex-wrap:wrap; }
 .list-filters { margin:12px 0; }
@@ -316,7 +275,6 @@ html[data-mak-report=document] #expedition-name {
   .playtest .site-header .coins { grid-column: 2; grid-row: 2; justify-self: end; }
   .playtest .mine { min-height: 356px; padding: 15px; }
   .playtest .mine h2 { margin-bottom: 11px; }
-  .expedition-layout { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 390px) {
   .playtest .account-stat { font-size: 11px; }

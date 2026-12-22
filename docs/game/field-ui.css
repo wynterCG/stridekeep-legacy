@@ -16,6 +16,7 @@
 .play-nav [href="#journal"] { --field-icon: 1; }
 .play-nav [href="#workshop"] { --field-icon: 2; }
 .play-nav [href="#missions"] { --field-icon: 3; }
+.play-nav [href="#contracts"] { --field-icon: 6; }
 .play-nav [href="#mural"] { --field-icon: 4; }
 .play-nav [href="#guild-expedition"] { --field-icon: 5; }
 .play-nav [data-guide] { --field-icon: 6; }
