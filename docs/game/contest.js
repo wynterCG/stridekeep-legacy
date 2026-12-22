@@ -8,7 +8,7 @@ globalThis.StrideContest = (() => {
   const text = StrideCommunity.text, cloud = globalThis.StrideCloud;
   const total = 3, rest = 20000;
   const root = () => byId("contest-view");
-  let watched = null, stop = null, contest = null, loaded = false, busy = false, problem = "", owed = true, collecting = false, announced = null, account = null;
+  let watched, stop = null, contest = null, loaded = false, busy = false, problem = "", owed = true, collecting = false, announced = null, account = null;
 
   const problems = {
     "sign-in": ["Sign in with Twitch to enter.", "Entra com a Twitch para participar."],
