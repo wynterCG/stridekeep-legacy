@@ -64,7 +64,7 @@
       <nav class="play-nav" aria-label="Playtest sections">
         <a href="#home" data-game-view data-text>Inventory</a>
         <a href="#journal" data-game-view data-column data-text>Collection</a>
-        <a href="#missions" data-game-view data-text>Missions</a>
+        <a href="#missions" data-game-view data-column data-text>Missions</a>
         <a href="#contracts" data-game-view data-column data-text>Contracts</a>
         <a href="#diary" data-game-view data-column data-text>Activity</a>
         <a href="#workshop" data-game-view data-text>Workshop</a>
@@ -143,12 +143,17 @@
       </div>
 
       <aside id="panorama-player" class="panel" aria-labelledby="panorama-player-name" hidden>
-        <canvas id="panorama-portrait" width="320" height="440" role="img" aria-label="Your character"></canvas>
+        <div class="player-figure"><canvas id="panorama-portrait" width="320" height="440" role="img" aria-label="Your character"></canvas></div>
         <div class="panorama-player-info">
           <strong id="panorama-player-name"></strong><span id="panorama-player-level"></span>
           <progress id="panorama-player-meter" max="1" value="0" aria-label="Level progress"></progress>
           <small id="panorama-player-xp"></small>
-          <small id="panorama-player-wins" hidden></small>
+          <dl>
+            <div><dt data-text>Pickaxe</dt><dd id="player-pick"></dd></div>
+            <div><dt data-text>Species</dt><dd id="player-species"></dd></div>
+            <div id="player-outfit-row" hidden><dt data-text>Painted outfit</dt><dd id="player-outfit"></dd></div>
+            <div id="player-wins-row" hidden><dt data-text>Contests won</dt><dd id="player-wins"></dd></div>
+          </dl>
           <a id="edit-character-link" href="#edit-character" data-text>Edit character</a>
           <button type="button" id="cloud-account" hidden></button>
           <small id="cloud-status" role="status" hidden></small>
@@ -161,18 +166,6 @@
         <output id="collection-complete" aria-live="polite"></output>
         <aside id="panorama-side" aria-label="Section pages">
           <nav id="panorama-side-links" aria-label="Section pages"></nav>
-          <div id="panorama-side-card">
-            <canvas id="side-avatar" width="320" height="440" aria-hidden="true"></canvas>
-            <div class="side-who"><div><strong id="side-name"></strong><span id="side-level"></span></div></div>
-            <dl>
-              <div><dt data-text>Coins</dt><dd id="side-coins"></dd></div>
-              <div><dt data-text>Pickaxe</dt><dd id="side-pick"></dd></div>
-              <div><dt data-text>Next pickaxe</dt><dd id="side-next"></dd></div>
-              <div><dt data-text>Species</dt><dd id="side-species"></dd></div>
-              <div id="side-outfit-row" hidden><dt data-text>Painted outfit</dt><dd id="side-outfit"></dd></div>
-            </dl>
-            <a href="#edit-character" data-text>Edit character</a>
-          </div>
         </aside>
         <div id="panorama-quick" hidden></div>
         <div id="panorama-chapter" hidden>

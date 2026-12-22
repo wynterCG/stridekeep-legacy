@@ -52,12 +52,10 @@
 .panq-row .panq-slot[aria-pressed=true] { border:2px solid var(--q-gold); padding:2px; box-shadow:0 0 0 2px #724a50,inset 0 0 15px #bc80462b; }
 .panq-slot .panq-icon { width:100%; height:100%; }
 .panq-slot .panq-qty { position:absolute; right:3px; bottom:2px; padding:1px 3px; font-weight:700; color:#fff3df; background:#201627c9; }
-.panq-band > .panq-detail:first-child,.panq-fresh .panq-feature { flex:1; }
+.panq-band > .panq-detail:first-child { flex:1; }
 .panq-detail > :is(.panq-tool,.panq-mark),.panq-feature > :is(.panq-icon,.panq-mark,.panq-tool) { flex:none; width:var(--art); height:var(--art); filter:drop-shadow(0 3px 3px #150d1d88); }
-.panq-fresh .panq-feature { padding:3px 8px 3px clamp(9px,2.2cqw,32px); border:0; border-left:1px solid #785c76; border-radius:0; text-align:start; color:var(--q-ink); background:transparent; }
 .panq-fresh .panq-stack .panq-action { width:fit-content; min-height:23px; padding:2px 7px; }
-.panq-fresh .panq-stack progress { margin-top:3px; }
-.panq-launch .panq-arrow,.panq-chevron { margin-left:auto; color:var(--q-gold); }
+.panq-chevron { margin-left:auto; color:var(--q-gold); }
 .panq-owned-minerals { grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr); grid-template-rows:auto minmax(min-content,1fr); column-gap:clamp(12px,2.2cqw,36px); }
 .panq-owned-minerals > .panq-title { grid-column:1; }
 .panq-owned-minerals > .panq-strip { grid-column:1; grid-row:2; align-self:center; }
@@ -160,10 +158,8 @@
   .panq-pill .panq-mark { width:17px; height:17px; }
   .panq-bag { gap:6px; }
   .panq-tab-name { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-  .panq-fresh { display:grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
-  .panq-fresh :is(.panq-detail,.panq-feature) { gap:5px; }
-  .panq-fresh .panq-detail>.panq-tool,.panq-fresh .panq-feature>.panq-mark { width:36px; height:36px; }
-  .panq-fresh .panq-feature { padding:4px 0 4px 6px; }
+  .panq-fresh .panq-detail { gap:5px; }
+  .panq-fresh .panq-detail>.panq-tool { width:36px; height:36px; }
   .panq-owned-minerals { grid-template-columns:44px minmax(0,1fr); grid-template-rows:auto minmax(min-content,1fr); gap:4px 5px; }
   .panq-owned-minerals>.panq-title { grid-column:1/-1; }
   .panq-owned-minerals>.panq-strip { grid-row:2; flex-direction:column; height:0; min-height:100%; align-self:stretch; gap:4px; overflow-y:auto; overflow-x:hidden; }
@@ -217,9 +213,7 @@
   .panq-fresh .panq-detail { display:flex; }
   .panq-fresh .panq-detail>.panq-stack { flex:1; display:flex; align-items:center; justify-content:space-between; gap:5px; }
   .panq-fresh .panq-detail>.panq-stack small { display:none; }
-  .panq-fresh .panq-feature { border:0; border-top:1px solid var(--q-line); padding:3px 0; }
-  .panq-fresh .panq-feature>.panq-stack { flex:1; }
-  .panq-fresh .panq-detail>.panq-tool,.panq-fresh .panq-feature>.panq-mark { width:27px; height:27px; }
+  .panq-fresh .panq-detail>.panq-tool { width:27px; height:27px; }
   .panq-journal .panq-band { grid-template-columns:minmax(0,.75fr) minmax(0,1.45fr); }
   .panq-journal .panq-strip { --slot:36px; gap:3px; }
   .panq-formula { grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap:1px 3px; padding:0; }

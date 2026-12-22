@@ -840,7 +840,7 @@
 @media (max-width: 760px) {
   body.playtest .game-masthead .play-nav { left: 0; right: 0; width: 100vw; max-width: none; justify-self: stretch; box-sizing: border-box; }
 }
-/* ---------- Watch and play, reorganised: stage beside the open drawer, side tabs, player card ---------- */
+/* ---------- Watch and play, reorganised: stage beside the open drawer, side tabs ---------- */
 .playtest #panorama-side { display: none; }
 @media (min-width: 1001px) {
   /* The inventory column lists these pages. */
@@ -849,11 +849,11 @@
 
   .playtest #panorama-side:not([hidden]) {
     position: absolute; z-index: 2; left: 14px; top: 22px; bottom: calc(var(--p-rail) + 10px); width: 216px;
-    display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 12px; overflow: hidden;
+    display: grid; grid-template-rows: minmax(0, 1fr); overflow: hidden;
   }
   .playtest #panorama-drawer[data-height=full] #panorama-side { top: 70px; }
   .playtest #panorama-drawer:not([data-height=bar]) :is(#panorama-quick, #panorama-full) { left: 240px; }
-  .playtest #panorama-side-links { display: grid; gap: 6px; }
+  .playtest #panorama-side-links { display: grid; align-content: start; gap: 6px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }   /* every page stays reachable on a short window */
   .playtest #panorama-side-links a {
     display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 38px; padding: 4px 12px; text-decoration: none; white-space: nowrap;
     font-size: var(--sk-size-3); color: var(--sk-ink); border: 2px solid transparent; box-shadow: 0 3px 0 #0d0714;
@@ -864,28 +864,8 @@
   .playtest #panorama-stage[data-gear-ready] #panorama-side-links a[href="#gear"] { border-image-source: var(--sk-button-gold); color: var(--sk-on-gold); }
   .playtest #panorama-stage[data-gear-ready] #panorama-side-links a[href="#gear"]::after { color: var(--sk-on-gold); }
 
-  .playtest #panorama-side-card {
-    display: grid; gap: 8px; align-content: start; padding: 12px; min-height: 0; overflow: hidden;
-    border: 2px solid transparent; border-image: url("ui-art/frames/panel.svg") 5 fill / 10px / 0 stretch; image-rendering: pixelated;
-  }
-  .playtest .side-who { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  /* The dressed character, whole: it takes whatever height the card has left. */
-  /* The column is held to the card: left to its content, a tall card let the figure grow wider than the card and cut every row. */
-  .playtest #panorama-side-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); grid-auto-rows: auto; }
-  .playtest #side-avatar { width: 100%; height: 100%; min-height: 0; place-self: center; object-fit: contain; image-rendering: pixelated; }
-  .playtest .side-who { justify-content: center; text-align: center; }
-  .playtest .side-who strong { display: block; font-family: var(--sk-display); font-size: var(--sk-size-3); color: #ffe9b0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .playtest .side-who span { font-size: var(--sk-size-1); color: var(--sk-dim); }
-  .playtest #panorama-side-card dl { display: grid; gap: 5px; margin: 0; }
-  .playtest #panorama-side-card dl div { display: flex; justify-content: space-between; gap: 8px; padding: 3px 8px; border: 2px solid transparent; border-image: url("ui-art/frames/well.svg") 4 fill / 8px / 0 stretch; }
-  .playtest #panorama-side-card dt { font-size: var(--sk-size-1); color: var(--sk-dim); }
-  .playtest #panorama-side-card dd { margin: 0; font-size: var(--sk-size-1); color: #ffe9b0; text-align: right; }
-  .playtest #panorama-side-card > a { justify-self: stretch; text-align: center; padding: 5px 8px; font-size: var(--sk-size-1); color: var(--sk-ink); text-decoration: none; border: 2px solid transparent; border-image: var(--sk-button) 4 fill / 8px / 0 stretch; box-shadow: 0 3px 0 #0d0714; }
-  /* At a third there is room for the tabs and the top of the card only. */
-  .playtest #panorama-drawer[data-height=third] #panorama-side-card { display: none; }
   .playtest #panorama-drawer[data-height=third] #panorama-side-links a { min-height: 32px; padding-block: 2px; font-size: var(--sk-size-2); }
   .playtest #panorama-drawer[data-height=third] #panorama-side-links { gap: 4px; }
-  .playtest #panorama-drawer[data-height=third] #panorama-side-links { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }   /* every page stays reachable on a short window */
   .playtest #panorama-chapter { left: 254px; }
 }
 @media (min-width: 1200px) {
@@ -1092,7 +1072,6 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 }
 
 /* In the creator the preview is the character: the saved character's card would show it twice. */
-.playtest #panorama-stage[data-view=edit-character] #panorama-side-card { display: none; }
 
 /* ---------- Purity, on the specimen itself ----------
    --purity runs 0 to 1. A poor piece is dull, dark and grimy; a pure one is vivid and bright.
@@ -1886,7 +1865,7 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest .guild-here small { color: var(--sk-dim); font-size: var(--sk-size-2); }
 .playtest #community-studio > small { display: block; margin-bottom: 8px; color: var(--sk-dim); font-size: var(--sk-size-1); }
 
-/* Account line in the options menu. */
+/* Account line in the player card. */
 #panorama-player #cloud-status { display: block; max-width: 220px; padding: 2px 10px 8px; color: #cdb9d6; font-size: 15px; line-height: 1.2; }
 #panorama-player #cloud-status[hidden] { display: none; }
 #panorama-menu[open] > div { max-height: calc(100dvh - 110px); overflow-y: auto; }

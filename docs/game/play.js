@@ -127,8 +127,7 @@ function setInventoryTab(id, updateLocation = false) {
 const inventoryColumn = matchMedia("(min-width: 1001px)");
 function markActivePage() {
   const view = gameGrid.dataset.view;
-  const inInventory = ["journal", "diary"].includes(view) || location.hash === "#contracts";
-  const section = inventoryColumn.matches && inInventory ? "home" :
+  const section = inventoryColumn.matches ? (["journal", "missions", "diary"].includes(view) ? "home" : view) :
     location.hash === "#contracts" ? "contracts" : view;
   for (const link of viewLinks) {
     if (link.hash === "#" + section) link.setAttribute("aria-current", "page");
@@ -139,8 +138,11 @@ inventoryColumn.addEventListener("change", markActivePage);
 
 // A mark on the sections where something waits for the player.
 function markNews() {
+  const reward = gameGrid.dataset.noteMissions && t("A reward to claim");
   const news = {
-    missions: gameGrid.dataset.noteMissions && t("A reward to claim"),
+    // Missions is under Inventory on a wide window and in the bar on a narrow one.
+    home: inventoryColumn.matches && reward,
+    missions: !inventoryColumn.matches && reward,
     "guild-expedition": rules.tripStatus(state, data, Date.now()).phase === "back" && t("The crew is back"),
     tournament: StrideContest.waiting() && t("The contest is open"),
   };
@@ -2871,12 +2873,10 @@ function drawLook(canvas, look, backgroundId = state.background, portrait = fals
 }
 
 // Pixel art is even only at a whole number of device pixels per art pixel, so the figure's canvas snaps down to one.
-// `across` is how many art pixels of the width must stay in view: the card beside the pages is narrow and tall, so its figure
-// is sized by the height and only the empty sides of the frame go past the card.
-function fitFigure(canvas, across = 160) {
+function fitFigure(canvas) {
   canvas.style.width = canvas.style.height = "";
   // Layout size, not the size on screen: a large window scales the whole panel, and a figure measured after that scale outgrew its card.
-  const fill = Math.min(canvas.clientWidth / across, canvas.clientHeight / 220);                    // the figure is 160 × 220 art pixels
+  const fill = Math.min(canvas.clientWidth / 160, canvas.clientHeight / 220);                    // the figure is 160 × 220 art pixels
   const scaled = Math.abs(canvas.getBoundingClientRect().width / canvas.clientWidth - 1) > 0.01;
   // Whole screen pixels per art pixel keep the art crisp. Under a scaled panel no size does that, so the figure takes the room it has.
   const perPixel = scaled ? fill : Math.floor(fill * devicePixelRatio) / devicePixelRatio;
@@ -2884,8 +2884,8 @@ function fitFigure(canvas, across = 160) {
   canvas.style.width = 160 * perPixel + "px";
   canvas.style.height = 220 * perPixel + "px";
 }
-for (const id of ["outfit-preview", "side-avatar", "shop-preview"]) {
-  new ResizeObserver(() => requestAnimationFrame(() => fitFigure(byId(id), id === "side-avatar" ? 128 : 160))).observe(byId(id).parentElement);
+for (const id of ["outfit-preview", "panorama-portrait", "shop-preview"]) {
+  new ResizeObserver(() => requestAnimationFrame(() => fitFigure(byId(id)))).observe(byId(id).parentElement);
 }
 
 // The portrait in the bar has one canvas pixel for each screen pixel.
@@ -2930,26 +2930,20 @@ function renderProfile() {
   byId("panorama-player-name").textContent = byId("profile-name").textContent;
   byId("panorama-player-level").textContent = t`Level ${rank.level}`;
   const wins = state.contests.wins;
-  byId("panorama-player-wins").hidden = !wins;
-  byId("panorama-player-wins").textContent = t`Contests won: ${wins}`;
+  byId("player-wins-row").hidden = !wins;
+  byId("player-wins").textContent = wins;
   renderExperience(rank, "panorama-player-meter", "panorama-player-xp");
-  // The side card repeats the essentials beside every page.
-  byId("side-name").textContent = byId("profile-name").textContent;
-  byId("side-level").textContent = t`Level ${rank.level}`;
-  byId("side-coins").textContent = t`${state.coins} coins`;
-  byId("side-pick").textContent = t(data.tools[state.equipped].name) + tipSuffix();
+  byId("player-pick").textContent = t(data.tools[state.equipped].name) + tipSuffix();
   const nextPick = Object.entries(data.tools).find(([id, tool]) => !state.owned.includes(id) && (!tool.requires || state.owned.includes(tool.requires)));
-  byId("side-next").textContent = nextPick ? t`${nextPick[1].cost} coins` : "—";
   // The purse beside Mine: at one third and as a bar the top of the game is behind the stream.
   write("rail-coins", t`${state.coins} coins`);
   write("rail-next", nextPick ? t`Next pickaxe ${nextPick[1].cost}` : "");
-  byId("side-species").textContent = Object.keys(state.records).length + " / " + catalogue.length;
-  drawLook(byId("side-avatar"), state.character ?? starterLook, state.background);
+  byId("player-species").textContent = Object.keys(state.records).length + " / " + catalogue.length;
   // The best grade among the painted pieces the miner wears.
   const worn = ["jacket", "trousers", "hat", "scarf"].map(slot => state.designs?.[paintKey(slot, state.character ?? starterLook) ?? ""]?.grade).filter(Boolean);
   const best = worn.sort((a, b) => rarityOrder.indexOf(b) - rarityOrder.indexOf(a))[0];
-  byId("side-outfit-row").hidden = !best;
-  byId("side-outfit").textContent = best ? t(best) : "";
+  byId("player-outfit-row").hidden = !best;
+  byId("player-outfit").textContent = best ? t(best) : "";
 }
 
 function renderCharacter() {

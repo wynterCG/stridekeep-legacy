@@ -93,14 +93,32 @@ body.playtest .game-masthead .play-nav a:focus-visible {
 }
 .playtest #mine #overlook-objective:is(:hover, :focus-visible) { outline: 2px solid #edc581; }
 
-@media (min-width: 1001px) {
-  .playtest #panorama-side:has(> #panorama-player:not([hidden])) #panorama-side-card { display:none; }
-  .playtest #panorama-side > #panorama-player {
-    position:relative; inset:auto; width:100%; min-height:0; max-height:100%; overflow:auto;
-    grid-template-rows:minmax(108px,1fr) auto; align-self:stretch;
-  }
-  .playtest #panorama-side #panorama-portrait { height:100%; max-height:100%; }
+/* ---------- The player card: opens under the portrait, over any drawer height ---------- */
+.playtest #panorama-player {
+  position: absolute; z-index: 7; top: 8px; left: 8px; box-sizing: border-box; display: grid; justify-items: center; gap: 10px;
+  width: 260px; max-width: calc(100% - 16px); max-height: calc(100% - 16px); margin: 0; padding: 16px; overflow: auto; scrollbar-width: thin;
+  border: 0; background: #2a1e3b; color: var(--sk-ink); box-shadow: 0 6px 0 #0d0714, 0 10px 30px #000000a6;
 }
+.playtest .player-figure { display: grid; place-items: center; width: 160px; height: 220px; }
+.playtest #panorama-portrait {
+  display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; image-rendering: pixelated;
+  background: linear-gradient(#3c26454a, #2b182bb5), url("ui-art/panorama-mine.webp") 42% 65% / auto 140%;
+}
+.playtest .panorama-player-info { display: grid; justify-items: center; gap: 6px; width: 100%; min-width: 0; }
+.playtest #panorama-player-name { font-family: var(--sk-display); color: #ffe9b0; text-align: center; overflow-wrap: anywhere; line-height: 1.1; }
+.playtest .panorama-player-info > :is(span, small) { font-size: var(--sk-size-1); color: var(--sk-dim); }
+.playtest .panorama-player-info progress { width: 100%; height: 10px; }
+.playtest .panorama-player-info dl { display: grid; gap: 5px; width: 100%; margin: 4px 0; }
+.playtest .panorama-player-info dl div { display: flex; justify-content: space-between; gap: 8px; padding: 3px 8px; border: 2px solid transparent; border-image: url("ui-art/frames/well.svg") 4 fill / 8px / 0 stretch; }
+.playtest .panorama-player-info dt { font-size: var(--sk-size-1); color: var(--sk-dim); }
+.playtest .panorama-player-info dd { margin: 0; font-size: var(--sk-size-1); color: #ffe9b0; text-align: right; }
+.playtest .panorama-player-info > :is(a, #cloud-account) { box-sizing: border-box; width: 100%; margin: 0; }
+.playtest .panorama-player-info > a { display: block; padding: 5px 8px; text-align: center; font-size: var(--sk-size-1); color: var(--sk-ink); text-decoration: none; border: 2px solid transparent; border-image: var(--sk-button) 4 fill / 8px / 0 stretch; box-shadow: 0 3px 0 #0d0714; }
+@media (min-width: 1001px) and (min-height: 960px) {
+  .playtest #panorama-player { width: 352px; }
+  .playtest .player-figure { width: 320px; height: 440px; }
+}
+@media (max-height: 680px) { .playtest .player-figure { display: none; } }
 
 /* ---------- The bar: portrait, sections, tools ----------
    Wide: icon beside the name. Narrower: icon above the name. Under 1001px the sections take a row of their own. */
@@ -142,8 +160,6 @@ body.playtest .game-masthead .play-nav a:focus-visible {
   body.playtest .game-masthead { grid-template-areas: "player navigation tools"; grid-template-columns: 206px minmax(0, 1fr) max-content; }
   body.playtest .game-masthead .play-nav { justify-content: space-evenly; }
 }
-/* A short window leaves the figure of the side card a few pixels; the portrait in the bar already shows the character. */
-@media (max-height: 820px) { .playtest #panorama-side-card #side-avatar { display: none; } }
 @media (min-width: 1181px) {
   body.playtest .game-masthead .play-nav a { font-size: var(--sk-size-2); }
 }

@@ -21,13 +21,6 @@
 #panorama-stage #mine { position:absolute; inset:0; border:0; padding:0; margin:0; background:transparent; box-shadow:none; overflow:hidden; min-height:0; }
 #panorama-stage #mine .mine-hero,#panorama-stage #mine::before { display:none; }
 #panorama-backdrop > :is(#watch-stream,#watch-chat) { position:relative; grid-area:auto; min-width:0; min-height:0; margin:0; align-self:stretch; background:#201929; }
-#panorama-player { position:absolute; z-index:3; top:clamp(6px,1vw,17px); left:clamp(6px,1vw,17px); display:grid; width:clamp(124px,15vw,210px); padding:8px; margin:0; max-height:calc(100% - var(--p-rail) - 28px); overflow:auto; border:1px solid var(--p-line); border-radius:8px; color:var(--p-ink); background:linear-gradient(140deg,#3d2944,#211a2d); }
-#panorama-portrait { display:block; width:100%; max-height:clamp(105px,20vh,220px); object-fit:contain; }
-.panorama-player-info { display:grid; grid-template-columns:1fr auto; align-items:center; gap:2px 8px; padding:5px; }
-.panorama-player-info strong { overflow-wrap:anywhere; font-size:clamp(15px,1.3vw,20px); }
-.panorama-player-info span,.panorama-player-info small { font-size:11px; }
-.panorama-player-info progress { width:100%; height:6px; }
-.panorama-player-info a { grid-column:1/-1; color:var(--p-gold); font-size:13px; }
 #panorama-drawer { position:absolute; z-index:2; inset:auto 0 0; height:var(--p-rail); min-height:var(--p-rail); max-height:100%; background:linear-gradient(120deg,#32233d,#241b30 78%); color:var(--p-ink); box-shadow:inset 0 2px #ad87ad; }
 #panorama-drawer[data-height=third] { height:calc(100% / 3); }
 #panorama-drawer[data-height=full] { height:100%; }
@@ -79,9 +72,6 @@
   .playtest .game-masthead .play-nav { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:thin; }
   .playtest .game-masthead .play-nav a { flex:none; }
   .playtest #panorama-stage.game-grid { --p-rail:52px; }
-  #panorama-player { width:min(148px,44vw); }
-  .panorama-player-info strong { grid-column:1/-1; }
-  .panorama-player-info span { grid-column:1/-1; }
   #panorama-backdrop { grid-template-columns:1fr; grid-template-rows:minmax(0,1.3fr) minmax(0,1fr); }
   #panorama-stage[data-home-mode=play] #panorama-backdrop { display:block; }
   #panorama-full { grid-template-columns:minmax(0,1fr); }
@@ -319,19 +309,4 @@ body.playtest:has(#panorama-drawer[data-height=full]) #feedback {
 }
 @media(max-width:500px) {
   body.playtest:has(#panorama-drawer[data-height=full]) #feedback { max-width:calc(100vw - 220px); max-height:45px; overflow:auto; font-size:11px; padding:3px 6px; }
-}
-#panorama-player {
-  width:clamp(148px,16.5vw,250px); padding:9px; border:1px solid #af875e; border-radius:6px 2px;
-  background:linear-gradient(145deg,#4a3447,#2c2039 65%); box-shadow:0 5px 16px #160e24a6,inset 0 0 0 2px #332135;
-}
-#panorama-portrait { width:100%; height:clamp(142px,31svh,330px); max-height:none; object-fit:contain;
-  border:1px solid #9e755b; background:linear-gradient(#3c26454a,#2b182bb5),url("ui-art/panorama-mine.webp") 42% 65% / auto 140%; }
-#panorama-player .panorama-player-info { display:flex; flex-direction:column; align-items:center; gap:3px; padding:8px;}
-#panorama-player .panorama-player-info strong { text-align:center; font:600 clamp(17px,1.6vw,25px)/1.1 var(--hud-face); color:#fff0d6; }
-#panorama-player .panorama-player-info small,#panorama-player .panorama-player-info span { color:#e5d1da; }
-#panorama-player .panorama-player-info progress { width:90%; height:9px; }
-#panorama-player #edit-character-link { margin-top:5px; padding:4px 9px; border:1px solid #90708b; background:linear-gradient(#533c54,#382a41); border-radius:4px; color:#ffe2b0; text-decoration:none; font:600 14px var(--hud-face); }
-@media(max-width:660px) {
-  #panorama-player { width:min(155px,42vw); }
-  #panorama-portrait { height:clamp(96px,20svh,182px); }
 }

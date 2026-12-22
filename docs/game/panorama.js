@@ -57,8 +57,6 @@ globalThis.StridePanorama = (() => {
     get("panorama-side").hidden = height === "bar";
   }
   const wide = matchMedia("(min-width: 1200px)");
-  const sideColumn = matchMedia("(min-width: 1001px)");
-  sideColumn.addEventListener("change", () => setPlayer(playerPreference));
   wide.addEventListener("change", () => updateVisibility());
   function updateChapter() {
     const chapter = get("panorama-chapter");
@@ -124,10 +122,6 @@ globalThis.StridePanorama = (() => {
     if (view && primary.has(view)) globalThis.StridePanoramaQuick?.render(view);
   }
   function setPlayer(open) {
-    // At full height the large portrait replaces the smaller one below the section links.
-    const dock = open && height === "full" && sideColumn.matches;
-    if (dock && player.parentNode === stage) get("panorama-side").append(player);
-    if (!dock && player.parentNode !== stage) stage.insertBefore(player, get("action-toasts"));
     player.hidden = !open;
     toggle.setAttribute("aria-expanded", String(open));
   }
@@ -254,11 +248,22 @@ globalThis.StridePanorama = (() => {
     playerPreference = opening;
     setPlayer(opening);
   });
-  // The card would cover the wardrobe it leads to.
-  get("edit-character-link").addEventListener("click", () => {
+  function closePlayer() {
     playerPreference = false;
     setPlayer(false);
+  }
+  // The card would cover the wardrobe it leads to.
+  get("edit-character-link").addEventListener("click", closePlayer);
+  document.addEventListener("pointerdown", event => {
+    if (!player.hidden && !event.target.closest("#panorama-player, #panorama-player-toggle, dialog")) closePlayer();
   });
+  // Escape closes the card only, not the page under it.
+  window.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || player.hidden || document.querySelector("dialog[open]")) return;
+    event.stopPropagation();
+    closePlayer();
+    toggle.focus();
+  }, true);
   for (const link of document.querySelectorAll("[data-game-view]")) {
     link.addEventListener("click", event => {
       if (height !== "bar" || view === link.hash.slice(1) || !primary.has(link.hash.slice(1))) return;

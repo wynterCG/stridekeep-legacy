@@ -584,7 +584,7 @@ globalThis.StrideLocale = (() => {
     "Shop: pickaxes, tips and clothes, for coins.": "Loja: picaretas, pontas e roupa, por moedas.",
     "Market: trade with other players. Not open yet.": "Mercado: troca com outros jogadores. Ainda não abriu.",
     "Tournaments: the Purity Contest a streamer opens for the channel.": "Torneios: o Concurso de Pureza que o streamer abre no canal.",
-    "Purity Contest": "Concurso de Pureza", "Sign in": "Entrar", "Watch": "Assistir", "Activity": "Atividade", "Contests won: {0}": "Concursos ganhos: {0}", "Options": "Opções",
+    "Purity Contest": "Concurso de Pureza", "Sign in": "Entrar", "Watch": "Assistir", "Activity": "Atividade", "Contests won": "Concursos ganhos", "Options": "Opções",
     "A reward to claim": "Há uma recompensa para receber", "The crew is back": "A equipa voltou", "The contest is open": "O concurso está aberto", "These finds are already in your bag.": "Estes achados já estão no teu saco.",
     "Ten minutes, three strikes each, the same pickaxe for everyone. The purest find wins, whatever its rarity.": "Dez minutos, três batidas para cada um, a mesma picareta para todos. Ganha o achado mais puro, seja qual for a raridade.",
     "You keep your best find. The other two go to the pot: the winner takes the ten best, the rest go back to whoever found them.": "Ficas com o teu melhor achado. Os outros dois vão para o pote: o vencedor leva os dez melhores e o resto volta a quem o encontrou.",

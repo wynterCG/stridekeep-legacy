@@ -173,11 +173,6 @@ globalThis.StridePanoramaQuick = (() => {
         inspect: text("Inspect specimen", "Ver exemplar"),
       },
       t, sprite, percent, grams, coinAmount, specimenFinish, offers: specimenOffers,
-      currentObjective() {
-        const id = activeMission();
-        const mission = data.missions[id];
-        return mission ? { ...mission, progress: rules.missionProgress(state, data, id) } : null;
-      },
       changeTab(id) {
         setInventoryTab(id);
         render(currentView);

@@ -328,10 +328,9 @@
 #panorama-quick .panq-home .panq-bag .panq-slot i { width:80%; height:68%; }
 #panorama-quick .panq-home .panq-bag .panq-detail { min-width:0; display:flex; gap:1vw; align-items:center; }
 #panorama-quick .panq-home .panq-bag [data-quick-key=bag-open] { flex:none; }
-#panorama-quick .panq-home .panq-fresh .panq-feature { min-width:0; margin:0; padding:8px; height:auto; }
 #panorama-quick .panq-home .panq-fresh .panq-stack strong { font-size:var(--sk-size-3); }
 #panorama-quick .panq-home .panq-fresh .panq-tool { width:30%; object-fit:contain; }
-#panorama-quick .panq-home > .panq-fresh { gap:1vw; padding-bottom:calc(var(--action) + 10px); }
+#panorama-quick .panq-home > .panq-fresh { grid-template-columns:1fr; gap:1vw; padding-bottom:calc(var(--action) + 10px); }
 
 @media (min-width:1500px) and (min-height:870px) {
   #panorama-quick .panq-home .panq-specimen-name strong { font-size:var(--sk-size-6); }
@@ -496,8 +495,6 @@
   #panorama-quick .panq-home .panq-purity progress { flex:1; height:12px; }
   #panorama-quick .panq-home .panq-output i { width:30px; height:21px; }
   #panorama-quick .panq-home .panq-decisions { width:100%; gap:5px; }
-  #panorama-quick .panq-home .panq-fresh .panq-feature { padding:5px; }
-  #panorama-quick .panq-home .panq-fresh .panq-feature .panq-mark { display:none; }
   #panorama-quick .panq-home .panq-fresh .panq-stack strong { font-size:var(--sk-size-2); }
   #panorama-quick .panq-home .panq-fresh .panq-detail .panq-stack { flex-direction:column; text-align:center; }
   #panorama-quick .panq-home .panq-fresh .panq-action { width:100%; font-size:var(--sk-size-2); }

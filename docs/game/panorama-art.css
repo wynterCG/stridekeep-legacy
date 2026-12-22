@@ -101,4 +101,3 @@
 }
 #panorama-recipe-focus .work-row strong { display: block; margin-bottom: 8px; font-size: clamp(17px, 1.6vw, 24px); }
 #panorama-recipe-focus .work-row button { justify-self: stretch; }
-.playtest #panorama-player .panorama-player-info { min-width: 0; }

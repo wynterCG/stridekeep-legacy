@@ -107,7 +107,7 @@
   // A string is translated; a function returns the final text, or nothing to let a parent answer.
   const tipRules = [
     // ----- figures first: the same element may also have a plain sentence further down -----
-    ["#profile-meter, #profile-xp, #panorama-player-meter, #panorama-player-xp, #rank-progress, #level-strip, #profile-level, #panorama-player-level, #side-level", () => {
+    ["#profile-meter, #profile-xp, #panorama-player-meter, #panorama-player-xp, #rank-progress, #level-strip, #profile-level, #panorama-player-level", () => {
       const now = rules.rank(state);
       return lines(t("Level {0} · {1} XP", now.level, now.xp), now.next ? t("{0} XP to level {1}.", now.next - now.xp, now.level + 1) : t("The highest level."),
         t(level), t("A level opens hair and beard styles, and it never goes down."));
@@ -117,7 +117,7 @@
       t("Empty strike: {0} of strikes.", share(rules.emptyChance(data, state.equipped) * 100)) + " " + t("Rest: {0}.", clock(rules.mineSeconds(data, state.equipped) * 1000)),
       t("Of the finds:") + " " + rarityShares(chancesByRarity(state.equipped, rules.activeTip(state, data))),
       fittedTip(), t("Bag: {0} of {1}.", state.items.filter(item => !item.protected).length, rules.bags.general))],
-    ["#side-pick, #wardrobe-tool", () => lines(toolTip(state.equipped), fittedTip())],
+    ["#player-pick, #wardrobe-tool", () => lines(toolTip(state.equipped), fittedTip())],
     ["[data-specimen]", element => { const item = state.items.find(piece => String(piece.id) === element.dataset.specimen); return item && mineralTip(item.mineral, item); }],
     ["#find-sprite", () => chosenTip()],
     [".journal-slot[data-mineral]", element => mineralTip(element.dataset.mineral)],
@@ -136,7 +136,7 @@
         !entry.owned && state.coins < entry.coins && t("{0} more coins needed", entry.coins - state.coins));
     }],
     ["[data-track-mission]", element => missionTip(element.dataset.trackMission)],
-    ["#rail-next, #side-next", () => {
+    ["#rail-next", () => {
       const next = Object.keys(data.tools).find(id => !state.owned.includes(id) && (!data.tools[id].requires || state.owned.includes(data.tools[id].requires)));
       return next ? lines(t("Next pickaxe:") + " " + toolTip(next)) : t("Price of the next pickaxe on the ladder.");
     }],
@@ -163,11 +163,11 @@
     [".panq-paint-choice", () => pigmentTip(selectedPigment)],
     // ----- top bar -----
     ["#profile-meter, #profile-xp, #panorama-player-meter, #panorama-player-xp, #rank-progress, #level-strip", level],
-    ["#profile-level, #panorama-player-level, #side-level", "Your level. It opens hair and beard styles, and it never goes down."],
+    ["#profile-level, #panorama-player-level", "Your level. It opens hair and beard styles, and it never goes down."],
     ["#panorama-player-toggle", "Your miner. Click to open the player card."],
     [".play-nav a[data-soon]", element => place(element) + " " + t("It needs player accounts and a shared server.")],
     ["#panorama-mode a[data-home-mode=play]", "Play: the game fills the window."],
-    ["#coins, #rail-coins, #side-coins, #shop-coins, #gear-coins", coins],
+    ["#coins, #rail-coins, #shop-coins, #gear-coins", coins],
     ["#panorama-menu > summary", "Options: language, sound, animations, the M key, stream overlay, guide and your save."],
     ["#cloud-signin", "Sign in with Twitch to keep your progress on any device."],
     ["#panorama-menu a[data-guide]", "The game guide. Opens in a new tab."],
@@ -184,9 +184,9 @@
     ["[data-panorama-height=full]", "Open the panel over the whole window."],
     ["#panorama-summary", "What is waiting for you: a full bag, a reward to claim, a recipe ready."],
     ["#rail-objective, #overlook-objective", element => lines(missionTip(element.dataset.objective), t("Your next goal. Click to see it in Missions."))],
-    ["#side-pick, #wardrobe-tool", "The pickaxe in your hand, and the tip on it with how many are left."],
-    ["#side-species, #journal-progress, #journal-meter", "Mineral species you have found, out of all that exist."],
-    ["#side-avatar, #panorama-portrait, #profile-avatar", "Your character. Change it in the character editor."],
+    ["#player-pick, #wardrobe-tool", "The pickaxe in your hand, and the tip on it with how many are left."],
+    ["#player-species, #journal-progress, #journal-meter", "Mineral species you have found, out of all that exist."],
+    ["#panorama-portrait, #profile-avatar", "Your character. Change it in the character editor."],
     // ----- inventory and the find sheet -----
     ["#inventory-tab-minerals", "The specimens you carry: the general bag and the special pouch."],
     ["#inventory-tab-pigments", "Pigments, made by crushing minerals. They paint murals and dye clothes."],
@@ -325,7 +325,8 @@
   }
   function show(found) {
     clearTimeout(timer);
-    if (!found.element.isConnected) return;
+    // The open player card is right under the portrait: a tooltip there would cover it.
+    if (!found.element.isConnected || found.element.closest("#panorama-player-toggle[aria-expanded=true]")) return;
     shown = found.element;
     tip.replaceChildren(...inkBlock(found.text.split("\n"), true));      // the first line is the name: it keeps its one gold
     tip.toggleAttribute("data-rich", found.text.includes("\n"));
