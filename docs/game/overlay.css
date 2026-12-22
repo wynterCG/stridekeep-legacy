@@ -80,3 +80,14 @@ body { font: 400 22px/1.15 "Jersey 10", "Trebuchet MS", sans-serif; color: #f3e6
 #overlay-hint { position: fixed; inset: 50% auto auto 50%; transform: translate(-50%, -50%); margin: 0; padding: 14px 20px; max-width: 520px; text-align: center; color: #d9c8dc; }
 #overlay-hint[hidden] { display: none; }
 html:has(#overlay-hint:not([hidden])) { background: #241934; }
+
+#overlay-contest { position: fixed; left: 24px; top: 24px; width: 380px; padding: 12px 16px; border: 2px solid transparent; border-image: url("ui-art/frames/panel.svg") 5 fill / 10px / 0 stretch; image-rendering: pixelated; box-shadow: 4px 4px 0 #0d0714; }
+#overlay-contest[hidden] { display: none; }
+#overlay-contest header { display: flex; justify-content: space-between; gap: 12px; font: 400 32px/1 "Jersey 20", "Jersey 10", sans-serif; color: #ffe9b0; text-shadow: 2px 2px 0 #0d0714; }
+#overlay-contest b { font-weight: 400; font-variant-numeric: tabular-nums; }
+#overlay-contest ol { display: grid; gap: 4px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 24px; }
+#overlay-contest ol:empty { display: none; }
+#overlay-contest li { display: flex; align-items: center; gap: 10px; }
+#overlay-contest li span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#overlay-contest li b { margin-left: auto; color: #7fd6a4; }
+#overlay-contest img { width: 32px; height: 32px; image-rendering: pixelated; }

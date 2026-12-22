@@ -1249,11 +1249,19 @@ body.playtest #feedback { position: absolute !important; width: 1px !important; 
 .playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Legendary"] { --slot-rarity: #f7a6d6; }
 .playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Mythic"] { --slot-rarity: #b7f1ff; }
 .playtest :is(.panq-slot,.panq-specimen-rarity)[data-rarity="Artifact"] { --slot-rarity: #ffe2a1; }
-/* The purity meter in the specimen summary takes the same three colours. */
-.playtest .panq-purity[data-tier=low] :is(b, progress) { color: #ff7a66; accent-color: #ff7a66; }
-.playtest .panq-purity[data-tier=mid] :is(b, progress) { color: #ffd36b; accent-color: #ffd36b; }
-.playtest .panq-purity[data-tier=low] progress::-webkit-progress-value { background: #ff7a66; }
-.playtest .panq-purity[data-tier=mid] progress::-webkit-progress-value { background: #ffd36b; }
+/* Every purity meter takes the three colours of the bar under a specimen: the summary, the find sheet, the collection, the compact rail. */
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] :is(b, #purity-label, #journal-purity), .playtest .panq-rail-detail:has([data-tier=low]) b { color: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] progress, .playtest .panq-rail-meter[data-tier=low] { color: #ff7a66; accent-color: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] progress::-webkit-progress-value, .playtest .panq-rail-meter[data-tier=low]::-webkit-progress-value { background: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] progress::-moz-progress-bar, .playtest .panq-rail-meter[data-tier=low]::-moz-progress-bar { background: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] meter::-webkit-meter-optimum-value { background: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=low] meter::-moz-meter-bar { background: #ff7a66; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] :is(b, #purity-label, #journal-purity), .playtest .panq-rail-detail:has([data-tier=mid]) b { color: #ffd36b; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] progress, .playtest .panq-rail-meter[data-tier=mid] { color: #ffd36b; accent-color: #ffd36b; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] progress::-webkit-progress-value, .playtest .panq-rail-meter[data-tier=mid]::-webkit-progress-value { background: #ffd36b; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] progress::-moz-progress-bar, .playtest .panq-rail-meter[data-tier=mid]::-moz-progress-bar { background: #ffd36b; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] meter::-webkit-meter-optimum-value { background: #ffd36b; }
+.playtest :is(.panq-purity, .find-purity-group, .journal-records dd)[data-tier=mid] meter::-moz-meter-bar { background: #ffd36b; }
 /* Selling is the everyday action: it carries the gold edge. */
 .playtest .panq-decision[data-quick-key=sell]:not(:disabled) { outline: 2px solid #f0b45e; outline-offset: -4px; }
 /* On a narrow drawer (a phone) the bags are one scrolling column beside the specimen: held pieces only, counts as headings. */

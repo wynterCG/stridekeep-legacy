@@ -1,6 +1,6 @@
 /* Expeditions and the Mine Diary. */
 #panorama-stage[data-view=diary] { --chapter-icon:6; }
-.playtest #panorama-full > :is(#guild-expedition,#diary) { grid-column:1/-1; }
+.playtest #panorama-full > :is(#guild-expedition,#diary,#tournament) { grid-column:1/-1; }
 .trip-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 .playtest #expedition-view { display:grid; gap:18px; margin-top:14px; font-size:var(--sk-size-2); }
 .playtest #expedition-view :is(h3,h4,p,ul,ol) { margin:0; padding:0; list-style:none; }
@@ -114,8 +114,8 @@
   #panorama-drawer[data-height=third] #guild-expedition { position:relative; height:100%; }
   #panorama-drawer[data-height=third] #guild-expedition > #expedition-view { box-sizing:border-box; max-height:100%; margin-right:calc(var(--rail) + var(--menu-gap)); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; pointer-events:auto; }
   #panorama-drawer[data-height=third] .trip-actions { position:absolute; right:0; bottom:calc(var(--action) + 14px); width:var(--rail); pointer-events:auto; }
-  #panorama-drawer[data-height=third] :is(#guild-expedition,#diary) { padding:0; }
-  #panorama-drawer[data-height=third] :is(#guild-expedition,#diary) .panel-head { display:none; }
+  #panorama-drawer[data-height=third] :is(#guild-expedition,#diary,#tournament) { padding:0; }
+  #panorama-drawer[data-height=third] :is(#guild-expedition,#diary,#tournament) .panel-head { display:none; }
   #panorama-drawer[data-height=third] #expedition-view { gap:8px; margin:0; }
   #panorama-drawer[data-height=third] #expedition-view h3 { font-size:var(--sk-size-4); }
   #panorama-drawer[data-height=third] #expedition-view h4 { font-size:var(--sk-size-3); }
@@ -153,3 +153,34 @@
   #panorama-drawer[data-height=third] .diary-summary { margin:0 0 8px; }
   #panorama-drawer[data-height=third] #diary .diary-tools { margin-bottom:8px; }
 }
+
+/* The Purity Contest. */
+.playtest #tournament > :is(h2,p) { margin:0 0 6px; line-height:1.2; }
+.playtest #contest-view { display:grid; gap:12px; margin-top:10px; line-height:1.15; font-size:var(--sk-size-2); justify-items:start; }
+.playtest #contest-view > :is(.contest-head,.contest-columns) { justify-self:stretch; }
+.playtest #contest-view :is(h3,h4,p,ul,ol) { margin:0; padding:0; list-style:none; }
+.playtest #contest-view :is(p,small,strong,span,li) { line-height:1.15; }
+.playtest #contest-view h3 { font:400 var(--sk-size-5)/1 var(--sk-display); color:#ffe9b0; }
+.playtest #contest-view h4 { font:400 var(--sk-size-4)/1 var(--sk-display); }
+.playtest #contest-view small { color:var(--sk-dim); font-size:var(--sk-size-2); }
+.playtest #contest-view img { image-rendering:pixelated; object-fit:contain; }
+.playtest #contest-view button { min-height:44px; padding:8px 20px; font-size:var(--sk-size-3); }
+.contest-head { display:flex; flex-wrap:wrap; align-items:end; gap:8px 24px; }
+.contest-head > div { display:grid; gap:4px; }
+.contest-clock { margin-left:auto; font:400 var(--sk-size-5)/1 var(--sk-display); color:#ffe9b0; font-variant-numeric:tabular-nums; }
+.contest-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.contest-strikes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.contest-strikes li { display:grid; justify-items:center; align-content:center; gap:4px; min-height:140px; padding:8px 6px; text-align:center; background:var(--sk-well-bg); border-bottom:2px solid var(--sk-rarity,var(--sk-line)); }
+.contest-strikes li[data-best] { box-shadow:inset 0 0 0 2px var(--sk-select); }
+.contest-strikes img { width:56px; height:56px; }
+.contest-strikes strong { font-weight:400; overflow-wrap:anywhere; }
+.contest-purity { color:var(--sk-progress); font-size:var(--sk-size-3); font-variant-numeric:tabular-nums; }
+.contest-board { display:grid; gap:4px; }
+.contest-board li { display:grid; grid-template-columns:28px 36px minmax(0,1fr) auto; gap:10px; align-items:center; padding:5px 10px; background:var(--sk-well-bg); border-left:3px solid var(--sk-rarity,var(--sk-line)); }
+.contest-board li[data-mine] { box-shadow:inset 0 0 0 2px var(--sk-select); }
+.contest-board li > div { display:grid; min-width:0; }
+.contest-board :is(b,strong) { font-weight:400; font-size:var(--sk-size-3); overflow:hidden; text-overflow:ellipsis; }
+.contest-board img { width:36px; height:36px; }
+.playtest #contest-view .contest-problem { color:var(--sk-cost); }
+.playtest #contest-view :is(.contest-place,.contest-seal) { color:#ffe9b0; font-size:var(--sk-size-3); }
+@media (max-width:900px) { .contest-columns { grid-template-columns:minmax(0,1fr); } }

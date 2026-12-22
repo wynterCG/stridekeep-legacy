@@ -172,7 +172,7 @@ globalThis.StrideRules = (() => {
       route: data.mine.id, mineReadyAt: 0, mining: null, expedition: null, trip: null,
       items: [], latest: null, records: {}, visits: {}, pigments: {}, materials: {}, painted: {}, claimed: [], contracts: [],
       muralId: data.mural.id, filledPixels: {},
-      personalHistory: {}, personalSeed: validSeed(seed) ? seed : newPersonalSeed(), recipeBook: [], lessonUnlocks: [],
+      contests: { taken: [], wins: 0 }, personalHistory: {}, personalSeed: validSeed(seed) ? seed : newPersonalSeed(), recipeBook: [], lessonUnlocks: [],
       character: null, scarfDyes: [], background: "plain", wardrobe: [], designs: {}, mouldDry: 0,
       stats: Object.fromEntries(metrics.map((metric) => [metric, 0])),
     };
@@ -235,6 +235,8 @@ globalThis.StrideRules = (() => {
           (saved.mining !== null && !(saved.mining && known(mineHistory, saved.mining.route) &&
             integer(saved.mining.endsAt) && validItem(saved.mining.find)))) return fallback ?? create(data);
       restoreTrip(saved, data);
+      saved.contests = { taken: Array.isArray(saved.contests?.taken) ? saved.contests.taken.filter(id => typeof id === "string").slice(-50) : [],
+        wins: integer(saved.contests?.wins) ? saved.contests.wins : 0 };
       saved.route = data.mine.id;
       // Tips are newer than the save format: an older save simply has none, and a tip the data dropped is forgotten.
       saved.tips = Object.fromEntries(Object.entries(record(saved.tips) ? saved.tips : {})
@@ -1038,6 +1040,17 @@ globalThis.StrideRules = (() => {
         weight: minWeight + Math.floor(random() * (maxWeight - minWeight + 1)), polished: false, origin: data.expedition.destinations[trip.place].name });
       Object.assign(trip, { phase: "claimed", route: status.route, haul: { item: item.id, cargo, rockfall: status.rockfall } });
       return "The crew is home.";
+    },
+    // The finds of a contest that ended, as the server split them. The save remembers the contest, so they arrive once.
+    "contest-collect"(state, data, action) {
+      if (typeof action.id !== "string" || !Array.isArray(action.finds)) fail("Unknown action.");
+      if (state.contests.taken.includes(action.id)) fail("These finds are already in your bag.");
+      for (const { mineral, purity, weight } of action.finds) {
+        if (known(data.minerals, mineral) && integer(purity, 0, 10000) && integer(weight, 1)) giveSpecimen(state, { mineral, purity, weight, polished: false });
+      }
+      state.contests.taken = [...state.contests.taken, action.id].slice(-50);
+      if (action.place === 1) state.contests.wins++;
+      return "";
     },
     buy(state, data, action) {
       if (!known(data.tools, action.tool)) fail("Unknown pickaxe.");

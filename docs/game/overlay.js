@@ -148,6 +148,29 @@
   }
   if (watched && globalThis.StrideCloud?.listen(watched, showFind)) seen = true;
 
+  // The channel's Purity Contest: the five best while it is open, and the result for half a minute after.
+  let contest = null, over = null;
+  function showContest() {
+    const left = contest ? contest.endsAt - Date.now() : -Infinity;
+    byId("overlay-contest").hidden = left < -30000;
+    if (left < -30000) return;
+    byId("overlay-contest-name").textContent = left > 0 ? (portuguese ? "Concurso de Pureza" : "Purity Contest") : (portuguese ? "Resultado do concurso" : "Contest result");
+    const seconds = Math.max(0, Math.ceil(left / 1000));
+    byId("overlay-contest-clock").textContent = left > 0 ? Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0") : "";
+    if (left <= 0 && over !== contest.id) { over = contest.id; setTimeout(() => StrideCloud.contestRefresh(), 1500); }   // the last strikes may still be on their way
+  }
+  if (watched) globalThis.StrideCloud?.contest(watched, next => {
+    contest = next;
+    byId("overlay-contest-board").replaceChildren(...(contest?.board ?? []).slice(0, 5).map(entry => {
+      const row = make("li"), mineral = Object.hasOwn(StrideData.minerals, entry.mineral) ? StrideData.minerals[entry.mineral] : null;
+      if (mineral) { const image = make("img"); image.src = `mineral-art/${entry.mineral}.png`; image.alt = ""; row.append(image); }
+      row.append(make("span", "", entry.player), make("b", "", (Number(entry.purity) / 100).toLocaleString(StrideLocale.language, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%"));
+      return row;
+    }));
+    showContest();
+  });
+  setInterval(showContest, 500);
+
   // Outside OBS, say what this page is instead of showing an empty tab.
   setTimeout(() => {
     if (seen || globalThis.obsstudio) return;

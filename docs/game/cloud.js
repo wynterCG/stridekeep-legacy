@@ -89,6 +89,59 @@ globalThis.StrideCloud = (() => {
     return answer;
   }
 
+  // The Purity Contest of a channel, kept up to date: the server's state first, then each strike as it is announced.
+  // `handler` gets null when the channel never had one. One contest is followed at a time.
+  const better = (a, b) => b.purity - a.purity || b.weight - a.weight;
+  let following = null;
+  function contest(channel, handler) {
+    if (!client || !login(channel)) { handler(null); return () => {}; }
+    const here = { channel, now: null, handler, asked: 0 };
+    here.refresh = async () => {
+      const asked = ++here.asked;
+      const { data: found, error } = await client.rpc("contest_state", { channel });
+      if (here.stopped || asked !== here.asked) return;
+      if (error) { if (!here.now) handler(null); return; }
+      // Times come from the server's clock; `shift` turns them into this computer's.
+      const shift = found && Date.now() - Date.parse(found.now);
+      here.now = found && { ...found, shift, endsAt: Date.parse(found.ends_at) + shift };
+      handler(here.now);
+    };
+    const live = client.channel("contest:" + channel, { config: { private: true } })
+      .on("broadcast", { event: "open" }, here.refresh)
+      .on("broadcast", { event: "strike" }, ({ payload: strike }) => {
+        const now = here.now;
+        if (!now || strike?.id !== now.id || !login(strike.player) || !(strike.purity >= 0 && strike.purity <= 10000) || !(strike.weight > 0)) return;
+        if (strike.n === 1) now.players++;
+        const board = [...now.board, strike].sort(better);               // stable: of two equal finds the earlier stays ahead
+        now.board = board.filter((entry, at) => board.findIndex(other => other.player === entry.player) === at).slice(0, 10);
+        const at = now.board.findIndex(entry => entry.player === mine());
+        if (at >= 0) now.place = at + 1;
+        handler(now);
+      })
+      // Joined, or joined again after a lost connection: ask for what was missed.
+      .subscribe(status => { if (status === "SUBSCRIBED") here.refresh(); });
+    here.refresh();
+    following = here;
+    return () => { here.stopped = true; if (following === here) following = null; client.removeChannel(live); };
+  }
+  async function contestStrike() {
+    const here = following;
+    if (!here?.now) return { error: "closed" };
+    const { data: found, error } = await client.rpc("contest_strike", { match: here.now.id });
+    await here.refresh();                                               // also after a lost answer: the strike may have counted
+    return error ? { error: "offline" } : found;
+  }
+  async function openContest() {
+    const { data: answer, error } = await client.rpc("open_contest");
+    if (!error) await following?.refresh();
+    return error ? "offline" : answer;
+  }
+  async function contestPrizes() {
+    const { data: prizes, error } = await client.rpc("contest_prizes");
+    return error || !Array.isArray(prizes) ? null : prizes;
+  }
+  const contestReceived = async id => !(await client.rpc("contest_received", { match: id })).error;
+
   const t = (text, ...values) => globalThis.StrideLocale?.t(text, ...values) ?? text;
   let client = null, user = null, session = null, timer = 0;
   const button = () => document.getElementById("cloud-account"), status = () => document.getElementById("cloud-status");
@@ -350,5 +403,5 @@ globalThis.StrideCloud = (() => {
     addEventListener("load", () => { follow(); murals(); });
     document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") murals(); });
   }
-  return { plan, changed, received, flush, show, listen, paint, openEvent, channel: mine, name: () => user?.user_metadata?.nickname ?? user?.user_metadata?.name ?? null };
+  return { plan, changed, received, flush, show, listen, paint, openEvent, contest, contestStrike, openContest, contestPrizes, contestReceived, contestRefresh: () => following?.refresh(), channel: mine, name: () => user?.user_metadata?.nickname ?? user?.user_metadata?.name ?? null };
 })();

@@ -25,7 +25,7 @@
     "guild-mural": "Community mural: an event the streamer opens. Everyone paints the same picture, one pixel at a time.",
     shop: "Shop: pickaxes, tips and clothes, for coins.",
     market: "Market: trade with other players. Not open yet.",
-    tournament: "Tournaments: timed contests for the channel. Not open yet.",
+    tournament: "Tournaments: the Purity Contest a streamer opens for the channel.",
     leaderboard: "Leaderboard: rankings across players. Not open yet.",
     "edit-character": "Character editor: name, face, hair and clothes.",
     watch: "Watch and play: a Twitch stream above, the game below.",

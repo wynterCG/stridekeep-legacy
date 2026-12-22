@@ -9,7 +9,7 @@ globalThis.StrideDiary = (() => {
   const kinds = {
     find: ["Find", "Achado"], strike: ["Empty strike", "Batida vazia"], sell: ["Sale", "Venda"], crush: ["Crushed", "Trituração"],
     polish: ["Polish", "Polimento"], mix: ["Mix", "Mistura"], paint: ["Pixels", "Píxeis"], mission: ["Mission", "Missão"],
-    level: ["Level", "Nível"], buy: ["Purchase", "Compra"], trip: ["Expedition", "Expedição"],
+    level: ["Level", "Nível"], buy: ["Purchase", "Compra"], trip: ["Expedition", "Expedição"], contest: ["Contest", "Concurso"],
   };
   let entries = null, shown = page, day = "today";
 
@@ -43,6 +43,7 @@ globalThis.StrideDiary = (() => {
       case "buy": return { k: "buy", id: action.tool, c: coins };
       case "expedition-depart": return { k: "trip", id: now.trip.place, go: 1 };
       case "expedition-claim": return { k: "trip", id: now.trip.place, ...piece(latest), n: Object.values(now.trip.haul.cargo).reduce((sum, units) => sum + units, 0) };
+      case "contest-collect": return { k: "contest", n: action.finds.length, r: action.place };
     }
     return coins < 0 ? { k: "buy", c: coins } : null;                  // clothes, tips, paint on a piece
   }
@@ -85,6 +86,7 @@ globalThis.StrideDiary = (() => {
       case "mission": return t((entry.o ? data.contracts : data.missions)[entry.id]?.name ?? entry.id);
       case "level": return t`Level ${entry.n}`;
       case "buy": return entry.id ? t(data.tools[entry.id]?.name ?? entry.id) : text("Shop or wardrobe", "Loja ou guarda-roupa");
+      case "contest": return text("Purity Contest · place " + entry.r + " · " + entry.n + " specimens", "Concurso de Pureza · " + entry.r + ".º lugar · " + entry.n + " espécimes");
       case "trip": {
         const place = t(data.expedition.destinations[entry.id]?.name ?? entry.id);
         return entry.go ? place + " · " + text("departure", "partida") : place + " · " + mineralName(entry.m) + " · " + text(entry.n + " units of colour", entry.n + " unidades de cor");
@@ -105,7 +107,7 @@ globalThis.StrideDiary = (() => {
   function open(entry) {
     if (entry.i && state.items.some(item => item.id === entry.i)) { selected = entry.i; setInventoryTab("minerals"); go("home"); }
     else if (entry.m) { journalSelection = entry.m; journalFinish = "Raw"; byId("journal-query").value = ""; go("journal"); }
-    else go({ mix: "workshop", paint: entry.s === "personal" ? "mural" : "guild-mural", mission: entry.o ? "contracts" : "missions", buy: entry.id ? "gear" : "shop", trip: "guild-expedition" }[entry.k] ?? "home");
+    else go({ mix: "workshop", paint: entry.s === "personal" ? "mural" : "guild-mural", mission: entry.o ? "contracts" : "missions", buy: entry.id ? "gear" : "shop", trip: "guild-expedition", contest: "tournament" }[entry.k] ?? "home");
   }
   function go(hash) { location.hash = hash; globalThis.render(); }        // play.js draws the whole game; `render` here is the diary
 

@@ -185,6 +185,7 @@ function showGameView() {
   if (view === "shop") renderShop();
   if (view === "guild-expedition") StrideExpedition.render();
   if (view === "diary") StrideDiary.render();
+  if (view === "tournament") StrideContest.render();
   if (view === "workshop") {
     renderRecipes();
     renderPalette();
@@ -509,6 +510,7 @@ function purityArt(node, purity) {
   return node;
 }
 
+const purityTier = purity => purity < 3334 ? "low" : purity < 6667 ? "mid" : "high";      // the colour of every purity bar
 function sprite(item) {
   return `mineral-art/${item.polished ? "polished/" : ""}${item.mineral}.png`;
 }
@@ -780,6 +782,7 @@ function renderFind() {
   byId("find-purity").value = item.purity / 100;
   byId("find-purity").textContent = percent(item.purity);
   write("purity-label", percent(item.purity));
+  byId("find-purity").closest(".find-purity-group").dataset.tier = purityTier(item.purity);
   write("find-weight", grams(item.weight));
   write("find-best", percent(record.purity));
   write("find-heaviest", grams(record.weight));
@@ -849,7 +852,7 @@ function renderCollection() {
     icon.setAttribute("aria-hidden", "true");
     const purity = element("span", "slot-purity");          // the purity bar under every specimen
     purity.style.setProperty("--purity", item.purity / 10000);
-    purity.dataset.tier = item.purity < 3334 ? "low" : item.purity < 6667 ? "mid" : "high";
+    purity.dataset.tier = purityTier(item.purity);
     purity.setAttribute("aria-hidden", "true");
     // The star moves a piece between the bags in one tap; the same action is a button in the specimen sheet.
     const star = element("span", "slot-star", item.protected ? "★" : "☆");
@@ -2023,6 +2026,7 @@ function renderJournalDetail() {
   write("journal-purity", percent(record.purity));
   write("journal-weight", grams(record.weight));
   byId("journal-purity-meter").value = record.purity;
+  byId("journal-purity-meter").parentElement.dataset.tier = purityTier(record.purity);
 }
 
 byId("journal-list").addEventListener("click", event => {
@@ -2098,6 +2102,7 @@ function render() {
   if (gameGrid.dataset.view === "journal") renderJournal();
   if (gameGrid.dataset.view === "guild-expedition") StrideExpedition.render();
   if (gameGrid.dataset.view === "diary") StrideDiary.render();
+  if (gameGrid.dataset.view === "tournament") StrideContest.render();
   write("save-status", storageOn ? "Progress is stored in this browser." : "Progress lasts while this tab is open.");
   StridePanorama.refresh();
 }
@@ -3375,3 +3380,4 @@ setInterval(() => {
 }, 250);
 StrideDiary.start();
 StrideExpedition.start();
+StrideContest.start();
